@@ -29199,7 +29199,7 @@
    "https://www.mozilla.org/security/advisories/mfsa2026-121/"
   ],
   "kev": false,
-  "epss": 0.00465
+  "epss": 0.0038
  },
  "CVE-2026-118008": {
   "id": "CVE-2026-118008",
@@ -29438,7 +29438,7 @@
    "https://www.mozilla.org/security/advisories/mfsa2026-121/"
   ],
   "kev": false,
-  "epss": 0.00359
+  "epss": 0.00267
  },
  "CVE-2026-118020": {
   "id": "CVE-2026-118020",
@@ -29478,7 +29478,7 @@
    "https://www.mozilla.org/security/advisories/mfsa2026-121/"
   ],
   "kev": false,
-  "epss": 0.00465
+  "epss": 0.00335
  },
  "CVE-2026-118022": {
   "id": "CVE-2026-118022",
@@ -29538,7 +29538,7 @@
    "https://www.mozilla.org/security/advisories/mfsa2026-121/"
   ],
   "kev": false,
-  "epss": 0.00465
+  "epss": 0.00335
  },
  "CVE-2026-118025": {
   "id": "CVE-2026-118025",
@@ -33576,7 +33576,7 @@
    "https://groups.google.com/g/golang-announce/c/sqrs2vTx_Xs"
   ],
   "kev": false,
-  "epss": 0.00508
+  "epss": 0.00481
  },
  "CVE-2026-97045": {
   "id": "CVE-2026-97045",
@@ -35799,7 +35799,7 @@
    "https://lists.gnu.org/archive/html/info-mtools/2026-10/msg00001.html"
   ],
   "kev": false,
-  "epss": 0.00351
+  "epss": 0.0034
  },
  "CVE-2026-84999": {
   "id": "CVE-2026-84999",
@@ -54310,7 +54310,7 @@
    "https://www.ibm.com/support/pages/node/7294467"
   ],
   "kev": false,
-  "epss": 0.0086
+  "epss": 0.00943
  },
  "CVE-2026-110190": {
   "id": "CVE-2026-110190",
@@ -54390,7 +54390,7 @@
    "https://www.ibm.com/support/pages/node/7293016"
   ],
   "kev": false,
-  "epss": 0.00641
+  "epss": 0.00695
  },
  "CVE-2026-110200": {
   "id": "CVE-2026-110200",
@@ -55038,8 +55038,8 @@
  "CVE-2026-118082": {
   "id": "CVE-2026-118082",
   "published": "2026-10-29T16:18:03.193",
-  "modified": "2026-10-30T19:18:16.797",
-  "desc": "Subscriber Privilege Escalation in Buddyboss Platform <= 3.5.0 versions.",
+  "modified": "2026-11-28T09:16:31.743",
+  "desc": "Incorrect Privilege Assignment vulnerability in BuddyBoss Buddyboss Platform buddyboss-platform allows Privilege Escalation.This issue affects Buddyboss Platform: from n/a through 3.5.0.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -55685,7 +55685,7 @@
    "https://www.ibm.com/support/pages/node/7293016"
   ],
   "kev": false,
-  "epss": 0.00601
+  "epss": 0.00608
  },
  "CVE-2026-20942": {
   "id": "CVE-2026-20942",
@@ -60266,7 +60266,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2463016"
   ],
   "kev": false,
-  "epss": 0.00192
+  "epss": 0.00204
  },
  "CVE-2026-118475": {
   "id": "CVE-2026-118475",
@@ -127044,7 +127044,7 @@
    "https://git.kernel.org/stable/c/1fdc4164e488916402badddbb1f51e9380dabb91"
   ],
   "kev": false,
-  "epss": 0.00184
+  "epss": 0.00164
  },
  "CVE-2026-99237": {
   "id": "CVE-2026-99237",
@@ -127814,7 +127814,7 @@
    "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-6rmx-9q62-4w6m"
   ],
   "kev": false,
-  "epss": 0.00338
+  "epss": 0.00394
  },
  "CVE-2026-120059": {
   "id": "CVE-2026-120059",
@@ -127851,7 +127851,7 @@
    "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-4mfx-cfxx-c877"
   ],
   "kev": false,
-  "epss": 0.00265
+  "epss": 0.00334
  },
  "CVE-2026-120061": {
   "id": "CVE-2026-120061",
@@ -148285,7 +148285,7 @@
    "https://patchstack.com/database/wordpress/plugin/uncanny-automator/vulnerability/wordpress-uncanny-automator-plugin-7-7-1-broken-access-control-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": 0.00294
+  "epss": 0.0077
  },
  "CVE-2026-121259": {
   "id": "CVE-2026-121259",
@@ -158386,7 +158386,7 @@
    "https://metacpan.org/release/LEEJO/CGI-5.00/changes"
   ],
   "kev": false,
-  "epss": 0.00586
+  "epss": 0.00581
  },
  "CVE-2026-120642": {
   "id": "CVE-2026-120642",
@@ -158406,7 +158406,7 @@
    "https://metacpan.org/release/LEEJO/CGI-5.00/changes"
   ],
   "kev": false,
-  "epss": 0.00505
+  "epss": 0.00499
  },
  "CVE-2026-120643": {
   "id": "CVE-2026-120643",
@@ -158547,7 +158547,7 @@
    "https://github.com/leejo/CGI.pm/commit/8940a74e53a41563f72813b45f99cceaaa4c92e8.patch"
   ],
   "kev": false,
-  "epss": 0.00598
+  "epss": 0.00478
  },
  "CVE-2026-120651": {
   "id": "CVE-2026-120651",
@@ -173282,7 +173282,7 @@
    "https://access.redhat.com/errata/RHSA-2026:96039"
   ],
   "kev": false,
-  "epss": 0.00348
+  "epss": 0.00906
  },
  "CVE-2026-123022": {
   "id": "CVE-2026-123022",
@@ -182127,7 +182127,7 @@
    "https://github.com/caddyserver/caddy/security/advisories/GHSA-8qx7-j2v2-x6q5"
   ],
   "kev": false,
-  "epss": 0.00507
+  "epss": 0.00454
  },
  "CVE-2026-62268": {
   "id": "CVE-2026-62268",
@@ -206710,7 +206710,7 @@
    "https://www.vulncheck.com/advisories/rustls-0.23.13-before-0.23.45-tls-1.3-handshake-encryption-level-bypass"
   ],
   "kev": false,
-  "epss": 0.00257
+  "epss": 0.00199
  },
  "CVE-2026-123614": {
   "id": "CVE-2026-123614",
@@ -207048,7 +207048,7 @@
    "https://wpscan.com/vulnerability/7436c1e7-16ce-438e-8734-dea0e6a9117a/"
   ],
   "kev": false,
-  "epss": 0.00345
+  "epss": 0.00762
  },
  "CVE-2026-122062": {
   "id": "CVE-2026-122062",
@@ -215566,7 +215566,7 @@
    "https://github.com/python/cpython/pull/161507"
   ],
   "kev": false,
-  "epss": 0.00319
+  "epss": 0.0029
  },
  "CVE-2025-10248": {
   "id": "CVE-2025-10248",
@@ -247582,7 +247582,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119918"
   ],
   "kev": false,
-  "epss": 0.00448
+  "epss": 0.00438
  },
  "CVE-2026-119919": {
   "id": "CVE-2026-119919",
@@ -247644,7 +247644,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119925"
   ],
   "kev": false,
-  "epss": 0.00341
+  "epss": 0.00333
  },
  "CVE-2026-119928": {
   "id": "CVE-2026-119928",
@@ -247687,7 +247687,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119929"
   ],
   "kev": false,
-  "epss": 0.00341
+  "epss": 0.00333
  },
  "CVE-2026-119931": {
   "id": "CVE-2026-119931",
@@ -248183,7 +248183,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119959"
   ],
   "kev": false,
-  "epss": 0.00305
+  "epss": 0.00298
  },
  "CVE-2026-119960": {
   "id": "CVE-2026-119960",
@@ -248207,7 +248207,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119960"
   ],
   "kev": false,
-  "epss": 0.00282
+  "epss": 0.00276
  },
  "CVE-2026-119961": {
   "id": "CVE-2026-119961",
@@ -248233,7 +248233,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119961"
   ],
   "kev": false,
-  "epss": 0.00554
+  "epss": 0.00542
  },
  "CVE-2026-119962": {
   "id": "CVE-2026-119962",
@@ -248258,7 +248258,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119962"
   ],
   "kev": false,
-  "epss": 0.00723
+  "epss": 0.00707
  },
  "CVE-2026-119963": {
   "id": "CVE-2026-119963",
@@ -248283,7 +248283,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119963"
   ],
   "kev": false,
-  "epss": 0.00723
+  "epss": 0.00707
  },
  "CVE-2026-119964": {
   "id": "CVE-2026-119964",
@@ -248308,7 +248308,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119964"
   ],
   "kev": false,
-  "epss": 0.00723
+  "epss": 0.00707
  },
  "CVE-2026-119965": {
   "id": "CVE-2026-119965",
@@ -248333,7 +248333,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119965"
   ],
   "kev": false,
-  "epss": 0.00282
+  "epss": 0.00276
  },
  "CVE-2026-119966": {
   "id": "CVE-2026-119966",
@@ -248357,7 +248357,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119966"
   ],
   "kev": false,
-  "epss": 0.00282
+  "epss": 0.00276
  },
  "CVE-2026-119967": {
   "id": "CVE-2026-119967",
@@ -248382,7 +248382,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119967"
   ],
   "kev": false,
-  "epss": 0.00723
+  "epss": 0.00707
  },
  "CVE-2026-119969": {
   "id": "CVE-2026-119969",
@@ -248407,7 +248407,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119969"
   ],
   "kev": false,
-  "epss": 0.00837
+  "epss": 0.00819
  },
  "CVE-2026-119970": {
   "id": "CVE-2026-119970",
@@ -248430,7 +248430,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119970"
   ],
   "kev": false,
-  "epss": 0.01004
+  "epss": 0.00982
  },
  "CVE-2026-119971": {
   "id": "CVE-2026-119971",
@@ -254391,7 +254391,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95942"
   ],
   "kev": false,
-  "epss": 0.00341
+  "epss": 0.00333
  },
  "CVE-2026-95944": {
   "id": "CVE-2026-95944",
@@ -254566,7 +254566,7 @@
    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95953"
   ],
   "kev": false,
-  "epss": 0.00341
+  "epss": 0.00333
  },
  "CVE-2026-95956": {
   "id": "CVE-2026-95956",
@@ -267285,8 +267285,8 @@
  "CVE-2026-126541": {
   "id": "CVE-2026-126541",
   "published": "2026-11-11T01:17:15.357",
-  "modified": "2026-11-12T20:18:32.107",
-  "desc": "WWBN AVideo through 29.7.1 contains a missing authorization vulnerability in Live plugin restream endpoints that allows authenticated streamers to obtain other users' stream keys by supplying arbitrary live_transmitions_history_id values. Attackers can redeem the issued action tokens at verifyTokenForAction.json.php to retrieve victims' HLS URLs and stream keys, then publish as the victim or restream private or pay-per-view lives.",
+  "modified": "2026-11-28T16:16:39.570",
+  "desc": "WWBN AVideo before 29.8.0 contains a missing authorization vulnerability in Live plugin restream endpoints that allows authenticated streamers to obtain other users' stream keys by supplying arbitrary live_transmitions_history_id values. Attackers can redeem the issued action tokens at verifyTokenForAction.json.php to retrieve victims' HLS URLs and stream keys, then publish as the victim or restream private or pay-per-view lives.",
   "cvss": 8.6,
   "sev": "HIGH",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -267325,8 +267325,8 @@
  "CVE-2026-126543": {
   "id": "CVE-2026-126543",
   "published": "2026-11-11T01:17:15.727",
-  "modified": "2026-11-13T17:17:25.913",
-  "desc": "WWBN AVideo through 29.7.1 contains an improper payment verification vulnerability in plugin/PayPalYPT/ipnV2.php that credits wallets from PayPal IPNs not bound to the site's merchant account. Unauthenticated attackers can forward genuine VERIFIED recurring-payment IPNs from their own PayPal account with a chosen users_id to add wallet balance each billing cycle.",
+  "modified": "2026-11-28T16:16:40.150",
+  "desc": "WWBN AVideo before 29.8.0 contains an improper payment verification vulnerability in plugin/PayPalYPT/ipnV2.php that credits wallets from PayPal IPNs not bound to the site's merchant account. Unauthenticated attackers can forward genuine VERIFIED recurring-payment IPNs from their own PayPal account with a chosen users_id to add wallet balance each billing cycle.",
   "cvss": 8.7,
   "sev": "HIGH",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -267345,8 +267345,8 @@
  "CVE-2026-126544": {
   "id": "CVE-2026-126544",
   "published": "2026-11-11T01:17:15.903",
-  "modified": "2026-11-12T18:17:25.700",
-  "desc": "WWBN AVideo 6.5 through 29.7.1 contains an email verification bypass vulnerability in User::verifyCode() in objects/user.php caused by PHP loose comparison of the recoverPass token. Registered users can reuse the installation-wide salt from their own verification link and craft a code with arbitrary users_id and recoverPass set to true to verify other accounts' emails, unlocking features such as live streaming.",
+  "modified": "2026-11-28T16:16:40.710",
+  "desc": "WWBN AVideo 6.5 before 29.8.0 contains an email verification bypass vulnerability in User::verifyCode() in objects/user.php caused by PHP loose comparison of the recoverPass token. Registered users can reuse the installation-wide salt from their own verification link and craft a code with arbitrary users_id and recoverPass set to true to verify other accounts' emails, unlocking features such as live streaming.",
   "cvss": 5.3,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -267365,8 +267365,8 @@
  "CVE-2026-126545": {
   "id": "CVE-2026-126545",
   "published": "2026-11-11T01:17:16.120",
-  "modified": "2026-11-12T20:18:32.327",
-  "desc": "WWBN AVideo through 29.7.1 contains a missing authorization vulnerability in API::get_api_tags() in plugin/API/API.php that allows registered users to access restricted video data by querying the tags API. Attackers can subscribe to a tag and query APIName=tags to obtain filenames, titles and stored video_password values of unlisted, group-restricted and password-protected videos, enabling unauthorized viewing.",
+  "modified": "2026-11-28T16:16:41.273",
+  "desc": "WWBN AVideo before 29.8.0 contains a missing authorization vulnerability in API::get_api_tags() in plugin/API/API.php that allows registered users to access restricted video data by querying the tags API. Attackers can subscribe to a tag and query APIName=tags to obtain filenames, titles and stored video_password values of unlisted, group-restricted and password-protected videos, enabling unauthorized viewing.",
   "cvss": 5.3,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -274906,7 +274906,7 @@
    "https://access.redhat.com/errata/RHSA-2026:99601"
   ],
   "kev": false,
-  "epss": 0.01126
+  "epss": 0.00995
  },
  "CVE-2026-91873": {
   "id": "CVE-2026-91873",
@@ -275308,7 +275308,7 @@
    "https://access.redhat.com/errata/RHSA-2026:99601"
   ],
   "kev": false,
-  "epss": 0.00175
+  "epss": 0.00315
  },
  "CVE-2026-100307": {
   "id": "CVE-2026-100307",
@@ -275514,8 +275514,8 @@
  "CVE-2026-126804": {
   "id": "CVE-2026-126804",
   "published": "2026-11-11T21:16:44.173",
-  "modified": "2026-11-12T20:18:33.963",
-  "desc": "WWBN AVideo 12.4 through 29.7.1 contains a path traversal vulnerability in the ADs plugin deleteImage.json.php that allows authenticated users with custom ads to delete arbitrary files. Attackers can set the unvalidated is_regular_user parameter to another user's id or ../ sequences to delete other users' ads or files like videos/configuration.php, taking the site offline and re-exposing the installer.",
+  "modified": "2026-11-28T16:16:41.890",
+  "desc": "WWBN AVideo 12.4 before 29.8.0 contains a path traversal vulnerability in the ADs plugin deleteImage.json.php that allows authenticated users with custom ads to delete arbitrary files. Attackers can set the unvalidated is_regular_user parameter to another user's id or ../ sequences to delete other users' ads or files like videos/configuration.php, taking the site offline and re-exposing the installer.",
   "cvss": 7.2,
   "sev": "HIGH",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -275534,8 +275534,8 @@
  "CVE-2026-126805": {
   "id": "CVE-2026-126805",
   "published": "2026-11-11T21:16:44.373",
-  "modified": "2026-11-16T19:17:33.940",
-  "desc": "WWBN AVideo through 29.7.1 contains an incorrect authorization vulnerability that allows delegated Videos Admin users to obtain video_id_hash values bound to any video owner via encoder endpoints like aVideoEncoderStatus.json.php. Attackers can request the hash for an administrator-owned video and replay it through useVideoHashOrLogin() for password-less login, gaining plugin upload, configuration, and user management access.",
+  "modified": "2026-11-28T16:16:42.490",
+  "desc": "WWBN AVideo before 29.8.0 contains an incorrect authorization vulnerability that allows delegated Videos Admin users to obtain video_id_hash values bound to any video owner via encoder endpoints like aVideoEncoderStatus.json.php. Attackers can request the hash for an administrator-owned video and replay it through useVideoHashOrLogin() for password-less login, gaining plugin upload, configuration, and user management access.",
   "cvss": 8.6,
   "sev": "HIGH",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -275554,8 +275554,8 @@
  "CVE-2026-126806": {
   "id": "CVE-2026-126806",
   "published": "2026-11-11T21:16:44.583",
-  "modified": "2026-11-13T18:17:33.850",
-  "desc": "WWBN AVideo 14.3 through 29.7.1 contains a stored cross-site scripting vulnerability that allows uploaders to inject scripts via the videoDownloadedLink value stored unescaped through objects/aVideoEncoder.json.php. Attackers can embed event-handler payloads in the URL host rendered as a Source tag in view/managerVideos_body.php, executing in administrator sessions to install plugin archives containing PHP.",
+  "modified": "2026-11-28T16:16:43.067",
+  "desc": "WWBN AVideo 14.3 before 29.8.0 contains a stored cross-site scripting vulnerability that allows uploaders to inject scripts via the videoDownloadedLink value stored unescaped through objects/aVideoEncoder.json.php. Attackers can embed event-handler payloads in the URL host rendered as a Source tag in view/managerVideos_body.php, executing in administrator sessions to install plugin archives containing PHP.",
   "cvss": 9.3,
   "sev": "CRITICAL",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -275614,8 +275614,8 @@
  "CVE-2026-126809": {
   "id": "CVE-2026-126809",
   "published": "2026-11-11T21:16:45.133",
-  "modified": "2026-11-16T19:17:34.080",
-  "desc": "WWBN AVideo through 29.7.1 contains a missing authorization vulnerability in objects/import.json.php that allows uploaders to import other users' MP4 files by referencing any folder under videos/. Attackers can copy private, unlisted, password-protected or pay-per-view videos, read victims' .txt/.html sidecars as descriptions, list files via objects/listFiles.json.php, and delete victims' media using the delete parameter.",
+  "modified": "2026-11-28T16:16:43.653",
+  "desc": "WWBN AVideo before 29.8.0 contains a missing authorization vulnerability in objects/import.json.php that allows uploaders to import other users' MP4 files by referencing any folder under videos/. Attackers can copy private, unlisted, password-protected or pay-per-view videos, read victims' .txt/.html sidecars as descriptions, list files via objects/listFiles.json.php, and delete victims' media using the delete parameter.",
   "cvss": 6.1,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -275634,8 +275634,8 @@
  "CVE-2026-126810": {
   "id": "CVE-2026-126810",
   "published": "2026-11-11T21:16:45.330",
-  "modified": "2026-11-13T18:17:33.993",
-  "desc": "WWBN AVideo 29.1.0 through 29.7.1 contains a stored cross-site scripting vulnerability that allows registered users to inject markup through the channel About field rendered in feed/index.php. Attackers can store an unquoted event-handler payload that bypasses feedHtmlDescription() filtering and executes via rss-style.xsl for any visitor, including administrators, viewing the channel feed.",
+  "modified": "2026-11-28T16:16:44.230",
+  "desc": "WWBN AVideo 29.1.0 before 29.8.0 contains a stored cross-site scripting vulnerability that allows registered users to inject markup through the channel About field rendered in feed/index.php. Attackers can store an unquoted event-handler payload that bypasses feedHtmlDescription() filtering and executes via rss-style.xsl for any visitor, including administrators, viewing the channel feed.",
   "cvss": 5.1,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -284285,7 +284285,7 @@
    "https://access.redhat.com/errata/RHSA-2026:104044"
   ],
   "kev": false,
-  "epss": 0.00174
+  "epss": 0.00176
  },
  "CVE-2026-124691": {
   "id": "CVE-2026-124691",
@@ -315943,7 +315943,7 @@
    "https://hackerone.com/reports/3626002"
   ],
   "kev": false,
-  "epss": 0.00397
+  "epss": 0.00472
  },
  "CVE-2026-16609": {
   "id": "CVE-2026-16609",
@@ -316605,8 +316605,8 @@
  "CVE-2026-125163": {
   "id": "CVE-2026-125163",
   "published": "2026-11-17T11:17:25.473",
-  "modified": "2026-11-23T16:17:10.900",
-  "desc": "The FileUpload and ImageUpload elements of the Form Framework use the property allowedMimeTypes as an allow list of MIME types accepted for upload. An empty allowedMimeTypes list was treated as \"no restriction\". Forms containing upload elements without any configured MIME type, for example in manually created form definitions or when all MIME types were deselected in the form editor, accepted any file except those blocked by the file deny pattern, which only covers PHP-related file extensions. This allowed unauthenticated users to upload files with browser-executable content, such as HTML or SVG documents, to the configured upload folder, which by default is located in a public storage. If attackers know the URL of an uploaded file (see TYPO3-CORE-SA-2026-029), this could lead to Cross-Site Scripting on web servers that do not apply the Content-Security-Policy recommended by TYPO3 to the form upload target folder.",
+  "modified": "2026-11-28T17:16:42.533",
+  "desc": "The FileUpload and ImageUpload elements of the Form Framework use the property allowedMimeTypes as an allow list of MIME types accepted for upload. An empty allowedMimeTypes list was treated as \"no restriction\". Forms containing upload elements without any configured MIME type, for example in manually created form definitions or when all MIME types were deselected in the form editor, accepted any file except those blocked by the file deny pattern, which only covers PHP-related file extensions. This allowed unauthenticated users to upload files with browser-executable content, such as HTML or SVG documents, to the configured upload folder, which by default is located in a public storage. If attackers know the URL of an uploaded file (see  TYPO3-CORE-SA-2026-029 https://news.typo3.com/security/advisory/typo3-core-sa-2026-029 ), this could lead to Cross-Site Scripting on web servers that do not apply the Content-Security-Policy recommended by TYPO3 to the form upload target folder.",
   "cvss": 6.3,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -319506,7 +319506,7 @@
    "https://jira.atlassian.com/browse/CONFSERVER-104613"
   ],
   "kev": false,
-  "epss": 0.00738
+  "epss": 0.00861
  },
  "CVE-2026-21606": {
   "id": "CVE-2026-21606",
@@ -329596,7 +329596,7 @@
    "https://www.oracle.com/security-alerts/cspunov2026.html"
   ],
   "kev": false,
-  "epss": 0.00462
+  "epss": 0.00317
  },
  "CVE-2026-114950": {
   "id": "CVE-2026-114950",
@@ -329614,7 +329614,7 @@
    "https://www.oracle.com/security-alerts/cspunov2026.html"
   ],
   "kev": false,
-  "epss": 0.00462
+  "epss": 0.00317
  },
  "CVE-2026-114951": {
   "id": "CVE-2026-114951",
@@ -329632,7 +329632,7 @@
    "https://www.oracle.com/security-alerts/cspunov2026.html"
   ],
   "kev": false,
-  "epss": 0.00462
+  "epss": 0.00317
  },
  "CVE-2026-114952": {
   "id": "CVE-2026-114952",
@@ -329650,7 +329650,7 @@
    "https://www.oracle.com/security-alerts/cspunov2026.html"
   ],
   "kev": false,
-  "epss": 0.00404
+  "epss": 0.00426
  },
  "CVE-2026-114953": {
   "id": "CVE-2026-114953",
@@ -329668,7 +329668,7 @@
    "https://www.oracle.com/security-alerts/cspunov2026.html"
   ],
   "kev": false,
-  "epss": 0.00411
+  "epss": 0.0029
  },
  "CVE-2026-114954": {
   "id": "CVE-2026-114954",
@@ -335898,7 +335898,7 @@
    "https://www.oracle.com/security-alerts/cspunov2026.html"
   ],
   "kev": false,
-  "epss": 0.00381
+  "epss": 0.0028
  },
  "CVE-2026-128993": {
   "id": "CVE-2026-128993",
@@ -351322,7 +351322,7 @@
    "https://github.com/ansibleforms/ansibleforms/releases/tag/6.2.1"
   ],
   "kev": false,
-  "epss": 0.03043
+  "epss": 0.0262
  },
  "CVE-2026-75506": {
   "id": "CVE-2026-75506",
@@ -359546,7 +359546,7 @@
    "https://bugzilla.suse.com/show_bug.cgi?id=1290690"
   ],
   "kev": false,
-  "epss": 0.32099
+  "epss": 0.316
  },
  "CVE-2026-127960": {
   "id": "CVE-2026-127960",
@@ -361249,7 +361249,7 @@
    "https://git.kernel.org/stable/c/37fc2ec211630360e9aefcaaec8730db964645f2"
   ],
   "kev": false,
-  "epss": 0.00755
+  "epss": 0.0108
  },
  "CVE-2026-99363": {
   "id": "CVE-2026-99363",
@@ -363524,7 +363524,7 @@
    "https://git.kernel.org/stable/c/480c9cb14ae81f8e112ff83f8778b3d7b9324dc8"
   ],
   "kev": false,
-  "epss": 0.0022
+  "epss": 0.0032
  },
  "CVE-2026-99490": {
   "id": "CVE-2026-99490",
@@ -363542,7 +363542,7 @@
    "https://git.kernel.org/stable/c/48ecba8b326732cb24f698bd85285ac46471013c"
   ],
   "kev": false,
-  "epss": 0.0022
+  "epss": 0.0032
  },
  "CVE-2026-99491": {
   "id": "CVE-2026-99491",
@@ -366197,7 +366197,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133275"
   ],
   "kev": true,
-  "epss": 0.00771,
+  "epss": 0.00903,
   "kev_added": "2026-11-25",
   "kev_ransom": false,
   "kev_name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability"
@@ -366816,7 +366816,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133303"
   ],
   "kev": true,
-  "epss": 0.01326,
+  "epss": 0.01551,
   "kev_added": "2026-11-25",
   "kev_ransom": false,
   "kev_name": "Mitel MiCollab XML Injection Vulnerability"
@@ -366960,7 +366960,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133311"
   ],
   "kev": true,
-  "epss": 0.00985,
+  "epss": 0.01128,
   "kev_added": "2026-11-25",
   "kev_ransom": false,
   "kev_name": "Mitel MiCollab Weak Authentication Vulnerability"
@@ -366985,7 +366985,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133323"
   ],
   "kev": true,
-  "epss": 0.05628,
+  "epss": 0.07309,
   "kev_added": "2026-11-25",
   "kev_ransom": false,
   "kev_name": "Mitel MiCollab OS Command Injection Vulnerability"
@@ -367010,7 +367010,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133324"
   ],
   "kev": true,
-  "epss": 0.00832,
+  "epss": 0.00973,
   "kev_added": "2026-11-25",
   "kev_ransom": false,
   "kev_name": "Mitel MiCollab Not Failing Securely Vulnerability"
@@ -376486,7 +376486,7 @@
    "https://git.kernel.org/stable/c/6f4fc93f76cd8ebd3c89a064573715503048d1ad"
   ],
   "kev": false,
-  "epss": 0.00671
+  "epss": 0.00558
  },
  "CVE-2026-99677": {
   "id": "CVE-2026-99677",
@@ -381925,7 +381925,7 @@
    "https://www.hikvision.com/en/support/cybersecurity/security-advisory/security-vulnerabilities-in-cloud-function-modules-of-some-hikvision-products/"
   ],
   "kev": false,
-  "epss": 0.00207
+  "epss": 0.00196
  },
  "CVE-2026-86587": {
   "id": "CVE-2026-86587",
@@ -381964,7 +381964,7 @@
    "https://plugins.trac.wordpress.org/browser/hydrogen-calendar-embeds/tags/3.0.3/public/js/tippy.js#L116"
   ],
   "kev": false,
-  "epss": 0.00428
+  "epss": 0.00544
  },
  "CVE-2026-124768": {
   "id": "CVE-2026-124768",
@@ -382108,7 +382108,7 @@
    "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/"
   ],
   "kev": false,
-  "epss": 0.01899
+  "epss": 0.0197
  },
  "CVE-2026-130624": {
   "id": "CVE-2026-130624",
@@ -382587,7 +382587,7 @@
    "http://www.openwall.com/lists/oss-security/2026/11/20/4"
   ],
   "kev": false,
-  "epss": 0.00307
+  "epss": 0.00479
  },
  "CVE-2026-101643": {
   "id": "CVE-2026-101643",
@@ -384996,7 +384996,7 @@
    "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-4vjh-7rhp-982m"
   ],
   "kev": false,
-  "epss": 0.0034
+  "epss": 0.0046
  },
  "CVE-2026-103933": {
   "id": "CVE-2026-103933",
@@ -385647,7 +385647,7 @@
    "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-gfv3-7jx7-4jhc"
   ],
   "kev": false,
-  "epss": 0.00246
+  "epss": 0.00359
  },
  "CVE-2026-95826": {
   "id": "CVE-2026-95826",
@@ -385666,7 +385666,7 @@
    "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-r2gv-c3q9-4fmj"
   ],
   "kev": false,
-  "epss": 0.00297
+  "epss": 0.00401
  },
  "CVE-2026-95827": {
   "id": "CVE-2026-95827",
@@ -385685,7 +385685,7 @@
    "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-r5mf-pgjr-5jrh"
   ],
   "kev": false,
-  "epss": 0.00285
+  "epss": 0.00396
  },
  "CVE-2026-106075": {
   "id": "CVE-2026-106075",
@@ -386023,7 +386023,7 @@
    "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94"
   ],
   "kev": true,
-  "epss": 0.27157,
+  "epss": 0.6275,
   "kev_added": "2026-11-23",
   "kev_ransom": false,
   "kev_name": "Project MONAI MONAI Label Path Traversal Vulnerability"
@@ -386413,7 +386413,7 @@
    "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-hjxg-4v29-j33c"
   ],
   "kev": false,
-  "epss": 0.00873
+  "epss": 0.01041
  },
  "CVE-2026-94563": {
   "id": "CVE-2026-94563",
@@ -386434,7 +386434,7 @@
    "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-j79f-jrwm-2f2h"
   ],
   "kev": false,
-  "epss": 0.00302
+  "epss": 0.00434
  },
  "CVE-2026-94564": {
   "id": "CVE-2026-94564",
@@ -386456,7 +386456,7 @@
    "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-7pv3-g7fw-7xhq"
   ],
   "kev": false,
-  "epss": 0.0041
+  "epss": 0.00595
  },
  "CVE-2026-94565": {
   "id": "CVE-2026-94565",
@@ -386476,7 +386476,7 @@
    "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-662q-v5rm-78gm"
   ],
   "kev": false,
-  "epss": 0.00566
+  "epss": 0.00819
  },
  "CVE-2026-94566": {
   "id": "CVE-2026-94566",
@@ -386496,7 +386496,7 @@
    "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-ccf2-6mf6-j78j"
   ],
   "kev": false,
-  "epss": 0.0044
+  "epss": 0.00741
  },
  "CVE-2026-94567": {
   "id": "CVE-2026-94567",
@@ -386518,7 +386518,7 @@
    "https://github.com/nukeviet/nukeviet/commit/b4abcddd3a3a628e251d88571f3968822fab4406"
   ],
   "kev": false,
-  "epss": 0.00616
+  "epss": 0.00881
  },
  "CVE-2026-94597": {
   "id": "CVE-2026-94597",
@@ -386539,7 +386539,7 @@
    "https://github.com/nukeviet/nukeviet/security/advisories/GHSA-2cvj-x8hg-6wcq"
   ],
   "kev": false,
-  "epss": 0.00609
+  "epss": 0.00784
  },
  "CVE-2026-94598": {
   "id": "CVE-2026-94598",
@@ -386559,7 +386559,7 @@
    "https://github.com/nukeviet/nukeviet/commit/81a021a6557477efe5a4c713e21b883d138002e6"
   ],
   "kev": false,
-  "epss": 0.00425
+  "epss": 0.00609
  },
  "CVE-2026-94599": {
   "id": "CVE-2026-94599",
@@ -386580,7 +386580,7 @@
    "https://github.com/nukeviet/nukeviet/commit/de6b594b2bed0b6976293eec3815230e1f3ffe63"
   ],
   "kev": false,
-  "epss": 0.00441
+  "epss": 0.00551
  },
  "CVE-2026-96805": {
   "id": "CVE-2026-96805",
@@ -386599,7 +386599,7 @@
    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02"
   ],
   "kev": false,
-  "epss": 0.02024
+  "epss": 0.01459
  },
  "CVE-2026-114494": {
   "id": "CVE-2026-114494",
@@ -394024,8 +394024,8 @@
  "CVE-2026-134412": {
   "id": "CVE-2026-134412",
   "published": "2026-11-21T17:17:05.357",
-  "modified": "2026-11-23T17:17:43.077",
-  "desc": "Frappe ERPNext 8.0.0 before 15.123.0 contains a missing authorization vulnerability in a Stock module endpoint that allows authenticated users to read restricted warehouse data. Attackers with a common operational role can send crafted requests naming warehouses excluded by their User Permissions to obtain stock quantities and stock values.",
+  "modified": "2026-11-28T16:16:44.883",
+  "desc": "Frappe ERPNext 8.0.0 before 15.123.0 and 16.0.0 before 16.51.0 contains a missing authorization vulnerability in a Stock module endpoint that allows authenticated users to read restricted warehouse data. Attackers with a common operational role can send crafted requests naming warehouses excluded by their User Permissions to obtain stock quantities and stock values.",
   "cvss": 5.3,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -397538,7 +397538,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-134624"
   ],
   "kev": true,
-  "epss": 0.01793,
+  "epss": 0.0186,
   "kev_added": "2026-11-23",
   "kev_ransom": false,
   "kev_name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability"
@@ -401498,7 +401498,7 @@
    "https://github.com/beenuar/AiSOC/pull/1993"
   ],
   "kev": false,
-  "epss": 0.00432
+  "epss": 0.00731
  },
  "CVE-2026-135213": {
   "id": "CVE-2026-135213",
@@ -402303,7 +402303,7 @@
    "https://github.com/vatesfr/xen-orchestra/pull/10748"
   ],
   "kev": true,
-  "epss": 0.31768,
+  "epss": 0.33324,
   "kev_added": "2026-11-25",
   "kev_ransom": false,
   "kev_name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability"
@@ -402325,7 +402325,7 @@
    "https://github.com/pgjdbc/pgjdbc/security/advisories/GHSA-4743-5rfh-f7mp"
   ],
   "kev": false,
-  "epss": 0.00421
+  "epss": 0.00742
  },
  "CVE-2026-134842": {
   "id": "CVE-2026-134842",
@@ -402344,7 +402344,7 @@
    "https://github.com/pgjdbc/pgjdbc/security/advisories/GHSA-6rxc-3r4p-gpff"
   ],
   "kev": false,
-  "epss": 0.00421
+  "epss": 0.00742
  },
  "CVE-2026-134843": {
   "id": "CVE-2026-134843",
@@ -402363,7 +402363,7 @@
    "https://github.com/pgjdbc/pgjdbc/security/advisories/GHSA-cww3-qmc2-mjmr"
   ],
   "kev": false,
-  "epss": 0.00386
+  "epss": 0.00623
  },
  "CVE-2026-134844": {
   "id": "CVE-2026-134844",
@@ -402382,7 +402382,7 @@
    "https://github.com/pgjdbc/pgjdbc/security/advisories/GHSA-j75g-99q3-vr5c"
   ],
   "kev": false,
-  "epss": 0.0037
+  "epss": 0.0064
  },
  "CVE-2026-134845": {
   "id": "CVE-2026-134845",
@@ -402402,7 +402402,7 @@
    "https://github.com/pgjdbc/pgjdbc/security/advisories/GHSA-3mrw-838h-x9j9"
   ],
   "kev": false,
-  "epss": 0.00203
+  "epss": 0.00306
  },
  "CVE-2026-134846": {
   "id": "CVE-2026-134846",
@@ -402422,7 +402422,7 @@
    "https://github.com/pgjdbc/pgjdbc/security/advisories/GHSA-hcjc-54fp-2p42"
   ],
   "kev": false,
-  "epss": 0.00108
+  "epss": 0.00192
  },
  "CVE-2026-134847": {
   "id": "CVE-2026-134847",
@@ -402442,7 +402442,7 @@
    "https://github.com/pgjdbc/pgjdbc/security/advisories/GHSA-cjcw-9r77-4gwm"
   ],
   "kev": false,
-  "epss": 0.00351
+  "epss": 0.0058
  },
  "CVE-2026-134848": {
   "id": "CVE-2026-134848",
@@ -402460,7 +402460,7 @@
    "https://github.com/pgjdbc/pgjdbc/security/advisories/GHSA-36wf-f6m2-v42m"
   ],
   "kev": false,
-  "epss": 0.00383
+  "epss": 0.00659
  },
  "CVE-2026-135271": {
   "id": "CVE-2026-135271",
@@ -404852,7 +404852,7 @@
    "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbvs05182en_us&docLocale=en_US"
   ],
   "kev": false,
-  "epss": 0.00666
+  "epss": 0.00851
  },
  "CVE-2026-115291": {
   "id": "CVE-2026-115291",
@@ -404909,7 +404909,7 @@
    "https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-p22p-9ph6-gmrh"
   ],
   "kev": false,
-  "epss": 0.00162
+  "epss": 0.00372
  },
  "CVE-2026-133857": {
   "id": "CVE-2026-133857",
@@ -405681,7 +405681,7 @@
  "CVE-2026-101863": {
   "id": "CVE-2026-101863",
   "published": "2026-11-23T23:17:01.233",
-  "modified": "2026-11-24T17:18:10.553",
+  "modified": "2026-11-28T16:16:36.833",
   "desc": "EUSurvey 1.5.5 through 1.6, prior to commit d5295d5, contains a missing authorization vulnerability in the POST /forms/bulkchange endpoint that allows any authenticated user to take over or delete other users' surveys. SurveyController accepts arbitrary survey IDs and privilege values, and BulkExecutor applies the requested access-right changes or deletion without checking whether the requester can manage those surveys, allowing an ordinary ROLE_USER account to grant itself full control of another user's survey, read its draft and results, edit the form, manage its invitations, or delete it.",
   "cvss": 8.7,
   "sev": "HIGH",
@@ -405801,8 +405801,8 @@
  "CVE-2026-101870": {
   "id": "CVE-2026-101870",
   "published": "2026-11-23T23:17:02.070",
-  "modified": "2026-11-28T04:17:00.720",
-  "desc": "EUSurvey through 1.6, prior to commit de1145c, contains an authorization bypass vulnerability in the public POST /editcontribution/{code} endpoint that allows unauthenticated attackers to overwrite another respondent's submitted answers. The handler in ContributionController selects the survey and answer set from body parameters by numeric contribution ID and never checks that the private edit code in the URL matches that contribution, so an attacker who knows a contribution ID can replace its saved answers without the respondent's edit link.",
+  "modified": "2026-11-28T16:16:38.380",
+  "desc": "EUSurvey through 1.6, prior to commit e7066cc, contains an authorization bypass vulnerability in the public POST /editcontribution/{code} endpoint that allows unauthenticated attackers to overwrite another respondent's submitted answers. The handler in ContributionController selects the survey and answer set from body parameters by numeric contribution ID and never checks that the private edit code in the URL matches that contribution, so an attacker who knows a contribution ID can replace its saved answers without the respondent's edit link.",
   "cvss": 8.7,
   "sev": "HIGH",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -406098,7 +406098,7 @@
    "https://github.com/openemr/openemr/releases/tag/v8_5_0"
   ],
   "kev": false,
-  "epss": 0.00436
+  "epss": 0.00693
  },
  "CVE-2026-134021": {
   "id": "CVE-2026-134021",
@@ -406276,7 +406276,7 @@
    "https://lists.debian.org/debian-lts-announce/2026/11/msg00073.html"
   ],
   "kev": false,
-  "epss": 0.00342
+  "epss": 0.00424
  },
  "CVE-2026-131650": {
   "id": "CVE-2026-131650",
@@ -407233,7 +407233,7 @@
    "https://vuldb.com/cve/CVE-2026-135451"
   ],
   "kev": false,
-  "epss": 0.00284
+  "epss": 0.00412
  },
  "CVE-2026-135453": {
   "id": "CVE-2026-135453",
@@ -407421,7 +407421,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavformat/rtpdec_h264.c#L204"
   ],
   "kev": false,
-  "epss": 0.00417
+  "epss": 0.00446
  },
  "CVE-2026-135706": {
   "id": "CVE-2026-135706",
@@ -407597,7 +407597,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavformat/mmst.c#L570"
   ],
   "kev": false,
-  "epss": 0.00321
+  "epss": 0.00351
  },
  "CVE-2026-135714": {
   "id": "CVE-2026-135714",
@@ -407619,7 +407619,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavformat/rtmppkt.c#L554"
   ],
   "kev": false,
-  "epss": 0.00415
+  "epss": 0.00444
  },
  "CVE-2026-135715": {
   "id": "CVE-2026-135715",
@@ -407641,7 +407641,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavformat/movenc.c#L6286"
   ],
   "kev": false,
-  "epss": 0.00412
+  "epss": 0.0045
  },
  "CVE-2026-135716": {
   "id": "CVE-2026-135716",
@@ -407773,7 +407773,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavformat/rtpenc_vc2hq.c#L150"
   ],
   "kev": false,
-  "epss": 0.0041
+  "epss": 0.00449
  },
  "CVE-2026-135722": {
   "id": "CVE-2026-135722",
@@ -408337,7 +408337,7 @@
    "https://community.acer.com/en/en/kb/articles/20236-security-advisory-firmware-update-for-acer-connect-m6e-5g-portable-wi-fi-router"
   ],
   "kev": false,
-  "epss": 0.00823
+  "epss": 0.0089
  },
  "CVE-2026-135457": {
   "id": "CVE-2026-135457",
@@ -409327,7 +409327,7 @@
    "https://symfony.com/cve-2026-135802"
   ],
   "kev": false,
-  "epss": 0.00709
+  "epss": 0.00699
  },
  "CVE-2026-135803": {
   "id": "CVE-2026-135803",
@@ -411334,7 +411334,7 @@
    "https://publisher.hitachienergy.com/preview?DocumentID=8DBD000263&LanguageCode=en&DocumentPartId=&Action=Launch"
   ],
   "kev": false,
-  "epss": 0.0057
+  "epss": 0.00321
  },
  "CVE-2026-62270": {
   "id": "CVE-2026-62270",
@@ -414338,7 +414338,7 @@
    "https://github.com/fosrl/pangolin/releases/tag/1.21.0"
   ],
   "kev": false,
-  "epss": 0.00992
+  "epss": 0.01415
  },
  "CVE-2026-136133": {
   "id": "CVE-2026-136133",
@@ -414397,7 +414397,7 @@
    "https://github.com/valkey-io/valkey/security/advisories/GHSA-f4q9-j22m-xqq9"
   ],
   "kev": false,
-  "epss": 0.00968
+  "epss": 0.00969
  },
  "CVE-2026-136157": {
   "id": "CVE-2026-136157",
@@ -414556,7 +414556,7 @@
    "https://github.com/0x7AK7/RedVector/issues/3"
   ],
   "kev": false,
-  "epss": 0.00774
+  "epss": 0.01154
  },
  "CVE-2026-136169": {
   "id": "CVE-2026-136169",
@@ -415470,7 +415470,7 @@
    "https://github.com/pion/dtls/pull/1234"
   ],
   "kev": false,
-  "epss": 0.00642
+  "epss": 0.00735
  },
  "CVE-2026-135390": {
   "id": "CVE-2026-135390",
@@ -415512,7 +415512,7 @@
    "https://github.com/pion/dtls/pull/1229"
   ],
   "kev": false,
-  "epss": 0.0049
+  "epss": 0.00581
  },
  "CVE-2026-135392": {
   "id": "CVE-2026-135392",
@@ -415612,7 +415612,7 @@
    "https://vuldb.com/submit/1055809"
   ],
   "kev": false,
-  "epss": 0.01836
+  "epss": 0.02643
  },
  "CVE-2026-135789": {
   "id": "CVE-2026-135789",
@@ -415754,7 +415754,7 @@
    "https://github.com/cnpm/cnpmcore/commit/0bf0052597985100480522b1a59815b85c09b29e"
   ],
   "kev": false,
-  "epss": 0.00567
+  "epss": 0.0092
  },
  "CVE-2026-136182": {
   "id": "CVE-2026-136182",
@@ -415834,7 +415834,7 @@
    "https://github.com/PrismorSec/prismor/releases/tag/v1.57.0"
   ],
   "kev": false,
-  "epss": 0.00659
+  "epss": 0.00902
  },
  "CVE-2026-136186": {
   "id": "CVE-2026-136186",
@@ -416114,7 +416114,7 @@
    "https://github.com/libical/libical/commit/3b537b37f2b3ead5284453b9b69d1617d8224cdf"
   ],
   "kev": false,
-  "epss": 0.00216
+  "epss": 0.00279
  },
  "CVE-2026-136241": {
   "id": "CVE-2026-136241",
@@ -420539,7 +420539,7 @@
    "https://www.zerodayinitiative.com/advisories/ZDI-26-1069/"
   ],
   "kev": false,
-  "epss": 0.01136
+  "epss": 0.01389
  },
  "CVE-2026-48401": {
   "id": "CVE-2026-48401",
@@ -421066,8 +421066,8 @@
  "CVE-2026-136453": {
   "id": "CVE-2026-136453",
   "published": "2026-11-24T20:18:53.670",
-  "modified": "2026-11-24T20:18:53.670",
-  "desc": "browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog's _is_url_match function that allows attackers to bypass domain restrictions by exploiting a raw-string startswith() comparison instead of parsed hostname validation. Attackers can craft URLs using userinfo injection or domain prefix confusion (e.g..com@attacker.com or .com.attacker.com) to redirect an LLM-controlled navigation to an arbitrary host, exfiltrating sensitive data such as secrets embedded in the URL to an attacker-controlled endpoint.",
+  "modified": "2026-11-28T16:16:45.640",
+  "desc": "browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog's _is_url_match function that allows attackers to bypass domain restrictions by exploiting a raw-string startswith() comparison instead of parsed hostname validation. Attackers can craft URLs using userinfo injection or domain prefix confusion (e.g. example.com@attacker.com or example.com.attacker.com) to redirect an LLM-controlled navigation to an arbitrary host, exfiltrating sensitive data such as secrets embedded in the URL to an attacker-controlled endpoint.",
   "cvss": 7.1,
   "sev": "HIGH",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -421496,7 +421496,7 @@
    "https://github.com/veracrypt/VeraCrypt/releases#release-VeraCrypt_1.26.30"
   ],
   "kev": false,
-  "epss": 0.01003
+  "epss": 0.0149
  },
  "CVE-2026-61513": {
   "id": "CVE-2026-61513",
@@ -421518,7 +421518,7 @@
    "https://www.vulncheck.com/advisories/veracrypt-through-1.26.31-improper-path-restriction-via-coreservice-chown"
   ],
   "kev": false,
-  "epss": 0.00283
+  "epss": 0.00288
  },
  "CVE-2026-124284": {
   "id": "CVE-2026-124284",
@@ -423547,7 +423547,7 @@
    "http://www.openwall.com/lists/oss-security/2026/11/26/2"
   ],
   "kev": false,
-  "epss": 0.00231
+  "epss": 0.00268
  },
  "CVE-2026-132255": {
   "id": "CVE-2026-132255",
@@ -427422,7 +427422,7 @@
    "https://symfony.com/cve-2026-133756"
   ],
   "kev": false,
-  "epss": 0.00841
+  "epss": 0.00829
  },
  "CVE-2026-133757": {
   "id": "CVE-2026-133757",
@@ -427640,7 +427640,7 @@
    "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0570"
   ],
   "kev": false,
-  "epss": 0.01054
+  "epss": 0.01774
  },
  "CVE-2026-78105": {
   "id": "CVE-2026-78105",
@@ -428077,7 +428077,7 @@
    "https://virtuemart.net/"
   ],
   "kev": false,
-  "epss": 0.01055
+  "epss": 0.02612
  },
  "CVE-2026-133737": {
   "id": "CVE-2026-133737",
@@ -428527,7 +428527,7 @@
    "https://lists.apache.org/thread.html/vwfnpv4wfoh7768g4bmdsng55bj8c1rv"
   ],
   "kev": false,
-  "epss": 0.00362
+  "epss": 0.00391
  },
  "CVE-2026-78096": {
   "id": "CVE-2026-78096",
@@ -428672,7 +428672,7 @@
    "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/316"
   ],
   "kev": false,
-  "epss": 0.0076
+  "epss": 0.00761
  },
  "CVE-2026-136691": {
   "id": "CVE-2026-136691",
@@ -428767,7 +428767,7 @@
    "https://bugzilla.samba.org/show_bug.cgi?id=16248"
   ],
   "kev": false,
-  "epss": 0.0079
+  "epss": 0.00791
  },
  "CVE-2026-125812": {
   "id": "CVE-2026-125812",
@@ -430081,7 +430081,7 @@
    "https://github.com/CESNET/libyang/commit/ed9b84f325fb88e1aa467417222c5f0d0ab51fb0"
   ],
   "kev": false,
-  "epss": 0.00616
+  "epss": 0.00617
  },
  "CVE-2026-136907": {
   "id": "CVE-2026-136907",
@@ -430101,7 +430101,7 @@
    "https://github.com/CESNET/libyang/issues/2598"
   ],
   "kev": false,
-  "epss": 0.00639
+  "epss": 0.0064
  },
  "CVE-2026-136908": {
   "id": "CVE-2026-136908",
@@ -430181,7 +430181,7 @@
    "https://www.vulncheck.com/advisories/boost-json-1.75.0-through-1.92.0-denial-of-service-via-monotonic-resource-release"
   ],
   "kev": false,
-  "epss": 0.00693
+  "epss": 0.00684
  },
  "CVE-2026-136912": {
   "id": "CVE-2026-136912",
@@ -432813,8 +432813,8 @@
  "CVE-2026-137058": {
   "id": "CVE-2026-137058",
   "published": "2026-11-25T20:18:39.500",
-  "modified": "2026-11-27T17:17:47.473",
-  "desc": "Cron-parser through 5.10.0 contains an unbounded memory allocation vulnerability in CronExpressionParser.parse() that allows unauthenticated attackers to exhaust memory by supplying oversized cron fields. Attackers can submit a roughly 1.6 MB expression of repeated wildcard tokens that expand into huge arrays, exhausting the V8 heap and crashing the Node.js process.",
+  "modified": "2026-11-28T16:16:45.963",
+  "desc": "Cron-parser before 5.10.1 contains an unbounded memory allocation vulnerability in CronExpressionParser.parse() that allows unauthenticated attackers to exhaust memory by supplying oversized cron fields. Attackers can submit a roughly 1.6 MB expression of repeated wildcard tokens that expand into huge arrays, exhausting the V8 heap and crashing the Node.js process.",
   "cvss": 8.7,
   "sev": "HIGH",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -433088,7 +433088,7 @@
    "https://github.com/boostorg/json/pull/1226"
   ],
   "kev": false,
-  "epss": 0.0036
+  "epss": 0.00451
  },
  "CVE-2026-137072": {
   "id": "CVE-2026-137072",
@@ -433148,7 +433148,7 @@
    "https://gitlab.gnome.org/GNOME/libxml2/-/issues/1212"
   ],
   "kev": false,
-  "epss": 0.00274
+  "epss": 0.0027
  },
  "CVE-2026-137075": {
   "id": "CVE-2026-137075",
@@ -433228,7 +433228,7 @@
    "https://gitlab.xiph.org/xiph/vorbis/-/merge_requests/52"
   ],
   "kev": false,
-  "epss": 0.00221
+  "epss": 0.00218
  },
  "CVE-2026-137079": {
   "id": "CVE-2026-137079",
@@ -433248,7 +433248,7 @@
    "https://github.com/xiph/vorbis/pull/136"
   ],
   "kev": false,
-  "epss": 0.00634
+  "epss": 0.00625
  },
  "CVE-2026-137080": {
   "id": "CVE-2026-137080",
@@ -433268,7 +433268,7 @@
    "https://github.com/libical/libical/pull/1458"
   ],
   "kev": false,
-  "epss": 0.00329
+  "epss": 0.00387
  },
  "CVE-2026-137081": {
   "id": "CVE-2026-137081",
@@ -433433,8 +433433,8 @@
  "CVE-2026-137089": {
   "id": "CVE-2026-137089",
   "published": "2026-11-25T20:18:46.077",
-  "modified": "2026-11-27T17:17:48.507",
-  "desc": "merge-deep-composed through 0.1.4 contains a prototype pollution vulnerability in _mergeDeepOne() that allows remote attackers to modify Object.prototype by supplying __proto__ keys. Attackers can pass JSON-parsed input containing __proto__ as a merge source to inject inherited properties, causing logic bypass or denial of service in Node.js processes.",
+  "modified": "2026-11-28T16:16:46.777",
+  "desc": "merge-deep-composed before 0.1.6 contains a prototype pollution vulnerability in _mergeDeepOne() that allows remote attackers to modify Object.prototype by supplying __proto__ keys. Attackers can pass JSON-parsed input containing __proto__ as a merge source to inject inherited properties, causing logic bypass or denial of service in Node.js processes.",
   "cvss": 6.9,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -434656,7 +434656,7 @@
    "https://odbc.postgresql.org/changelog/"
   ],
   "kev": false,
-  "epss": 0.00461
+  "epss": 0.00462
  },
  "CVE-2026-136510": {
   "id": "CVE-2026-136510",
@@ -435954,7 +435954,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-132165"
   ],
   "kev": true,
-  "epss": 0.08381,
+  "epss": 0.13979,
   "kev_added": "2026-11-24",
   "kev_ransom": false,
   "kev_name": "Drupal Core Remote Code Execution Vulnerability"
@@ -435996,7 +435996,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716"
   ],
   "kev": true,
-  "epss": 0.01212,
+  "epss": 0.05461,
   "kev_added": "2026-11-27",
   "kev_ransom": false,
   "kev_name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
@@ -437641,7 +437641,7 @@
    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
   ],
   "kev": false,
-  "epss": 0.02446
+  "epss": 0.09228
  },
  "CVE-2026-123904": {
   "id": "CVE-2026-123904",
@@ -440323,7 +440323,7 @@
    "https://github.com/open-policy-agent/opa/pull/8853"
   ],
   "kev": false,
-  "epss": 0.00199
+  "epss": 0.00206
  },
  "CVE-2026-137571": {
   "id": "CVE-2026-137571",
@@ -443689,7 +443689,7 @@
    "https://www.vulncheck.com/advisories/suneditor-3.0.0-before-3.4.3-stored-xss-via-codeblock-language-hover-button"
   ],
   "kev": false,
-  "epss": 0.00296
+  "epss": 0.00366
  },
  "CVE-2026-137558": {
   "id": "CVE-2026-137558",
@@ -445173,7 +445173,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-hfwr-h8hx-pw2g"
   ],
   "kev": false,
-  "epss": 0.00696
+  "epss": 0.00697
  },
  "CVE-2026-115844": {
   "id": "CVE-2026-115844",
@@ -445191,7 +445191,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-4x5q-58w4-gjxq"
   ],
   "kev": false,
-  "epss": 0.01314
+  "epss": 0.01316
  },
  "CVE-2026-122225": {
   "id": "CVE-2026-122225",
@@ -445832,7 +445832,7 @@
    "https://github.com/onnx/onnxmltools/pull/817"
   ],
   "kev": false,
-  "epss": 0.00409
+  "epss": 0.00512
  },
  "CVE-2026-137668": {
   "id": "CVE-2026-137668",
@@ -445974,7 +445974,7 @@
    "https://plugins.trac.wordpress.org/browser/weglot/tags/6.4.3/vendor/weglot/simplehtmldom/src/simple_html_dom.php#L1657"
   ],
   "kev": false,
-  "epss": 0.00372
+  "epss": 0.00466
  },
  "CVE-2026-135616": {
   "id": "CVE-2026-135616",
@@ -446093,7 +446093,7 @@
    "https://plugins.trac.wordpress.org/browser/extensions-leaflet-map/tags/6.2.1/php/extramarker.php#L177"
   ],
   "kev": false,
-  "epss": 0.00354
+  "epss": 0.00443
  },
  "CVE-2026-135622": {
   "id": "CVE-2026-135622",
@@ -446193,7 +446193,7 @@
    "https://plugins.trac.wordpress.org/browser/e2pdf/tags/2.00.05/classes/extension/e2pdf-wpcf7.php#L1272"
   ],
   "kev": false,
-  "epss": 0.00424
+  "epss": 0.00531
  },
  "CVE-2026-137678": {
   "id": "CVE-2026-137678",
@@ -446428,7 +446428,7 @@
    "https://plugins.trac.wordpress.org/browser/simple-membership/tags/4.9.0/classes/class.swpm-members.php#L575"
   ],
   "kev": false,
-  "epss": 0.00496
+  "epss": 0.00621
  },
  "CVE-2026-137679": {
   "id": "CVE-2026-137679",
@@ -446449,7 +446449,7 @@
    "https://vuldb.com/cve/CVE-2026-137679"
   ],
   "kev": false,
-  "epss": 0.00373
+  "epss": 0.00467
  },
  "CVE-2026-137713": {
   "id": "CVE-2026-137713",
@@ -446777,7 +446777,7 @@
    "https://vuldb.com/cve/CVE-2026-137683"
   ],
   "kev": false,
-  "epss": 0.00442
+  "epss": 0.00581
  },
  "CVE-2026-137715": {
   "id": "CVE-2026-137715",
@@ -446894,7 +446894,7 @@
    "https://github.com/bayang/jelu/releases/tag/v0.88.3"
   ],
   "kev": false,
-  "epss": 0.00527
+  "epss": 0.00694
  },
  "CVE-2026-137721": {
   "id": "CVE-2026-137721",
@@ -446912,7 +446912,7 @@
    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0013"
   ],
   "kev": false,
-  "epss": 0.02801
+  "epss": 0.03226
  },
  "CVE-2026-137723": {
   "id": "CVE-2026-137723",
@@ -447100,7 +447100,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00234
+  "epss": 0.00298
  },
  "CVE-2026-95622": {
   "id": "CVE-2026-95622",
@@ -447139,7 +447139,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2560028"
   ],
   "kev": false,
-  "epss": 0.00362
+  "epss": 0.00478
  },
  "CVE-2026-115836": {
   "id": "CVE-2026-115836",
@@ -447158,7 +447158,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2560029"
   ],
   "kev": false,
-  "epss": 0.00315
+  "epss": 0.00417
  },
  "CVE-2026-115841": {
   "id": "CVE-2026-115841",
@@ -447177,7 +447177,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2560041"
   ],
   "kev": false,
-  "epss": 0.0014
+  "epss": 0.00163
  },
  "CVE-2026-132890": {
   "id": "CVE-2026-132890",
@@ -447216,7 +447216,7 @@
    "https://github.com/flatpak/flatpak/commit/a21a102e10d63da3251421b17a60b977e6c4b5c8"
   ],
   "kev": false,
-  "epss": 0.00233
+  "epss": 0.00225
  },
  "CVE-2026-133845": {
   "id": "CVE-2026-133845",
@@ -447348,7 +447348,7 @@
    "https://offseq.com/en/research/moneo-cve-2026-59103/"
   ],
   "kev": false,
-  "epss": 0.0106
+  "epss": 0.01082
  },
  "CVE-2026-80244": {
   "id": "CVE-2026-80244",
@@ -447366,7 +447366,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00155
+  "epss": 0.0022
  },
  "CVE-2026-80245": {
   "id": "CVE-2026-80245",
@@ -447402,7 +447402,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00197
+  "epss": 0.00263
  },
  "CVE-2026-80248": {
   "id": "CVE-2026-80248",
@@ -447438,7 +447438,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00216
+  "epss": 0.00283
  },
  "CVE-2026-80447": {
   "id": "CVE-2026-80447",
@@ -447456,7 +447456,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00183
+  "epss": 0.00247
  },
  "CVE-2026-80448": {
   "id": "CVE-2026-80448",
@@ -447528,7 +447528,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00236
+  "epss": 0.00288
  },
  "CVE-2026-80452": {
   "id": "CVE-2026-80452",
@@ -447546,7 +447546,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.0019
+  "epss": 0.00251
  },
  "CVE-2026-80453": {
   "id": "CVE-2026-80453",
@@ -447582,7 +447582,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00129
+  "epss": 0.00124
  },
  "CVE-2026-80455": {
   "id": "CVE-2026-80455",
@@ -447600,7 +447600,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00175
+  "epss": 0.00163
  },
  "CVE-2026-80456": {
   "id": "CVE-2026-80456",
@@ -447618,7 +447618,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00164
+  "epss": 0.00206
  },
  "CVE-2026-112189": {
   "id": "CVE-2026-112189",
@@ -447636,7 +447636,7 @@
    "https://www.incibe.es/en/incibe-cert/notices/aviso/path-traversal-medusa-medusajs"
   ],
   "kev": false,
-  "epss": 0.00976
+  "epss": 0.00598
  },
  "CVE-2026-137686": {
   "id": "CVE-2026-137686",
@@ -447654,7 +447654,7 @@
    "https://lists.apache.org/thread/b3vl39boc1yq9gm3cpt8pdwjhtz62770"
   ],
   "kev": false,
-  "epss": 0.0077
+  "epss": 0.005
  },
  "CVE-2026-80457": {
   "id": "CVE-2026-80457",
@@ -447672,7 +447672,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00137
+  "epss": 0.00222
  },
  "CVE-2026-80458": {
   "id": "CVE-2026-80458",
@@ -447690,7 +447690,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00128
+  "epss": 0.00206
  },
  "CVE-2026-80459": {
   "id": "CVE-2026-80459",
@@ -447708,7 +447708,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00151
+  "epss": 0.00244
  },
  "CVE-2026-80460": {
   "id": "CVE-2026-80460",
@@ -447726,7 +447726,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00151
+  "epss": 0.00251
  },
  "CVE-2026-80461": {
   "id": "CVE-2026-80461",
@@ -447744,7 +447744,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00163
+  "epss": 0.00157
  },
  "CVE-2026-80471": {
   "id": "CVE-2026-80471",
@@ -447762,7 +447762,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00687
+  "epss": 0.00722
  },
  "CVE-2026-80472": {
   "id": "CVE-2026-80472",
@@ -447780,7 +447780,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.01067
+  "epss": 0.00873
  },
  "CVE-2026-80473": {
   "id": "CVE-2026-80473",
@@ -447798,7 +447798,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00099
+  "epss": 0.00113
  },
  "CVE-2026-80474": {
   "id": "CVE-2026-80474",
@@ -447816,7 +447816,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00101
+  "epss": 0.00115
  },
  "CVE-2026-80475": {
   "id": "CVE-2026-80475",
@@ -447834,7 +447834,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00262
+  "epss": 0.00226
  },
  "CVE-2026-80476": {
   "id": "CVE-2026-80476",
@@ -447852,7 +447852,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00219
+  "epss": 0.00372
  },
  "CVE-2026-80477": {
   "id": "CVE-2026-80477",
@@ -447870,7 +447870,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00226
+  "epss": 0.00238
  },
  "CVE-2026-80478": {
   "id": "CVE-2026-80478",
@@ -447888,7 +447888,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00113
+  "epss": 0.00128
  },
  "CVE-2026-80479": {
   "id": "CVE-2026-80479",
@@ -447906,7 +447906,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": 0.00163
+  "epss": 0.00176
  },
  "CVE-2025-41680": {
   "id": "CVE-2025-41680",
@@ -447940,7 +447940,7 @@
    "https://www.smseagle.eu/security-advisory/improper-tls-certificate-validation-and-credential-exposure-in-the-rcdevs-openotp-sms-connector/"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00355
  },
  "CVE-2026-137742": {
   "id": "CVE-2026-137742",
@@ -447961,7 +447961,7 @@
    "https://vuldb.com/cve/CVE-2026-137742"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.01027
  },
  "CVE-2026-137826": {
   "id": "CVE-2026-137826",
@@ -447980,7 +447980,7 @@
    "https://github.com/Lookyloo/lookyloo/commit/626981a93d0fd808dc8a0bff385637b26819a4bf"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00544
  },
  "CVE-2026-137888": {
   "id": "CVE-2026-137888",
@@ -448000,7 +448000,7 @@
    "https://vulnerability.circl.lu/disclosure/be9862fe-4d7b-4ace-8d67-7bc5c155227b"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00363
  },
  "CVE-2025-0102": {
   "id": "CVE-2025-0102",
@@ -448046,7 +448046,7 @@
    "https://patchstack.com/database/wordpress/plugin/business-directory-plugin/vulnerability/wordpress-business-directory-plugin-6-4-29-broken-access-control-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00306
  },
  "CVE-2026-123706": {
   "id": "CVE-2026-123706",
@@ -448065,7 +448065,7 @@
    "https://www.qt.io/security-advisories?search=CVE-2026-123706"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00185
  },
  "CVE-2026-129052": {
   "id": "CVE-2026-129052",
@@ -448083,7 +448083,7 @@
    "https://patchstack.com/database/wordpress/plugin/wpadverts/vulnerability/wordpress-wpadverts-plugin-2-3-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00225
  },
  "CVE-2026-135941": {
   "id": "CVE-2026-135941",
@@ -448101,7 +448101,7 @@
    "https://patchstack.com/database/wordpress/plugin/booking-activities/vulnerability/wordpress-booking-activities-plugin-1-19-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00225
  },
  "CVE-2026-135942": {
   "id": "CVE-2026-135942",
@@ -448119,7 +448119,7 @@
    "https://patchstack.com/database/wordpress/plugin/tutor/vulnerability/wordpress-tutor-lms-plugin-4-2-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00225
  },
  "CVE-2026-135949": {
   "id": "CVE-2026-135949",
@@ -448137,7 +448137,7 @@
    "https://patchstack.com/database/wordpress/plugin/multiple-pages-generator-by-porthas/vulnerability/wordpress-mpg-plugin-4-2-6-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00293
  },
  "CVE-2026-135951": {
   "id": "CVE-2026-135951",
@@ -448155,7 +448155,7 @@
    "https://patchstack.com/database/wordpress/plugin/directorypress/vulnerability/wordpress-directorypress-plugin-3-6-27-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00293
  },
  "CVE-2026-135958": {
   "id": "CVE-2026-135958",
@@ -448173,7 +448173,7 @@
    "https://patchstack.com/database/wordpress/plugin/wp-facebook-reviews/vulnerability/wordpress-wp-review-slider-plugin-15-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00293
  },
  "CVE-2026-135960": {
   "id": "CVE-2026-135960",
@@ -448191,7 +448191,7 @@
    "https://patchstack.com/database/wordpress/plugin/paytr-sanal-pos-woocommerce-iframe-api/vulnerability/wordpress-paytr-sanal-pos-woocommerce-iframe-api-plugin-3-1-2-sensitive-data-exposure-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0026
  },
  "CVE-2026-135961": {
   "id": "CVE-2026-135961",
@@ -448209,7 +448209,7 @@
    "https://patchstack.com/database/wordpress/plugin/continuous-image-carousel-with-lightbox/vulnerability/wordpress-continuous-image-carousel-with-lightbox-plugin-2-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00225
  },
  "CVE-2026-137743": {
   "id": "CVE-2026-137743",
@@ -448229,7 +448229,7 @@
    "https://github.com/free5gc/udr/commit/a4151ce11589976705991d3b32253d82ce1938a0"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00372
  },
  "CVE-2026-106169": {
   "id": "CVE-2026-106169",
@@ -448247,7 +448247,7 @@
    "https://docs.cloud.google.com/support/bulletins#gcp-2026-083"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00784
  },
  "CVE-2026-107189": {
   "id": "CVE-2026-107189",
@@ -448266,7 +448266,7 @@
    "https://cgit.git.savannah.gnu.org/cgit/m4.git/commit/?id=69aef802fb25ab600d37210f44e5128633cbc432"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00259
  },
  "CVE-2026-115743": {
   "id": "CVE-2026-115743",
@@ -448298,7 +448298,7 @@
    "https://www.dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00755
  },
  "CVE-2026-123756": {
   "id": "CVE-2026-123756",
@@ -448316,7 +448316,7 @@
    "https://www.dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00886
  },
  "CVE-2026-125633": {
   "id": "CVE-2026-125633",
@@ -448336,7 +448336,7 @@
    "https://bugzilla.samba.org/show_bug.cgi?id=16249"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0074
  },
  "CVE-2026-133720": {
   "id": "CVE-2026-133720",
@@ -448354,7 +448354,7 @@
    "https://patchstack.com/database/wordpress/plugin/wptelegram-widget/vulnerability/wordpress-wp-telegram-widget-and-join-link-plugin-2-2-16-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00402
  },
  "CVE-2026-134717": {
   "id": "CVE-2026-134717",
@@ -448372,7 +448372,7 @@
    "https://patchstack.com/database/wordpress/plugin/simple-membership/vulnerability/wordpress-simple-membership-plugin-4-8-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00402
  },
  "CVE-2026-134939": {
   "id": "CVE-2026-134939",
@@ -448390,7 +448390,7 @@
    "https://patchstack.com/database/wordpress/plugin/media-library-assistant/vulnerability/wordpress-media-library-assistant-plugin-3-43-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00317
  },
  "CVE-2026-134957": {
   "id": "CVE-2026-134957",
@@ -448408,7 +448408,7 @@
    "https://patchstack.com/database/wordpress/plugin/final-tiles-grid-gallery-lite/vulnerability/wordpress-image-photo-gallery-final-tiles-grid-plugin-3-6-18-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00317
  },
  "CVE-2026-134961": {
   "id": "CVE-2026-134961",
@@ -448426,7 +448426,7 @@
    "https://patchstack.com/database/wordpress/plugin/sms-alert/vulnerability/wordpress-sms-alert-order-notifications-plugin-4-0-3-broken-access-control-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00426
  },
  "CVE-2026-134963": {
   "id": "CVE-2026-134963",
@@ -448444,7 +448444,7 @@
    "https://patchstack.com/database/wordpress/plugin/wpmastertoolkit/vulnerability/wordpress-wpmastertoolkit-plugin-2-26-1-arbitrary-code-execution-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00793
  },
  "CVE-2026-135016": {
   "id": "CVE-2026-135016",
@@ -448462,7 +448462,7 @@
    "https://patchstack.com/database/wordpress/plugin/pagbank-connect/vulnerability/wordpress-pagbank-pagseguro-connect-plugin-5-1-9-broken-access-control-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00433
  },
  "CVE-2026-135911": {
   "id": "CVE-2026-135911",
@@ -448480,7 +448480,7 @@
    "https://patchstack.com/database/wordpress/plugin/enquiry-quotation-for-woocommerce/vulnerability/wordpress-product-enquiry-for-woocommerce-plugin-2-2-34-64-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00317
  },
  "CVE-2026-135930": {
   "id": "CVE-2026-135930",
@@ -448498,7 +448498,7 @@
    "https://patchstack.com/database/wordpress/plugin/ameliabooking/vulnerability/wordpress-amelia-plugin-2-4-14-bypass-vulnerability-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00641
  },
  "CVE-2026-135933": {
   "id": "CVE-2026-135933",
@@ -448516,7 +448516,7 @@
    "https://patchstack.com/database/wordpress/plugin/webinar-ignition/vulnerability/wordpress-webinarignition-plugin-4-28-1-privilege-escalation-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00633
  },
  "CVE-2026-135948": {
   "id": "CVE-2026-135948",
@@ -448534,7 +448534,7 @@
    "https://patchstack.com/database/wordpress/plugin/multiple-pages-generator-by-porthas/vulnerability/wordpress-mpg-plugin-4-2-6-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00402
  },
  "CVE-2026-135950": {
   "id": "CVE-2026-135950",
@@ -448552,7 +448552,7 @@
    "https://patchstack.com/database/wordpress/plugin/featured-image-from-url/vulnerability/wordpress-featured-image-from-url-plugin-6-1-8-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00402
  },
  "CVE-2026-137744": {
   "id": "CVE-2026-137744",
@@ -448572,7 +448572,7 @@
    "https://github.com/free5gc/ike/commit/41a452a74ef320393d738acd3a0491dcebe2c008"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00783
  },
  "CVE-2026-137745": {
   "id": "CVE-2026-137745",
@@ -448593,7 +448593,7 @@
    "https://github.com/free5gc/smf/commit/aab44f6f90f89d8b60c34ee5d1e8af887fd5ddab"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.01093
  },
  "CVE-2026-137746": {
   "id": "CVE-2026-137746",
@@ -448614,7 +448614,7 @@
    "https://github.com/free5gc/smf/pull/273"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.01084
  },
  "CVE-2026-137905": {
   "id": "CVE-2026-137905",
@@ -448636,7 +448636,7 @@
    "https://github.com/FFmpeg/FFmpeg/commit/0fe4bd4b435b1de950890d37b1e4df7bae3655b1"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00255
  },
  "CVE-2026-137906": {
   "id": "CVE-2026-137906",
@@ -448658,7 +448658,7 @@
    "https://github.com/FFmpeg/FFmpeg/commit/a76190152d0d1e90f38a761e0a1443c1dcb4e7a8"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00255
  },
  "CVE-2026-137907": {
   "id": "CVE-2026-137907",
@@ -448680,7 +448680,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n8.1.2/libavfilter/vf_boxblur.c#L166"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00241
  },
  "CVE-2026-137908": {
   "id": "CVE-2026-137908",
@@ -448702,7 +448702,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavcodec/libsvtav1.c#L666"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00197
  },
  "CVE-2026-137909": {
   "id": "CVE-2026-137909",
@@ -448724,7 +448724,7 @@
    "https://github.com/FFmpeg/FFmpeg/commit/c4a4d5f72a7d89de23043415a0a45090c51c502a"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00241
  },
  "CVE-2026-137910": {
   "id": "CVE-2026-137910",
@@ -448746,7 +448746,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavcodec/pcxenc.c#L134"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00195
  },
  "CVE-2026-137911": {
   "id": "CVE-2026-137911",
@@ -448768,7 +448768,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavcodec/xwdenc.c#L207"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00195
  },
  "CVE-2026-85561": {
   "id": "CVE-2026-85561",
@@ -448786,7 +448786,7 @@
    "https://www.dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00264
  },
  "CVE-2026-85562": {
   "id": "CVE-2026-85562",
@@ -448804,7 +448804,7 @@
    "https://www.dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00491
  },
  "CVE-2026-85563": {
   "id": "CVE-2026-85563",
@@ -448822,7 +448822,7 @@
    "https://www.dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00319
  },
  "CVE-2026-85564": {
   "id": "CVE-2026-85564",
@@ -448840,7 +448840,7 @@
    "https://www.dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00755
  },
  "CVE-2026-85565": {
   "id": "CVE-2026-85565",
@@ -448858,7 +448858,7 @@
    "https://www.dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00521
  },
  "CVE-2026-85566": {
   "id": "CVE-2026-85566",
@@ -448876,7 +448876,7 @@
    "https://www.dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00305
  },
  "CVE-2026-85567": {
   "id": "CVE-2026-85567",
@@ -448894,7 +448894,7 @@
    "https://www.dnsdist.org/security-advisories/powerdns-advisory-for-dnsdist-2026-15.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00503
  },
  "CVE-2026-118968": {
   "id": "CVE-2026-118968",
@@ -448913,7 +448913,7 @@
    "https://www.qt.io/security-advisories?search=CVE-2026-118968"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00227
  },
  "CVE-2026-123757": {
   "id": "CVE-2026-123757",
@@ -448931,7 +448931,7 @@
    "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00491
  },
  "CVE-2026-123758": {
   "id": "CVE-2026-123758",
@@ -448949,7 +448949,7 @@
    "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00496
  },
  "CVE-2026-123759": {
   "id": "CVE-2026-123759",
@@ -448967,7 +448967,7 @@
    "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00339
  },
  "CVE-2026-123760": {
   "id": "CVE-2026-123760",
@@ -448985,7 +448985,7 @@
    "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00868
  },
  "CVE-2026-123761": {
   "id": "CVE-2026-123761",
@@ -449003,7 +449003,7 @@
    "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00307
  },
  "CVE-2026-123762": {
   "id": "CVE-2026-123762",
@@ -449021,7 +449021,7 @@
    "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00575
  },
  "CVE-2026-123764": {
   "id": "CVE-2026-123764",
@@ -449039,7 +449039,7 @@
    "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00357
  },
  "CVE-2026-124727": {
   "id": "CVE-2026-124727",
@@ -449057,7 +449057,7 @@
    "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00411
  },
  "CVE-2026-124728": {
   "id": "CVE-2026-124728",
@@ -449075,7 +449075,7 @@
    "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00971
  },
  "CVE-2026-124981": {
   "id": "CVE-2026-124981",
@@ -449093,7 +449093,7 @@
    "https://cert-portal.siemens.com/productcert/html/ssa-545865.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00385
  },
  "CVE-2026-134708": {
   "id": "CVE-2026-134708",
@@ -449111,7 +449111,7 @@
    "https://patchstack.com/database/wordpress/plugin/video-share-vod/vulnerability/wordpress-video-share-vod-plugin-3-15-1-arbitrary-file-deletion-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00606
  },
  "CVE-2026-134956": {
   "id": "CVE-2026-134956",
@@ -449129,7 +449129,7 @@
    "https://patchstack.com/database/wordpress/plugin/wp-rest-cache/vulnerability/wordpress-wp-rest-cache-plugin-2026-4-2-content-injection-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00372
  },
  "CVE-2026-134982": {
   "id": "CVE-2026-134982",
@@ -449147,7 +449147,7 @@
    "https://patchstack.com/database/wordpress/plugin/wpappninja/vulnerability/wordpress-wpmobile-app-plugin-11-90-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-134983": {
   "id": "CVE-2026-134983",
@@ -449165,7 +449165,7 @@
    "https://patchstack.com/database/wordpress/plugin/push-notification-for-post-and-buddypress/vulnerability/wordpress-push-notification-for-post-and-buddypress-plugin-3-24-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00334
  },
  "CVE-2026-134987": {
   "id": "CVE-2026-134987",
@@ -449183,7 +449183,7 @@
    "https://patchstack.com/database/wordpress/plugin/wp-file-upload/vulnerability/wordpress-wordpress-file-upload-plugin-5-3-1-arbitrary-file-deletion-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00959
  },
  "CVE-2026-134993": {
   "id": "CVE-2026-134993",
@@ -449201,7 +449201,7 @@
    "https://patchstack.com/database/wordpress/plugin/seraphinite-accelerator/vulnerability/wordpress-seraphinite-accelerator-plugin-2-31-3-path-traversal-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00606
  },
  "CVE-2026-134994": {
   "id": "CVE-2026-134994",
@@ -449219,7 +449219,7 @@
    "https://patchstack.com/database/wordpress/plugin/revertix/vulnerability/wordpress-revertix-backup-migration-staging-clone-plugin-1-0-3-php-object-injection-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00551
  },
  "CVE-2026-135009": {
   "id": "CVE-2026-135009",
@@ -449237,7 +449237,7 @@
    "https://patchstack.com/database/wordpress/plugin/media-library-assistant/vulnerability/wordpress-media-library-assistant-plugin-3-43-sql-injection-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00416
  },
  "CVE-2026-135032": {
   "id": "CVE-2026-135032",
@@ -449255,7 +449255,7 @@
    "https://patchstack.com/database/wordpress/plugin/everest-forms/vulnerability/wordpress-everest-forms-plugin-3-6-4-broken-access-control-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00559
  },
  "CVE-2026-135048": {
   "id": "CVE-2026-135048",
@@ -449273,7 +449273,7 @@
    "https://patchstack.com/database/wordpress/plugin/erp/vulnerability/wordpress-wp-erp-plugin-2-0-0-privilege-escalation-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00531
  },
  "CVE-2026-135278": {
   "id": "CVE-2026-135278",
@@ -449291,7 +449291,7 @@
    "https://cert-portal.siemens.com/productcert/html/ssa-579716.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00359
  },
  "CVE-2026-135923": {
   "id": "CVE-2026-135923",
@@ -449309,7 +449309,7 @@
    "https://patchstack.com/database/wordpress/plugin/another-wordpress-classifieds-plugin/vulnerability/wordpress-awp-classifieds-plugin-4-4-10-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-135953": {
   "id": "CVE-2026-135953",
@@ -449327,7 +449327,7 @@
    "https://patchstack.com/database/wordpress/plugin/ws-form/vulnerability/wordpress-ws-form-lite-plugin-1-12-19-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-137936": {
   "id": "CVE-2026-137936",
@@ -449347,7 +449347,7 @@
    "https://github.com/payloadcms/payload/security/advisories/GHSA-g6p9-6gm4-cj6m"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00411
  },
  "CVE-2026-137937": {
   "id": "CVE-2026-137937",
@@ -449367,7 +449367,7 @@
    "https://github.com/michaelrsweet/pdfio/releases/tag/v1.6.5"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00213
  },
  "CVE-2026-137938": {
   "id": "CVE-2026-137938",
@@ -449387,7 +449387,7 @@
    "https://github.com/sparkle-project/Sparkle/releases/tag/2.9.6"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00152
  },
  "CVE-2026-137939": {
   "id": "CVE-2026-137939",
@@ -449407,7 +449407,7 @@
    "https://github.com/sparkle-project/Sparkle/releases/tag/2.9.6"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00244
  },
  "CVE-2026-137940": {
   "id": "CVE-2026-137940",
@@ -449426,7 +449426,7 @@
    "https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00172
  },
  "CVE-2026-137942": {
   "id": "CVE-2026-137942",
@@ -449446,7 +449446,7 @@
    "https://github.com/roundcube/roundcubemail/commit/785aff0f362545466313ba975fcbc5fc272ea917"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00379
  },
  "CVE-2026-137943": {
   "id": "CVE-2026-137943",
@@ -449466,7 +449466,7 @@
    "https://github.com/roundcube/roundcubemail/commit/636c296fe5f524e6e4e05c24e87df1d75658b3c2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00353
  },
  "CVE-2026-80480": {
   "id": "CVE-2026-80480",
@@ -449484,7 +449484,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00161
  },
  "CVE-2026-80481": {
   "id": "CVE-2026-80481",
@@ -449502,7 +449502,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00251
  },
  "CVE-2026-80482": {
   "id": "CVE-2026-80482",
@@ -449520,7 +449520,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00161
  },
  "CVE-2026-80483": {
   "id": "CVE-2026-80483",
@@ -449538,7 +449538,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00191
  },
  "CVE-2026-80484": {
   "id": "CVE-2026-80484",
@@ -449556,7 +449556,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00162
  },
  "CVE-2026-80485": {
   "id": "CVE-2026-80485",
@@ -449574,7 +449574,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.01169
  },
  "CVE-2026-80498": {
   "id": "CVE-2026-80498",
@@ -449592,7 +449592,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00222
  },
  "CVE-2026-80499": {
   "id": "CVE-2026-80499",
@@ -449610,7 +449610,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00176
  },
  "CVE-2026-80500": {
   "id": "CVE-2026-80500",
@@ -449628,7 +449628,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00229
  },
  "CVE-2026-80501": {
   "id": "CVE-2026-80501",
@@ -449646,7 +449646,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00164
  },
  "CVE-2026-80502": {
   "id": "CVE-2026-80502",
@@ -449664,7 +449664,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00161
  },
  "CVE-2026-80503": {
   "id": "CVE-2026-80503",
@@ -449682,7 +449682,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00233
  },
  "CVE-2026-80504": {
   "id": "CVE-2026-80504",
@@ -449700,7 +449700,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00126
  },
  "CVE-2026-85258": {
   "id": "CVE-2026-85258",
@@ -449718,7 +449718,7 @@
    "https://docs.cloud.google.com/vertex-ai/docs/release-notes#April_13_2026"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00579
  },
  "CVE-2026-110739": {
   "id": "CVE-2026-110739",
@@ -449736,7 +449736,7 @@
    "https://docs.cloud.google.com/kubernetes-engine/docs/release-notes#September_25_2026"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00469
  },
  "CVE-2026-124825": {
   "id": "CVE-2026-124825",
@@ -449755,7 +449755,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2569136"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00519
  },
  "CVE-2026-129817": {
   "id": "CVE-2026-129817",
@@ -449774,7 +449774,7 @@
    "http://www.openwall.com/lists/oss-security/2026/11/27/9"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00426
  },
  "CVE-2026-4641": {
   "id": "CVE-2026-4641",
@@ -449792,7 +449792,7 @@
    "https://search.abb.com/library/Download.aspx?DocumentID=2NGA002995&LanguageCode=en&DocumentPartId=pdf&Action=Launch"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00182
  },
  "CVE-2026-4642": {
   "id": "CVE-2026-4642",
@@ -449810,7 +449810,7 @@
    "https://search.abb.com/library/Download.aspx?DocumentID=2NGA002995&LanguageCode=en&DocumentPartId=pdf&Action=Launch"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00401
  },
  "CVE-2026-80505": {
   "id": "CVE-2026-80505",
@@ -449828,7 +449828,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00144
  },
  "CVE-2026-80506": {
   "id": "CVE-2026-80506",
@@ -449846,7 +449846,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00143
  },
  "CVE-2026-80507": {
   "id": "CVE-2026-80507",
@@ -449864,7 +449864,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00246
  },
  "CVE-2026-80508": {
   "id": "CVE-2026-80508",
@@ -449882,7 +449882,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00261
  },
  "CVE-2026-85252": {
   "id": "CVE-2026-85252",
@@ -449900,7 +449900,7 @@
    "https://docs.cloud.google.com/apigee/docs/release-notes#October_15_2026"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00314
  },
  "CVE-2026-102962": {
   "id": "CVE-2026-102962",
@@ -449919,7 +449919,7 @@
    "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-7vjf-63w6-f743"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00262
  },
  "CVE-2026-102963": {
   "id": "CVE-2026-102963",
@@ -449938,7 +449938,7 @@
    "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-j577-282h-9jjr"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00383
  },
  "CVE-2026-104928": {
   "id": "CVE-2026-104928",
@@ -449957,7 +449957,7 @@
    "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-9rqv-pm73-2p49"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00152
  },
  "CVE-2026-130828": {
   "id": "CVE-2026-130828",
@@ -449975,7 +449975,7 @@
    "https://patchstack.com/database/wordpress/plugin/another-wordpress-classifieds-plugin/vulnerability/wordpress-awp-classifieds-plugin-4-4-10-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00229
  },
  "CVE-2026-133363": {
   "id": "CVE-2026-133363",
@@ -449993,7 +449993,7 @@
    "https://smartslider3.com/"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00535
  },
  "CVE-2026-133364": {
   "id": "CVE-2026-133364",
@@ -450011,7 +450011,7 @@
    "https://smartslider3.com/"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00535
  },
  "CVE-2026-133396": {
   "id": "CVE-2026-133396",
@@ -450029,7 +450029,7 @@
    "https://smartslider3.com/"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00535
  },
  "CVE-2026-134483": {
   "id": "CVE-2026-134483",
@@ -450047,7 +450047,7 @@
    "https://patchstack.com/database/wordpress/plugin/wp-lister-for-ebay/vulnerability/wordpress-wp-lister-lite-for-ebay-plugin-3-8-13-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00334
  },
  "CVE-2026-134992": {
   "id": "CVE-2026-134992",
@@ -450065,7 +450065,7 @@
    "https://patchstack.com/database/wordpress/plugin/megamenu/vulnerability/wordpress-max-mega-menu-plugin-3-10-10-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-135019": {
   "id": "CVE-2026-135019",
@@ -450083,7 +450083,7 @@
    "https://patchstack.com/database/wordpress/plugin/wp-job-portal/vulnerability/wordpress-wp-job-portal-plugin-2-9-1-broken-access-control-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00408
  },
  "CVE-2026-135024": {
   "id": "CVE-2026-135024",
@@ -450101,7 +450101,7 @@
    "https://patchstack.com/database/wordpress/plugin/wp-job-portal/vulnerability/wordpress-wp-job-portal-plugin-2-9-1-broken-access-control-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00408
  },
  "CVE-2026-135926": {
   "id": "CVE-2026-135926",
@@ -450119,7 +450119,7 @@
    "https://patchstack.com/database/wordpress/plugin/wp-responsive-photo-gallery/vulnerability/wordpress-photo-gallery-slideshow-masonry-tiled-gallery-plugin-1-0-43-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-135939": {
   "id": "CVE-2026-135939",
@@ -450137,7 +450137,7 @@
    "https://patchstack.com/database/wordpress/plugin/flexmls-idx/vulnerability/wordpress-flexmls-idx-plugin-4-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00334
  },
  "CVE-2026-135945": {
   "id": "CVE-2026-135945",
@@ -450155,7 +450155,7 @@
    "https://patchstack.com/database/wordpress/plugin/tutor/vulnerability/wordpress-tutor-lms-plugin-4-2-1-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-135957": {
   "id": "CVE-2026-135957",
@@ -450173,7 +450173,7 @@
    "https://patchstack.com/database/wordpress/plugin/cforms2/vulnerability/wordpress-cformsii-plugin-15-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-135962": {
   "id": "CVE-2026-135962",
@@ -450191,7 +450191,7 @@
    "https://patchstack.com/database/wordpress/plugin/qode-essential-addons/vulnerability/wordpress-qode-essential-addons-plugin-1-6-7-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-135968": {
   "id": "CVE-2026-135968",
@@ -450209,7 +450209,7 @@
    "https://patchstack.com/database/wordpress/plugin/themarketer/vulnerability/wordpress-themarketer-plugin-1-5-9-arbitrary-file-upload-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00472
  },
  "CVE-2026-135974": {
   "id": "CVE-2026-135974",
@@ -450227,7 +450227,7 @@
    "https://patchstack.com/database/wordpress/plugin/fluent-player/vulnerability/wordpress-fluentplayer-video-player-with-forms-lead-capture-plugin-1-4-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00334
  },
  "CVE-2026-135979": {
   "id": "CVE-2026-135979",
@@ -450245,7 +450245,7 @@
    "https://patchstack.com/database/wordpress/plugin/premmerce-woocommerce-brands/vulnerability/wordpress-premmerce-brands-for-woocommerce-plugin-1-2-16-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-135980": {
   "id": "CVE-2026-135980",
@@ -450263,7 +450263,7 @@
    "https://patchstack.com/database/wordpress/plugin/classified-listing/vulnerability/wordpress-classified-listing-plugin-6-3-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00229
  },
  "CVE-2026-135983": {
   "id": "CVE-2026-135983",
@@ -450281,7 +450281,7 @@
    "https://patchstack.com/database/wordpress/theme/newsup/vulnerability/wordpress-newsup-theme-5-7-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-136118": {
   "id": "CVE-2026-136118",
@@ -450299,7 +450299,7 @@
    "https://patchstack.com/database/wordpress/plugin/wp-dynamic-keywords-injector/vulnerability/wordpress-wp-dynamic-keywords-injector-plugin-2-3-29-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00257
  },
  "CVE-2026-136119": {
   "id": "CVE-2026-136119",
@@ -450317,7 +450317,7 @@
    "https://patchstack.com/database/wordpress/plugin/blog-designer-pack/vulnerability/wordpress-news-blog-designer-pack-plugin-4-0-14-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00334
  },
  "CVE-2026-137951": {
   "id": "CVE-2026-137951",
@@ -450337,7 +450337,7 @@
    "https://www.vulncheck.com/advisories/libexpat-2.6.0-through-2.11.0-out-of-bounds-read-via-storeselfentityvalue"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00551
  },
  "CVE-2026-137952": {
   "id": "CVE-2026-137952",
@@ -450357,7 +450357,7 @@
    "https://github.com/deeplook/svglib/releases/tag/v2.5.0"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00754
  },
  "CVE-2026-137953": {
   "id": "CVE-2026-137953",
@@ -450377,7 +450377,7 @@
    "https://github.com/vstorm-co/pydantic-deepagents/releases/tag/0.4.0"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00711
  },
  "CVE-2026-137954": {
   "id": "CVE-2026-137954",
@@ -450397,7 +450397,7 @@
    "https://github.com/vstorm-co/pydantic-deepagents/releases/tag/0.4.0"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00654
  },
  "CVE-2026-137955": {
   "id": "CVE-2026-137955",
@@ -450417,7 +450417,7 @@
    "https://github.com/plantuml/plantuml/commit/6683a81a7ab74f5265a606fa3f81406c43c58bdb"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00619
  },
  "CVE-2026-137956": {
   "id": "CVE-2026-137956",
@@ -450436,7 +450436,7 @@
    "https://www.vulncheck.com/advisories/avideo-from-29.1.0-before-29.8.0-csrf-via-yptwallet-saveconfiguration-php"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00183
  },
  "CVE-2026-137957": {
   "id": "CVE-2026-137957",
@@ -450455,7 +450455,7 @@
    "https://www.vulncheck.com/advisories/n8n-before-1.123.96-2.47.6-2.48.3-and-3.2.2-path-traversal-in-integration-nodes"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00372
  },
  "CVE-2026-137958": {
   "id": "CVE-2026-137958",
@@ -450474,7 +450474,7 @@
    "https://www.vulncheck.com/advisories/n8n-before-2.47.6-2.48.3-and-3.2.2-ssrf-via-aws-bedrock-custom-runtime-endpoint"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00406
  },
  "CVE-2026-137959": {
   "id": "CVE-2026-137959",
@@ -450493,7 +450493,7 @@
    "https://www.vulncheck.com/advisories/n8n-before-1.123.96-2.47.6-2.48.3-and-3.2.2-improper-authorization-in-workflow-activation-trigger-credentials"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00448
  },
  "CVE-2026-137960": {
   "id": "CVE-2026-137960",
@@ -450512,7 +450512,7 @@
    "https://www.vulncheck.com/advisories/budibase-backend-core-before-3.49.0-ssrf-via-ipv6-unspecified-address-bypass"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00368
  },
  "CVE-2026-137961": {
   "id": "CVE-2026-137961",
@@ -450531,7 +450531,7 @@
    "https://www.vulncheck.com/advisories/budibase-before-3.51.0-filesystem-oracle-and-directory-deletion-via-body-file-path"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0036
  },
  "CVE-2026-137962": {
   "id": "CVE-2026-137962",
@@ -450550,7 +450550,7 @@
    "https://www.vulncheck.com/advisories/budibase-server-before-3.48.0-authorization-bypass-via-public-api-view-search"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00389
  },
  "CVE-2026-137963": {
   "id": "CVE-2026-137963",
@@ -450569,7 +450569,7 @@
    "https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-hard-coded-jwt-and-encryption-keys-in-helm-chart"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00577
  },
  "CVE-2026-137964": {
   "id": "CVE-2026-137964",
@@ -450588,7 +450588,7 @@
    "https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-command-injection-via-release-workflow-pull-request-title"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.01593
  },
  "CVE-2026-137965": {
   "id": "CVE-2026-137965",
@@ -450607,7 +450607,7 @@
    "https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-ssrf-via-data-source-test-connection-endpoint"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00278
  },
  "CVE-2026-137966": {
   "id": "CVE-2026-137966",
@@ -450626,7 +450626,7 @@
    "https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-smtp-plugin-arbitrary-file-read-and-ssrf"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00303
  },
  "CVE-2026-137967": {
   "id": "CVE-2026-137967",
@@ -450645,7 +450645,7 @@
    "https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-ssrf-via-grpc-v2-proto-file-url-import"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00348
  },
  "CVE-2026-137968": {
   "id": "CVE-2026-137968",
@@ -450664,7 +450664,7 @@
    "https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-ssrf-via-oauth-access-token-url-token-exchange"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00278
  },
  "CVE-2026-137969": {
   "id": "CVE-2026-137969",
@@ -450683,7 +450683,7 @@
    "https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-ssrf-protection-bypass-via-dns-rebinding"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0035
  },
  "CVE-2026-137970": {
   "id": "CVE-2026-137970",
@@ -450702,7 +450702,7 @@
    "https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-ssrf-protection-bypass-via-ipv6-nat64-6to4-addresses"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00273
  },
  "CVE-2026-137971": {
   "id": "CVE-2026-137971",
@@ -450721,7 +450721,7 @@
    "https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-ssrf-via-unprotected-datasource-plugins"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00322
  },
  "CVE-2026-137972": {
   "id": "CVE-2026-137972",
@@ -450740,7 +450740,7 @@
    "https://www.vulncheck.com/advisories/heym-before-0.0.154-credential-theft-via-anonymous-workflow-execute-endpoint"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00225
  },
  "CVE-2026-137973": {
   "id": "CVE-2026-137973",
@@ -450759,7 +450759,7 @@
    "https://www.vulncheck.com/advisories/heym-0.0.95-before-0.0.154-stored-xss-via-htmloutputmapper-workflows"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00243
  },
  "CVE-2026-137977": {
   "id": "CVE-2026-137977",
@@ -450779,7 +450779,7 @@
    "https://github.com/nmap/nmap/blob/v7.992/CHANGELOG"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00577
  },
  "CVE-2026-137978": {
   "id": "CVE-2026-137978",
@@ -450799,7 +450799,7 @@
    "https://github.com/nmap/nmap/blob/v7.992/CHANGELOG"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00577
  },
  "CVE-2026-137979": {
   "id": "CVE-2026-137979",
@@ -450819,7 +450819,7 @@
    "https://github.com/nmap/nmap/blob/v7.992/CHANGELOG"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00411
  },
  "CVE-2026-80509": {
   "id": "CVE-2026-80509",
@@ -450837,7 +450837,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00118
  },
  "CVE-2026-80510": {
   "id": "CVE-2026-80510",
@@ -450855,7 +450855,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00203
  },
  "CVE-2026-80511": {
   "id": "CVE-2026-80511",
@@ -450873,7 +450873,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00282
  },
  "CVE-2026-80512": {
   "id": "CVE-2026-80512",
@@ -450891,7 +450891,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00251
  },
  "CVE-2026-81040": {
   "id": "CVE-2026-81040",
@@ -450909,7 +450909,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00196
  },
  "CVE-2026-137684": {
   "id": "CVE-2026-137684",
@@ -450930,7 +450930,7 @@
    "https://github.com/eosphoros-ai/DB-GPT/pull/3362"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00453
  },
  "CVE-2026-137992": {
   "id": "CVE-2026-137992",
@@ -450950,7 +450950,7 @@
    "https://www.vulncheck.com/advisories/libexpat-through-2.11.0-denial-of-service-via-defineattribute-duplicate-declarations"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00601
  },
  "CVE-2026-137993": {
   "id": "CVE-2026-137993",
@@ -450970,7 +450970,7 @@
    "https://codeberg.org/allauth/django-allauth/src/tag/65.23.0/ChangeLog.rst"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00471
  },
  "CVE-2026-137994": {
   "id": "CVE-2026-137994",
@@ -450990,7 +450990,7 @@
    "https://github.com/leo-editor/leo-editor/issues/5078"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00259
  },
  "CVE-2026-137995": {
   "id": "CVE-2026-137995",
@@ -451010,7 +451010,7 @@
    "https://github.com/FOGProject/fogproject/security/advisories/GHSA-666x-5fjv-v8j9"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00497
  },
  "CVE-2026-137996": {
   "id": "CVE-2026-137996",
@@ -451030,7 +451030,7 @@
    "https://github.com/Zettlr/Zettlr/security/advisories/GHSA-4c93-g77j-cx8w"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00218
  },
  "CVE-2026-137997": {
   "id": "CVE-2026-137997",
@@ -451050,7 +451050,7 @@
    "https://github.com/ehpor/hcipy/issues/423"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00259
  },
  "CVE-2026-137998": {
   "id": "CVE-2026-137998",
@@ -451070,7 +451070,7 @@
    "https://github.com/unitaryai/detoxify/issues/145"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00259
  },
  "CVE-2026-137999": {
   "id": "CVE-2026-137999",
@@ -451090,7 +451090,7 @@
    "https://github.com/MikeDombo/JSONSchema2PoPo2/issues/24"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00281
  },
  "CVE-2026-81041": {
   "id": "CVE-2026-81041",
@@ -451108,7 +451108,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00112
  },
  "CVE-2026-81042": {
   "id": "CVE-2026-81042",
@@ -451126,7 +451126,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00168
  },
  "CVE-2026-81044": {
   "id": "CVE-2026-81044",
@@ -451144,7 +451144,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00465
  },
  "CVE-2026-81045": {
   "id": "CVE-2026-81045",
@@ -451162,7 +451162,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00161
  },
  "CVE-2026-81047": {
   "id": "CVE-2026-81047",
@@ -451180,7 +451180,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00224
  },
  "CVE-2026-81050": {
   "id": "CVE-2026-81050",
@@ -451198,7 +451198,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00167
  },
  "CVE-2026-81053": {
   "id": "CVE-2026-81053",
@@ -451216,7 +451216,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00187
  },
  "CVE-2026-81054": {
   "id": "CVE-2026-81054",
@@ -451234,7 +451234,7 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00177
  },
  "CVE-2026-81055": {
   "id": "CVE-2026-81055",
@@ -451252,12 +451252,12 @@
    "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00203
  },
  "CVE-2026-132876": {
   "id": "CVE-2026-132876",
   "published": "2026-11-27T18:16:46.217",
-  "modified": "2026-11-27T18:16:46.217",
+  "modified": "2026-11-28T12:17:39.830",
   "desc": "Dreamweaver Desktop is affected by a Dependency on Vulnerable Third-Party Component vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation depends on conditions beyond the attacker's control and requires user interaction in that a victim must open a malicious file. Scope is changed.",
   "cvss": 7.7,
   "sev": "HIGH",
@@ -451268,7 +451268,7 @@
    "https://www.adobe.com/trust/security/products/dreamweaver/apsb26-223.html"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00219
  },
  "CVE-2026-134129": {
   "id": "CVE-2026-134129",
@@ -451288,7 +451288,7 @@
    "https://github.com/smalot/pdfparser/security/advisories/GHSA-4w9h-57gf-h3px"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00858
  },
  "CVE-2026-136112": {
   "id": "CVE-2026-136112",
@@ -451306,7 +451306,7 @@
    "https://patchstack.com/database/wordpress/plugin/shipment-tracker-for-woocommerce/vulnerability/wordpress-shipment-tracker-for-woocommerce-plugin-1-5-7-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00293
  },
  "CVE-2026-136113": {
   "id": "CVE-2026-136113",
@@ -451324,7 +451324,7 @@
    "https://patchstack.com/database/wordpress/plugin/cleverpay-gateway/vulnerability/wordpress-hello-clever-gateway-for-woocommerce-plugin-1-8-4-sql-injection-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0051
  },
  "CVE-2026-136114": {
   "id": "CVE-2026-136114",
@@ -451342,7 +451342,7 @@
    "https://patchstack.com/database/wordpress/plugin/vikbooking/vulnerability/wordpress-vikbooking-hotel-booking-engine-pms-plugin-1-8-22-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00299
  },
  "CVE-2026-136115": {
   "id": "CVE-2026-136115",
@@ -451360,7 +451360,7 @@
    "https://patchstack.com/database/wordpress/plugin/expresstechsoftwares-memberpress-discord-add-on/vulnerability/wordpress-memberpress-discord-addon-plugin-1-1-5-privilege-escalation-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00551
  },
  "CVE-2026-136116": {
   "id": "CVE-2026-136116",
@@ -451378,7 +451378,7 @@
    "https://patchstack.com/database/wordpress/plugin/solid-affiliate/vulnerability/wordpress-solid-affiliate-plugin-3-3-0-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00299
  },
  "CVE-2026-136117": {
   "id": "CVE-2026-136117",
@@ -451396,7 +451396,7 @@
    "https://patchstack.com/database/wordpress/plugin/solid-affiliate/vulnerability/wordpress-solid-affiliate-plugin-3-3-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00299
  },
  "CVE-2026-131776": {
   "id": "CVE-2026-131776",
@@ -451414,7 +451414,7 @@
    "https://patchstack.com/database/wordpress/plugin/litespeed-cache/vulnerability/wordpress-litespeed-cache-plugin-7-9-3-cross-site-scripting-xss-vulnerability?_s_id=cve"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00293
  },
  "CVE-2026-137898": {
   "id": "CVE-2026-137898",
@@ -451434,7 +451434,7 @@
    "https://github.com/linux-pam/linux-pam/pull/1070"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0026
  },
  "CVE-2026-138026": {
   "id": "CVE-2026-138026",
@@ -451454,7 +451454,7 @@
    "https://github.com/CryptoAPIs-io/cryptoapis-mcp-address-history/commit/6bf985f13d162fe584b4545f60e12705420a540f"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0064
  },
  "CVE-2026-138027": {
   "id": "CVE-2026-138027",
@@ -451474,7 +451474,7 @@
    "https://github.com/Extelligence-ai/bagel/commit/cbec958edd9ce105b9005c9e31631b1dc420ee4f"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00588
  },
  "CVE-2026-138028": {
   "id": "CVE-2026-138028",
@@ -451494,7 +451494,7 @@
    "https://github.com/Extelligence-ai/bagel/commit/cbec958edd9ce105b9005c9e31631b1dc420ee4f"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00583
  },
  "CVE-2026-138029": {
   "id": "CVE-2026-138029",
@@ -451514,7 +451514,7 @@
    "https://github.com/INFOKOM-KI/Wazuh-MCP-Server/security/advisories/GHSA-pw2j-pj4h-f5vg"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00395
  },
  "CVE-2026-138030": {
   "id": "CVE-2026-138030",
@@ -451534,7 +451534,7 @@
    "https://github.com/SylphxAI/anymd/releases/tag/v7.0.0"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00314
  },
  "CVE-2026-138031": {
   "id": "CVE-2026-138031",
@@ -451554,7 +451554,7 @@
    "https://github.com/baptisteArno/typebot.io/commit/64d47055a8248c441b05eecd3b12c486106d4562"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00465
  },
  "CVE-2026-138032": {
   "id": "CVE-2026-138032",
@@ -451574,7 +451574,7 @@
    "https://github.com/clidey/whodb/blob/0.131.0/core/src/sqlguard/classify.go#L81-L97"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0046
  },
  "CVE-2026-138033": {
   "id": "CVE-2026-138033",
@@ -451594,7 +451594,7 @@
    "https://github.com/guimatheus92/mcp-video-analyzer/commit/e684edf16a2860e73d138653c0c3cf7a4cf2d6fd"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0058
  },
  "CVE-2026-138034": {
   "id": "CVE-2026-138034",
@@ -451614,7 +451614,7 @@
    "https://github.com/isaacgounton/bigcommerce-api-mcp/releases/tag/v1.0.1"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00751
  },
  "CVE-2026-138048": {
   "id": "CVE-2026-138048",
@@ -451634,7 +451634,7 @@
    "https://github.com/binwiederhier/ntfy/releases/tag/v2.38.3"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00511
  },
  "CVE-2026-137941": {
   "id": "CVE-2026-137941",
@@ -451654,7 +451654,7 @@
    "https://gitlab.gnome.org/GNOME/gimp/-/issues/17004"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00261
  },
  "CVE-2026-137974": {
   "id": "CVE-2026-137974",
@@ -451673,7 +451673,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2585500"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00451
  },
  "CVE-2026-138003": {
   "id": "CVE-2026-138003",
@@ -451694,7 +451694,7 @@
    "https://vuldb.com/submit/1066758"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00661
  },
  "CVE-2026-107967": {
   "id": "CVE-2026-107967",
@@ -451712,7 +451712,7 @@
    "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135324"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00113
  },
  "CVE-2026-138004": {
   "id": "CVE-2026-138004",
@@ -451733,7 +451733,7 @@
    "https://vuldb.com/submit/1066849"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.02142
  },
  "CVE-2026-107951": {
   "id": "CVE-2026-107951",
@@ -451751,7 +451751,7 @@
    "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135589"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00234
  },
  "CVE-2026-138117": {
   "id": "CVE-2026-138117",
@@ -451771,7 +451771,7 @@
    "https://github.com/hyperspy/hyperspy/blob/v2.5.0/hyperspy/component.py#L205-L217"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0025
  },
  "CVE-2026-138118": {
   "id": "CVE-2026-138118",
@@ -451791,7 +451791,7 @@
    "https://github.com/hyperspy/hyperspy/blob/v2.5.0/hyperspy/model.py#L645-L661"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00223
  },
  "CVE-2026-138119": {
   "id": "CVE-2026-138119",
@@ -451811,7 +451811,7 @@
    "https://github.com/kestra-io/kestra/commit/6443b7f490b123316e7a57d94e31a16a5227aa4d"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00656
  },
  "CVE-2026-138120": {
   "id": "CVE-2026-138120",
@@ -451831,7 +451831,7 @@
    "https://github.com/kestra-io/kestra/releases/tag/v2.0.0"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00394
  },
  "CVE-2026-138121": {
   "id": "CVE-2026-138121",
@@ -451851,7 +451851,7 @@
    "https://github.com/kestra-io/kestra/commit/ec11cfe89464aa8d4321219721d57c5d828b7571"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00673
  },
  "CVE-2026-138122": {
   "id": "CVE-2026-138122",
@@ -451871,7 +451871,7 @@
    "https://github.com/classroomio/classroomio/issues/1551"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00303
  },
  "CVE-2026-138148": {
   "id": "CVE-2026-138148",
@@ -451891,7 +451891,7 @@
    "https://github.com/micromatch/picomatch/commit/838c9d791cbd0e7c92e858f71ae38f6597416c09"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00405
  },
  "CVE-2026-138149": {
   "id": "CVE-2026-138149",
@@ -451911,7 +451911,7 @@
    "https://github.com/featbit/featbit/blob/6.1.2/modules/back-end/src/Application/Segments/GetFlagReferences.cs#L15-L27"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00433
  },
  "CVE-2026-138150": {
   "id": "CVE-2026-138150",
@@ -451931,7 +451931,7 @@
    "https://gitlab.com/flightgear/simgear/-/commit/8e6cc3185e8fe7fc298e0678ebfe83f118e461b4"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00187
  },
  "CVE-2026-138151": {
   "id": "CVE-2026-138151",
@@ -451951,7 +451951,7 @@
    "https://github.com/bgp/bgpq4/blob/1.17/CHANGES"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00555
  },
  "CVE-2026-138152": {
   "id": "CVE-2026-138152",
@@ -451971,7 +451971,7 @@
    "https://github.com/Codeinwp/otter-blocks/blob/v3.2.11/inc/server/class-form-server.php#L226-L238"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00344
  },
  "CVE-2026-138153": {
   "id": "CVE-2026-138153",
@@ -451991,7 +451991,7 @@
    "https://github.com/Codeinwp/otter-blocks/commit/81bc26179932cc3667f649f5a6cda5d3e0a91c46"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00336
  },
  "CVE-2026-138154": {
   "id": "CVE-2026-138154",
@@ -452011,7 +452011,7 @@
    "https://store.steampowered.com/news/app/223470/view/1849827110441228"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00208
  },
  "CVE-2026-138158": {
   "id": "CVE-2026-138158",
@@ -452031,7 +452031,7 @@
    "https://github.com/gphoto/libgphoto2/commit/c4cd525d7461c26b89b4705dc74fc4b84d57ff3a"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00444
  },
  "CVE-2026-138159": {
   "id": "CVE-2026-138159",
@@ -452051,7 +452051,7 @@
    "https://github.com/edbrowse/edbrowse/commit/cce285327f3ab4956a113f99b76e3d535072fbcf"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00486
  },
  "CVE-2026-138160": {
   "id": "CVE-2026-138160",
@@ -452071,7 +452071,7 @@
    "https://github.com/gammu/gammu/commit/8063e55b23b575ee0dc645ce6e94d8bdade0c0cf"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00234
  },
  "CVE-2026-138161": {
   "id": "CVE-2026-138161",
@@ -452091,7 +452091,7 @@
    "https://github.com/gammu/gammu/commit/91f62b818edaa221276d898e19ad4d092c36cdcb"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00234
  },
  "CVE-2026-138162": {
   "id": "CVE-2026-138162",
@@ -452111,7 +452111,7 @@
    "https://github.com/gammu/gammu/commit/a1c60cf0888052dd489d416a817b24d35dca2689"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00222
  },
  "CVE-2026-138163": {
   "id": "CVE-2026-138163",
@@ -452131,7 +452131,7 @@
    "https://github.com/gammu/gammu/commit/e0bf2fa08a78afebd493f7f00ea12ef9276ff52e"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00234
  },
  "CVE-2026-138164": {
   "id": "CVE-2026-138164",
@@ -452151,7 +452151,7 @@
    "https://github.com/gammu/gammu/commit/6ea5148f35995aa8ca02b0c5e4654a125405e799"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.0021
  },
  "CVE-2026-112231": {
   "id": "CVE-2026-112231",
@@ -452167,7 +452167,7 @@
    "https://wpscan.com/vulnerability/1d31dac0-d601-4ece-ab78-e752b5b4f384/"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00299
  },
  "CVE-2026-112232": {
   "id": "CVE-2026-112232",
@@ -452183,7 +452183,7 @@
    "https://wpscan.com/vulnerability/14609f89-93e1-4a76-87f2-c40e30ff1757/"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00258
  },
  "CVE-2026-112233": {
   "id": "CVE-2026-112233",
@@ -452199,7 +452199,7 @@
    "https://wpscan.com/vulnerability/67943668-0ed4-4d8b-9ce9-1a7e57d8c2b4/"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00246
  },
  "CVE-2026-112234": {
   "id": "CVE-2026-112234",
@@ -452215,7 +452215,7 @@
    "https://wpscan.com/vulnerability/325fa9a4-3d44-4b63-ad9f-df96e8dff1bc/"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00283
  },
  "CVE-2026-112235": {
   "id": "CVE-2026-112235",
@@ -452231,7 +452231,7 @@
    "https://wpscan.com/vulnerability/0254518f-2c25-446c-98a8-e1e291cf376b/"
   ],
   "kev": false,
-  "epss": null
+  "epss": 0.00283
  },
  "CVE-2026-123654": {
   "id": "CVE-2026-123654",
@@ -452245,6 +452245,557 @@
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/393a83ee-5040-48e6-a318-af3fd54a04db/"
+  ],
+  "kev": false,
+  "epss": 0.00223
+ },
+ "CVE-2026-138005": {
+  "id": "CVE-2026-138005",
+  "published": "2026-11-28T10:17:00.010",
+  "modified": "2026-11-28T10:17:00.417",
+  "desc": "A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENA_notify_init of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing a manipulation of the argument uri results in os command injection. It is possible to initiate the attack remotely. The exploit is now public and may be used.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://gist.github.com/qwq-nm/70b4fd27c21fd32e68f929261c01757f",
+   "https://vuldb.com/cve/CVE-2026-138005",
+   "https://vuldb.com/submit/1066878"
+  ],
+  "kev": false,
+  "epss": 0.03253
+ },
+ "CVE-2026-138036": {
+  "id": "CVE-2026-138036",
+  "published": "2026-11-28T10:17:00.503",
+  "modified": "2026-11-28T10:17:00.697",
+  "desc": "A vulnerability was detected in Free5GC up to 4.3.0. The impacted element is the function PostPoliciesProcedure of the file internal/sbi/processor/ampolicy.go of the component PCF. Performing a manipulation of the argument supi results in incomplete cleanup. The attack is possible to be carried out remotely. The exploit is now public and may be used. The patch is named eba1c481300df4e7ac8000c99d0cc36dd73b941e. Applying a patch is the recommended action to fix this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-459"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/free5gc/free5gc/",
+   "https://github.com/free5gc/free5gc/issues/1214",
+   "https://github.com/free5gc/pcf/commit/eba1c481300df4e7ac8000c99d0cc36dd73b941e"
+  ],
+  "kev": false,
+  "epss": 0.01007
+ },
+ "CVE-2026-138037": {
+  "id": "CVE-2026-138037",
+  "published": "2026-11-28T12:17:41.370",
+  "modified": "2026-11-28T12:17:41.733",
+  "desc": "A flaw has been found in Open5GS up to 2.8.0. This affects the function ogs_pfcp_handle_create_urr of the file lib/pfcp/handler.c of the component UPF PFCP N4. Executing a manipulation of the argument URR ID can lead to reachable assertion. The attack may be performed from remote. The exploit has been published and may be used. This patch is called 08e0940e14ec41284e4270084694549de43dc219. It is best practice to apply a patch to resolve this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-617"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/open5gs/open5gs/",
+   "https://github.com/open5gs/open5gs/commit/08e0940e14ec41284e4270084694549de43dc219",
+   "https://github.com/open5gs/open5gs/issues/4855"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138038": {
+  "id": "CVE-2026-138038",
+  "published": "2026-11-28T12:17:41.817",
+  "modified": "2026-11-28T12:17:41.963",
+  "desc": "A vulnerability has been found in Open5GS 2.8.0. This impacts the function nrf_nnrf_handle_nf_discover of the file src/nrf/nnrf-handler.c of the component NRF. The manipulation leads to reachable assertion. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The identifier of the patch is dbc35e6aadeb3f6ef3e028a8b52ee3cf5920082e. It is recommended to apply a patch to fix this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-617"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/open5gs/open5gs/",
+   "https://github.com/open5gs/open5gs/commit/dbc35e6aadeb3f6ef3e028a8b52ee3cf5920082e",
+   "https://github.com/open5gs/open5gs/issues/4856"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-5771": {
+  "id": "CVE-2026-5771",
+  "published": "2026-11-28T12:17:42.027",
+  "modified": "2026-11-28T12:17:42.177",
+  "desc": "The Loco Translate plugin for WordPress is vulnerable to Arbitrary File Write/Overwrite via Path Traversal in all versions up to, and including, 2.8.4. This is due to the normalize() function processing '..' segments in user-supplied paths without verifying that the resolved absolute path remains within the base directory. This makes it possible for authenticated attackers, with Custom+ level access and above, to write translation files to arbitrary locations on the filesystem.",
+  "cvss": 4.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://plugins.trac.wordpress.org/browser/loco-translate/tags/2.8.3/src/ajax/SaveController.php#L10",
+   "https://plugins.trac.wordpress.org/browser/loco-translate/tags/2.8.3/src/ajax/SaveController.php#L16",
+   "https://plugins.trac.wordpress.org/browser/loco-translate/tags/2.8.3/src/fs/File.php#L410"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138039": {
+  "id": "CVE-2026-138039",
+  "published": "2026-11-28T13:17:02.300",
+  "modified": "2026-11-28T13:17:03.463",
+  "desc": "A vulnerability was found in Open5GS up to 2.8.0. Affected is the function smf_ue_find_by_imsi of the file src/smf/context.c of the component SMF. The manipulation results in denial of service. It is possible to launch the attack remotely. The exploit has been made public and could be used. The patch is identified as df92296dbf60c21a2dd09e74f4903cee995cd2c2. Applying a patch is advised to resolve this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-404"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/open5gs/open5gs/",
+   "https://github.com/open5gs/open5gs/commit/df92296dbf60c21a2dd09e74f4903cee995cd2c2",
+   "https://github.com/open5gs/open5gs/issues/4854"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138047": {
+  "id": "CVE-2026-138047",
+  "published": "2026-11-28T13:17:03.517",
+  "modified": "2026-11-28T13:17:03.657",
+  "desc": "A vulnerability was identified in dcatadmin Dcat-Admin 2.2.2-beta. Affected by this issue is the function getDatabaseColumns of the file src/Http/Controllers/ScaffoldController.php. Such manipulation of the argument tb leads to sql injection. The attack can be launched remotely. The exploit is publicly available and might be used.",
+  "cvss": 2.0,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/blue060/cve/issues/1",
+   "https://vuldb.com/cve/CVE-2026-138047",
+   "https://vuldb.com/submit/1066371"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138049": {
+  "id": "CVE-2026-138049",
+  "published": "2026-11-28T13:17:03.717",
+  "modified": "2026-11-28T13:17:04.057",
+  "desc": "A security flaw has been discovered in OpenAirInterface oai-cn5g-nrf up to 2.2.1. This affects the function notify_subscribed_event of the file src/nrf_app/nrf_client.cpp of the component NRF. Performing a manipulation results in null pointer dereference. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 2.2.2 is able to mitigate this issue. The patch is named 2065c6f80ca9ffdacc0064e768db90d04d9d6ca8. It is advisable to upgrade the affected component.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-404",
+   "CWE-476"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/openairinterface/oai-cn5g-nrf/",
+   "https://github.com/openairinterface/oai-cn5g-nrf/commit/2065c6f80ca9ffdacc0064e768db90d04d9d6ca8",
+   "https://github.com/openairinterface/oai-cn5g-nrf/issues/7"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138050": {
+  "id": "CVE-2026-138050",
+  "published": "2026-11-28T14:17:49.773",
+  "modified": "2026-11-28T14:17:50.407",
+  "desc": "A weakness has been identified in OpenAirInterface oai-cn5g-udr up to 2.2.2. This vulnerability affects unknown code of the file src/udr_app/database/mysql_db.cpp of the component Nudr_DR. Executing a manipulation of the argument ueId can lead to sql injection. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/openairinterface/oai-cn5g-udr/",
+   "https://github.com/openairinterface/oai-cn5g-udr/issues/8",
+   "https://vuldb.com/cve/CVE-2026-138050"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138051": {
+  "id": "CVE-2026-138051",
+  "published": "2026-11-28T14:17:50.460",
+  "modified": "2026-11-28T14:17:50.603",
+  "desc": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-upf up to 2.2.2. This issue affects the function pfcp_user_id_ie::load_from of the file pfcp/3gpp_29.244.hpp of the component PFCP N4 User ID IE Type 141 Parser. The manipulation leads to heap-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-122"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/openairinterface/oai-cn5g-upf/",
+   "https://github.com/openairinterface/oai-cn5g-upf/issues/36",
+   "https://vuldb.com/cve/CVE-2026-138051"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138052": {
+  "id": "CVE-2026-138052",
+  "published": "2026-11-28T14:17:50.653",
+  "modified": "2026-11-28T14:17:50.800",
+  "desc": "A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.2.2. Impacted is the function amf_sbi::discover_smf of the file src/amf-app/amf_sbi.cpp of the component AMF. The manipulation results in denial of service. The attack can be executed remotely. The exploit is now public and may be used. The patch is identified as 1eabe18bf0cb5a248e0429f4daac91dee51c8a43. It is best practice to apply a patch to resolve this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-404"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/openairinterface/oai-cn5g-amf/",
+   "https://github.com/openairinterface/oai-cn5g-amf/commit/1eabe18bf0cb5a248e0429f4daac91dee51c8a43",
+   "https://github.com/openairinterface/oai-cn5g-amf/issues/40"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138255": {
+  "id": "CVE-2026-138255",
+  "published": "2026-11-28T14:17:50.843",
+  "modified": "2026-11-28T14:17:50.963",
+  "desc": "ELADMIN through 2.7 contains an authorization bypass vulnerability in the user export endpoint that allows department-scoped users to export user records from other departments. Authenticated attackers holding user:list permission can request GET /api/users/download to obtain an XLSX containing usernames, roles, emails, and phone numbers across all departments.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/elunez/eladmin/blob/646c58c30f2e9aecf998b054f05f4d9ba0008995/eladmin-system/src/main/java/me/zhengjie/modules/system/rest/UserController.java#L71-L104",
+   "https://github.com/elunez/eladmin/issues/927",
+   "https://www.vulncheck.com/advisories/eladmin-through-2.7-data-scope-bypass-via-api-users-download-export"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138256": {
+  "id": "CVE-2026-138256",
+  "published": "2026-11-28T14:17:51.017",
+  "modified": "2026-11-28T14:17:51.017",
+  "desc": "Apprise before 1.12.0 contains an improper certificate validation vulnerability in NotifyEmail.send that ignores verify_certificate for SMTPS and STARTTLS connections. Network-positioned attackers can present self-signed or mismatched certificates to intercept SMTP AUTH credentials and notification contents, or modify and suppress notifications.",
+  "cvss": 8.3,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-295"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/caronc/apprise/blob/158c4e1febc3e6093b0f357776b315a90c8a89b5/apprise/plugins/email/base.py#L656-L676",
+   "https://github.com/caronc/apprise/commit/6c9b054b3ba2ee248305a2346931740d3cc79170",
+   "https://github.com/caronc/apprise/issues/1639"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138053": {
+  "id": "CVE-2026-138053",
+  "published": "2026-11-28T15:16:32.827",
+  "modified": "2026-11-28T15:16:33.907",
+  "desc": "A flaw has been found in itsourcecode Event Management System 1.0. The affected element is an unknown function of the file /admin/manage_venue.php. This manipulation of the argument ID causes sql injection. The attack is possible to be carried out remotely. The exploit has been published and may be used.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zhuopeng-li/submit/issues/1",
+   "https://itsourcecode.com/",
+   "https://vuldb.com/cve/CVE-2026-138053"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138054": {
+  "id": "CVE-2026-138054",
+  "published": "2026-11-28T16:16:47.520",
+  "modified": "2026-11-28T16:16:47.667",
+  "desc": "A vulnerability has been found in itsourcecode Insurance Management System 1.0. The impacted element is an unknown function of the file search.php. Such manipulation of the argument key leads to sql injection. The attack may be performed from remote. The exploit has been disclosed to the public and may be used.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/roaea/submit/issues/1",
+   "https://itsourcecode.com/",
+   "https://vuldb.com/cve/CVE-2026-138054"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138055": {
+  "id": "CVE-2026-138055",
+  "published": "2026-11-28T16:16:47.713",
+  "modified": "2026-11-28T16:16:47.857",
+  "desc": "A vulnerability was found in Cloud-CV EvalAI up to 30128ca50ab24a0c65e556d78199309e8ecc3eae. This affects an unknown function of the file settings/common.py of the component JWT Authentication. Performing a manipulation of the argument SECRET_KEY results in use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been made public and could be used. The patch is named 9c430a7c8675b1d4ae83925ec0da044c703d8441. It is suggested to install a patch to address this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Cloud-CV/EvalAI/",
+   "https://github.com/Cloud-CV/EvalAI/commit/9c430a7c8675b1d4ae83925ec0da044c703d8441",
+   "https://github.com/Cloud-CV/EvalAI/issues/5150"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138056": {
+  "id": "CVE-2026-138056",
+  "published": "2026-11-28T16:16:47.910",
+  "modified": "2026-11-28T16:16:48.050",
+  "desc": "A vulnerability was determined in SonicJs-Org SonicJS up to 3.0.1. This impacts the function AuthManager.verifyToken of the file packages/core/src/middleware/auth.ts. Executing a manipulation can lead to use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. A patch should be applied to remediate this issue. Vendor confirmed remediation by adding a bootstrap.ts security check that logs a warning in development and throws a hard error in production when JWT_SECRET is missing or still the default value.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/SonicJs-Org/sonicjs/",
+   "https://github.com/SonicJs-Org/sonicjs/issues/1043",
+   "https://github.com/SonicJs-Org/sonicjs/issues/1043#issuecomment-6425433099"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138261": {
+  "id": "CVE-2026-138261",
+  "published": "2026-11-28T16:16:48.100",
+  "modified": "2026-11-28T16:16:48.217",
+  "desc": "Listmonk 2.3.0 through 7.0.0-beta.2 contains an information disclosure vulnerability that allows unauthenticated visitors to view draft, scheduled or cancelled campaigns marked for archiving via the public archive page. Attackers who know or guess the campaign UUID or predictable subject-derived archive slug can request the archive page and read unpublished campaign content before it is sent.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/knadh/listmonk/blob/v7.0.0-beta.2/internal/core/campaigns.go#L73-L85",
+   "https://github.com/knadh/listmonk/commit/11f1a8c1907cab82e423e6e847ef4d3e82129095",
+   "https://www.vulncheck.com/advisories/listmonk-2.3.0-through-7.0.0-beta.2-unpublished-campaign-disclosure-via-public-archive"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138262": {
+  "id": "CVE-2026-138262",
+  "published": "2026-11-28T16:16:48.260",
+  "modified": "2026-11-28T16:16:48.260",
+  "desc": "WinFsp before 2.2.26323 contains a kernel pool out-of-bounds write vulnerability in FspEaBufferFromFileSystemValidate that allows unprivileged local users to corrupt kernel memory via crafted extended-attribute responses. Attackers can mount a WinFsp file system and answer QueryEa or SetEa requests with malformed NextEntryOffset values, writing zero bytes past the pool allocation to crash the system.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/winfsp/winfsp/blob/v2.2B5/src/sys/ea.c#L436-L447",
+   "https://github.com/winfsp/winfsp/blob/v2.2B5/src/sys/util.c#L914-L918",
+   "https://github.com/winfsp/winfsp/commit/62d8e40d08c47a5284f7c72333571f935d64cd4a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138074": {
+  "id": "CVE-2026-138074",
+  "published": "2026-11-28T17:16:43.657",
+  "modified": "2026-11-28T17:16:43.813",
+  "desc": "A vulnerability was found in go-dev-frame sponge up to 1.16.1. The affected element is an unknown function of the file pkg/jwt/option.go of the component JWT. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The project maintainer announces, that a separate auth certification center will be used to replace this old JWT package.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/go-dev-frame/sponge/",
+   "https://github.com/go-dev-frame/sponge/issues/153",
+   "https://vuldb.com/cve/CVE-2026-138074"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138075": {
+  "id": "CVE-2026-138075",
+  "published": "2026-11-28T17:16:43.857",
+  "modified": "2026-11-28T17:16:44.010",
+  "desc": "A vulnerability was determined in shopizer-ecommerce shopizer up to 3.2.5. The impacted element is an unknown function of the file sm-core/src/main/resources/authentication.properties. This manipulation causes use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. The pull request to fix this issue awaits acceptance.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/shopizer-ecommerce/shopizer/",
+   "https://github.com/shopizer-ecommerce/shopizer/issues/1108",
+   "https://github.com/shopizer-ecommerce/shopizer/pull/1109"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138293": {
+  "id": "CVE-2026-138293",
+  "published": "2026-11-28T17:16:44.050",
+  "modified": "2026-11-28T17:16:44.050",
+  "desc": "emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser that allows attackers to inject hidden recipients by abusing nested comments, semicolons, or backslash escapes. Attackers can craft recipient strings that pass conformant-parser allow lists but make emailjs send RCPT TO commands to attacker-chosen addresses, disclosing message content.",
+  "cvss": 8.3,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-20"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/eleith/emailjs/blob/v5.0.3/src/address.ts#L16-L56",
+   "https://github.com/eleith/emailjs/commit/d01fe2cf167eb6bbebdf578b758b8f4e450f95d1",
+   "https://github.com/eleith/emailjs/releases/tag/v5.0.4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138294": {
+  "id": "CVE-2026-138294",
+  "published": "2026-11-28T17:16:44.200",
+  "modified": "2026-11-28T17:16:44.330",
+  "desc": "GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs root by sending unnormalized request paths. Attackers can send GET or HEAD requests containing ../ or %2e%2e%2f sequences to read configuration files, TLS private keys, or credentials readable by the gpac process.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/gpac/gpac/blob/v26.02.0/src/filters/out_http.c#L1801-L1852",
+   "https://github.com/gpac/gpac/commit/c73275d479055ba1f6bcac62d5328c7dec5209f8",
+   "https://github.com/gpac/gpac/issues/3595"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138295": {
+  "id": "CVE-2026-138295",
+  "published": "2026-11-28T17:16:44.373",
+  "modified": "2026-11-28T17:16:44.373",
+  "desc": "Net-SNMP snmpd through 5.9.5.2 and 5.10.pre1 before 5.10.pre3 contains a heap out-of-bounds write vulnerability in view_parse_oid() that allows authenticated attackers with SNMP write access to corrupt heap memory. Attackers can send a single SET to vacmViewTreeFamilyTable whose index begins with sub-identifier 4294967295, causing a one-byte write before a malloc(0) allocation and crashing snmpd.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-124"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/net-snmp/net-snmp/blob/v5.9.5.2/agent/mibgroup/mibII/vacm_vars.c#L1468-L1517",
+   "https://github.com/net-snmp/net-snmp/commit/11a86c9aeb31f3cf07d6cc9259fcae34de6b3474",
+   "https://github.com/net-snmp/net-snmp/commit/b44e7f15bdb9014e5cb199c81f787ce9398c7d14"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138299": {
+  "id": "CVE-2026-138299",
+  "published": "2026-11-28T17:16:44.540",
+  "modified": "2026-11-28T17:16:44.540",
+  "desc": "CherryTree through 1.7.3 contains a LaTeX rendering filter bypass vulnerability in _is_latex_text_safe() that allows attackers to read local files by building blocked command names with TeX macro expansion. Attackers can craft a document with a LaTeX node using \\csname verbatiminput\\endcsname to render user-readable files into the embedded note image when opened.",
+  "cvss": 5.7,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-184"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/giuspen/cherrytree/blob/v1.7.3/src/ct/ct_image.cc#L528-L561",
+   "https://github.com/giuspen/cherrytree/commit/1f9d04469c5171ea294fdd29a35dec37fb1c89a1",
+   "https://github.com/giuspen/cherrytree/issues/2846"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138300": {
+  "id": "CVE-2026-138300",
+  "published": "2026-11-28T17:16:44.697",
+  "modified": "2026-11-28T17:16:44.697",
+  "desc": "CherryTree through 1.7.3 contains a denial of service vulnerability that allows attackers to crash the application through uncaught std::stoi/std::stoll exceptions on malformed XML attributes. Attackers can craft a document with non-numeric or out-of-range char_offset, frame_width, frame_height, col_max, or time attributes to repeatedly crash CherryTree and block access to content.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-248"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/giuspen/cherrytree/blob/v1.7.3/src/ct/ct_storage_xml.cc#L471-L520",
+   "https://github.com/giuspen/cherrytree/commit/5cb20c93c8833627765876bb31e745d715642acf",
+   "https://www.vulncheck.com/advisories/cherrytree-through-1.7.3-denial-of-service-via-malformed-xml-attributes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138301": {
+  "id": "CVE-2026-138301",
+  "published": "2026-11-28T17:16:44.840",
+  "modified": "2026-11-28T17:16:44.840",
+  "desc": "Assimp through 6.0.6 contains an integer overflow vulnerability in OgreBinarySerializer::ReadGeometryVertexBuffer that allows attackers to crash applications via crafted Ogre binary .mesh files. Attackers can supply a large vertex count that wraps the 32-bit size calculation, desynchronising parsing and causing aiScene teardown to delete uninitialised mesh pointers.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/assimp/assimp/blob/v6.0.6/code/AssetLib/Ogre/OgreBinarySerializer.cpp#L543-L560",
+   "https://github.com/assimp/assimp/issues/6931",
+   "https://github.com/assimp/assimp/pull/7040"
   ],
   "kev": false,
   "epss": null

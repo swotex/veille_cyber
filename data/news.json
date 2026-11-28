@@ -10462,5 +10462,21 @@
   "lang": "en",
   "date": "2026-11-27T22:01:25+00:00",
   "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy."
+ },
+ "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/": {
+  "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+  "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-28T15:32:49+00:00",
+  "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
+ },
+ "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html": {
+  "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+  "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-28T08:08:11+00:00",
+  "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the…"
  }
 }
