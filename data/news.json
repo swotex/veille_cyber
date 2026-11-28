@@ -10478,5 +10478,29 @@
   "lang": "en",
   "date": "2026-11-28T08:08:11+00:00",
   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the…"
+ },
+ "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": {
+  "title": "College Board confirms data breach after unauthorized password changes",
+  "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-28T17:45:59+00:00",
+  "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]"
+ },
+ "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years": {
+  "title": "AI Is Exposing Problems Security Has Lived With for Years",
+  "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-11-25T14:06:06+00:00",
+  "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks."
+ },
+ "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking": {
+  "title": "What Chasing the Holy Grail of Hacking Was Like",
+  "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-11-24T23:30:19+00:00",
+  "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research."
  }
 }
