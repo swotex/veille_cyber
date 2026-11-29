@@ -10502,5 +10502,29 @@
   "lang": "en",
   "date": "2026-11-24T23:30:19+00:00",
   "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research."
+ },
+ "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/": {
+  "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+  "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-29T15:16:42+00:00",
+  "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": {
+  "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+  "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-29T14:20:29+00:00",
+  "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and…"
+ },
+ "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/": {
+  "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+  "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-11-29T08:30:58+00:00",
+  "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek ."
  }
 }
