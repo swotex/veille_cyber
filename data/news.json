@@ -10526,5 +10526,117 @@
   "lang": "en",
   "date": "2026-11-29T08:30:58+00:00",
   "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek ."
+ },
+ "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": {
+  "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+  "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T13:08:08+00:00",
+  "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/": {
+  "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T12:39:54+00:00",
+  "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/": {
+  "title": "Com group leader gets 14.5 years for blackmailing young girls",
+  "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T11:24:10+00:00",
+  "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/": {
+  "title": "RuneScape dev discloses breach, warns players to change passwords",
+  "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T10:10:14+00:00",
+  "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/": {
+  "title": "easyDNS data breach exposes customer personal info, AWS keys",
+  "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T08:53:56+00:00",
+  "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]"
+ },
+ "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html": {
+  "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+  "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-30T12:23:02+00:00",
+  "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late…"
+ },
+ "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html": {
+  "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+  "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-30T12:04:14+00:00",
+  "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat…"
+ },
+ "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html": {
+  "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+  "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-30T10:43:14+00:00",
+  "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's…"
+ },
+ "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html": {
+  "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+  "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-30T08:51:11+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings,…"
+ },
+ "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html": {
+  "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+  "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-30T05:46:07+00:00",
+  "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as…"
+ },
+ "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/": {
+  "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+  "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-11-30T12:00:00+00:00",
+  "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/": {
+  "title": "Boston Scientific Data Breach Exposes 177,000 People",
+  "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-11-30T10:02:45+00:00",
+  "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/": {
+  "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+  "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-11-30T08:22:53+00:00",
+  "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek ."
+ },
+ "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html": {
+  "title": "Reclaiming AI for the Public Good",
+  "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-11-30T12:03:29+00:00",
+  "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good…"
  }
 }
