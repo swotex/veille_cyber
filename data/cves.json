@@ -455103,5 +455103,1361 @@
   ],
   "kev": false,
   "epss": null
+ },
+ "CVE-2026-138290": {
+  "id": "CVE-2026-138290",
+  "published": "2026-11-29T18:17:07.420",
+  "modified": "2026-11-29T18:17:08.490",
+  "desc": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/dujiaode/DSL2640B/tree/main/04-scoutflt-scinflt-filter-cmd-injection",
+   "https://vuldb.com/cve/CVE-2026-138290",
+   "https://vuldb.com/submit/1074582"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138291": {
+  "id": "CVE-2026-138291",
+  "published": "2026-11-29T18:17:08.540",
+  "modified": "2026-11-29T18:17:08.683",
+  "desc": "A vulnerability was identified in Droidrun Mobilerun up to 0.7.4. Affected by this vulnerability is the function handle_llm_input of the file mobilerun/agent/fast_agent/fast_agent.py of the component FastAgent Coordinate-Action Guard. The manipulation leads to not failing securely. The attack can only be performed from a local environment. The exploit is publicly available and might be used. The pull request to fix this issue awaits acceptance.",
+  "cvss": 1.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-636"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/droidrun/mobilerun/",
+   "https://github.com/droidrun/mobilerun/issues/531",
+   "https://github.com/droidrun/mobilerun/pull/538"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138292": {
+  "id": "CVE-2026-138292",
+  "published": "2026-11-29T18:17:08.730",
+  "modified": "2026-11-29T18:17:08.877",
+  "desc": "A security flaw has been discovered in Droidrun Mobilerun up to 0.7.4. Affected by this issue is the function Load of the file mobilerun/config_manager/loader.py. The manipulation results in insecure default initialization of resource. The attack is only possible with local access. The exploit has been released to the public and may be used for attacks. The pull request to fix this issue awaits acceptance.",
+  "cvss": 1.8,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1188"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/droidrun/mobilerun/",
+   "https://github.com/droidrun/mobilerun/issues/532",
+   "https://github.com/droidrun/mobilerun/pull/537"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138408": {
+  "id": "CVE-2026-138408",
+  "published": "2026-11-29T18:17:08.923",
+  "modified": "2026-11-29T18:17:09.047",
+  "desc": "In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email_verified can be spoofed, sometimes leading to account takeover in external services that rely on Forgejo for authentication. It allows an authenticated user to set an unverified secondary email address as their primary email address when [service] REGISTER_EMAIL_CONFIRM is enabled. Although the web UI hides the \"Make primary\" button for unverified addresses, the backend POST /user/settings/account/email handler (EmailPost in routers/web/user/setting/account.go) and MakeEmailAddressPrimary in services/user/email.go did not check whether the email address was activated. Because Forgejo's OpenID Connect (OIDC) provider derives the email_verified claim from user.IsActive rather than the primary email address's activation state, an attacker can obtain signed ID tokens asserting email_verified: true for an arbitrary unverified email address, and potentially take over accounts on external relying parties that match users by verified email.",
+  "cvss": 7.7,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+  "cwe": [
+   "CWE-602"
+  ],
+  "products": [],
+  "refs": [
+   "https://codeberg.org/forgejo/forgejo/commit/04834f11abbdc164075aaf2bafaab375c555e832",
+   "https://codeberg.org/forgejo/forgejo/commit/0c4609133e9ec7da5cb061668f533ba42894c824",
+   "https://codeberg.org/forgejo/forgejo/commit/b3460f95c5aade136198ed5ca63a625d2134549c"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138297": {
+  "id": "CVE-2026-138297",
+  "published": "2026-11-29T19:16:57.743",
+  "modified": "2026-11-29T19:16:57.900",
+  "desc": "A vulnerability was detected in MayDay-wpf snow-cli up to 0.9.14. This issue affects the function checkAndApproveTools of the file source/utils/execution/subAgentToolApproval.ts of the component Subagent Tool Approval. Performing a manipulation results in improper authorization. It is possible to initiate the attack remotely. The exploit is now public and may be used. Upgrading to version 0.9.15 is capable of addressing this issue. The patch is named dec050facf54365876b4a8779ebb64bc608da1f7. The affected component should be upgraded.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-266",
+   "CWE-285"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/MayDay-wpf/snow-cli/",
+   "https://github.com/MayDay-wpf/snow-cli/commit/dec050facf54365876b4a8779ebb64bc608da1f7",
+   "https://github.com/MayDay-wpf/snow-cli/issues/246"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138298": {
+  "id": "CVE-2026-138298",
+  "published": "2026-11-29T19:16:57.953",
+  "modified": "2026-11-29T19:17:00.207",
+  "desc": "A flaw has been found in MayDay-wpf snow-cli up to 0.9.14. Impacted is the function executeTeammate of the file source/utils/execution/teamExecutor.ts of the component Team Mode. Executing a manipulation can lead to improper authorization. The attack needs to be launched locally. The exploit has been published and may be used. Upgrading to version 0.9.15 is recommended to address this issue. This patch is called e838351e2c17929fa20da6bf0a9349e0dd5a28e8. It is suggested to upgrade the affected component.",
+  "cvss": 1.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-266",
+   "CWE-285"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/MayDay-wpf/snow-cli/",
+   "https://github.com/MayDay-wpf/snow-cli/commit/e838351e2c17929fa20da6bf0a9349e0dd5a28e8",
+   "https://github.com/MayDay-wpf/snow-cli/issues/247"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138304": {
+  "id": "CVE-2026-138304",
+  "published": "2026-11-29T19:17:00.390",
+  "modified": "2026-11-29T19:17:00.597",
+  "desc": "A security vulnerability has been detected in Espruino up to 2v29. Affected by this issue is the function matchhere of the file src/jswrap_regexp.c of the component RegExp Engine. The manipulation leads to out-of-bounds write. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used. The identifier of the patch is 54983bbe8f3c3fed46e5416c9e60bf00bbc98137. It is recommended to apply a patch to fix this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/espruino/Espruino/",
+   "https://github.com/espruino/Espruino/commit/54983bbe8f3c3fed46e5416c9e60bf00bbc98137",
+   "https://github.com/espruino/Espruino/issues/2775"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138305": {
+  "id": "CVE-2026-138305",
+  "published": "2026-11-29T19:17:00.867",
+  "modified": "2026-11-29T19:17:01.137",
+  "desc": "A vulnerability was detected in Espruino up to 2v29. This affects the function jsfReadFile of the file src/jsflash.c of the component Storage Handler. The manipulation of the argument length results in integer overflow. The attack needs to be approached locally. The exploit is now public and may be used. The patch is identified as a596a89e45685ff7464d6f0f94f7509ef2fc8286. Applying a patch is advised to resolve this issue.",
+  "cvss": 1.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-189",
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/espruino/Espruino/",
+   "https://github.com/espruino/Espruino/commit/a596a89e45685ff7464d6f0f94f7509ef2fc8286",
+   "https://github.com/espruino/Espruino/issues/2776"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138306": {
+  "id": "CVE-2026-138306",
+  "published": "2026-11-29T19:17:01.397",
+  "modified": "2026-11-29T19:17:01.620",
+  "desc": "A flaw has been found in Youzan ZanProxy up to 5.1.0. This vulnerability affects the function Add of the file src/core/manager/controller/plugin.ts of the component Plugin Installation. This manipulation of the argument registry causes missing authentication. It is possible to initiate the attack remotely. The exploit has been published and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287",
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/youzan/zan-proxy/issues/153",
+   "https://vuldb.com/cve/CVE-2026-138306",
+   "https://vuldb.com/submit/1075366"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138404": {
+  "id": "CVE-2026-138404",
+  "published": "2026-11-29T19:17:01.823",
+  "modified": "2026-11-29T19:17:01.823",
+  "desc": "With Debug or CommLog on, psqlODBC writes its log files to a shared directory under predictable names. By default that is /tmp on Unix-like systems and C:\\ on Windows, and each file name holds the process ID. The logs hold SQL text, data and connection details.\n\nOn Unix-like systems, the fix for CVE-2026-120066 in 18.00.0006 made the driver refuse a symbolic link at the log path. It used an existing file only if it was a regular file owned by the user running the application. It did not check whether the file had other hard links. So another local user could create a hard link at the log path to a file the victim owns. The link passed every check, and the driver appended its log to the victim's file. A FIFO at the log path is a second case, which CVE-2026-120066 did not cover: opening it blocked the application until another process read from it.\n\nOn Windows, the fix for CVE-2026-120066 did not apply, and the driver opened the log file without any of these checks. A log file created in C:\\ by a service or an elevated process got that directory's permissions, which let other local users read it. In a log directory created under C:\\ with default permissions, they could also modify it. A file that another user had already created at the log path was used as it was. The MSDTC log in C:\\ or C:\\pgdtclog was opened the same way.\n\nDebug and CommLog are off by default, and only an administrator turns them on.\n\nVersions up to and including psqlODBC 18.00.0007 are affected.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:L",
+  "cwe": [
+   "CWE-379",
+   "CWE-59",
+   "CWE-732"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-g696-gg8r-7j45",
+   "https://odbc.postgresql.org/changelog/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138405": {
+  "id": "CVE-2026-138405",
+  "published": "2026-11-29T19:17:02.110",
+  "modified": "2026-11-29T19:17:02.110",
+  "desc": "Before psqlODBC writes a connection string to its debug log, it masks the password. It masked only a keyword written exactly as PWD or Password. A password given under \" PWD\", \"PWD \", \"Passwd\" or \"sslpassword\" went into the log unmasked. The log line for each keyword also showed the value of any keyword the driver does not recognise, so a password under a misspelled keyword was logged as well.\n\nA masked secret was replaced one character at a time, so the log showed the length of the password, and of each secret in pqopt.\n\nCVE-2026-136504 covers two other ways the password reached the log: the setup dialog's Test button and the Unicode connect functions logged the connection string before it was masked. That is fixed in 18.00.0007. The faults described here are in the masking itself, and they remain in 18.00.0007.\n\nThe debug log is off by default, and only an administrator turns it on with the Debug setting. Only someone who later reads the log sees the password, which in practice means a log attached to a bug report or sent to support.\n\nVersions up to and including psqlODBC 18.00.0007 are affected.",
+  "cvss": 5.0,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-532"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-vj88-7qrf-48fg",
+   "https://odbc.postgresql.org/changelog/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138406": {
+  "id": "CVE-2026-138406",
+  "published": "2026-11-29T19:17:02.237",
+  "modified": "2026-11-29T19:17:02.237",
+  "desc": "psqlODBC uses pgenlist.dll, which is installed with the driver, for MSDTC enlistment. It loads the DLL the first time an application enlists. On builds made with Visual C++ 14 or later, it loaded the DLL by name, not by its path. Windows then searched the application's directory, the current directory and the directories on PATH, and none of them is where the driver installs pgenlist.dll.\n\nSo another local user who could write to one of those directories could put their own pgenlist.dll there. The next time the application enlisted in MSDTC, that DLL's code ran in the application, under the application's account. On a server, that account can have more privileges than the attacker's own.\n\nAn application that never sets SQL_ATTR_ENLIST_IN_DTC does not load pgenlist.dll and is unaffected. Only the Windows builds of the driver use pgenlist.dll.\n\nVersions up to and including psqlODBC 18.00.0007 are affected.",
+  "cvss": 7.3,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-427"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-xqhj-2prq-g662",
+   "https://odbc.postgresql.org/changelog/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138307": {
+  "id": "CVE-2026-138307",
+  "published": "2026-11-29T20:16:57.113",
+  "modified": "2026-11-29T20:16:58.177",
+  "desc": "A vulnerability has been found in itsourcecode Stock Management System 1.0. This issue affects some unknown processing of the file /php_action/createProduct.php. Such manipulation of the argument productName leads to sql injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/echoen/submit/issues/1",
+   "https://itsourcecode.com/",
+   "https://vuldb.com/cve/CVE-2026-138307"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138308": {
+  "id": "CVE-2026-138308",
+  "published": "2026-11-29T20:16:58.230",
+  "modified": "2026-11-29T20:16:58.377",
+  "desc": "A vulnerability was determined in Ylianst MeshCentral up to 1.3.1. The affected element is the function serverCommandAddDeviceUser of the file meshuser.js. Executing a manipulation of the argument rights can lead to improper privilege management. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. The vendor was initially informed about this issue in version 1.2.5 which caused him to \"dispute this as the reporter is not using th[e] latest version of the software 1.3.1 and are testing against an older version.\"",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-266",
+   "CWE-269"
+  ],
+  "products": [],
+  "refs": [
+   "https://gist.github.com/k4z01/8f9d5ff48577aa2b886575e2bdfc870b",
+   "https://vuldb.com/cve/CVE-2026-138308",
+   "https://vuldb.com/submit/1076936"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138309": {
+  "id": "CVE-2026-138309",
+  "published": "2026-11-29T20:16:58.420",
+  "modified": "2026-11-29T20:16:58.567",
+  "desc": "A vulnerability was identified in lettoz libnodave up to 0.8.5. The impacted element is the function _daveSetupReceivedPDU of the file nodave.c of the component S7 Response PDU Handler. The manipulation leads to out-of-bounds read. The attack may be initiated remotely. The exploit is publicly available and might be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://sourceforge.net/p/libnodave/bugs/23/",
+   "https://vuldb.com/cve/CVE-2026-138309",
+   "https://vuldb.com/submit/1075418"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-102961": {
+  "id": "CVE-2026-102961",
+  "published": "2026-11-29T21:17:00.840",
+  "modified": "2026-11-29T21:17:00.960",
+  "desc": "Zephyr's IPv6, IPv4 and IEEE 802.15.4 (6LoWPAN) fragment reassembly implementations each keep a global reassembly cache that two threads modify with no synchronization. In the IPv6 code in subsys/net/ip/ipv6_fragment.c, the receive path runs net_ipv6_handle_fragment_hdr() and reassemble_packet(), and the reassembly_timeout() delayable-work handler runs on the system workqueue. When a datagram completes, reassemble_packet() calls only the non-synchronous k_work_cancel_delayable(), which does not stop a timeout handler that is already running. Separately, reassembly_get() treats a slot as free as soon as its timer is no longer pending, even while that slot's handler is still running. The IPv4 code in subsys/net/ip/ipv4_fragment.c has the same structure. In the 6LoWPAN code in subsys/net/l2/ieee802154/ieee802154_6lo_fragment.c, the reass_timeout() handler frees a cache entry's packet and releases the entry while fragment_add_to_cache() on the receive path may still be using it, and set_reass_cache() re-initializes the entry's timer on every allocation.\n\nA remote, unauthenticated attacker who can send fragmented packets to a device built with CONFIG_NET_IPV6_FRAGMENT, CONFIG_NET_IPV4_FRAGMENT or CONFIG_NET_L2_IEEE802154_FRAGMENT (for 6LoWPAN, from within IEEE 802.15.4 radio range) can time fragments around the reassembly timeout. In the IPv6 code two interleavings are reachable. In the first, the timeout handler frees the stored fragments with reassembly_cancel() while the receive path is still merging them. In the second, the receive path reuses the slot and frees a stale first fragment while the handler is blocked inside net_icmpv6_send_error() still using that fragment as the source of the ICMPv6 Time Exceeded message. The race is widest with preemptive network threads, driver-context receive processing, or SMP. With the default cooperative threads on a single core, the attacker needs the handler to block while allocating a buffer.\n\nWinning the race causes use-after-free, double free of net_pkt objects, or a NULL pointer dereference in the network receive or workqueue thread. The typical result is a crash, which is a remote denial of service. The fixes add a mutex to each implementation that serializes its cache between the receive path and the timeout handler (and, for IPv6 and IPv4, the slot iterator net_ipv6_frag_foreach() / net_ipv4_frag_foreach()), and make a handler whose entry was released or reused while it waited leave that entry alone. The IPv6 fix also detaches the first fragment before sending the ICMPv6 error, and the 6LoWPAN fix initializes the entry timers once instead of on every allocation.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-362"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/30f8c581fc4623f7d645b864e500c4ecf0b2da85",
+   "https://github.com/zephyrproject-rtos/zephyr/commit/5c2cf0d57765550f12b61f712499af744e7bee0b",
+   "https://github.com/zephyrproject-rtos/zephyr/commit/6222db4de27ab2418eda5167fade6fa907a8a37c"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-104376": {
+  "id": "CVE-2026-104376",
+  "published": "2026-11-29T21:17:01.013",
+  "modified": "2026-11-29T21:17:01.123",
+  "desc": "The kernel object core framework (kernel/obj_core.c) linked every participating kernel object (semaphores, mutexes, message queues, stacks, pipes, events, and so on) into a per-type singly linked list through a sys_snode_t embedded in the object itself. k_obj_core_link() appended the object with sys_slist_append(), and nothing ever unlinked these objects except threads. When an object's storage was freed, went out of scope, or was reused while it was the list tail, the list kept pointing into dead memory. The next k_obj_core_init_and_link() (for example from k_sem_init()) then wrote a pointer through that stale node. Re-initializing the current tail object also made the list self-referential, so k_obj_type_walk_locked() / k_obj_type_walk_unlocked() loop forever.\n\nWhen CONFIG_OBJ_CORE, CONFIG_USERSPACE and CONFIG_DYNAMIC_OBJECTS are all enabled, an unprivileged user-mode thread can trigger this through system calls alone. It allocates a semaphore with k_object_alloc(), initializes it with k_sem_init(), and releases it with k_object_release(). unref_check() then frees the object without unlinking it, and the thread's next k_sem_init() makes the kernel write a kernel pointer into the freed (and possibly reallocated) kernel heap chunk. In kernel-only builds with CONFIG_OBJ_CORE enabled, the same defect corrupts memory during ordinary operation, because k_work_flush() and k_work_cancel_sync() initialize semaphores on the caller's stack.\n\nThe result is supervisor-mode memory corruption that crosses the userspace isolation boundary. It can crash the system, corrupt unrelated kernel objects that reuse the freed memory, or hang any walker of the object-core lists. CONFIG_OBJ_CORE is disabled by default. The fix replaces the intrusive lists with a kernel-owned registry keyed by object address, so the code no longer writes into registered objects' storage.",
+  "cvss": 7.7,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:L/I:H/A:H",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/8c1692043a2e3bb23544ba3009b8b2092837d516",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-444q-r3f3-h2x4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-104377": {
+  "id": "CVE-2026-104377",
+  "published": "2026-11-29T21:17:01.160",
+  "modified": "2026-11-29T21:17:01.273",
+  "desc": "The Zephyr TFTP client library (subsys/net/lib/tftp/tftp_client.c) reports server ERROR packets to the application through a TFTP_EVT_ERROR event whose evt.param.error.msg field is a bare char * pointing at client->tftp_buf + TFTP_HEADER_SIZE, with no length. RFC 1350 requires the ERROR message to be NUL-terminated, but tftp_get(), tftp_put() and send_data() never checked or enforced this before invoking the callback.\n\nA TFTP server (or an on-path/spoofing attacker able to inject a UDP datagram from the server's address) can answer a client request with a full-size 516-byte ERROR datagram whose message has no terminator. The callback then receives a string that runs to the end of tftp_buf, which is the last member of the application-owned struct tftpc, so any string operation on it (for example the %s logging done by the in-tree sample and net tftp shell callbacks) reads past the end of the object until a stray zero byte is found. A 4-byte ERROR with no message similarly exposes stale, possibly unterminated buffer contents from the previous packet.\n\nThe impact is an out-of-bounds read of memory adjacent to the struct tftpc object in the context of the application callback. Depending on what the application does with the message, this can disclose adjacent memory (e.g. into logs or anything the application forwards) or fault if the read reaches unmapped or protected memory. No out-of-bounds write is possible. The fix NUL-terminates the message inside tftp_buf at the received length, clamped to the last byte of the buffer.",
+  "cvss": 3.7,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/c6389cc2295be461cd9177090481a1d8a2bb5636",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-g2h6-wxf8-crvg"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-104378": {
+  "id": "CVE-2026-104378",
+  "published": "2026-11-29T21:17:01.310",
+  "modified": "2026-11-29T21:17:01.417",
+  "desc": "The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) builds one command descriptor per target when issuing a direct CCC in dw_i3c_do_ccc(). It stored payload->targets.num_targets in xfer->ncmds and filled xfer->cmds[i] for every target without checking the count against the size of the cmds[] array (DW_I3C_MAX_CMD_BUF_SIZE, 16 entries). A direct CCC with more than 16 targets wrote command descriptors past the end of struct dw_i3c_xfer, which is embedded in the driver's per-instance struct dw_i3c_data.\n\ni3c_do_ccc() is a system call. On builds with CONFIG_USERSPACE, a user-mode thread that has been granted access to the I3C controller device can supply the payload. In released versions the z_vrfy_i3c_do_ccc() handler only checked that the caller's target array was accessible user memory and placed no upper bound on num_targets; the driver therefore performed the out-of-bounds writes in supervisor mode. The only requirement for each target is an address the controller already knows (the same address may be repeated), and the writes happen before any bus transaction.\n\nThe overflowing descriptors contain values the caller largely controls (data length, defining byte, CCC id, a user buffer pointer and transfer lengths). They overwrite the rest of the driver data, including the device-index table, the deftgts_work work item and device pointer when both controller and target roles are enabled, and any memory that follows. This lets an unprivileged thread corrupt kernel memory, which can lead to privilege escalation or denial of service. In-kernel callers in the tree only issue single-target direct CCCs, so builds without CONFIG_USERSPACE are only exposed to their own application code.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/a7986d606ce0a78060abf1ac37f2dfc69568c7a5",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-gfvp-74wv-q953"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-104379": {
+  "id": "CVE-2026-104379",
+  "published": "2026-11-29T21:17:01.450",
+  "modified": "2026-11-29T21:17:01.557",
+  "desc": "net_if_try_send_data() in subsys/net/ip/net_if.c reads net_pkt_family(pkt) a second time after calling net_ipv6_prepare_for_send(). When that function returns NET_CONTINUE it has already handed the packet off: IPv6 fragmentation (CONFIG_NET_IPV6_FRAGMENT) unreferences it before returning, and the neighbor discovery path queues it on the neighbor's pending queue, from where the RX thread may transmit and free it as soon as a Neighbor Advertisement arrives, or the NS error and timeout paths may free it.\n\nIf the freed net_pkt is reallocated to an IPv4 or ARP packet before the sending thread resumes (the slab free list is LIFO, so the next TX allocation receives it), the stale pointer now reports NET_AF_INET. net_ipv4_prepare_for_send() then runs on a packet the caller does not own, replaces the NET_CONTINUE verdict with NET_OK, and net_if_try_queue_tx() queues the foreign packet for transmission a second time. The packet is then transmitted and unreferenced twice, or the TX thread dereferences an already released buffer.\n\nOn a dual-stack device an adjacent attacker can open this window by answering the device's Neighbor Solicitations while sending IPv4 traffic that makes the stack allocate TX packets, such as ICMPv4 echo requests. The result is a double free or use-after-free of network packet and buffer memory in the kernel network stack, which typically crashes the device. Exploiting it requires winning a race, and ordinary dual-stack traffic can also trigger it.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/a38cb68982a7da25d75151997e1c3e4fe62772d9",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-h75p-j842-39jq"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-104929": {
+  "id": "CVE-2026-104929",
+  "published": "2026-11-29T21:17:01.597",
+  "modified": "2026-11-29T21:17:01.703",
+  "desc": "The STM32WBA HCI driver (drivers/bluetooth/hci/hci_stm32wba.c) receives every HCI event and ACL/ISO packet from the ST link-layer library through BLECB_Indication(). Returning 1 from this callback, together with setting ll_state_busy, tells the controller that the host has no buffers. The controller then holds the packet and indicates it again later. Before this fix, receive_data() turned every failure from treat_evt(), treat_acl() and treat_iso() into -ENOMEM, and BLECB_Indication() reported it as busy. Malformed packets and packets too large for the host RX buffer were included.\n\nA packet that can never be accepted is therefore re-indicated, rejected and held again indefinitely. Any remote device that can open a BLE connection can trigger this without pairing. The attacker negotiates the LE Data Length Extension and sends an ACL data PDU whose payload exceeds the host RX buffer tailroom. With default configurations, CONFIG_BT_BUF_ACL_RX_SIZE is typically 27 to 70 bytes and CONFIG_BT_HCI_ACL_FLOW_CONTROL is not enabled, while the controller delivers up to 251 bytes. This makes treat_acl() fail its tailroom check on every attempt.\n\nThe result is a permanent stall of the Bluetooth receive path for all connections, plus continuous reprocessing in the cooperative-priority controller workqueue, until the device is reset. Separately, the pre-fix treat_evt() asserted on event-buffer allocation failure, including for discardable advertising reports. With CONFIG_ASSERT=y, an advertising flood during scanning could therefore panic the system. The fix reports busy only for genuine buffer exhaustion (-ENOMEM) and drops all other bad packets. There is no memory corruption; the impact is limited to availability.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/d4039f369d1b03cb44416b57336cc689bed54228",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-h6hh-rjcc-w28j"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-104930": {
+  "id": "CVE-2026-104930",
+  "published": "2026-11-29T21:17:01.743",
+  "modified": "2026-11-29T21:17:01.850",
+  "desc": "The STM32 Ethernet driver built with CONFIG_ETH_STM32_HAL_API_V2 can stop receiving permanently after it drops one frame. eth_stm32_rx() in drivers/ethernet/eth_stm32_hal_v2.c drops a received frame when net_pkt_rx_alloc_with_buffer() or net_pkt_write() fails. It releases the frame's DMA buffers and returns NULL. rx_thread() reads that NULL as \"ring empty\" and blocks on rx_int_sem. The HAL only re-arms RX descriptors inside the next HAL_ETH_ReadData() call, because the dropped frame's buffers were still marked in use while HAL_ETH_ReadData() ran. So that frame's descriptors are left without DMA ownership.\n\nThe drop path is reachable over the network. A remote sender can exhaust the RX packet pool (CONFIG_NET_PKT_RX_COUNT defaults to 4) by flooding the device or by filling queues that hold received packets. If the drop happens while the rest of the small descriptor ring is already full and the burst's RX-complete interrupts have been merged, no DMA-owned descriptor is left to raise another interrupt. Nothing then calls HAL_ETH_ReadData() again. Hitting this window is timing-dependent.\n\nWhen it happens, Ethernet reception stays dead after the attack stops and after the packet pool recovers, until the interface is restarted or the device reboots. There is no memory corruption or information disclosure. The fix gives rx_int_sem again after a dropped frame, so the RX thread re-runs HAL_ETH_ReadData() and the descriptors are re-armed.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-400"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/51b320b1c2a89c36374593c77abc0d4c9dba6349",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-m9q6-cg3f-c43h"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-105415": {
+  "id": "CVE-2026-105415",
+  "published": "2026-11-29T21:17:01.883",
+  "modified": "2026-11-29T21:17:01.990",
+  "desc": "The Espressif MCPWM PWM driver (drivers/pwm/pwm_mc_esp32.c) indexed its per-channel configuration array config->channel_config[] with the caller-supplied channel_idx in mcpwm_esp32_set_cycles() without any bounds check; the existing if (!channel) test can never fail. The driver then wrote channel->freq, channel->duty and channel->inverted through the out-of-bounds element and used out-of-bounds timer_id/operator_id/generator_id values to index MCPWM hardware registers.\n\npwm_set_cycles() is a system call, and neither z_vrfy_pwm_set_cycles() nor z_impl_pwm_set_cycles() validates the channel. With CONFIG_USERSPACE enabled on an Espressif RISC-V SoC with PMP (ESP32-C6, and ESP32-C5 in later code), an unprivileged user-mode thread that has been granted access to the MCPWM device can pass an arbitrary channel number and cause the kernel-mode driver to write outside the array.\n\nThe configuration object is a writable static in kernel RAM, so this gives a user thread a partially controlled kernel memory write (and stray peripheral register writes), which can crash the system and may be leveraged for privilege escalation. Builds without CONFIG_USERSPACE are not affected in a security sense, since only trusted code can call the driver. The fix adds a channel bounds check to mcpwm_esp32_set_cycles().",
+  "cvss": 7.0,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/4e42cd021b1b41e4d80cf56839432adb8360fe88",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-wjc6-4j74-9wrh"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-130477": {
+  "id": "CVE-2026-130477",
+  "published": "2026-11-29T21:17:02.033",
+  "modified": "2026-11-29T21:17:02.140",
+  "desc": "In the kernel's user-mode object management, unref_check() in kernel/userspace/userspace.c frees a dynamically allocated kernel object as soon as its permission bitmap becomes empty. It does not check the object type or whether the kernel still uses the object. k_thread_create() keeps pointers to a dynamic struct k_thread (from k_object_alloc(K_OBJ_THREAD)) and a dynamic stack (from k_object_alloc_size(K_OBJ_THREAD_STACK_ELEMENT, ...) or k_thread_stack_alloc() with K_USER) for the whole life of the thread, but nothing in the bitmap records this. z_thread_user_init() gives the new thread permission on its own thread object only, not on its stack. When the thread terminates, halt_thread() calls z_thread_release(), and its z_thread_user_exit() drops all of the thread's permissions. If that leaves the bitmap empty, the thread's own struct k_thread (and a stack it holds the last permission on) is freed before the abort path and the context switch are done with it.\n\nAny user thread with a resource pool can trigger this through syscalls it is allowed to make. If it creates a thread on a dynamic stack and then calls k_object_release() on the stack, or exits, the stack block is freed while the child still runs on it. With CONFIG_GEN_PRIV_STACKS that block also holds the privileged stack and z_stack_data, and the child keeps user-mode access to it. Once the creator has released a dynamic thread object, the thread itself can call k_object_release() on its own thread object and free its struct k_thread while it is running. z_vrfy_k_object_release() checks only that the caller holds permission on the object. If the creator has dropped its permissions, the child's ordinary termination frees the thread object inside halt_thread(). The kernel then still reads and writes the freed memory: thread->stack_obj, the thread state, swap_retval and switch_handle, and CPUs waiting for the halt spin on it. On SMP builds, another CPU can reallocate the memory in that window. All of this needs CONFIG_USERSPACE and CONFIG_DYNAMIC_OBJECTS.\n\nFreed blocks go back to the thread's resource pool, which also serves later kernel allocations such as other dynamic kernel objects and their metadata. A user thread can then read and write kernel heap memory it was never granted, overwrite kernel data later placed there, or control the contents of a struct k_thread that the scheduler still uses. This breaks kernel integrity (P1) and user-mode isolation (P2) from an unprivileged user thread. The supervisor-only k_object_free() states that it is not exposed to user mode because the kernel cannot tell whether an object is still in use, and k_thread_stack_free() refuses to free a stack in use. Dropping permissions gets around both.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-624h-x2xx-2h3w"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138310": {
+  "id": "CVE-2026-138310",
+  "published": "2026-11-29T21:17:02.197",
+  "modified": "2026-11-29T21:17:02.340",
+  "desc": "A security flaw has been discovered in lettoz libnodave up to 0.8.5. This affects the function _daveReadISOPacket of the file nodave.c. The manipulation results in out-of-bounds write. The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://sourceforge.net/p/libnodave/bugs/22/",
+   "https://vuldb.com/cve/CVE-2026-138310",
+   "https://vuldb.com/submit/1075420"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138311": {
+  "id": "CVE-2026-138311",
+  "published": "2026-11-29T21:17:02.387",
+  "modified": "2026-11-29T21:17:02.530",
+  "desc": "A weakness has been identified in RT-Thread 5.3.0. This impacts the function get_rx_value64_of of the file components/dfs/dfs_v1/filesystems/9pfs/dfs_9pfs.c of the component 9PFS Filesystem Driver. This manipulation causes incorrect type conversion. Remote exploitation of the attack is possible. Patch name: 47831b738626b93c6d5700f41b7d52f9253f9625. It is recommended to apply a patch to fix this issue.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-704"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/RT-Thread/rt-thread/",
+   "https://github.com/RT-Thread/rt-thread/commit/47831b738626b93c6d5700f41b7d52f9253f9625",
+   "https://github.com/RT-Thread/rt-thread/issues/11868"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138312": {
+  "id": "CVE-2026-138312",
+  "published": "2026-11-29T21:17:02.577",
+  "modified": "2026-11-29T21:17:02.717",
+  "desc": "A security vulnerability has been detected in RT-Thread up to 5.3.0. Affected is the function pipe_fops_ioctl of the file components/drivers/ipc/pipe.c of the component POSIX Pipe IPC Driver. Such manipulation leads to out-of-bounds write. The attack needs to be performed locally. The exploit has been disclosed publicly and may be used. The name of the patch is 7b0edb49799630b56aec5c24d639ff530ebcf1a8. Applying a patch is advised to resolve this issue.",
+  "cvss": 1.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/RT-Thread/rt-thread/",
+   "https://github.com/RT-Thread/rt-thread/commit/7b0edb49799630b56aec5c24d639ff530ebcf1a8",
+   "https://github.com/RT-Thread/rt-thread/issues/11958"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138313": {
+  "id": "CVE-2026-138313",
+  "published": "2026-11-29T21:17:02.773",
+  "modified": "2026-11-29T21:17:02.920",
+  "desc": "A vulnerability was detected in RT-Thread up to 5.3.0. Affected by this vulnerability is the function _graphic_read/_graphic_write of the file components/drivers/graphic/graphic.c of the component Graphic Device Driver. Performing a manipulation of the argument Pos results in out-of-bounds write. The attack requires a local approach. The exploit is now public and may be used. The patch is named 3277e831bfcef03c26158b110f0e925e9c5e71ee. It is suggested to install a patch to address this issue.",
+  "cvss": 1.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/RT-Thread/rt-thread/",
+   "https://github.com/RT-Thread/rt-thread/commit/3277e831bfcef03c26158b110f0e925e9c5e71ee",
+   "https://github.com/RT-Thread/rt-thread/issues/11969"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-95821": {
+  "id": "CVE-2026-95821",
+  "published": "2026-11-29T21:17:02.987",
+  "modified": "2026-11-29T21:17:03.097",
+  "desc": "The SOCKS5 client in subsys/net/lib/socks/socks.c passes the addresses of two of socks5_tcp_connect()'s own stack variables, method_rsp and cmd_rsp, to net_context_recv() as the user data for the negotiation and CONNECT response callbacks. For a TCP context net_context_recv() reaches net_tcp_recv(), which only stores context->recv_cb and conn->recv_user_data and never removes them. On the success path zsock_connect_ctx() immediately replaces them with zsock_received_cb(), but on every error path nothing did, so the network context was left holding a pointer into a stack frame that had already been destroyed.\n\nAny remote peer acting as the proxy can arm this with a protocol-legal response: answering the method negotiation with NO ACCEPTABLE METHODS (0xFF), sending a bad version byte, returning a non-success REP in the CONNECT reply, or simply stalling until CONFIG_NET_SOCKETS_CONNECT_TIMEOUT expires all make socks5_tcp_connect() return an error while the callbacks stay installed. The dangling pointer is then dereferenced asynchronously from the networking threads: tcp_conn_close() in subsys/net/ip/tcp.c invokes context->recv_cb() on FIN, RST or timeout, and the callback memset()s through the stale pointer, while any further data on the socket reaches net_context_packet_received() and makes net_pkt_read() write peer-supplied bytes there.\n\nThe result is a write of two to four bytes (zeroes on the teardown path, peer-chosen bytes on the data path) into a stack region of the thread that called connect(), at a moment when that thread may have reused the memory for a live frame. The write address is not attacker-controlled, so the practical impact is limited corruption or a crash rather than a directed memory-write primitive; the author observed it as a SEGV in tcp_conn_close() under CONFIG_ASAN. Only configurations with CONFIG_SOCKS enabled and a SOCKS5 proxy configured on the socket are affected.\n\nThe fix routes the error returns through a common exit that calls net_context_recv(ctx, NULL, K_NO_WAIT, NULL), uninstalling the callback and the user-data pointer before the stack frame goes away.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+  "cwe": [
+   "CWE-825"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/5bf0cb3eef2f9d5700d35df8e84a8cd52be47af7",
+   "https://github.com/zephyrproject-rtos/zephyr/pull/126144",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-jc9q-r4vv-8jjx"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-130488": {
+  "id": "CVE-2026-130488",
+  "published": "2026-11-29T22:18:15.110",
+  "modified": "2026-11-29T22:18:15.110",
+  "desc": "PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app.\n\nadd_middleware keeps middleware objects in a separate stack. These include PAGI::Middleware classes such as Auth::Basic, and the CSRF middleware that enable_csrf installs. to_app, the entry point the documentation deploys with, never applies that stack, and nothing warns that the middleware does not run. Middleware registered as a code reference is unaffected.\n\nA remote attacker can call protected routes without credentials and forge cross-site state-changing requests.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-306",
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/MANWAR/PAGI-FastAPI-v1.4.0/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138314": {
+  "id": "CVE-2026-138314",
+  "published": "2026-11-29T22:18:15.243",
+  "modified": "2026-11-29T22:18:15.397",
+  "desc": "A flaw has been found in RT-Thread up to 5.3.0. Affected by this issue is the function msix_table_remap of the file components/drivers/pci/msi/msi.c of the component PCI MSI Driver/MSI-X Driver. Executing a manipulation can lead to improper validation of array index. The attack requires local access. The exploit has been published and may be used. This patch is called f6857f9fb0f8e1a7e6064ed3078e21587d497ea5. A patch should be applied to remediate this issue.",
+  "cvss": 1.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-129"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/RT-Thread/rt-thread/",
+   "https://github.com/RT-Thread/rt-thread/commit/f6857f9fb0f8e1a7e6064ed3078e21587d497ea5",
+   "https://github.com/RT-Thread/rt-thread/issues/11985"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138315": {
+  "id": "CVE-2026-138315",
+  "published": "2026-11-29T22:18:15.447",
+  "modified": "2026-11-29T22:18:15.590",
+  "desc": "A vulnerability has been found in CodeAstro Student Management System 1.0.1. This affects an unknown part of the file sms/api.py of the component REST API. The manipulation of the argument student leads to authorization bypass. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-285",
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://codeastro.com/",
+   "https://github.com/khanhphamvn222/CVE-codeastro-sms-bola/tree/main",
+   "https://vuldb.com/cve/CVE-2026-138315"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138328": {
+  "id": "CVE-2026-138328",
+  "published": "2026-11-29T22:18:15.633",
+  "modified": "2026-11-29T22:18:15.780",
+  "desc": "A vulnerability was found in chenhg5 cc-connect up to 1.5.1-beta.3. This vulnerability affects the function handleUserMessage of the file platform/wps-agentspace/wpsagentspace.go of the component WPS Agentspace Platform Adapter. The manipulation results in missing authorization. It is possible to launch the attack remotely. The exploit has been made public and could be used. Upgrading to version 1.5.1-beta.4 is able to resolve this issue. The patch is identified as 3c3158303bde48d44af642906633f7673584f9e4. The affected component should be upgraded.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/chenhg5/cc-connect/",
+   "https://github.com/chenhg5/cc-connect/commit/3c3158303bde48d44af642906633f7673584f9e4",
+   "https://github.com/chenhg5/cc-connect/issues/1961"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138257": {
+  "id": "CVE-2026-138257",
+  "published": "2026-11-29T23:17:00.347",
+  "modified": "2026-11-29T23:17:00.347",
+  "desc": "HTTP::Message::Signature versions before 0.0.4 for Perl do not limit the number of public keys read from a signatures directory.\n\nThe directory is fetched from the host named in the request's Signature-Agent header. Every key in it is decoded and kept, and verify searches all of them for the signature's keyid.\n\nA remote client can point the verifier at a directory holding a very large number of keys, using memory and CPU for each request it verifies.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/32d707433c8079198da95e547940e7c3e3ce63e4.patch",
+   "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.0.4/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138258": {
+  "id": "CVE-2026-138258",
+  "published": "2026-11-29T23:17:00.477",
+  "modified": "2026-11-29T23:17:00.477",
+  "desc": "HTTP::Message::Signature versions before 0.1.1 for Perl download public keys from a client-named host without a response size limit.\n\nTo verify a request, the module fetches the signatures directory from the host named in the Signature-Agent header. The default user agent sets no maximum response size, so the whole response is read into memory.\n\nA remote client can send a signed request naming its own server, which then returns an arbitrarily large response and exhausts the verifier's memory.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/c5f19544d6458e01e07d760c8481563a8b56b538.patch",
+   "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/e58ce6b710db6476c9dea4a69c06f945e906e791.patch",
+   "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.1.1/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138259": {
+  "id": "CVE-2026-138259",
+  "published": "2026-11-29T23:17:00.597",
+  "modified": "2026-11-29T23:17:00.597",
+  "desc": "HTTP::Message::Signature versions from 0.1.0 before 0.1.1 for Perl decompress a downloaded signatures directory without a size limit.\n\nThe directory is fetched from the host named in the request's Signature-Agent header and decoded according to the response's Content-Encoding, with no limit on the decoded size.\n\nA remote client can name a server that returns a small compressed response which expands to exhaust the verifier's memory.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-409"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/7f04a8b182dc3677b5e878dd1331e82151a8be77.patch",
+   "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/9218ac9fd60224301501eae4aebb4ffa3f9e7112.patch",
+   "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.1.1/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138329": {
+  "id": "CVE-2026-138329",
+  "published": "2026-11-29T23:17:00.720",
+  "modified": "2026-11-29T23:17:00.873",
+  "desc": "A vulnerability was determined in jackwener OpenCLI up to 1.8.8. This issue affects the function installSinglePlugin/installLocalPlugin/installMonorepo/uninstallPlugin of the file src/plugin.ts of the component Plugin Handler. This manipulation of the argument Name causes path traversal. The attack can be initiated remotely. Upgrading to version 2.0.0 is capable of addressing this issue. Patch name: 3653906d3ee882f7ce08bcb1dc51774c202efc5f. It is suggested to upgrade the affected component.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/jackwener/OpenCLI/",
+   "https://github.com/jackwener/OpenCLI/commit/3653906d3ee882f7ce08bcb1dc51774c202efc5f",
+   "https://github.com/jackwener/OpenCLI/issues/2582"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138330": {
+  "id": "CVE-2026-138330",
+  "published": "2026-11-29T23:17:00.920",
+  "modified": "2026-11-29T23:17:01.073",
+  "desc": "A vulnerability was identified in Anil-matcha open-duet up to 0.8.1. Impacted is the function classify_bash_command of the file backend/app/services/github_classifier.py of the component Git Risk Classifier. Such manipulation leads to improper input validation. Local access is required to approach this attack. The exploit is publicly available and might be used. Upgrading to version 0.8.2 is recommended to address this issue. The name of the patch is de582316ae62fee59bbf523718b33b698b1799fd. Upgrading the affected component is recommended.",
+  "cvss": 1.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-20"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Anil-matcha/open-duet/",
+   "https://github.com/Anil-matcha/open-duet/issues/157",
+   "https://github.com/Anil-matcha/suparagent/commit/de582316ae62fee59bbf523718b33b698b1799fd"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138331": {
+  "id": "CVE-2026-138331",
+  "published": "2026-11-29T23:17:01.123",
+  "modified": "2026-11-29T23:17:01.293",
+  "desc": "A security flaw has been discovered in GopeedLab Gopeed up to 2.0.0-beta.3. The affected element is the function DoProxy of the file pkg/rest/api.go of the component Web Proxy Endpoint. Performing a manipulation of the argument X-Target-Uri results in server-side request forgery. The attack may be initiated remotely. Upgrading to version 2.0.0-beta.4 is sufficient to fix this issue. The patch is named 4214765d3966e72e1315b8d78eca23d47fe36a27. It is recommended to upgrade the affected component.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/GopeedLab/gopeed/",
+   "https://github.com/GopeedLab/gopeed/commit/4214765d3966e72e1315b8d78eca23d47fe36a27",
+   "https://github.com/GopeedLab/gopeed/issues/1589"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138332": {
+  "id": "CVE-2026-138332",
+  "published": "2026-11-29T23:17:01.340",
+  "modified": "2026-11-29T23:17:01.503",
+  "desc": "A weakness has been identified in xlang-ai OpenAgents up to ff2e46440699af1324eb25655b622c4a131265bb. The impacted element is the function run_program_local of the file real_agents/data_agent/evaluation/python_evaluator.py of the component Data Agent. Executing a manipulation can lead to code injection. The attack may be launched remotely. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. This patch is called ff2e46440699af1324eb25655b622c4a131265bb. Applying a patch is advised to resolve this issue. The pull request to fix this issue awaits acceptance.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-94"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/xlang-ai/OpenAgents/",
+   "https://github.com/xlang-ai/OpenAgents/issues/164",
+   "https://github.com/xlang-ai/OpenAgents/pull/167"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138443": {
+  "id": "CVE-2026-138443",
+  "published": "2026-11-29T23:17:01.557",
+  "modified": "2026-11-29T23:17:01.557",
+  "desc": "uvwt agentdock through 1.2.0 contains a missing authentication vulnerability in the GET /context endpoint that allows attackers to read the capability index without Host or Origin validation. Attackers can use DNS rebinding against default tokenless loopback setups or reach exposed tunnels to disclose filesystem paths, plugin inventory, and memory metadata.",
+  "cvss": 2.3,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/uvwt/agentdock",
+   "https://github.com/uvwt/agentdock/blob/767b09dfbec7b22d89e1ac7727cb3f1799fbe082/internal/httpx/mcp_endpoint.go#L20-L43",
+   "https://github.com/uvwt/agentdock/issues/271"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138444": {
+  "id": "CVE-2026-138444",
+  "published": "2026-11-29T23:17:01.717",
+  "modified": "2026-11-29T23:17:01.717",
+  "desc": "CHGNet through 0.4.2 contains an insecure deserialization vulnerability that allows attackers to execute code because CHGNet.from_file() calls torch.load() with weights_only=False. Attackers can supply a crafted .pth.tar model file containing a pickle __reduce__ gadget to execute code with the privileges of the user loading it.",
+  "cvss": 8.4,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-502"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/CederGroupHub/chgnet",
+   "https://github.com/CederGroupHub/chgnet/blob/8d04abc467630b30cd8349c2fe12eeab10f62171/chgnet/model/model.py#L686",
+   "https://github.com/CederGroupHub/chgnet/commit/5403c44c6c1ac053010252988da77dc14e7c811c"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138445": {
+  "id": "CVE-2026-138445",
+  "published": "2026-11-29T23:17:01.870",
+  "modified": "2026-11-29T23:17:01.870",
+  "desc": "Umami through 3.5.0 contains an sql injection vulnerability that allows share token holders or authenticated users to inject SQL by supplying a crafted prefix field in Reports API object filters. Attackers can send crafted filters to /api/reports/ endpoints, which getFilterQuery concatenates unquoted into Postgres WHERE clauses, to read or modify data beyond the requested website.",
+  "cvss": 9.4,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/umami-software/umami",
+   "https://github.com/umami-software/umami/blob/d3c62a805beda8643cb468924dda38617fb4c286/src/lib/params.ts#L84-L91",
+   "https://github.com/umami-software/umami/blob/d3c62a805beda8643cb468924dda38617fb4c286/src/lib/prisma.ts#L194"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-40558": {
+  "id": "CVE-2026-40558",
+  "published": "2026-11-29T23:17:02.033",
+  "modified": "2026-11-29T23:17:02.033",
+  "desc": "Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.\n\nThe pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.\n\nA malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch",
+   "https://metacpan.org/release/SHAY/libnet-3.17/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124290": {
+  "id": "CVE-2026-124290",
+  "published": "2026-11-30T00:17:57.517",
+  "modified": "2026-11-30T00:17:57.517",
+  "desc": "Net::Server versions through 2.018 for Perl allow CPU exhaustion via a read_until loop that keeps reading after the client disconnects.\n\nread_until reads one byte per iteration and leaves the loop only once it has the requested number of bytes or a match for the end pattern. Nothing checks the return value of read(), so once the peer has closed the connection every read returns 0 and the loop spins at full CPU. The TCP, UNIX and SSL protocol classes and Net::Server::INET share this loop. The SSLEAY protocol class is not affected.\n\nNet::Server::HTTP reads every request header through read_until, so a client that connects and closes before ending its headers holds a worker at full CPU until timeout_header (15 seconds by default) fires. A stream of such short-lived connections keeps every worker busy. Other callers of read_until without their own timeout spin indefinitely.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/TCP.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124290-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124291": {
+  "id": "CVE-2026-124291",
+  "published": "2026-11-30T00:17:57.647",
+  "modified": "2026-11-30T00:17:57.647",
+  "desc": "Net::Server::Proto::SSL versions through 2.018 for Perl allow clients to hold server processes indefinitely via a TLS handshake that has no timeout and runs before allow/deny checks.\n\nThe handshake runs in post_accept, before the client address is read and the allow/deny rules are applied. The listening socket is created without a timeout, so the handshake blocks until the client speaks. A failed handshake dies, and nothing in the server loop catches it without re-throwing it.\n\nA remote client, including one the allow/deny rules reject, can hold a server process with an idle connection, so enough idle connections stop the server from answering. A client that sends plaintext ends a PreFork child process, or stops a Single server.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-1088",
+   "CWE-248"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSL.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124291-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124292": {
+  "id": "CVE-2026-124292",
+  "published": "2026-11-30T00:17:57.770",
+  "modified": "2026-11-30T00:17:57.770",
+  "desc": "Net::Server versions through 2.018 for Perl allow the run-as account to take ownership of any file via a symlink at the log or pid file path, which is opened and chowned as root at startup.\n\nA server started as root with a user to drop to opens log_file, pid_file and, in Net::Server::HTTP, access_log_file before the drop, then chowns each path to the run-as user. Both the open and the chown follow a symlink. Root creates a missing target, or opens an existing one for the log files, and the chown hands it to the run-as account.\n\nAn account that can write to the directory holding these files, typically the run-as account itself, gains ownership of any file it links to at the next start as root.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-59"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Daemonize.pm",
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124293": {
+  "id": "CVE-2026-124293",
+  "published": "2026-11-30T00:17:57.887",
+  "modified": "2026-11-30T00:17:57.887",
+  "desc": "Net::Server::Thread versions through 2.018 for Perl start a handler thread for every connection regardless of max_servers and exit when thread creation fails.\n\nThe accept loop waits while threads->list() exceeds max_servers, but each handler thread is detached as soon as it is created, and threads->list() does not count detached threads. The count stays near zero, so the limit never applies. When thread creation fails, the loop calls detach on an undefined value and dies.\n\nA remote client that holds connections open makes the server clone a Perl interpreter for each one until memory or thread limits are reached, and the server process then exits.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Thread.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124293-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124294": {
+  "id": "CVE-2026-124294",
+  "published": "2026-11-30T00:17:58.000",
+  "modified": "2026-11-30T00:17:58.000",
+  "desc": "Net::Server versions through 2.018 for Perl admit unlisted clients when an allow rule contains top-level alternation, as allow_deny anchors only the first and last branch.\n\nEach allow and deny rule is matched against the peer address, and against the peer hostname under reverse_lookups, as /^$_$/. In a rule with an ungrouped |, the ^ binds to the first branch and the $ to the last, so the rule 10\\.0\\.0\\.1|10\\.0\\.0\\.2 matches any address that starts with 10.0.0.1 or ends with 10.0.0.2.\n\nA remote client at an address the operator never listed, such as 10.0.0.15 or 110.0.0.2, passes the allow check. Under double  reverse_lookups, a hostname rule of the same shape also admits a PTR name such as a.example.attacker.test.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-777"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124294-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124295": {
+  "id": "CVE-2026-124295",
+  "published": "2026-11-30T00:17:58.110",
+  "modified": "2026-11-30T00:17:58.110",
+  "desc": "Net::Server::PSGI versions through 2.018 for Perl allow one malformed request to kill a worker or stop a single-process server, as process_request re-throws the error after sending a 500 response.\n\nWhen header parsing or the application dies, process_request sends the 500 response and then dies with the same error. Nothing above it catches the error without re-throwing it: a PreFork child exits, and the Single server type, whose accept loop has no eval, ends the server.\n\nA remote attacker can kill one worker per request under PreFork, the default server type, for example with an unknown method such as FOO, and can stop a Single server outright.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-248"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124295-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124296": {
+  "id": "CVE-2026-124296",
+  "published": "2026-11-30T00:17:58.223",
+  "modified": "2026-11-30T00:17:58.223",
+  "desc": "Net::Server::HTTP versions through 2.018 for Perl allow a single request to abort a worker with out-of-memory via the client's Content-Length used as a read size in exec_cgi.\n\nexec_cgi forwards the request body to the CGI script with read() calls sized by the Content-Length header. Perl grows the buffer to that size before reading, so a request declaring a huge length aborts the worker with an out-of-memory error that no eval can catch.\n\nThe same loop never treats a 0 return from read() as end of input. When the client closes its side before sending the declared body, the remaining length stays unchanged and the loop spins at full CPU until the request times out.\n\nAny server that dispatches requests to a CGI script, including an app target given as an executable, is affected.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-789",
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124296-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124297": {
+  "id": "CVE-2026-124297",
+  "published": "2026-11-30T00:17:58.337",
+  "modified": "2026-11-30T00:17:58.337",
+  "desc": "Net::Server::Proto::SSLEAY versions through 2.018 for Perl skip client certificate verification by silently ignoring the verify mode, CA and cipher list options.\n\nSSL_verify_mode, SSL_ca_file, SSL_ca_path and SSL_cipher_list are accepted as configuration and stored on the socket, but bind_SSL applies only the key and certificate files to the TLS context. Nothing warns that the other options have no effect. Net::Server::Proto::SSL honours the same option names.\n\nA server configured to require client certificates completes the handshake with any client and serves it without one. A restricted cipher list falls back to the OpenSSL default.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-295"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124297-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124298": {
+  "id": "CVE-2026-124298",
+  "published": "2026-11-30T00:17:58.447",
+  "modified": "2026-11-30T00:17:58.447",
+  "desc": "Net::Server versions through 2.018 for Perl keep root's group privileges after the privilege drop when user is set without group.\n\nWhen group is not set, post_bind defaults it to the current group list. In a server started as root that list is root's own, so the gid change is skipped and only the uid changes. The real, effective and saved gid stay 0, and the supplementary groups of the starting process are kept. The documentation says group defaults to nobody.\n\nCode running in the server after the drop, such as a compromised request handler, keeps access to files open to group 0 and to root's supplementary groups.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-271"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pod",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124298-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124299": {
+  "id": "CVE-2026-124299",
+  "published": "2026-11-30T00:17:58.563",
+  "modified": "2026-11-30T00:17:58.563",
+  "desc": "Net::Server versions through 2.018 for Perl allow file access outside the chroot jail via relative paths when post_bind calls chroot without chdir.\n\nThe working directory stays wherever the server was started, outside the new root. Relative paths, and paths climbing from it with .., resolve against the real filesystem.\n\nA request handler that opens a request-influenced relative path can read or write files outside the jail with the run-as user's permissions, which the chroot option exists to prevent.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-243"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124299-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124300": {
+  "id": "CVE-2026-124300",
+  "published": "2026-11-30T00:17:58.680",
+  "modified": "2026-11-30T00:17:58.680",
+  "desc": "Net::Server::Thread versions through 2.018 for Perl terminate the whole server when a request timeout alarm fires in a handler thread.\n\nNet::Server::HTTP and Net::Server::PSGI time each request with alarm() and a local ALRM handler. Under the Thread server type that code runs in a handler thread, but the alarm is process-wide and the main thread installs no ALRM handler, so SIGALRM ends the server process.\n\nA remote client that connects and sends an incomplete request, or nothing, stops the server once the header timeout expires.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-705"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Thread.pm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124301": {
+  "id": "CVE-2026-124301",
+  "published": "2026-11-30T00:17:58.793",
+  "modified": "2026-11-30T00:17:58.793",
+  "desc": "Net::Server::HTTP versions through 2.018 for Perl allow process exhaustion via a forked child that returns to the accept loop when a trusted script dies in exec_trusted_perl.\n\nexec_trusted_perl forks and the child loads the script with require. When the script dies before any header is sent, the child re-throws the error instead of exiting. The error unwinds into the request handler the child inherited from the worker, which sends a 500 response and returns to the accept loop. The child is now an extra worker that the server never forked, counts or signals, and it keeps running after the server is stopped.\n\nUnder the PreFork and Single server types, every request the script rejects with die adds one such process, past max_servers. Each extra worker inherits the failed require, so it fails later requests for that script and spawns another.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-705"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124301-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124302": {
+  "id": "CVE-2026-124302",
+  "published": "2026-11-30T00:17:58.907",
+  "modified": "2026-11-30T00:17:58.907",
+  "desc": "Net::Server::Proto::SSLEAY versions through 2.018 for Perl free the TLS session twice when a client socket is closed a second time, as a PSGI streaming response does.\n\nclose frees the session handle stored on the client socket but leaves the stale pointer in place, so a second close shuts down and frees it again. Net::Server::PSGI hands the client socket to the application as the streaming writer. Closing the writer, as the PSGI specification asks, is the first close, and the server closes the client again after the request.\n\nA remote client that requests a streaming endpoint of a PSGI server on proto ssleay corrupts the heap of the server process, which then crashes. A Single server stops.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-415"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124302-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124303": {
+  "id": "CVE-2026-124303",
+  "published": "2026-11-30T00:17:59.020",
+  "modified": "2026-11-30T00:17:59.020",
+  "desc": "Net::Server::Proto::SSLEAY versions through 2.018 for Perl allow a remote client to kill the server process by ending a connection without a clean TLS session, via stale OpenSSL errors that close treats as fatal.\n\nRead and write failures are classified with Net::SSLeay::get_error, which leaves the OpenSSL error queue as it is. When the connection is closed after the request, close dies if the queue holds any error, and the exception ends the process. A handshake that fails during post_accept dies the same way. Connections rejected by the allow and deny rules are closed through the same path.\n\nA remote client that sends plaintext or a malformed handshake, or with OpenSSL 3 simply connects and closes, kills the PreFork worker handling it or stops a Single server.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-248"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124303-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124304": {
+  "id": "CVE-2026-124304",
+  "published": "2026-11-30T00:17:59.130",
+  "modified": "2026-11-30T00:17:59.130",
+  "desc": "Net::Server::Proto::SSLEAY versions through 2.018 for Perl allow a remote client to hold a server process at full CPU by disconnecting, via a getline that returns an empty string instead of undef at end of stream.\n\ngetline ignores the failure status of the underlying read, so once the peer has closed the connection every call returns a defined empty string. STDIN is tied to the client, so a handler that reads with while (<STDIN>), as the default process_request does, never sees end of file and loops without blocking. The default handler re-arms its 30-second alarm on every pass, so the alarm never fires.\n\nA client that completes a TLS handshake and disconnects keeps one server process busy indefinitely, and repeating this takes every process.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124304-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124305": {
+  "id": "CVE-2026-124305",
+  "published": "2026-11-30T00:17:59.243",
+  "modified": "2026-11-30T00:17:59.243",
+  "desc": "Net::Server::PreFork versions through 2.018 for Perl let local users stop the server accepting connections by locking a lock_file that other users can read.\n\nWith lock_file set, each PreFork and PreForkSimple child opens the file for writing with default permissions, mode 0666 less the umask, which is usually readable by other users. Outside Windows the children serialize accept with an exclusive flock on that file, and flock needs only a read-only handle.\n\nA local user who can open the file and hold the lock keeps every child from accepting connections for as long as they hold it. A server without lock_file uses a temporary lock file with mode 0600 and is not affected.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-412"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PreFork.pm",
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PreForkSimple.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124305-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124306": {
+  "id": "CVE-2026-124306",
+  "published": "2026-11-30T00:17:59.357",
+  "modified": "2026-11-30T00:17:59.357",
+  "desc": "Net::Server::HTTP versions through 2.018 for Perl allow a remote client to reach an app handler that a reverse proxy blocks, via dot segments that app dispatch does not remove.\n\nThe app setting maps path prefixes to CGI scripts or code references. Dispatch matches each prefix against the request path as received, without removing \".\" and \"..\" segments, so GET /admin/../pub runs the handler configured for /admin.\n\nWhere a reverse proxy enforces access rules on the normalised path and forwards the original request path, a remote client can run a handler the proxy was meant to block.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-436"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124306-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132784": {
+  "id": "CVE-2026-132784",
+  "published": "2026-11-30T00:17:59.480",
+  "modified": "2026-11-30T00:17:59.480",
+  "desc": "Improper Certificate Validation (CWE-295) and Improper Authentication (CWE-287) in server TLS session resumption (ServerSessionContext and NativeSsl) in Google Conscrypt versions prior to 2.10.0 (Maven packages org.conscrypt:conscrypt-openjdk-uber, org.conscrypt:conscrypt-openjdk, and org.conscrypt:conscrypt-android) allow a remote client to bypass per-connection client certificate trust verification or mTLS client-authentication requirements via TLS 1.2 session resumption (session IDs or session tickets) or TLS 1.3 session tickets when a server shares a single SSLContext across SSLEngine or SSLSocket connections with distinct trust policies. Previously, all server connections created from the same SSLContext inherited a single static session ID context, permitting BoringSSL to resume sessions across connections with different SNI hostnames, client-authentication modes (NONE, WANT, NEED), or endpoint identification algorithms without re-invoking TrustManager verification. Conscrypt 2.10.0 resolves this by binding a SHA-256 digest of the connection's canonicalized SNI hostname, enforced client-authentication mode, and endpoint identification algorithm via SSL_set_session_id_context; servers whose client trust policy varies on other attributes (such as port, source IP, or ALPN) must use separate SSLContext instances.",
+  "cvss": 7.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287",
+   "CWE-295"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/google/conscrypt/releases/tag/2.10.0",
+   "https://github.com/google/conscrypt/security/advisories/GHSA-h3wp-2gww-26c4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-135843": {
+  "id": "CVE-2026-135843",
+  "published": "2026-11-30T00:17:59.663",
+  "modified": "2026-11-30T00:17:59.663",
+  "desc": "Net::Server::PSGI versions through 2.018 for Perl allow a client that stops reading a response to hold a server process indefinitely, as the timeout_idle alarm cannot end a blocked write.\n\nprocess_request bounds each request with an alarm whose handler dies, and print_psgi_body writes the response to the blocking client socket. When the alarm interrupts a write that has already sent part of its buffer, perl's I/O layer returns the partial count without running the handler and blocks again on the rest, so the handler runs only once the write ends.\n\nA remote attacker who requests a response larger than the socket buffers and then stops reading holds one server process per connection. Enough such connections to reach max_servers stop the server from answering new requests.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+   "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-135843-r1.patch"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138333": {
+  "id": "CVE-2026-138333",
+  "published": "2026-11-30T00:17:59.790",
+  "modified": "2026-11-30T00:17:59.940",
+  "desc": "A security vulnerability has been detected in dailydotdev daily up to d8fc89d978eb4a454992349adafa283700c52e31. This affects the function render of the file statusline/statusline.mjs of the component Statusline Handler. The manipulation leads to improper neutralization of escape, meta, or control sequences. Remote exploitation of the attack is possible. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The identifier of the patch is 5ec8dbe53359f5e322006d251a0cef280ccd3017. It is suggested to install a patch to address this issue.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-150",
+   "CWE-20"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/dailydotdev/daily/",
+   "https://github.com/dailydotdev/daily/commit/5ec8dbe53359f5e322006d251a0cef280ccd3017",
+   "https://github.com/dailydotdev/daily/issues/2158"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138334": {
+  "id": "CVE-2026-138334",
+  "published": "2026-11-30T00:17:59.993",
+  "modified": "2026-11-30T00:18:00.150",
+  "desc": "A vulnerability was detected in zellij-org zellij up to 0.45.1. This impacts the function delete_dead_session/delete_dead_session_and_reply of the file zellij-server/src/plugins/zellij_exports.rs of the component WASM Plugin Host. The manipulation of the argument session_name results in path traversal. The attack can be executed remotely. The exploit is now public and may be used. Upgrading to version 0.46.0 will fix this issue. The patch is identified as a655b438ac495eb5d14bcbfd48874f3b1deae1a8. You should upgrade the affected component.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zellij-org/zellij/",
+   "https://github.com/zellij-org/zellij/commit/a655b438ac495eb5d14bcbfd48874f3b1deae1a8",
+   "https://github.com/zellij-org/zellij/issues/5724"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138335": {
+  "id": "CVE-2026-138335",
+  "published": "2026-11-30T00:18:00.197",
+  "modified": "2026-11-30T00:18:00.350",
+  "desc": "A flaw has been found in cshum imagor up to 1.9.12. Affected is the function Path of the file storage/filestorage/filestorage.go. This manipulation causes path traversal. The attack is possible to be carried out remotely. Upgrading to version 1.9.13 is able to address this issue. Patch name: ee774fc7cab381b21f75055686489046741fa3a7. The affected component should be upgraded.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cshum/imagor/",
+   "https://github.com/cshum/imagor/commit/ee774fc7cab381b21f75055686489046741fa3a7",
+   "https://github.com/cshum/imagor/issues/857"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138336": {
+  "id": "CVE-2026-138336",
+  "published": "2026-11-30T00:18:00.397",
+  "modified": "2026-11-30T00:18:00.553",
+  "desc": "A vulnerability has been found in xxyopen/201206030 novel up to 3.5.0. Affected by this vulnerability is the function uploadImage of the file src/main/java/io/github/xxyopen/novel/service/impl/ResourceServiceImpl.java of the component Image Upload. Such manipulation leads to missing authentication. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. The name of the patch is 119319c2101b6d157e39c0a13602a51356316145. It is advisable to implement a patch to correct this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287",
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/201206030/novel/commit/119319c2101b6d157e39c0a13602a51356316145",
+   "https://github.com/201206030/novel/pull/58",
+   "https://vuldb.com/cve/CVE-2026-138336"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138546": {
+  "id": "CVE-2026-138546",
+  "published": "2026-11-30T00:18:00.600",
+  "modified": "2026-11-30T00:18:00.600",
+  "desc": "In NTFS-3G before 2026.11.23, a heap-based buffer over-read exists in ntfs_ea_check_wsldev() in libntfs-3g/ea.c. A crafted $EA attribute could make the functionality of looking for a $LXDEV record mishandle a memcpy and make 8 out-of-bounds bytes readable in user space.",
+  "cvss": 7.0,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-126"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/tuxera/ntfs-3g/commit/215f90547bc7cabb1e5af93c11a3c643c73d5fcc",
+   "https://github.com/tuxera/ntfs-3g/security/advisories/GHSA-4h27-wqgh-vc5m",
+   "https://www.openwall.com/lists/oss-security/2026/11/27/12"
+  ],
+  "kev": false,
+  "epss": null
  }
 }
