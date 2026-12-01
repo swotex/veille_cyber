@@ -10638,5 +10638,261 @@
   "lang": "en",
   "date": "2026-11-30T12:03:29+00:00",
   "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/": {
+  "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-11-30T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/": {
+  "title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-11-30T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/": {
+  "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-11-30T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/": {
+  "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-11-30T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/": {
+  "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-11-30T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/": {
+  "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-11-30T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS)."
+ },
+ "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/": {
+  "title": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+  "url": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-11-30T19:43:35+00:00",
+  "summary": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises."
+ },
+ "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/": {
+  "title": "Cyberattaque en Tchéquie : trois services publics suspendus",
+  "url": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-11-30T19:07:09+00:00",
+  "summary": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda."
+ },
+ "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/": {
+  "title": "CHU de Bordeaux : le pirate diffuse les données volées",
+  "url": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-11-30T18:39:56+00:00",
+  "summary": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le Centre hospitalier universitaire de Bordeaux prend une…"
+ },
+ "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/": {
+  "title": "Cyberattaque à la DSAC, fuite de données de paiement",
+  "url": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-11-30T18:20:08+00:00",
+  "summary": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité."
+ },
+ "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/": {
+  "title": "Alabama, le portail des retraites coupé par précaution",
+  "url": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-11-30T18:00:12+00:00",
+  "summary": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés."
+ },
+ "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/": {
+  "title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
+  "url": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-11-30T17:39:36+00:00",
+  "summary": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai rencontré un peu plus de 3 600 élèves de 11 à 17 ans dans…"
+ },
+ "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/": {
+  "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+  "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T23:16:29+00:00",
+  "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": {
+  "title": "Turnitin confirms student data exposed in education platform breach",
+  "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T21:26:26+00:00",
+  "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": {
+  "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+  "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T20:18:59+00:00",
+  "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/": {
+  "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T16:20:14+00:00",
+  "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/": {
+  "title": "AI agents can cut security corners—and you wouldn’t even notice",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-11-30T15:01:11+00:00",
+  "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents…"
+ },
+ "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": {
+  "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T05:10:24+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The…"
+ },
+ "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": {
+  "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+  "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T02:29:47+00:00",
+  "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the…"
+ },
+ "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html": {
+  "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+  "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-30T17:53:41+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by…"
+ },
+ "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html": {
+  "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+  "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-30T16:38:52+00:00",
+  "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8…"
+ },
+ "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html": {
+  "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+  "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-30T16:02:56+00:00",
+  "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS…"
+ },
+ "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html": {
+  "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+  "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-11-30T15:16:38+00:00",
+  "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some…"
+ },
+ "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/": {
+  "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+  "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-11-30T18:55:41+00:00",
+  "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/": {
+  "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+  "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-11-30T18:38:45+00:00",
+  "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/": {
+  "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+  "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-11-30T18:27:07+00:00",
+  "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs": {
+  "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+  "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-11-30T22:09:52+00:00",
+  "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing."
+ },
+ "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience": {
+  "title": "The CISO's Evolving Role: From Risk to Resilience",
+  "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-11-30T20:48:18+00:00",
+  "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed."
+ },
+ "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell": {
+  "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+  "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-11-30T19:36:32+00:00",
+  "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations."
+ },
+ "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026": {
+  "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+  "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-11-30T19:15:23+00:00",
+  "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption."
+ },
+ "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos": {
+  "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+  "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-11-30T15:48:50+00:00",
+  "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
+ },
+ "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html": {
+  "title": "Will AI Break Cryptography This Week?",
+  "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-11-30T17:45:16+00:00",
+  "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that…"
  }
 }
