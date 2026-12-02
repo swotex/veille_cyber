@@ -10894,5 +10894,333 @@
   "lang": "en",
   "date": "2026-11-30T17:45:16+00:00",
   "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/": {
+  "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-01T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/": {
+  "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-01T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/": {
+  "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-01T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/": {
+  "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-01T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/": {
+  "title": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-01T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité."
+ },
+ "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
+  "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+  "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T21:59:05+00:00",
+  "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": {
+  "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+  "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T20:35:25+00:00",
+  "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": {
+  "title": "UK probes suspected AI-powered cyberattack on pensions department",
+  "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T19:59:41+00:00",
+  "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": {
+  "title": "Canada says AI-driven attack breached its export permit system",
+  "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T18:07:57+00:00",
+  "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": {
+  "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T17:50:15+00:00",
+  "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]"
+ },
+ "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": {
+  "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+  "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T16:10:33+00:00",
+  "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": {
+  "title": "Why the Service Desk Must Rethink Identity Verification",
+  "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T15:01:11+00:00",
+  "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend…"
+ },
+ "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": {
+  "title": "Japan's largest power company JERA hacked, operations unaffected",
+  "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T14:18:36+00:00",
+  "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/": {
+  "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T13:08:08+00:00",
+  "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": {
+  "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T11:56:28+00:00",
+  "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": {
+  "title": "CISA warns of hackers using AI tools to target federal agencies",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T10:47:28+00:00",
+  "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": {
+  "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+  "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-01T07:00:00+00:00",
+  "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are…"
+ },
+ "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": {
+  "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+  "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T16:50:26+00:00",
+  "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older…"
+ },
+ "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": {
+  "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+  "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T16:31:45+00:00",
+  "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631,…"
+ },
+ "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
+  "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+  "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T15:40:23+00:00",
+  "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update…"
+ },
+ "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": {
+  "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+  "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T12:36:27+00:00",
+  "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply…"
+ },
+ "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": {
+  "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+  "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T11:33:30+00:00",
+  "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high…"
+ },
+ "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": {
+  "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+  "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T10:23:27+00:00",
+  "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security…"
+ },
+ "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": {
+  "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+  "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T09:37:01+00:00",
+  "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of…"
+ },
+ "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
+  "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+  "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T07:38:25+00:00",
+  "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel,…"
+ },
+ "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": {
+  "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+  "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T06:26:48+00:00",
+  "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's…"
+ },
+ "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": {
+  "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+  "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T06:20:22+00:00",
+  "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to…"
+ },
+ "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": {
+  "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+  "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-01T05:27:31+00:00",
+  "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this…"
+ },
+ "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/": {
+  "title": "easyDNS Data Breach Impacts Customer Information",
+  "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-01T13:37:38+00:00",
+  "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/": {
+  "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+  "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-01T13:27:50+00:00",
+  "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/": {
+  "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+  "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-01T13:17:08+00:00",
+  "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/": {
+  "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+  "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-01T11:22:16+00:00",
+  "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/": {
+  "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+  "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-01T11:11:46+00:00",
+  "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/": {
+  "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+  "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-01T10:59:57+00:00",
+  "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/": {
+  "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+  "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-01T09:01:01+00:00",
+  "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/": {
+  "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+  "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-01T06:56:20+00:00",
+  "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks": {
+  "title": "Canada Spots AI Threats to Government Networks",
+  "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-01T21:33:10+00:00",
+  "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries."
+ },
+ "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool": {
+  "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+  "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-01T21:09:18+00:00",
+  "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers."
+ },
+ "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems": {
+  "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+  "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-01T15:42:30+00:00",
+  "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors."
+ },
+ "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents": {
+  "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+  "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-11-30T23:02:20+00:00",
+  "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html": {
+  "title": "A Three-Point Plan for AI Regulation",
+  "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-01T12:02:04+00:00",
+  "summary": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they…"
  }
 }
