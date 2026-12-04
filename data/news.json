@@ -12318,5 +12318,109 @@
   "lang": "en",
   "date": "2026-12-04T12:02:30+00:00",
   "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be…"
+ },
+ "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/": {
+  "title": "Cyber actualités ZATAZ de la semaine",
+  "url": "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-04T15:55:37+00:00",
+  "summary": "Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles."
+ },
+ "https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/": {
+  "title": "Chiffrement post-quantique : pourquoi accélérer ?",
+  "url": "https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-04T15:28:48+00:00",
+  "summary": "Il y a une dizaine d’années, j’évoquais sur ZATAZ l’avenir du chiffrement bancaire. Aujourd’hui, la NSA et huit géants de la tech pressent les organisations d’accélérer leur transition. Le 2 décembre 2026, la NSA a demandé aux responsables des systèmes de…"
+ },
+ "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": {
+  "title": "G.SKILL website hacked to distribute malware in software downloads",
+  "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T21:56:42+00:00",
+  "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/": {
+  "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T19:18:19+00:00",
+  "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/": {
+  "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+  "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T18:09:49+00:00",
+  "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": {
+  "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+  "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T15:00:10+00:00",
+  "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent…"
+ },
+ "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html": {
+  "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+  "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-04T16:16:11+00:00",
+  "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50…"
+ },
+ "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/": {
+  "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+  "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-04T15:13:53+00:00",
+  "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell…"
+ },
+ "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs": {
+  "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+  "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-04T20:39:25+00:00",
+  "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
+ },
+ "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call": {
+  "title": "November's Outages Are a Resilience Wake-up Call",
+  "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-04T16:25:19+00:00",
+  "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades."
+ },
+ "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network": {
+  "title": "Who's Responsible for the AI Agents Running in Your Network?",
+  "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-04T15:00:00+00:00",
+  "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy."
+ },
+ "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor": {
+  "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+  "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-04T14:14:58+00:00",
+  "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html": {
+  "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+  "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-04T22:03:12+00:00",
+  "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy."
  }
 }
