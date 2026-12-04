@@ -12022,5 +12022,301 @@
   "lang": "en",
   "date": "2026-12-03T12:07:51+00:00",
   "summary": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice (TCN). These are…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/": {
+  "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF)."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/": {
+  "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/": {
+  "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/": {
+  "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS)."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/": {
+  "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/": {
+  "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/": {
+  "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/": {
+  "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/": {
+  "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/": {
+  "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/": {
+  "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/": {
+  "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-04T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+ },
+ "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/": {
+  "title": "Fuite de données : le champagne piraté avant Noël ?",
+  "url": "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-04T12:45:03+00:00",
+  "summary": "Chimera revendique une fuite de données de Champagne.fr avant Noël. La piste Angel_Batista reste à confirmer."
+ },
+ "https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/": {
+  "title": "BlackHatSect0r et DXQRTXX : la Belgique et le Canada dans le viseur",
+  "url": "https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-04T12:28:44+00:00",
+  "summary": "BlackHatSect0r et DXQRTXX : plus d'un million de fiches revendiquées en Belgique et des systèmes industriels ciblés au Canada."
+ },
+ "https://www.zataz.com/lue-sanctionne-noname05716-et-la-social-design-agency/": {
+  "title": "L’UE sanctionne NoName057(16) et la Social Design Agency",
+  "url": "https://www.zataz.com/lue-sanctionne-noname05716-et-la-social-design-agency/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-04T11:50:03+00:00",
+  "summary": "L’UE sanctionne NoName057(16), la Social Design Agency et 30 personnes pour cyberattaques et ingérences russes."
+ },
+ "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/": {
+  "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T14:15:23+00:00",
+  "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": {
+  "title": "OpenEMR healthcare software bugs exploited for credential theft",
+  "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T13:05:24+00:00",
+  "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/": {
+  "title": "Hackers now exploiting critical Veeam flaws patched in August",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T10:50:25+00:00",
+  "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": {
+  "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+  "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T09:44:22+00:00",
+  "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": {
+  "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+  "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T08:38:40+00:00",
+  "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": {
+  "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+  "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-04T07:37:14+00:00",
+  "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]"
+ },
+ "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html": {
+  "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+  "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-04T12:02:04+00:00",
+  "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.…"
+ },
+ "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html": {
+  "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+  "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-04T11:36:14+00:00",
+  "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop…"
+ },
+ "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": {
+  "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+  "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-04T11:01:47+00:00",
+  "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was…"
+ },
+ "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html": {
+  "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+  "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-04T09:56:39+00:00",
+  "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced…"
+ },
+ "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": {
+  "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+  "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-04T07:26:58+00:00",
+  "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine…"
+ },
+ "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": {
+  "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+  "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-04T07:08:57+00:00",
+  "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the…"
+ },
+ "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": {
+  "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+  "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-04T04:19:14+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known…"
+ },
+ "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/": {
+  "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+  "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-04T13:18:36+00:00",
+  "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/": {
+  "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+  "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-04T11:50:11+00:00",
+  "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/": {
+  "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+  "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-04T11:34:01+00:00",
+  "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/": {
+  "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+  "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-04T10:51:24+00:00",
+  "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/": {
+  "title": "UK Advances Targeted Ransomware Payment Ban",
+  "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-04T10:42:06+00:00",
+  "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/": {
+  "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+  "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-04T08:54:17+00:00",
+  "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/": {
+  "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+  "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-04T08:02:45+00:00",
+  "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent": {
+  "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+  "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-03T21:47:22+00:00",
+  "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html": {
+  "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+  "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-04T12:02:30+00:00",
+  "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be…"
  }
 }
