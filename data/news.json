@@ -12422,5 +12422,21 @@
   "lang": "en",
   "date": "2026-12-04T22:03:12+00:00",
   "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy."
+ },
+ "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": {
+  "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+  "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-05T05:55:22+00:00",
+  "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The…"
+ },
+ "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
+  "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+  "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-05T05:51:09+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog,…"
  }
 }
