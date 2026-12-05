@@ -12438,5 +12438,53 @@
   "lang": "en",
   "date": "2026-12-05T05:51:09+00:00",
   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog,…"
+ },
+ "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/": {
+  "title": "Opération Lotus, anatomie d’une fausse fuite de données",
+  "url": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-05T12:28:06+00:00",
+  "summary": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X."
+ },
+ "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/": {
+  "title": "BrixHub, trois mises en examen pour des données volées",
+  "url": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-05T08:56:13+00:00",
+  "summary": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing."
+ },
+ "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": {
+  "title": "GL.iNet admits using reverse shells on routers during breach response",
+  "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-05T15:05:15+00:00",
+  "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": {
+  "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+  "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-05T14:10:19+00:00",
+  "summary": "[...]"
+ },
+ "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": {
+  "title": "The State of Cybersecurity in the Age of AI",
+  "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-05T11:16:48+00:00",
+  "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while…"
+ },
+ "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": {
+  "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-05T11:04:59+00:00",
+  "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version…"
  }
 }
