@@ -55055,8 +55055,8 @@
  "CVE-2026-118083": {
   "id": "CVE-2026-118083",
   "published": "2026-10-29T16:18:03.323",
-  "modified": "2026-10-30T19:18:16.913",
-  "desc": "Unauthenticated Sensitive Data Exposure in WP Crowdfunding <= 2.2.2 versions.",
+  "modified": "2026-12-06T09:18:35.383",
+  "desc": "Insertion of Sensitive Information Into Sent Data vulnerability in Themeum WP Crowdfunding wp-crowdfunding allows Retrieve Embedded Sensitive Data.This issue affects WP Crowdfunding: from n/a through 2.2.2.",
   "cvss": 7.5,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
@@ -524526,7 +524526,7 @@
  "CVE-2026-133924": {
   "id": "CVE-2026-133924",
   "published": "2026-12-03T07:17:20.433",
-  "modified": "2026-12-03T07:17:20.803",
+  "modified": "2026-12-06T17:16:44.310",
   "desc": "The Customer Email Verification for WooCommerce – OTP Verification, Block Fake Signups plugin for WordPress is vulnerable to unauthorized modification of data and loss of availability in versions up to, and including, 2.8.7 This is due to the cev_resend_verification_email() function being hooked to the front-end `wp` action and performing privileged state changes on an arbitrary user account identified solely by base64-encoding a user ID from the `cev_redirect_limit_resend` GET parameter, with no nonce, capability check, or ownership check. This makes it possible for unauthenticated attackers to repeatedly overwrite any unverified user's `cev_email_verification_pin` user meta (denying verification) and to dispatch unlimited verification emails to that user from the store's mailer (email flooding/mail-bombing).",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -524744,7 +524744,7 @@
  "CVE-2026-141455": {
   "id": "CVE-2026-141455",
   "published": "2026-12-03T07:17:24.770",
-  "modified": "2026-12-03T07:17:25.233",
+  "modified": "2026-12-06T17:16:45.907",
   "desc": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitization of the atts parameter, where sanitize_text_field() and esc_attr() fail to strip the ']' character, allowing shortcode attribute breakout before do_shortcode() execution. This makes it possible for unauthenticated attackers to execute code on the server. The only authorization gate is a nonce verified via check_ajax_referer(), but that nonce is emitted to every frontend page for anonymous visitors via wp_localize_script, rendering it ineffective as an access control.",
   "cvss": 9.8,
   "sev": "CRITICAL",
@@ -544742,12 +544742,14 @@
  "CVE-2026-132063": {
   "id": "CVE-2026-132063",
   "published": "2026-12-04T06:17:35.533",
-  "modified": "2026-12-04T16:23:38.603",
+  "modified": "2026-12-06T17:16:43.997",
   "desc": "The 2C2P Redirect API for WooCommerce WordPress plugin through 7.0.3 does not stop processing a payment callback whose checksum fails verification, and instead marks the targeted order as failed and then cancelled, allowing unauthenticated attackers to cancel any order that is not already completed, regardless of the payment method it used or whether a secret key is configured.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-284"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/762be070-c986-472c-a9de-e1ade1ad309e/"
@@ -555360,7 +555362,7 @@
  "CVE-2026-130149": {
   "id": "CVE-2026-130149",
   "published": "2026-12-05T03:19:44.723",
-  "modified": "2026-12-05T03:19:44.897",
+  "modified": "2026-12-06T17:16:43.683",
   "desc": "The GDPR Framework By Data443 plugin for WordPress is vulnerable to Arbitrary Comment Deletion in all versions up to, and including, 2.5.3. This is due to the plugin's `forget` action resolving the data-subject identity by reading the authenticated user's `user_email` field via `DataSubjectManager::getByLoggedInUser` and treating it as verified proof of ownership over all comments sharing that address, without confirming the user actually controls the email — a gap that is exploitable because WordPress Core's REST endpoint `POST /wp/v2/users/me` permits Subscribers to overwrite their own `user_email` with any arbitrary address without triggering the confirmation flow that `profile.php` enforces. The plugin's existing protections — a valid `gdpr_nonce` nonce, `manage_options` checks in `renderDeleteForm`, and `gdpr_is_forget_protected` — do not address this core flaw, allowing an authenticated attacker with Subscriber-level access or above to set their account email to a target guest's address, submit the Privacy Tools forget form, and cause `WordpressComments::deleteComments` to permanently delete every comment whose `comment_author_email` matches that address via `wp_delete_comment`. Exploitation requires the site's `gdpr_delete_action` option to be configured as `delete`, `delete_and_notify`, or `anonymize`, and the targeted email address must not be registered to another WordPress user account.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -556715,12 +556717,14 @@
  "CVE-2026-103328": {
   "id": "CVE-2026-103328",
   "published": "2026-12-05T06:16:41.187",
-  "modified": "2026-12-05T06:16:41.187",
+  "modified": "2026-12-06T17:16:41.883",
   "desc": "The WooCommerce WordPress plugin before 11.3.1 does not remove the plaintext password of newly registered customers from the background email jobs it queues when its deferred emails feature is enabled, leaving the password stored in the database for weeks after the email is sent and readable by users with the Shop Manager role and above.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 4.4,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-200"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/45c47a45-f8a0-47da-97b5-d987c905a99c/"
@@ -556731,12 +556735,14 @@
  "CVE-2026-116527": {
   "id": "CVE-2026-116527",
   "published": "2026-12-05T06:16:42.497",
-  "modified": "2026-12-05T06:16:42.497",
+  "modified": "2026-12-06T17:16:42.360",
   "desc": "The A2Reviews WordPress plugin before 1.3.0 does not properly verify authorization on its bootstrap command, relying on a signature derived from public information and an authorization code that is empty or absent in the default state, allowing unauthenticated attackers to create a WooCommerce REST API key with read and write access bound to an administrator.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 9.1,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-287"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/12ba2318-7cb6-4a5a-a92e-5cec3a62c335/"
@@ -556747,12 +556753,14 @@
  "CVE-2026-123045": {
   "id": "CVE-2026-123045",
   "published": "2026-12-05T06:16:42.587",
-  "modified": "2026-12-05T06:16:42.587",
+  "modified": "2026-12-06T17:16:43.387",
   "desc": "The Mori Chatbot WordPress plugin before 3.7.4 does not correctly restrict a REST API authentication filter, disabling WordPress's REST nonce protection for the whole site and allowing unauthenticated attackers to perform any cookie-authenticated REST action, including creating a new administrator account, by tricking a logged-in administrator into opening a crafted page (CSRF).",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-352"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/8a627bf5-303d-4e2c-a1f8-ab5bed029c26/"
@@ -556763,12 +556771,14 @@
  "CVE-2026-137773": {
   "id": "CVE-2026-137773",
   "published": "2026-12-05T06:16:42.680",
-  "modified": "2026-12-05T06:16:42.680",
+  "modified": "2026-12-06T17:16:45.447",
   "desc": "The Quick Download Button WordPress plugin before 1.4.1 does not validate a user-supplied URL before redirecting to it on its public download page, allowing unauthenticated attackers to redirect visitors to arbitrary external sites.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 4.7,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-601"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/92748b86-d5f1-4d78-ae3e-3e8aff6d1213/"
@@ -556800,12 +556810,14 @@
  "CVE-2026-89272": {
   "id": "CVE-2026-89272",
   "published": "2026-12-05T06:16:43.523",
-  "modified": "2026-12-05T06:16:43.523",
+  "modified": "2026-12-06T17:16:50.200",
   "desc": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not perform authorization or nonce checks on one of its request handlers and does not sanitise request input used in a SQL statement, allowing unauthenticated attackers to reassign ownership of business listings and to extract sensitive data from the database via SQL injection.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+  "cwe": [
+   "CWE-89"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/918407a5-9284-4d45-b97c-1e8a64bb6eac/"
@@ -556816,12 +556828,14 @@
  "CVE-2026-89273": {
   "id": "CVE-2026-89273",
   "published": "2026-12-05T06:16:43.617",
-  "modified": "2026-12-05T06:16:43.617",
+  "modified": "2026-12-06T17:16:50.360",
   "desc": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not sanitise and escape a parameter before using it in a SQL query, allowing unauthenticated attackers to append additional SQL queries and extract sensitive information from the database.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-89"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/e723251c-e0d5-4310-8f29-710087d60dd9/"
@@ -556832,12 +556846,14 @@
  "CVE-2026-92988": {
   "id": "CVE-2026-92988",
   "published": "2026-12-05T06:16:43.710",
-  "modified": "2026-12-05T06:16:43.710",
+  "modified": "2026-12-06T17:16:50.683",
   "desc": "The SendPress Newsletters WordPress plugin through 1.26.1.20 does not sanitise a value taken from an unauthenticated request before using it in a SQL query, allowing unauthenticated attackers to extract data from the database through SQL injection.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-89"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/34e9fd72-abed-4778-ae2b-013499686316/"
@@ -556848,12 +556864,14 @@
  "CVE-2026-94248": {
   "id": "CVE-2026-94248",
   "published": "2026-12-05T06:16:43.803",
-  "modified": "2026-12-05T06:16:43.803",
+  "modified": "2026-12-06T17:16:50.847",
   "desc": "The Membership For WooCommerce WordPress plugin before 3.1.4 does not validate or restrict the data it deserialises from membership settings, allowing users with the contributor role and above to inject arbitrary PHP objects. No POP chain is present in the Membership For WooCommerce WordPress plugin before 3.1.4 itself, however one may be present in another Membership For WooCommerce WordPress plugin before 3.1.4 or  installed on the site, which could lead to remote code execution.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 6.6,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-502"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/6edc4ff4-7dd3-47a7-9c3b-9d4c659e4a4d/"
@@ -556948,7 +556966,7 @@
  "CVE-2026-137271": {
   "id": "CVE-2026-137271",
   "published": "2026-12-05T08:16:49.047",
-  "modified": "2026-12-05T08:16:49.290",
+  "modified": "2026-12-06T17:16:44.890",
   "desc": "The NEX-Forms – Ultimate WordPress Form Builder plugin for WordPress is vulnerable to SQL Injection via the 'search_params' parameter of the get_table_records AJAX action in all versions up to, and including, 9.3.4. This is due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query — the parameter is JSON-decoded after str_replace() strips every backslash added by esc_sql(), and the resulting array elements are interpolated between backtick identifier delimiters that esc_sql() does not escape, allowing an attacker to break out of the identifier context. This makes it possible for authenticated attackers, with Administrator-level access and above, to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -558478,7 +558496,7 @@
  "CVE-2026-137338": {
   "id": "CVE-2026-137338",
   "published": "2026-12-05T09:17:27.073",
-  "modified": "2026-12-05T09:17:27.327",
+  "modified": "2026-12-06T17:16:45.147",
   "desc": "The Advanced Form Integration plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 2.12.0 This is due to the adfoin_fluentaffiliate_create_affiliate() function resolving a target WordPress user from attacker-supplied form fields (user_id / user_email) and then calling update_user_meta() and wp_update_user() on that account without any capability, nonce, or ownership check — the plugin's own BuddyBoss integration enforces an ownership gate for the same pattern, confirming the omission is a defect. This makes it possible for unauthenticated attackers to overwrite the first_name, last_name, display_name, and user_url of any WordPress account (including administrators) and to create or modify a FluentAffiliate affiliate profile (status, rate_type, rate, group, payment_email, note, custom_param) attached to that account, enabling admin impersonation, SEO spam via the profile website URL, and redirection of affiliate payouts to an attacker-controlled email.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -558498,7 +558516,7 @@
  "CVE-2026-137346": {
   "id": "CVE-2026-137346",
   "published": "2026-12-05T09:17:27.403",
-  "modified": "2026-12-05T09:17:27.603",
+  "modified": "2026-12-06T17:16:45.303",
   "desc": "The GeoDirectory – WP Business Directory Plugin and Classified Listings Directory plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.8.209 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to assign an arbitrary WordPress user ID — including an administrator — as the author of a frontend-submitted listing, attributing attacker-authored content to legitimate accounts and consuming the victim's listing quota. This is exploitable only when guest posting is enabled, as that feature causes the nonce to be rendered into the public add-listing form and registers the AJAX handler for unauthenticated users.",
   "cvss": 3.7,
   "sev": "LOW",
@@ -560346,7 +560364,7 @@
  "CVE-2026-142631": {
   "id": "CVE-2026-142631",
   "published": "2026-12-05T09:17:45.960",
-  "modified": "2026-12-05T09:17:46.117",
+  "modified": "2026-12-06T17:16:46.077",
   "desc": "The Payment forms, Buy now buttons, and Invoicing System | GetPaid plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.8.68 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to overwrite the persisted billing address fields (first name, last name, address, city, state, ZIP, country, phone, company, company ID, and VAT number) of any registered WordPress user, including administrators, and create invoices attributed to that user. The overwrite occurs unconditionally at invoice save time via the getpaid_new_invoice hook, before any payment gateway step, so the billing record is corrupted even if no payment is completed.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -560498,7 +560516,7 @@
  "CVE-2025-14368": {
   "id": "CVE-2025-14368",
   "published": "2026-12-05T10:17:27.197",
-  "modified": "2026-12-05T10:17:28.283",
+  "modified": "2026-12-06T17:16:40.740",
   "desc": "The Archive plugin for WordPress is vulnerable to Missing Authorization in all versions up to, and including, 1.0.2 This is due to missing authorization checks in the archive_post_type function. This makes it possible for authenticated attackers, with Subscriber-level access and above, to archive arbitrary WordPress posts via the 'post' parameter.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -560558,7 +560576,7 @@
  "CVE-2026-118203": {
   "id": "CVE-2026-118203",
   "published": "2026-12-05T10:17:28.747",
-  "modified": "2026-12-05T10:17:28.910",
+  "modified": "2026-12-06T17:16:42.510",
   "desc": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 7.4.10 via the 'format' parameter. This makes it possible for unauthenticated attackers to extract the event owner's full name, WordPress username, email address, phone number, numeric user ID, and arbitrary user meta values — including third-party plugin secrets such as 2FA/TOTP secrets, per-user API keys, and WooCommerce billing data — via the #_CONTACTMETA{key} placeholder and fixed contact placeholders. Any published event on the site is sufficient to trigger disclosure; a single unauthenticated GET request with a crafted format parameter returns the targeted data in the HTTP response.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -560678,7 +560696,7 @@
  "CVE-2026-136895": {
   "id": "CVE-2026-136895",
   "published": "2026-12-05T10:17:31.027",
-  "modified": "2026-12-05T10:17:31.180",
+  "modified": "2026-12-06T17:16:44.750",
   "desc": "The Arigato Autoresponder and Newsletter plugin for WordPress is vulnerable to blind SQL Injection via the 'wpforms[fields][<name_field_id>][first] / [last]' parameter in all versions up to, and including, 2.7.2.8 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. Exploitation requires that the WPForms integration is configured and active within the plugin, and that the attacker has previously submitted a benign subscription through a published form containing a name field in order to pre-create the target login record and reach the vulnerable LIKE query branch.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -560933,7 +560951,7 @@
  "CVE-2026-140273": {
   "id": "CVE-2026-140273",
   "published": "2026-12-05T10:17:33.637",
-  "modified": "2026-12-05T10:17:33.797",
+  "modified": "2026-12-06T17:16:45.760",
   "desc": "The Booking for Appointments and Events Calendar – Amelia plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 2.4.15 via the 'id' parameter. This makes it possible for authenticated attackers, with subscriber-level access and above, to extract every other event attendee's email address, phone number, birthday, staff-only customer note, private custom-field answers, payment rows, and 10-character booking token from the cancel response. The exposed booking tokens can subsequently be reused unauthenticated to cancel or reject other attendees' bookings.",
   "cvss": 4.3,
   "sev": "MEDIUM",
@@ -561052,7 +561070,7 @@
  "CVE-2026-142640": {
   "id": "CVE-2026-142640",
   "published": "2026-12-05T10:17:34.797",
-  "modified": "2026-12-05T10:17:34.960",
+  "modified": "2026-12-06T17:16:46.253",
   "desc": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress function names — before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post.",
   "cvss": 9.8,
   "sev": "CRITICAL",
@@ -561072,7 +561090,7 @@
  "CVE-2026-142685": {
   "id": "CVE-2026-142685",
   "published": "2026-12-05T10:17:34.993",
-  "modified": "2026-12-05T10:17:35.157",
+  "modified": "2026-12-06T17:16:46.447",
   "desc": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `topic_count_scale_callback` shortcode attribute directly into the argument array passed to `wp_tag_cloud()` without any `function_exists()`, `is_callable()`, or allowlist check — a validation step that is present in the widget's own `update()` method in `class-ew-tags.php` but was omitted from the shortcode handler. WordPress core's `wp_generate_tag_cloud()` then executes `call_user_func($args['topic_count_scale_callback'], $tag->count)`, invoking any named PHP function with a taxonomy term's post count as the first integer argument. This makes it possible for unauthenticated attackers to supply `topic_count_scale_callback=wp_set_auth_cookie` and arrange for a taxonomy term whose count matches a target user's ID — such as user ID 1 for the default administrator — causing WordPress to mint and set valid authentication cookies for that account, granting the attacker full administrative access. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.",
   "cvss": 9.8,
   "sev": "CRITICAL",
@@ -561209,7 +561227,7 @@
  "CVE-2026-92711": {
   "id": "CVE-2026-92711",
   "published": "2026-12-05T10:17:36.460",
-  "modified": "2026-12-05T10:17:36.620",
+  "modified": "2026-12-06T17:16:50.517",
   "desc": "The Events Manager – Calendar, Bookings, Tickets, and more! plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and including, 7.4.3 via the POST /wp-json/events-manager/v1/media REST endpoint. This is due to the endpoint's permission callback only verifying the generic 'upload_files' capability, and the underlying Service::upload_media() and resolve_attachment_id() flow accepting an attacker-controlled 'id' / 'attachment_id' parameter without a current_user_can('edit_post', $id) or ownership check before passing that ID to wp_update_post() and update_post_meta(). This makes it possible for authenticated attackers, with Author-level access and above, to modify arbitrary attachment posts owned by other users — including administrators — by changing post_title, post_excerpt (caption), post_content (description), post_parent, and the _wp_attachment_image_alt meta.",
   "cvss": 4.3,
   "sev": "MEDIUM",
@@ -561229,7 +561247,7 @@
  "CVE-2026-96610": {
   "id": "CVE-2026-96610",
   "published": "2026-12-05T10:17:36.660",
-  "modified": "2026-12-05T10:17:36.820",
+  "modified": "2026-12-06T17:16:51.023",
   "desc": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to generic SQL Injection via 'scope[name]' Parameter in all versions up to, and including, 7.4.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for authenticated attackers, with subscriber-level access and above, to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The vulnerability is reachable via both the /wp-json/events-manager/v1/events and /wp-json/events-manager/v1/bookings REST API routes, each protected only by the bare is_user_logged_in permission callback.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -565340,7 +565358,7 @@
  "CVE-2025-71479": {
   "id": "CVE-2025-71479",
   "published": "2026-12-06T01:17:10.143",
-  "modified": "2026-12-06T01:17:10.320",
+  "modified": "2026-12-06T15:16:41.190",
   "desc": "pyLoad before 0.5.0b3.dev89 contains a log injection vulnerability in the /json/add_package API because newline characters in the add_name parameter are not escaped when the 'Added package' log entry is written. Authenticated users with add packages permission can embed newline-delimited fake entries in a package name to inject arbitrary forged lines into pyLoad's logs.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -567024,7 +567042,7 @@
  "CVE-2026-145664": {
   "id": "CVE-2026-145664",
   "published": "2026-12-06T01:18:29.770",
-  "modified": "2026-12-06T01:18:29.910",
+  "modified": "2026-12-06T15:16:42.710",
   "desc": "pyLoad before 0.5.0b3.dev103 contains a server-side request forgery vulnerability in the XDCC downloader that connects a raw TCP socket to an unvalidated IP from a DCC SEND message. An authenticated user with ADD permission can submit an xdcc:// URL to an attacker-controlled IRC server that replies with any internal IP, letting pyLoad probe internal services and capture connection banners.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -567043,7 +567061,7 @@
  "CVE-2026-145665": {
   "id": "CVE-2026-145665",
   "published": "2026-12-06T01:18:29.963",
-  "modified": "2026-12-06T01:18:30.113",
+  "modified": "2026-12-06T15:16:42.880",
   "desc": "pyLoad before 0.5.0b3.dev102 contains an improper handling of highly compressed data vulnerability that allows remote attackers to exhaust disk space through unbounded archive extraction. Attackers can trick victims into downloading small nested zip bombs that the ExtractArchive addon recursively extracts without size, depth, or free-space checks, filling the storage volume and crashing pyLoad.",
   "cvss": 6.0,
   "sev": "MEDIUM",
@@ -567062,8 +567080,8 @@
  "CVE-2026-145666": {
   "id": "CVE-2026-145666",
   "published": "2026-12-06T01:18:30.163",
-  "modified": "2026-12-06T01:18:30.313",
-  "desc": "pyLoad before 0.5.0b3.dev102 contains a server-side request forgery vulnerability in SafeAiaChaser because is_global_host() validates only IPv4 addresses and never pins them. Authenticated users can submit HTTPS links whose certificate AIA CA-issuers URI uses private AAAA records or DNS rebinding to send blind requests to internal hosts.",
+  "modified": "2026-12-06T15:16:43.047",
+  "desc": "pyLoad before 0.5.0b3.dev102 contains a server-side request forgery vulnerability in SafeAiaChaser because its is_global_host() check validates only IPv4 addresses and never pins them. Authenticated users can submit HTTPS links whose certificate AIA CA-issuers URI uses private AAAA records or DNS rebinding to send blind requests to internal hosts.",
   "cvss": 5.3,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -567081,7 +567099,7 @@
  "CVE-2026-145667": {
   "id": "CVE-2026-145667",
   "published": "2026-12-06T01:18:30.360",
-  "modified": "2026-12-06T01:18:30.520",
+  "modified": "2026-12-06T15:16:43.247",
   "desc": "pyLoad (pyload-ng) before 0.5.0b3.dev102 preserves setuid/setgid mode bits on extracted regular files because UnTar._safe_extractall calls tarfile.extractall without a filter argument, which defaults to fully_trusted on Python 3.9-3.13. Attackers can deliver a crafted tar download that ExtractArchive extracts with setuid intact, leaving a setuid-root binary on root-run instances that enables local privilege escalation.",
   "cvss": 7.7,
   "sev": "HIGH",
@@ -567100,7 +567118,7 @@
  "CVE-2026-145668": {
   "id": "CVE-2026-145668",
   "published": "2026-12-06T01:18:30.567",
-  "modified": "2026-12-06T01:18:30.717",
+  "modified": "2026-12-06T15:16:43.413",
   "desc": "pyLoad from 0.5.0b3.dev1 before 0.5.0b3.dev102 contains an improper authorization vulnerability that allows any authenticated user to verify administrator credentials through the getUserData and get_userdata API endpoints. Attackers holding zero permission bits can brute-force the admin password without lockout, rotating X-Forwarded-For to bypass rate limiting and take over the administrator account.",
   "cvss": 8.6,
   "sev": "HIGH",
@@ -567233,12 +567251,14 @@
  "CVE-2026-104640": {
   "id": "CVE-2026-104640",
   "published": "2026-12-06T06:17:13.310",
-  "modified": "2026-12-06T06:17:13.310",
+  "modified": "2026-12-06T17:16:42.060",
   "desc": "The Gutenberg Block Editor Toolkit  WordPress plugin through 1.40.6 does not validate a user-supplied URL before using it in a server-side HTTP request and returns the response to the caller, allowing users with the Contributor role and above to perform SSRF attacks against internal services.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 4.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-918"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/dcd2bad3-a033-4253-aa43-172e58a60a1b/"
@@ -567249,12 +567269,14 @@
  "CVE-2026-111968": {
   "id": "CVE-2026-111968",
   "published": "2026-12-06T06:17:14.807",
-  "modified": "2026-12-06T06:17:14.807",
+  "modified": "2026-12-06T17:16:42.210",
   "desc": "The Mail Subscribe List WordPress plugin through 2.1.10 does not perform CSRF checks when updating its widget configuration or when importing subscribers, allowing attackers to make a logged-in administrator carry out those actions through a crafted request.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 4.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-352"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/3af21ef4-64ab-4663-b191-1e5c8c2de988/"
@@ -567265,12 +567287,14 @@
  "CVE-2026-118419": {
   "id": "CVE-2026-118419",
   "published": "2026-12-06T06:17:14.910",
-  "modified": "2026-12-06T06:17:14.990",
+  "modified": "2026-12-06T17:16:42.657",
   "desc": "The WP Directory Kit WordPress plugin before 1.6.5 does not restrict the URL scheme of its Elementor button widgets' links and gives request data precedence over the stored widget configuration, allowing unauthenticated attackers to replace a button's link with a javascript: URI through a cross-site request, leading to Reflected Cross-Site Scripting against any visitor, including an administrator, who then clicks the button.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/7251ce06-ad59-40cf-812f-7a4f07821f09/"
@@ -567281,12 +567305,14 @@
  "CVE-2026-119041": {
   "id": "CVE-2026-119041",
   "published": "2026-12-06T06:17:15.070",
-  "modified": "2026-12-06T06:17:15.070",
+  "modified": "2026-12-06T17:16:42.797",
   "desc": "The WP Crowdfunding WordPress plugin through 2.2.2 does not verify that a requested user profile is intended to be public before returning it, allowing unauthenticated attackers to disclose registered users' names and contact details, including email address, phone number, fax, website and biography, by supplying an arbitrary user ID.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-200"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/32ff07be-f52e-4ddb-9f34-b8dcea68221b/"
@@ -567297,12 +567323,14 @@
  "CVE-2026-128903": {
   "id": "CVE-2026-128903",
   "published": "2026-12-06T06:17:15.170",
-  "modified": "2026-12-06T06:17:15.170",
+  "modified": "2026-12-06T17:16:43.533",
   "desc": "The Social News Center WordPress plugin through 0.0.8 does not have authorisation and CSRF checks when saving its Instagram application credentials, allowing unauthenticated users to overwrite them.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-284"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/b091942e-443e-4e57-b6fa-2d10f2558be7/"
@@ -567313,12 +567341,14 @@
  "CVE-2026-132060": {
   "id": "CVE-2026-132060",
   "published": "2026-12-06T06:17:15.270",
-  "modified": "2026-12-06T06:17:15.270",
+  "modified": "2026-12-06T17:16:43.850",
   "desc": "The Webcomic WordPress plugin through 5.0.8 does not restrict the post statuses that can be requested through one of its AJAX actions available to unauthenticated users, allowing them to retrieve the artwork of draft, pending, scheduled and private comics.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-200"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/77ddb660-9232-46fc-befd-50e7bc4a09c7/"
@@ -567329,12 +567359,14 @@
  "CVE-2026-132067": {
   "id": "CVE-2026-132067",
   "published": "2026-12-06T06:17:15.370",
-  "modified": "2026-12-06T06:17:15.370",
+  "modified": "2026-12-06T17:16:44.167",
   "desc": "The Amazon Product in a Post Plugin WordPress plugin through 5.2.2 does not check authorisation or a nonce before deleting a custom button configuration, allowing unauthenticated attackers who know a button's name to delete it.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 3.7,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/1a7c1e0e-b5bf-4161-9428-9caed30e84af/"
@@ -567345,15 +567377,942 @@
  "CVE-2026-13141": {
   "id": "CVE-2026-13141",
   "published": "2026-12-06T06:17:15.460",
-  "modified": "2026-12-06T06:17:15.460",
+  "modified": "2026-12-06T17:16:45.607",
   "desc": "The Hostinger Tools WordPress plugin before 3.0.70 does not exclude a cloud authentication configuration file from its packaged release, leaving it in a publicly accessible directory and allowing unauthenticated users to disclose internal cloud infrastructure identifiers.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
-  "cwe": [],
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-200"
+  ],
   "products": [],
   "refs": [
    "https://wpscan.com/vulnerability/09d3ff4d-0f18-4143-ade3-0fae77363031/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-136104": {
+  "id": "CVE-2026-136104",
+  "published": "2026-12-06T09:18:36.727",
+  "modified": "2026-12-06T17:16:44.470",
+  "desc": "Deserialization of Untrusted Data vulnerability in ServMask, Inc All-in-One WP Migration all-in-one-wp-migration allows Object Injection.This issue affects All-in-One WP Migration: from n/a before 7.114.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-502"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/all-in-one-wp-migration/vulnerability/wordpress-all-in-one-wp-migration-plugin-7-114-php-object-injection-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145738": {
+  "id": "CVE-2026-145738",
+  "published": "2026-12-06T09:18:37.120",
+  "modified": "2026-12-06T09:18:37.120",
+  "desc": "The cweagans composer-patches (aka Composer Patches) plugin 2.0.0 for Composer allows local users to gain privileges by modifying patches stored in the /tmp/composer-patches or /tmp/patches directory.",
+  "cvss": 5.2,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:H/VA:L/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-379"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cweagans/composer-patches/issues/654"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145754": {
+  "id": "CVE-2026-145754",
+  "published": "2026-12-06T09:18:37.403",
+  "modified": "2026-12-06T09:18:37.403",
+  "desc": "less before 713 mishandles escape sequences. less -R is intended to filter escape sequences so that only safe or allow-listed ones reach the terminal. However, nesting an unsafe sequence inside an allowed one allows bypassing the filter, causing the unsafe sequence to reach the terminal and take effect. Whether the escape sequence is then honored depends on the terminal used. NOTE: this issue exists because of a CVE-2022-46663 regression.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-794"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/gwsw/less/commit/7590475ba0e060f6812dec1cef00233dcc9a5713"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145755": {
+  "id": "CVE-2026-145755",
+  "published": "2026-12-06T09:18:37.660",
+  "modified": "2026-12-06T09:18:37.660",
+  "desc": "The OpenSAML C++ library before 3.3.2, as used by the Shibboleth Service Provider (e.g., before 3.6.1 on Windows), combines message processing and security features in a way that lets an unauthenticated remote attacker submit forged SAML assertions to the SAML 2 Enhanced Client/Proxy (ECP) endpoint, which is enabled by default. The forged messages can appear to come from any trusted Identity Provider and contain any attacker-chosen data, letting the attacker create a session and bypass access controls on protected resources. A similar flaw in the SOAP endpoint(s) allows forged messages such as logout requests.",
+  "cvss": 9.1,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Red",
+  "cwe": [
+   "CWE-347"
+  ],
+  "products": [],
+  "refs": [
+   "https://codeberg.org/Shibboleth/cpp-opensaml/commit/ba8fb40945176567b50a01c77787f432ddb662cf",
+   "https://shibboleth.net/community/advisories/secadv_20261130.txt"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-136756": {
+  "id": "CVE-2026-136756",
+  "published": "2026-12-06T12:18:01.053",
+  "modified": "2026-12-06T12:18:01.053",
+  "desc": "Text::Minify::XS versions from 0.3.0 before 0.7.10 for Perl have a heap buffer overflow in minify on malformed UTF-8 when utf8 warnings are disabled.\n\nText::Minify::XS removes indentation and trailing whitespace from multi-line text.\n\nWith utf8 warnings disabled in the calling scope, a malformed byte decodes to a replacement character that takes more bytes to encode than were read, overflowing the output buffer, which is sized to the input. minify_utf8 is an alias for minify.\n\nThe fix for CVE-2026-7040 in version 0.7.8 rejects malformed UTF-8 only when perl reports a decoding error, which it does only when utf8 warnings are enabled.\n\nAn application that minifies untrusted text with utf8 warnings disabled, for example under \"no warnings\", allows heap corruption and a crash.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-122"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/robrwo/Text-Minify-XS/commit/49b8ace258f2089547e0e3c4ef343477b6a1910a.patch",
+   "https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes",
+   "https://www.cve.org/CVERecord?id=CVE-2026-7040"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145760": {
+  "id": "CVE-2026-145760",
+  "published": "2026-12-06T12:18:02.540",
+  "modified": "2026-12-06T12:18:02.540",
+  "desc": "Text::Minify::XS versions before 0.7.10 for Perl terminate the process when minify is called with a number or a reference.\n\nText::Minify::XS removes indentation and trailing whitespace from multi-line text.\n\nminify and minify_ascii read the argument's string buffer directly, without converting a number or reference first. For such an argument the pointer and length are meaningless, and the call exits with an \"Out of memory\" error, or crashes, which eval cannot catch. minify_utf8 is an alias for minify.\n\nAn attacker who can send a number or a JSON boolean where an application expects a string, for example in a JSON request body passed to minify, can terminate the process.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-843"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/robrwo/Text-Minify-XS/commit/3459af7081e697cd0149845038be22b3194f674f.patch",
+   "https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-135978": {
+  "id": "CVE-2026-135978",
+  "published": "2026-12-06T13:17:12.617",
+  "modified": "2026-12-06T13:17:13.697",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPExperts Quick Contact Form quick-contact-form allows Stored XSS.This issue affects Quick Contact Form: from n/a before 8.2.8.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/quick-contact-form/vulnerability/wordpress-quick-contact-form-plugin-8-2-8-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-136102": {
+  "id": "CVE-2026-136102",
+  "published": "2026-12-06T13:17:13.773",
+  "modified": "2026-12-06T13:17:13.930",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Kubio AI Page Builder kubio allows Stored XSS.This issue affects Kubio AI Page Builder: from n/a before 1.0.121.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/kubio/vulnerability/wordpress-kubio-ai-page-builder-plugin-1-0-121-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-136111": {
+  "id": "CVE-2026-136111",
+  "published": "2026-12-06T13:17:13.963",
+  "modified": "2026-12-06T17:16:44.610",
+  "desc": "Missing Authorization vulnerability in Liquid Web, LLC Orderable orderable allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Orderable: from n/a through 1.21.2.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/orderable/vulnerability/wordpress-orderable-plugin-1-21-2-broken-access-control-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137890": {
+  "id": "CVE-2026-137890",
+  "published": "2026-12-06T13:17:14.177",
+  "modified": "2026-12-06T13:17:14.350",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Vertice vertice allows Stored XSS.This issue affects Vertice: from n/a before 1.0.111.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/theme/vertice/vulnerability/wordpress-vertice-theme-1-0-111-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137891": {
+  "id": "CVE-2026-137891",
+  "published": "2026-12-06T13:17:14.380",
+  "modified": "2026-12-06T13:17:14.547",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Mistify mistify allows Stored XSS.This issue affects Mistify: from n/a before 1.0.40.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/theme/mistify/vulnerability/wordpress-mistify-theme-1-0-40-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137892": {
+  "id": "CVE-2026-137892",
+  "published": "2026-12-06T13:17:14.587",
+  "modified": "2026-12-06T13:17:14.737",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Rufous rufous allows Stored XSS.This issue affects Rufous: from n/a before 1.0.92.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/theme/rufous/vulnerability/wordpress-rufous-theme-1-0-92-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137983": {
+  "id": "CVE-2026-137983",
+  "published": "2026-12-06T13:17:14.770",
+  "modified": "2026-12-06T13:17:14.913",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Teluro teluro allows Stored XSS.This issue affects Teluro: from n/a before 1.0.81.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/theme/teluro/vulnerability/wordpress-teluro-theme-1-0-81-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137984": {
+  "id": "CVE-2026-137984",
+  "published": "2026-12-06T13:17:14.950",
+  "modified": "2026-12-06T13:17:15.100",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Silverstorm silverstorm allows Stored XSS.This issue affects Silverstorm: from n/a before 1.0.43.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/theme/silverstorm/vulnerability/wordpress-silverstorm-theme-1-0-43-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138323": {
+  "id": "CVE-2026-138323",
+  "published": "2026-12-06T13:17:15.130",
+  "modified": "2026-12-06T13:17:15.277",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Arraytics WPCafe wp-cafe allows Stored XSS.This issue affects WPCafe: from n/a before 3.1.1.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/wp-cafe/vulnerability/wordpress-wpcafe-plugin-3-1-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-141090": {
+  "id": "CVE-2026-141090",
+  "published": "2026-12-06T13:17:15.313",
+  "modified": "2026-12-06T13:17:15.460",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Iulia Cazan Latest Post Shortcode latest-post-shortcode allows Reflected XSS.This issue affects Latest Post Shortcode: from n/a through 14.3.0.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/latest-post-shortcode/vulnerability/wordpress-latest-post-shortcode-plugin-14-3-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-143986": {
+  "id": "CVE-2026-143986",
+  "published": "2026-12-06T13:17:15.513",
+  "modified": "2026-12-06T17:16:46.607",
+  "desc": "Missing Authorization vulnerability in Booking Activities Team Booking Activities booking-activities allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Booking Activities: from n/a before 1.19.10.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/booking-activities/vulnerability/wordpress-booking-activities-plugin-1-19-10-broken-access-control-vulnerability-2?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-143992": {
+  "id": "CVE-2026-143992",
+  "published": "2026-12-06T13:17:15.800",
+  "modified": "2026-12-06T17:16:46.740",
+  "desc": "Missing Authorization vulnerability in DynamiApps Frontend Admin by DynamiApps acf-frontend-form-element allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Frontend Admin by DynamiApps: from n/a before 3.30.5.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/acf-frontend-form-element/vulnerability/wordpress-frontend-admin-by-dynamiapps-plugin-3-30-5-broken-access-control-vulnerability-6?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-143993": {
+  "id": "CVE-2026-143993",
+  "published": "2026-12-06T13:17:15.997",
+  "modified": "2026-12-06T17:16:46.880",
+  "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WPFunnels Team Product Feed Manager best-woocommerce-feed allows Path Traversal.This issue affects Product Feed Manager: from n/a before 7.16.2.",
+  "cvss": 7.7,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/best-woocommerce-feed/vulnerability/wordpress-product-feed-manager-plugin-7-16-2-arbitrary-file-deletion-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144000": {
+  "id": "CVE-2026-144000",
+  "published": "2026-12-06T13:17:16.183",
+  "modified": "2026-12-06T13:17:16.327",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in DynamiApps Frontend Admin by DynamiApps acf-frontend-form-element allows Stored XSS.This issue affects Frontend Admin by DynamiApps: from n/a before 3.30.5.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/acf-frontend-form-element/vulnerability/wordpress-frontend-admin-by-dynamiapps-plugin-3-30-5-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144002": {
+  "id": "CVE-2026-144002",
+  "published": "2026-12-06T13:17:16.363",
+  "modified": "2026-12-06T13:17:16.510",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPManageNinja FluentCart fluent-cart allows DOM-Based XSS.This issue affects FluentCart: from n/a before 2.3.4.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/fluent-cart/vulnerability/wordpress-fluentcart-plugin-2-3-4-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144007": {
+  "id": "CVE-2026-144007",
+  "published": "2026-12-06T13:17:16.543",
+  "modified": "2026-12-06T17:16:47.020",
+  "desc": "Cross-Site Request Forgery (CSRF) vulnerability in EventPrime EventPrime eventprime-event-calendar-management allows Cross Site Request Forgery.This issue affects EventPrime: from n/a before 4.4.1.0.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/eventprime-event-calendar-management/vulnerability/wordpress-eventprime-plugin-4-4-1-0-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144008": {
+  "id": "CVE-2026-144008",
+  "published": "2026-12-06T13:17:16.740",
+  "modified": "2026-12-06T17:16:47.167",
+  "desc": "Cross-Site Request Forgery (CSRF) vulnerability in Arraytics WPCafe wp-cafe allows Cross Site Request Forgery.This issue affects WPCafe: from n/a before 3.1.1.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/wp-cafe/vulnerability/wordpress-wpcafe-plugin-3-1-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144009": {
+  "id": "CVE-2026-144009",
+  "published": "2026-12-06T13:17:16.917",
+  "modified": "2026-12-06T17:16:47.303",
+  "desc": "Cross-Site Request Forgery (CSRF) vulnerability in ThemeAtelier Chat Help chat-help allows Cross Site Request Forgery.This issue affects Chat Help: from n/a before 3.8.4.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/chat-help/vulnerability/wordpress-chat-help-plugin-3-8-4-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144016": {
+  "id": "CVE-2026-144016",
+  "published": "2026-12-06T13:17:17.097",
+  "modified": "2026-12-06T13:17:17.240",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pektsekye Simple Product Options for WooCommerce product-options-for-woocommerce allows Stored XSS.This issue affects Simple Product Options for WooCommerce: from n/a before 1.0.2.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/product-options-for-woocommerce/vulnerability/wordpress-simple-product-options-for-woocommerce-plugin-1-0-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144021": {
+  "id": "CVE-2026-144021",
+  "published": "2026-12-06T13:17:17.280",
+  "modified": "2026-12-06T13:17:17.570",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in weDevs Appsero Helper appsero-helper allows Reflected XSS.This issue affects Appsero Helper: from n/a before 1.3.7.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/appsero-helper/vulnerability/wordpress-appsero-helper-plugin-1-3-7-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144026": {
+  "id": "CVE-2026-144026",
+  "published": "2026-12-06T13:17:17.607",
+  "modified": "2026-12-06T17:16:47.447",
+  "desc": "Cross-Site Request Forgery (CSRF) vulnerability in WP Travel Engine WP Travel Engine wp-travel-engine allows Cross Site Request Forgery.This issue affects WP Travel Engine: from n/a before 6.9.2.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/wp-travel-engine/vulnerability/wordpress-wp-travel-engine-plugin-6-9-2-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144030": {
+  "id": "CVE-2026-144030",
+  "published": "2026-12-06T13:17:17.793",
+  "modified": "2026-12-06T13:17:17.943",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovations Nexter Extension nexter-extension allows Reflected XSS.This issue affects Nexter Extension: from n/a before 4.9.4.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/nexter-extension/vulnerability/wordpress-nexter-extension-plugin-4-9-4-cross-site-scripting-xss-vulnerability-3?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144031": {
+  "id": "CVE-2026-144031",
+  "published": "2026-12-06T13:17:17.980",
+  "modified": "2026-12-06T13:17:18.137",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovations Nexter Extension nexter-extension allows Reflected XSS.This issue affects Nexter Extension: from n/a before 4.9.4.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/nexter-extension/vulnerability/wordpress-nexter-extension-plugin-4-9-4-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144180": {
+  "id": "CVE-2026-144180",
+  "published": "2026-12-06T13:17:18.170",
+  "modified": "2026-12-06T13:17:18.340",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Fifu Featured Image from URL (FIFU) Premium fifu-premium allows Reflected XSS.This issue affects Featured Image from URL (FIFU) Premium: from n/a through 7.1.9.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/fifu-premium/vulnerability/wordpress-featured-image-from-url-fifu-premium-plugin-7-1-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145604": {
+  "id": "CVE-2026-145604",
+  "published": "2026-12-06T15:16:42.280",
+  "modified": "2026-12-06T15:16:42.280",
+  "desc": "Builderz Labs Mission Control 2.1.0 before 2.4.0 contains an authorization bypass vulnerability that allows agent API keys to access other agents because the files, diagnostics and attribution routes under /api/agents/[id]/ omit requireAgentSelfAccess() checks. Attackers holding one agent's key can read another same-workspace agent's files, task history and errors, and operator-scoped keys can overwrite its files, persona and working memory.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/builderz-labs/mission-control/commit/9be15bb260a769bbf61e5e6cea60d976909a6fd1",
+   "https://github.com/builderz-labs/mission-control/pull/1036",
+   "https://github.com/builderz-labs/mission-control/releases/tag/v2.4.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145649": {
+  "id": "CVE-2026-145649",
+  "published": "2026-12-06T15:16:42.500",
+  "modified": "2026-12-06T15:16:42.500",
+  "desc": "JeecgBoot before 3.9.6 fails to limit verification attempts for the 6-digit SMS code in the anonymous password-reset flow, allowing unauthenticated attackers to brute force reset codes. Attackers knowing a victim's username and phone number can submit unlimited smscode guesses to /sys/user/passwordChange within the 600-second window to reset passwords and take over administrator accounts.",
+  "cvss": 9.1,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-307"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/jeecgboot/JeecgBoot/blob/v3.9.5/jeecg-boot/jeecg-module-system/jeecg-system-biz/src/main/java/org/jeecg/modules/system/controller/SysUserController.java#L1343-L1383",
+   "https://github.com/jeecgboot/JeecgBoot/commit/22666de2ce01512c212ec26e68a4df0222b3dc76",
+   "https://github.com/jeecgboot/JeecgBoot/releases/tag/v3.9.6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145669": {
+  "id": "CVE-2026-145669",
+  "published": "2026-12-06T15:16:43.603",
+  "modified": "2026-12-06T15:16:43.603",
+  "desc": "JeecgBoot before 3.9.6 contains a missing authorization vulnerability in OnlineBaseExtAPIController that allows low-privileged authenticated users to bypass per-form authorization on /online/api endpoints. Attackers can call queryAllDataByTableName, cgformDeleteDataByCode, crazyForm, and cgreportGetData to read, insert, update, or delete business data in any online form.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/jeecgboot/JeecgBoot/blob/v3.9.6/jeecg-boot/jeecg-boot-base-core/src/main/java/org/jeecg/config/firewall/interceptor/InnerApiGuardInterceptor.java",
+   "https://github.com/jeecgboot/JeecgBoot/commit/1ccce9d6aa393dc297a70dfc08ee831f6b4dd840",
+   "https://github.com/jeecgboot/JeecgBoot/releases/tag/v3.9.6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145670": {
+  "id": "CVE-2026-145670",
+  "published": "2026-12-06T15:16:43.817",
+  "modified": "2026-12-06T15:16:43.817",
+  "desc": "MediaMTX 0.23.0 before 1.21.4 contains a credential disclosure vulnerability that allows callers with Control API access to read stored secrets through configuration responses. Attackers can retrieve hlsCDNSecret, WebRTC ICE credentials, SRT passphrases, WHEP/WHIP bearer tokens and URL-embedded credentials to access HLS streams or external services.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-522"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/bluenviron/mediamtx/blob/v1.21.3/internal/conf/redact.go",
+   "https://github.com/bluenviron/mediamtx/pull/6482",
+   "https://github.com/bluenviron/mediamtx/pull/6483"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145677": {
+  "id": "CVE-2026-145677",
+  "published": "2026-12-06T15:16:44.067",
+  "modified": "2026-12-06T15:16:44.067",
+  "desc": "CodeIgniter4 4.0.0 through 4.7.6 contains a cross-site scripting vulnerability in anchor(), anchor_popup() and mailto() in system/Helpers/url_helper.php, which do not escape URL or e-mail values. Attackers can supply URLs or e-mail addresses containing quotes to break out of href attributes or the onclick window.open() string, executing script in users' browsers.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/codeigniter4/CodeIgniter4/blob/v4.7.6/system/Helpers/url_helper.php#L154-L245",
+   "https://github.com/codeigniter4/CodeIgniter4/commit/7189b6cf17e533875a5d5154dc6f4e0fb4301e79",
+   "https://github.com/codeigniter4/CodeIgniter4/issues/10814"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145796": {
+  "id": "CVE-2026-145796",
+  "published": "2026-12-06T15:16:44.420",
+  "modified": "2026-12-06T15:16:44.420",
+  "desc": "Lcapy through 1.26 contains a code injection vulnerability that allows attackers to execute Python code by supplying crafted component values in netlist files parsed by lcapy.sym.parse. Attackers can embed a sympify call with an __import__ payload in a shared netlist to execute code with the loading user's privileges.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-95"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/mph-/lcapy/blob/V1.26/lcapy/sym.py",
+   "https://github.com/mph-/lcapy/commit/5db01dc004b543decad41f553bcaebc1d3b02185",
+   "https://github.com/mph-/lcapy/issues/175"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145797": {
+  "id": "CVE-2026-145797",
+  "published": "2026-12-06T15:16:44.630",
+  "modified": "2026-12-06T15:16:44.630",
+  "desc": "Pi-hole FTL 6.8 with Pi-hole Core before 6.6 contains an SQL injection vulnerability that allows authenticated admins to execute OS commands as the pihole user via the files.gravity setting. Attackers can set a single-quoted payload through PATCH /api/config and trigger gravity, injecting SQL that calls the sqlite3 edit() function to run system commands.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pi-hole/FTL/blob/v6.8/src/config/validator.c#L319-L347",
+   "https://github.com/pi-hole/FTL/commit/8687f0af86e0bc1e0f825a39a929f07a83f8bdac",
+   "https://github.com/pi-hole/FTL/releases/tag/v6.9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145798": {
+  "id": "CVE-2026-145798",
+  "published": "2026-12-06T15:16:44.883",
+  "modified": "2026-12-06T15:16:44.883",
+  "desc": "DjVuLibre through 3.5.30.1 contains an uncontrolled recursion vulnerability in DjVuDocument::process_threqs() that allows attackers to crash applications by supplying a corrupt TH44 thumbnail chunk. Attackers can trick users into opening or browsing a folder containing a crafted .djvu file, exhausting the stack and crashing viewers or thumbnailers like evince-thumbnailer.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-674"
+  ],
+  "products": [],
+  "refs": [
+   "https://sourceforge.net/p/djvu/bugs/372/",
+   "https://sourceforge.net/p/djvu/djvulibre-git/ci/68d71aaf9e07091cb7b7443b2dab91891e4d99b9/",
+   "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/DjVuDocument.cpp"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145799": {
+  "id": "CVE-2026-145799",
+  "published": "2026-12-06T15:16:45.090",
+  "modified": "2026-12-06T15:16:45.090",
+  "desc": "DjVuLibre through 3.5.30.1 contains an infinite loop vulnerability in DjVuMessageLite::InsertArg() that allows attackers to cause denial of service via crafted DjVu files. Attackers can embed an INCL chunk naming a missing component containing \"%0!\", causing ddjvuapi-based viewers and thumbnailers to hang at 100% CPU.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://sourceforge.net/p/djvu/bugs/373/",
+   "https://sourceforge.net/p/djvu/djvulibre-git/ci/5099075399386c6878e29cc925003ca9c963d4ad/",
+   "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/DjVuMessageLite.cpp"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145800": {
+  "id": "CVE-2026-145800",
+  "published": "2026-12-06T15:16:45.303",
+  "modified": "2026-12-06T15:16:45.303",
+  "desc": "gensio 2.8.15 and 3.0.0 through 3.0.4 contain a heap buffer overflow vulnerability in the msgdelim filter in lib/gensio_msgdelim.c that allows unauthenticated remote peers to write past the read buffer due to a CRC size mismatch. Attackers can send a message 2 bytes longer than readbuf to overwrite heap chunk metadata before CRC validation, causing the process to abort when the filter is freed.",
+  "cvss": 8.2,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-131"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cminyard/gensio/blob/v3.0.4/lib/gensio_msgdelim.c#L479-L491",
+   "https://github.com/cminyard/gensio/commit/87a40f29ded1aab54787b553fa939ea000ee8a0d",
+   "https://github.com/cminyard/gensio/releases/tag/v3.0.5"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145801": {
+  "id": "CVE-2026-145801",
+  "published": "2026-12-06T15:16:45.507",
+  "modified": "2026-12-06T15:16:45.507",
+  "desc": "gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 contains an integer underflow vulnerability in lib/gensio_mux.c that allows remote peers to read heap memory by closing a mux channel mid-write. Attackers can stall reading until a message is in flight then send MUX_CLOSE_CHANNEL, receiving up to 64 KB of heap memory before an assertion crash.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-191"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cminyard/gensio/blob/v3.0.4/lib/gensio_mux.c#L2449-L2464",
+   "https://github.com/cminyard/gensio/commit/fb51d16b01210f25e69324b58562deb0b306b2c4",
+   "https://github.com/cminyard/gensio/releases/tag/v3.0.5"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145802": {
+  "id": "CVE-2026-145802",
+  "published": "2026-12-06T15:16:45.730",
+  "modified": "2026-12-06T15:16:45.730",
+  "desc": "Repowise 0.57.0 through 0.63.0 contains a missing object-level authorization check in get_page() that allows repository-scoped token holders to read pages from other repositories. Attackers supply an in-scope repo_id query value with a predictable page id to read wiki pages, summaries and metadata of out-of-scope repositories.",
+  "cvss": 2.3,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/repowise-dev/repowise/blob/v0.63.0/packages/server/src/repowise/server/routers/pages.py#L373-L391",
+   "https://github.com/repowise-dev/repowise/issues/6992",
+   "https://github.com/repowise-dev/repowise/releases/tag/v0.63.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145803": {
+  "id": "CVE-2026-145803",
+  "published": "2026-12-06T15:16:45.950",
+  "modified": "2026-12-06T15:16:45.950",
+  "desc": "ACF Frontend Admin 3.30.2 before 3.30.6 contains a missing authorization vulnerability in the add_user branch of main/frontend/forms/actions/user.php that lets authenticated users assign privileged roles. Logged-in Subscribers can submit a new-user form configured with a privileged New User Role, bypassing the downgrade check, to create Editor accounts with publishing capabilities.",
+  "cvss": 7.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://plugins.trac.wordpress.org/browser/acf-frontend-form-element/tags/3.30.4/main/frontend/forms/actions/user.php",
+   "https://plugins.trac.wordpress.org/changeset/3846561",
+   "https://wordpress.org/plugins/acf-frontend-form-element/#developers"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145804": {
+  "id": "CVE-2026-145804",
+  "published": "2026-12-06T15:16:46.153",
+  "modified": "2026-12-06T15:16:46.153",
+  "desc": "Itthinx Affiliates WordPress plugin before 7.2.0 contains a cross-site request forgery vulnerability in Affiliates_Totals::view() that processes action=close_referrals GET requests without nonce verification. Attackers can induce a logged-in administrator to load a crafted URL with step=2 to bulk close affiliate referrals, disrupting referral and payout records.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/itthinx/affiliates/blob/7.1.0/lib/core/class-affiliates-totals.php#L50-L69",
+   "https://github.com/itthinx/affiliates/commit/2331607ac23ed39be819d571eac5e4a5a481e657",
+   "https://github.com/itthinx/affiliates/releases/tag/7.2.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-107467": {
+  "id": "CVE-2026-107467",
+  "published": "2026-12-06T16:17:53.153",
+  "modified": "2026-12-06T16:17:53.343",
+  "desc": "The Bluetooth Mesh Firmware Distribution Server handles Receivers Get in handle_receivers_get() (subsys/bluetooth/mesh/dfd_srv.c). This handler limits the number of returned entries with MIN(cnt, srv->target_cnt - first), where first is the First Index taken from the message. When first is greater than srv->target_cnt, the subtraction is negative after integer promotion. The MIN() macro then returns that negative value, and storing it in the uint16_t cnt wraps it to a large count. The loop then reads srv->targets[first + i] with no bound other than the response buffer's tailroom.\n\nAny mesh node holding an application key bound to the Firmware Distribution Server model can trigger this. Within radio or relay range, it sends a 4-byte Receivers Get message whose First Index is beyond the current receiver count. For example, any non-zero index when no receivers are configured, which is the default state. Because First Index can be as large as 65535, the reads can land up to roughly 1.3 MB past the targets array (with the default CONFIG_BT_MESH_DFD_SRV_TARGETS_MAX of 8).\n\nThe server copies bit fields from the out-of-bounds memory into the Receivers List response and sends it to the requester. This leaks fragments of adjacent device RAM. A large index can also make the read hit unmapped or protected memory and fault, crashing the distributor node. The fix sends an empty list when First Index is out of range, as the Mesh DFU specification requires.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H",
+  "cwe": [
+   "CWE-125",
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/272d92d21d5f5de37a18f525c92c95cccfb8aa1d",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-4g7f-2gp9-3mrg"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-107468": {
+  "id": "CVE-2026-107468",
+  "published": "2026-12-06T16:17:53.420",
+  "modified": "2026-12-06T16:17:53.580",
+  "desc": "The RFC 6528 initial sequence number (ISN) generator in the Zephyr TCP stack (subsys/net/ip/tcp.c, tcpv4_init_isn() / tcpv6_init_isn()) asked psa_hash_compute() for a SHA-256 digest into a 16-byte buffer and ignored the return status. SHA-256 needs 32 bytes, so the call always failed with PSA_ERROR_BUFFER_TOO_SMALL. With the built-in Mbed TLS / TF-PSA-Crypto driver, the output buffer is filled with '!' on failure, so the keyed hash term was the constant 0x21212121. With other PSA drivers the term was uninitialized stack contents. In both cases the ISN no longer depends on the secret key or on the connection four-tuple.\n\nAs a result, the ISN of every TCP connection (active and passive opens) was a constant plus a coarse uptime-derived counter (k_ticks_to_ns_floor32(k_uptime_ticks()) >> 6). This affects any build with CONFIG_NET_TCP and CONFIG_NET_TCP_ISN_RFC6528. That option is enabled by default whenever PSA_WANT_ALG_SHA_256 is selected, for example by the TLS ciphersuites, tls_credentials, mcumgr, updatehub, or the IPv6 privacy options. An off-path network attacker can learn the current counter phase by observing a single SYN-ACK from the device, then predict the sequence numbers of other connections.\n\nWith predictable ISNs, an off-path attacker can blind-spoof TCP connections from trusted source addresses, inject data into unencrypted TCP sessions, or reset established connections with in-window RST segments. This is the attack class RFC 6528 is meant to prevent. Sessions protected end to end (for example by TLS) are exposed only to connection resets. The fix sizes the buffer with PSA_HASH_LENGTH(), checks the PSA status, and falls back to sys_rand32_get() when the hash cannot be computed.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L",
+  "cwe": [
+   "CWE-252",
+   "CWE-330"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/f98adb866fc0b75a21dc649d0c1f31b389ac7eaf",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-vrhm-4557-8r42"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-107469": {
+  "id": "CVE-2026-107469",
+  "published": "2026-12-06T16:17:53.623",
+  "modified": "2026-12-06T16:17:53.760",
+  "desc": "The LwM2M client in subsys/net/lib/lwm2m enforces authorization in handle_request() only against the path in the CoAP request URI: the per-server access control list (CONFIG_LWM2M_ACCESS_CONTROL_ENABLE) and the LwM2M rule that a non-bootstrap server must not operate on the Security object (Object 0). The JSON, SenML JSON and SenML CBOR write handlers (do_write_op_json(), do_write_op_senml_json() and do_write_op_item()), however, take each record's target path from the payload (bn/n fields), overwrite msg->path with it, and create or write that path without re-checking access.\n\nA registered device-management server can therefore send a write (for example PUT to an object it may access, or a composite iPATCH whose request path is empty) carrying records that address /0/... or any object denied to it by the access control list. The only remaining gate, lwm2m_engine_validate_write_access(), checks static resource permissions, and Security object resources such as Server URI, Security Mode, keys and the Bootstrap-Server flag are writable, so the write succeeds.\n\nThis lets a device-management server overwrite the bootstrap and server credentials and URIs held in the Security object, persistently redirecting the device to an attacker-chosen server or breaking its connectivity, and lets one server bypass access control lists protecting objects belonging to another server in multi-server deployments. No memory corruption is involved.",
+  "cvss": 7.2,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/2bf47cedac7c5fa01bc1ed4f61f47b3d8a1167e5",
+   "https://github.com/zephyrproject-rtos/zephyr/commit/ef33979b69e0849759ed7ac99151bfc05f585b75",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-jf7q-pwp8-9cg8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-107470": {
+  "id": "CVE-2026-107470",
+  "published": "2026-12-06T16:17:53.807",
+  "modified": "2026-12-06T16:17:53.953",
+  "desc": "The WINC1500 Wi-Fi offload driver (drivers/wifi/winc1500/wifi_winc1500.c) keeps per-socket state in w1500_data.socket_data[], sized by CONFIG_WIFI_WINC1500_OFFLOAD_MAX_SOCKETS (default 2). The socket event callback winc1500_socket_cb() and the accept handler handle_socket_msg_accept() indexed this array with socket IDs reported by the WINC1500 firmware without any bounds check. In the accept handler, a negative (error) socket ID also fell through into the indexing path because the error branch did not return.\n\nThe firmware assigns the socket ID of each inbound TCP connection from its own pool of 7 TCP sockets, independent of the 2-entry Zephyr table. When an application runs a TCP server over the WINC1500 offloaded interface, a remote network peer that opens connections can cause the firmware to report an accepted socket ID of 2 or higher. handle_socket_msg_accept() then memcpy()s a full struct socket_data past the end of socket_data[], and later receive callbacks and winc1500_recv()/winc1500_put() read and write further out-of-bounds state for that ID.\n\nThe out-of-bounds writes corrupt adjacent driver state, including w1500_data.iface and the scan_cb function pointer, as well as following static data, and the driver later calls through function pointers loaded from the corrupted memory. The written contents are mostly copies of the listening socket's state rather than attacker-chosen bytes, so the practical impact is memory corruption leading to a crash (remote denial of service), with integrity impact possible. A malicious or compromised WINC1500 module could also trigger the same out-of-bounds accesses with arbitrary socket IDs.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/9b032dd2275613a94c934acae2b4e919b683e355",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-m3ww-cpm9-p2xg"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-93466": {
+  "id": "CVE-2026-93466",
+  "published": "2026-12-06T16:17:55.530",
+  "modified": "2026-12-06T16:17:55.677",
+  "desc": "The BBRAM system call verifiers z_vrfy_bbram_read() and z_vrfy_bbram_write() in drivers/bbram/bbram_handlers.c validated the device object and the user buffer but never validated the caller-supplied offset and size. Range checking was left to the individual BBRAM drivers (bbram_emul, bbram_it8xxx2, bbram_npcx, bbram_rts5912, bbram_stm32, bbram_xec), which all use the check offset + size > capacity. That sum wraps for large offset values: with offset = SIZE_MAX - k + 1 and size = k + j (j no larger than the capacity), the sum wraps to j, the check passes, and the driver accesses base + offset, which wraps to k bytes below the BBRAM region.\n\nA user-mode thread that has been granted access to a BBRAM device object chooses both values, so k is bounded only by the size of the user buffer it supplies. Through bbram_read() the kernel copies that much memory from below the BBRAM window into the user buffer; through bbram_write() it copies attacker-controlled bytes over it. On the emulated driver that memory is kernel RAM: the reporter's proof of concept on qemu_x86 reads and overwrites a byte of an adjacent kernel MMIO pointer, and the kernel faults on its next use. On hardware it is the peripheral register space below the BBRAM window (on bbram_stm32, reached through a backup-register index that wraps below the register base). A user thread can therefore disclose and corrupt supervisor-only memory, and an access to an unmapped or side-effecting address in supervisor mode can raise a fatal fault.\n\nThe bbram syscalls are only present in the image when CONFIG_USERSPACE is enabled and bbram.h is emitted as a syscall header: in released versions this requires CONFIG_EMIT_ALL_SYSCALLS=y or an application-level zephyr_syscall_header() registration (without it a userspace build with BBRAM does not compile). In development builds after the header was registered by default, it applies to any CONFIG_USERSPACE build with a BBRAM driver.\n\nThe fix adds an overflow-safe range check against the device capacity (offset > capacity - size) in both syscall handlers before the driver is invoked: 8438d3b9c1a9 for the read path and c3ea409fc4a0 for the write path.",
+  "cvss": 7.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-125",
+   "CWE-190",
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zephyrproject-rtos/zephyr/commit/8438d3b9c1a939b91afa7a9a74beca4ca84e282a",
+   "https://github.com/zephyrproject-rtos/zephyr/commit/c3ea409fc4a0840283d305cfc148cdc16857be0a",
+   "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-727q-63v2-99pw"
   ],
   "kev": false,
   "epss": null
