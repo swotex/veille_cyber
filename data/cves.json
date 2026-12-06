@@ -497316,7 +497316,7 @@
  "CVE-2026-140394": {
   "id": "CVE-2026-140394",
   "published": "2026-12-01T15:18:04.590",
-  "modified": "2026-12-01T16:18:19.697",
+  "modified": "2026-12-05T18:17:11.857",
   "desc": "Hugo after 0.140.2 and before 0.170.0 contains a stored cross-site scripting vulnerability in the highlight shortcode and transform.Highlight template function, which write the wrapperClass option unescaped into the wrapping div's class attribute. Content authors can supply a wrapperClass value that closes the attribute and appends a script element, executing JavaScript in visitors' browsers under the site's origin.",
   "cvss": 5.1,
   "sev": "MEDIUM",
@@ -506954,7 +506954,7 @@
  "CVE-2026-81084": {
   "id": "CVE-2026-81084",
   "published": "2026-12-02T09:17:12.620",
-  "modified": "2026-12-03T05:19:13.777",
+  "modified": "2026-12-05T23:18:41.883",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Validation of Certificate with Host Mismatch vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Command execution.",
   "cvss": 7.1,
   "sev": "HIGH",
@@ -507134,7 +507134,7 @@
  "CVE-2026-81107": {
   "id": "CVE-2026-81107",
   "published": "2026-12-02T09:17:13.957",
-  "modified": "2026-12-03T05:19:14.633",
+  "modified": "2026-12-05T23:18:42.097",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Script injection.",
   "cvss": 8.4,
   "sev": "HIGH",
@@ -507948,7 +507948,7 @@
  "CVE-2026-81117": {
   "id": "CVE-2026-81117",
   "published": "2026-12-02T10:17:22.113",
-  "modified": "2026-12-03T05:19:15.500",
+  "modified": "2026-12-05T23:18:42.277",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Selection of Less-Secure Algorithm During Negotiation ('Algorithm Downgrade') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
   "cvss": 7.1,
   "sev": "HIGH",
@@ -508038,7 +508038,7 @@
  "CVE-2026-81122": {
   "id": "CVE-2026-81122",
   "published": "2026-12-02T10:17:22.787",
-  "modified": "2026-12-03T05:19:15.947",
+  "modified": "2026-12-05T23:18:42.460",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Script injection.",
   "cvss": 6.3,
   "sev": "MEDIUM",
@@ -508368,7 +508368,7 @@
  "CVE-2026-18764": {
   "id": "CVE-2026-18764",
   "published": "2026-12-02T11:17:37.970",
-  "modified": "2026-12-03T05:19:11.290",
+  "modified": "2026-12-05T23:18:35.897",
   "desc": "Zohocorp ManageEngine ADManager Plus version below 8042 was affected by an authenticated command injection vulnerability, allowing users with Custom Functions privileges to execute arbitrary system commands.",
   "cvss": 8.2,
   "sev": "HIGH",
@@ -511833,7 +511833,7 @@
  "CVE-2026-137330": {
   "id": "CVE-2026-137330",
   "published": "2026-12-02T17:17:25.510",
-  "modified": "2026-12-04T05:19:05.413",
+  "modified": "2026-12-05T23:18:32.963",
   "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
   "cvss": 9.3,
   "sev": "CRITICAL",
@@ -519478,7 +519478,7 @@
  "CVE-2026-119106": {
   "id": "CVE-2026-119106",
   "published": "2026-12-03T02:18:50.697",
-  "modified": "2026-12-04T05:18:45.643",
+  "modified": "2026-12-05T23:18:28.967",
   "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
   "cvss": 9.8,
   "sev": "CRITICAL",
@@ -519568,7 +519568,7 @@
  "CVE-2026-121838": {
   "id": "CVE-2026-121838",
   "published": "2026-12-03T02:18:51.420",
-  "modified": "2026-12-04T05:18:52.610",
+  "modified": "2026-12-05T23:18:30.400",
   "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a local attacker to execute arbitrary code due to untrusted search path.",
   "cvss": 6.7,
   "sev": "MEDIUM",
@@ -520182,7 +520182,7 @@
  "CVE-2026-120068": {
   "id": "CVE-2026-120068",
   "published": "2026-12-03T03:18:40.883",
-  "modified": "2026-12-04T05:18:48.290",
+  "modified": "2026-12-05T23:18:29.143",
   "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality.",
   "cvss": 8.1,
   "sev": "HIGH",
@@ -520272,7 +520272,7 @@
  "CVE-2026-120078": {
   "id": "CVE-2026-120078",
   "published": "2026-12-03T03:18:41.583",
-  "modified": "2026-12-04T05:18:50.630",
+  "modified": "2026-12-05T23:18:29.420",
   "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an authorization bypass resulting from improper enforcement of administrator-only code execution policies on stored workflow definitions.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -520362,7 +520362,7 @@
  "CVE-2026-120601": {
   "id": "CVE-2026-120601",
   "published": "2026-12-03T03:18:42.283",
-  "modified": "2026-12-04T05:18:51.430",
+  "modified": "2026-12-05T23:18:30.140",
   "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525132,7 +525132,7 @@
  "CVE-2026-41866": {
   "id": "CVE-2026-41866",
   "published": "2026-12-03T08:17:37.643",
-  "modified": "2026-12-04T05:19:09.520",
+  "modified": "2026-12-05T23:18:36.070",
   "desc": "Symlink entries in a ZIP archive were created by archive.unzip without validating that their targets stayed inside the extraction directory. An eauth user with permission to call archive.unzip or archive.extracted and who can supply a crafted ZIP file can create arbitrary symlinks on a minion, which can lead to file reads or writes outside the extraction directory.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525151,7 +525151,7 @@
  "CVE-2026-41867": {
   "id": "CVE-2026-41867",
   "published": "2026-12-03T08:17:37.763",
-  "modified": "2026-12-04T05:19:09.877",
+  "modified": "2026-12-05T23:18:36.247",
   "desc": "clean_path() normalized paths before resolving symlinks, which let a symlink survive and bypass the directory boundary check. virtualenv.get_distribution_path() guarded its distribution parameter with a keyword blocklist that could be bypassed. An authenticated eauth user with permission to call virtualenv functions can inject and execute arbitrary Python code as the salt-minion process user.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525187,7 +525187,7 @@
  "CVE-2026-47796": {
   "id": "CVE-2026-47796",
   "published": "2026-12-03T08:17:38.000",
-  "modified": "2026-12-04T05:19:10.107",
+  "modified": "2026-12-05T23:18:38.610",
   "desc": "network.get_route, network.get_bufsize, and network.mod_bufsize built shell commands by interpolating user-supplied arguments (ip, iface). An authenticated user with Salt master access or eauth permission for network.* functions can run arbitrary shell commands with the privileges of the salt-minion process.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -525205,7 +525205,7 @@
  "CVE-2026-47797": {
   "id": "CVE-2026-47797",
   "published": "2026-12-03T08:17:38.120",
-  "modified": "2026-12-04T05:19:10.347",
+  "modified": "2026-12-05T23:18:38.943",
   "desc": "rpm_lowpkg.diff interpolated the package_path and path parameters directly into a shell command without sanitization. An authenticated user with Salt master access or eauth permission for rpm_lowpkg.diff can run arbitrary shell commands with the privileges of the salt-minion process.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -525223,7 +525223,7 @@
  "CVE-2026-47798": {
   "id": "CVE-2026-47798",
   "published": "2026-12-03T08:17:38.240",
-  "modified": "2026-12-04T05:19:10.560",
+  "modified": "2026-12-05T23:18:39.130",
   "desc": "The eauth token directory was created world-listable (mode 0755). Each token file is named with the bearer token value, so the directory listing exposes valid tokens. Any local user on the Salt master can enumerate valid eauth tokens and use them to authenticate to the Salt API with the permissions of the token's original owner.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525241,7 +525241,7 @@
  "CVE-2026-47799": {
   "id": "CVE-2026-47799",
   "published": "2026-12-03T08:17:38.357",
-  "modified": "2026-12-04T05:19:11.027",
+  "modified": "2026-12-05T23:18:39.293",
   "desc": "salt.utils.path.join normalized path components but did not verify that the joined path stayed within the intended root, so relative traversal sequences could escape the cache root. A compromised or malicious Salt master can supply a crafted destination in a file-serving response that causes a minion to write attacker-controlled content to arbitrary paths with the privileges of the salt-minion process.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -525259,7 +525259,7 @@
  "CVE-2026-47804": {
   "id": "CVE-2026-47804",
   "published": "2026-12-03T08:17:38.470",
-  "modified": "2026-12-04T05:19:11.243",
+  "modified": "2026-12-05T23:18:39.460",
   "desc": "peer_run validated only the minion identity and function name. It did not restrict the arguments passed to the runner, and function names were matched by prefix. A minion authorized for one runner function can call other functions in the same runner with arbitrary arguments, which can lead to remote code execution on the master.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525277,7 +525277,7 @@
  "CVE-2026-47805": {
   "id": "CVE-2026-47805",
   "published": "2026-12-03T08:17:38.590",
-  "modified": "2026-12-04T05:19:11.530",
+  "modified": "2026-12-05T23:18:39.617",
   "desc": "The cache runner functions (store, fetch, list, flush) accepted caller-supplied bank and cachedir parameters with no path validation. An authenticated eauth user with any cache.* permission can read or forge eauth token data and delete arbitrary directories as the master process.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525295,7 +525295,7 @@
  "CVE-2026-47806": {
   "id": "CVE-2026-47806",
   "published": "2026-12-03T08:17:38.710",
-  "modified": "2026-12-04T05:19:11.813",
+  "modified": "2026-12-05T23:18:39.853",
   "desc": "The runner_check and wheel_check call sites in the master passed only keyword arguments to the ACL check, so positional-argument constraints in external_auth were never evaluated. An authenticated eauth user subject to argument-level runner or wheel ACLs can bypass those restrictions.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -525313,7 +525313,7 @@
  "CVE-2026-47808": {
   "id": "CVE-2026-47808",
   "published": "2026-12-03T08:17:38.830",
-  "modified": "2026-12-04T05:19:12.073",
+  "modified": "2026-12-05T23:18:40.203",
   "desc": "wheel.key.gen_keys accepted a caller-supplied keydir with no validation that the resulting path stayed within the master's pki_dir. An authenticated eauth user with permission to call wheel.key.gen_keys can write RSA key files to arbitrary locations writable by the master process.",
   "cvss": 8.1,
   "sev": "HIGH",
@@ -525331,7 +525331,7 @@
  "CVE-2026-47810": {
   "id": "CVE-2026-47810",
   "published": "2026-12-03T08:17:38.947",
-  "modified": "2026-12-04T05:19:12.320",
+  "modified": "2026-12-05T23:18:40.387",
   "desc": "The CherryPy REST API reflected the request Origin header in Access-Control-Allow-Origin while also allowing credentials, and the CORS preflight handler set a session token on unauthenticated OPTIONS requests. Any website can make credentialed cross-origin requests using an authenticated administrator's browser session, and the preflight handler can bypass the authentication check.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525349,7 +525349,7 @@
  "CVE-2026-47811": {
   "id": "CVE-2026-47811",
   "published": "2026-12-03T08:17:39.067",
-  "modified": "2026-12-04T05:19:12.583",
+  "modified": "2026-12-05T23:18:40.560",
   "desc": "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master during an SSH invocation.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525367,7 +525367,7 @@
  "CVE-2026-47815": {
   "id": "CVE-2026-47815",
   "published": "2026-12-03T08:17:39.177",
-  "modified": "2026-12-04T05:19:12.817",
+  "modified": "2026-12-05T23:18:40.743",
   "desc": "When SSDP master discovery is enabled, a minion accepted the first responder on the local network as its master without a mandatory fingerprint check. An attacker on the same network can pose as the master and gain command execution on the minion without any Salt credentials.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525385,7 +525385,7 @@
  "CVE-2026-47817": {
   "id": "CVE-2026-47817",
   "published": "2026-12-03T08:17:39.290",
-  "modified": "2026-12-04T05:19:13.050",
+  "modified": "2026-12-05T23:18:40.917",
   "desc": "queue.insert_runner did not record who queued a job, and queue.process_runner ran queued jobs without checking the original requester's permissions. An eauth user with only queue.insert_runner permission can queue any runner function, which then runs with the master's full privileges.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -525439,7 +525439,7 @@
  "CVE-2026-47854": {
   "id": "CVE-2026-47854",
   "published": "2026-12-03T08:17:39.630",
-  "modified": "2026-12-04T05:19:13.263",
+  "modified": "2026-12-05T23:18:41.080",
   "desc": "ssh.set_auth_key followed symlinks when writing a user's authorized_keys file and then changed ownership of the target. An unprivileged local user on a managed minion can plant a symlink so that the root-running minion creates a file at an arbitrary location owned by that user, leading to local privilege escalation.",
   "cvss": 7.8,
   "sev": "HIGH",
@@ -525457,7 +525457,7 @@
  "CVE-2026-47855": {
   "id": "CVE-2026-47855",
   "published": "2026-12-03T08:17:39.747",
-  "modified": "2026-12-04T05:19:13.500",
+  "modified": "2026-12-05T23:18:41.250",
   "desc": "On Windows the minion uses TCP loopback for its local event bus, and any local process could connect and inject events without authentication. The minion acted on manage_schedule events without verifying where they came from. A low-privileged local user on Windows can add and run scheduled jobs under the minion's service account, which is typically SYSTEM, leading to local privilege escalation.",
   "cvss": 7.8,
   "sev": "HIGH",
@@ -525475,7 +525475,7 @@
  "CVE-2026-59325": {
   "id": "CVE-2026-59325",
   "published": "2026-12-03T08:17:39.867",
-  "modified": "2026-12-04T05:19:13.780",
+  "modified": "2026-12-05T23:18:41.420",
   "desc": "pkg.installed and pkg.install skipped GPG signature verification for packages installed with the sources parameter on RPM-based systems (yum, dnf, dnf5, and zypper), even with the default skip_verify: False. A package installed by file path through sources was never checked for a valid signature, so an unsigned or tampered RPM could be installed even though signature verification was expected.",
   "cvss": 8.1,
   "sev": "HIGH",
@@ -525494,7 +525494,7 @@
  "CVE-2026-59384": {
   "id": "CVE-2026-59384",
   "published": "2026-12-03T08:17:39.990",
-  "modified": "2026-12-04T05:19:14.037",
+  "modified": "2026-12-05T23:18:41.580",
   "desc": "During parallel state execution, the state compiler pickled the __context__ dictionary without validation. Objects with malicious __reduce__ or __getstate__ methods could execute code when pickled. An authenticated attacker who can inject objects into __context__ through state files or custom modules can execute arbitrary code on a Salt master or minion.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -534559,7 +534559,7 @@
  "CVE-2026-143823": {
   "id": "CVE-2026-143823",
   "published": "2026-12-03T11:17:33.110",
-  "modified": "2026-12-03T17:18:07.310",
+  "modified": "2026-12-05T23:18:35.543",
   "desc": "A flaw was found in MLflow where credential-redaction regular expressions used when handling skill registration errors could exhibit catastrophic backtracking (CWE-1333). \n\nA user with permission to register skills could submit crafted input via skill registration, bulk registration, or archive upload such that redaction of error text consumes excessive CPU on the MLflow tracking server, causing a denial of service that can affect other users of the same shared server. No confidentiality or integrity impact\nwas identified.",
   "cvss": 4.3,
   "sev": "MEDIUM",
@@ -534797,7 +534797,7 @@
  "CVE-2026-110471": {
   "id": "CVE-2026-110471",
   "published": "2026-12-03T12:17:58.823",
-  "modified": "2026-12-03T12:17:58.947",
+  "modified": "2026-12-05T23:18:28.743",
   "desc": "Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability in Apache Camel PQC component.\n\n\n\nThis issue affects Apache Camel: from 4.12.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.\n\n\n\nThe key encapsulation operations of the camel-pqc component, including the hybrid ones, and the PQC data format used a single javax.crypto.KeyGenerator instance, and the hybrid operations a single KeyAgreement instance, for every exchange without synchronizing access. A key encapsulation KeyGenerator is stateful and is not thread safe: it is initialised either to generate an encapsulation or to extract one, and then produces its result from that state. With concurrent exchanges sharing one instance, the initialisation of one operation and the generation of another interleave, so an operation can return the encapsulation and the secret key that belong to another exchange, which leaves data encrypted under a secret that another party holds, or it can fail. In the hybrid operations the classical key agreement keeps the combined secret unknown to the other party, so the outcome there is a failed exchange. The data format is affected in its default configuration, and so is a KeyGenerator registered as a bean, which is autowired into every pqc endpoint. Reaching it requires concurrent traffic through the same endpoint or data format, which is the ordinary condition for a Camel route under load.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.2. Users on the 4.18.x LTS release stream should upgrade to 4.18.6. The fixed releases use a new KeyGenerator (and, for the hybrid operations, a new KeyAgreement) for every operation when Camel creates the instance itself, and a configured instance is used by one exchange at a time. For deployments that cannot upgrade immediately, restrict the affected route to a single concurrent consumer so that no two exchanges use the instance at once.",
   "cvss": 4.8,
   "sev": "MEDIUM",
@@ -540503,11 +540503,11 @@
  "CVE-2026-129841": {
   "id": "CVE-2026-129841",
   "published": "2026-12-03T20:17:35.830",
-  "modified": "2026-12-04T05:19:01.977",
+  "modified": "2026-12-05T23:18:30.743",
   "desc": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') in portal page menu rendering in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an authenticated user with access to an application that lists portal pages in its menu, such as the example or myportal plugins, to execute arbitrary code on the server via a crafted portal page name. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [
    "CWE-917"
   ],
@@ -540594,11 +540594,11 @@
  "CVE-2026-133677": {
   "id": "CVE-2026-133677",
   "published": "2026-12-03T20:17:36.910",
-  "modified": "2026-12-04T05:19:02.857",
+  "modified": "2026-12-05T23:18:30.997",
   "desc": "External Control of File Name or Path in ScreenFactory in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user who can upload a file, for example through the Content Manager, and who has view access to Order Manager or update access to Marketing, to execute arbitrary code on the server via a file: screen location passed to the order print, order email and marketing contact-list email services. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [
    "CWE-73"
   ],
@@ -540612,11 +540612,11 @@
  "CVE-2026-133679": {
   "id": "CVE-2026-133679",
   "published": "2026-12-03T20:17:37.023",
-  "modified": "2026-12-04T05:19:03.610",
+  "modified": "2026-12-05T23:18:31.223",
   "desc": "External Control of File Name or Path in SurveyWrapper in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with catalog create and content upload permissions to execute an uploaded FreeMarker template on the server, with write access to the entity layer that allows escalation to full administrator, via a file: survey template location on a product store survey that is rendered when any shopper adds the product to the cart. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [
    "CWE-1336",
    "CWE-73"
@@ -540631,11 +540631,11 @@
  "CVE-2026-133711": {
   "id": "CVE-2026-133711",
   "published": "2026-12-03T20:17:37.140",
-  "modified": "2026-12-04T05:19:03.953",
+  "modified": "2026-12-05T23:18:31.443",
   "desc": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') in the Human Resources training approvals form in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Human Resources view and create access to execute arbitrary code on the server via a training request whose approval status is evaluated as a Groovy condition when the training approvals list is displayed. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [
    "CWE-95"
   ],
@@ -540649,11 +540649,11 @@
  "CVE-2026-133731": {
   "id": "CVE-2026-133731",
   "published": "2026-12-03T20:17:37.260",
-  "modified": "2026-12-03T20:17:37.357",
+  "modified": "2026-12-05T23:18:31.660",
   "desc": "External Control of File Name or Path in MimeTypeHtmlTemplate in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Content Manager view access to read arbitrary local files, or with Content Manager create access to execute an uploaded FreeMarker template, via the HTML template location of a MIME type, which is used whenever any visitor, including an anonymous one, views content of that type. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 5.4,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
   "cwe": [
    "CWE-1336",
    "CWE-73"
@@ -540668,11 +540668,11 @@
  "CVE-2026-133732": {
   "id": "CVE-2026-133732",
   "published": "2026-12-03T20:17:37.390",
-  "modified": "2026-12-04T05:19:04.170",
+  "modified": "2026-12-05T23:18:31.887",
   "desc": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') in the product feature services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with catalog view access to execute arbitrary code on the server via an expression stored in a product feature description, which is evaluated when a financial account product using that feature is ordered. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [
    "CWE-917"
   ],
@@ -541479,7 +541479,7 @@
  "CVE-2026-108183": {
   "id": "CVE-2026-108183",
   "published": "2026-12-03T21:17:52.920",
-  "modified": "2026-12-04T15:54:53.430",
+  "modified": "2026-12-05T23:18:28.463",
   "desc": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced Job Scheduler for i. By sending specially crafted network requests to the service, a bad actor could exploit this vulnerability to execute arbitrary operating system commands.",
   "cvss": 9.8,
   "sev": "CRITICAL",
@@ -545448,7 +545448,7 @@
  "CVE-2026-81132": {
   "id": "CVE-2026-81132",
   "published": "2026-12-04T09:17:10.457",
-  "modified": "2026-12-05T05:19:42.537",
+  "modified": "2026-12-05T23:18:42.640",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Script injection.",
   "cvss": 6.3,
   "sev": "MEDIUM",
@@ -545538,7 +545538,7 @@
  "CVE-2026-81137": {
   "id": "CVE-2026-81137",
   "published": "2026-12-04T10:17:04.640",
-  "modified": "2026-12-05T05:19:43.027",
+  "modified": "2026-12-05T23:18:42.790",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SSRF) vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Command execution.",
   "cvss": 8.4,
   "sev": "HIGH",
@@ -549015,7 +549015,7 @@
  "CVE-2026-145080": {
   "id": "CVE-2026-145080",
   "published": "2026-12-04T17:19:40.817",
-  "modified": "2026-12-04T17:19:40.987",
+  "modified": "2026-12-05T18:17:13.890",
   "desc": "Zebra before 7.1.0 contains an insufficient data authenticity verification vulnerability in the checkpoint verifier that trusts a peer-rewritable NU5 coinbase height. Malicious peers can relabel four real blocks to one needed height, filling its queue so the genuine block is rejected with QueuedLimit and checkpoint sync stalls.",
   "cvss": 8.2,
   "sev": "HIGH",
@@ -550320,7 +550320,7 @@
  "CVE-2026-76768": {
   "id": "CVE-2026-76768",
   "published": "2026-12-04T17:19:58.593",
-  "modified": "2026-12-05T05:19:41.593",
+  "modified": "2026-12-05T23:18:41.737",
   "desc": "Dell SCG 5.0 Appliance versions prior to 5.36.00.16 and Dell SCG 5.0 Application versions prior to 5.36.00.00, contain(s) an Improper Neutralization of Special Elements used in a Command ('Command Injection') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Script injection.",
   "cvss": 7.0,
   "sev": "HIGH",
@@ -555502,11 +555502,11 @@
  "CVE-2026-143409": {
   "id": "CVE-2026-143409",
   "published": "2026-12-05T03:19:51.247",
-  "modified": "2026-12-05T03:19:51.247",
+  "modified": "2026-12-05T23:18:33.857",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nsh: intc: Sort the prio and sense lists after filling them\n\nregister_intc_controller() sorts d->prio and d->sense right after\nallocating them, with hw->nr_prio_regs and hw->nr_sense_regs as the\nelement count. The lists hold hw->nr_vectors entries and are only\nfilled later, by intc_register_irq().\n\nOn SH7785, sh7785-irq0123 and sh7785-irq4567 have four vectors but the\nSoC's eleven priority registers, so sort() swaps 88 bytes in a 32 byte\nkmalloc object at boot. slub_debug=FZPU reports \"Right Redzone\noverwritten\" in kmalloc-32, and v6.5 and v6.6 panic in\n__kmem_cache_alloc_node() while registering sh7785-irq0123.\n\nFound with a custom QEMU model of the SH7785LCR. On it, v6.4\nsh7785lcr_defconfig boots with SLAB, the defconfig default before v6.5,\nand hangs before the console is up when built with SLUB.\n\nSort the lists once all vectors are registered, with the number of\nentries that were added.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 8.4,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -555592,11 +555592,11 @@
  "CVE-2026-143414": {
   "id": "CVE-2026-143414",
   "published": "2026-12-05T03:19:51.873",
-  "modified": "2026-12-05T03:19:51.873",
+  "modified": "2026-12-05T23:18:34.053",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs3: bound index head insertions by buffer capacity\n\nhdr_insert_head() shifts the existing index entries by ins_bytes without\nchecking that the resulting used size fits within hdr->total. A directory\nindex root larger than the newly allocated index buffer can therefore make\nthe memmove write beyond the buffer.\n\nReject insertions whose size would exceed the index header capacity and\nmake both split callers unwind the new node when that happens.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 7.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -555645,11 +555645,11 @@
  "CVE-2026-143417": {
   "id": "CVE-2026-143417",
   "published": "2026-12-05T03:19:52.913",
-  "modified": "2026-12-05T03:19:52.913",
+  "modified": "2026-12-05T23:18:34.227",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs: write MFT folios through mapped I/O units\n\nReplace the legacy MFT folio writeback loop with a mapped I/O-unit\nwriteback path. Map the I/O units covering selected records under the\nrunlist lock and submit them through an aggregate parent BIO with optional\nchained child BIOs.\n\nDefer transient mapping failures, preserve partial-progress redirty\nsemantics, and complete folio writeback from aggregate parent completion.\n\nDo not set defer for records that generic writeback does not own. Dirty\nFILE records remain under direct inode writeback. other rejected records\nand the special $MFT extent are skipped rather than treated as transient\nfailures.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 7.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -556003,11 +556003,11 @@
  "CVE-2026-143437": {
   "id": "CVE-2026-143437",
   "published": "2026-12-05T03:19:55.547",
-  "modified": "2026-12-05T03:19:55.547",
+  "modified": "2026-12-05T23:18:34.377",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nthermal/drivers/sprd: validate the sensor id from the device tree\n\nsprd_thm_probe() reads each sensor child node's \"reg\" property into\nsen->id and uses it without validation: to compute the sensor's\nregister offsets in sprd_thm_sensor_init(), as the thermal zone id, and\nfinally as an index into thm->sensor[], which has SPRD_THM_MAX_SENSOR\n(8) entries:\n\n\tret = of_property_read_u32(sen_child, \"reg\", &sen->id);\n\t...\n\tthm->sensor[sen->id] = sen;\n\nOnly the number of sensor nodes is checked against SPRD_THM_MAX_SENSOR.\nA \"reg\" value of 8 or more, or one that is negative once stored in the\nint sen->id, makes the register offsets point outside the sensor range\nand the final store land outside thm->sensor[], overwriting the fields\nthat follow it in struct sprd_thermal_data or other memory.\n\nReject an out-of-range id right after reading it, before it is used.\n\nThis does not address sparse ids, such as a single sensor with id 7:\nthey leave holes in thm->sensor[] that the later loops over\n0..nr_sensors-1 dereference. That needs a separate fix.\n\nFound by static analysis tool CodeQL.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 8.4,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -556093,11 +556093,11 @@
  "CVE-2026-143442": {
   "id": "CVE-2026-143442",
   "published": "2026-12-05T03:19:56.250",
-  "modified": "2026-12-05T03:19:56.250",
+  "modified": "2026-12-05T23:18:34.563",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: ste_dma40: Fix event group bounds\n\nThe dev_type validation can allow values whose derived event group has no\nmatching physical channel pair. d40_allocate_channel() then indexes\nphy_res with j + event_group * 2, and __d40_set_prio_rt() uses the same\ngroup to select priority and realtime registers.\n\nThe physical-mode validation also compares dev_type with the number of\nphysical channels. However, dev_type identifies an event line: DB8500 has\neight physical channels but 64 source and 64 destination event lines. The\nevent group determines which physical channel pair can serve an event, so\nthe physical channel count is not a valid dev_type limit.\n\nReject dev_type values outside the hardware event-group range, remove the\nincorrect physical channel count limit, and stop the physical-channel\nsearch before a partial final channel group can index past phy_res.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 8.4,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -556111,11 +556111,11 @@
  "CVE-2026-143443": {
   "id": "CVE-2026-143443",
   "published": "2026-12-05T03:19:56.480",
-  "modified": "2026-12-05T03:19:56.480",
+  "modified": "2026-12-05T23:18:34.733",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: ste_dma40: Fix logical channel bounds check\n\nd40_validate_conf() checks the raw dev_type against num_log_chans,\nbut d40_allocate_channel() derives the lookup_log_chans index as either\n2 * dev_type or 2 * dev_type + 1.\n\nValidate the dev_type against the derived logical channel index limit so\nchannel allocation cannot write past lookup_log_chans.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 8.4,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -556200,11 +556200,11 @@
  "CVE-2026-143448": {
   "id": "CVE-2026-143448",
   "published": "2026-12-05T03:19:57.107",
-  "modified": "2026-12-05T03:19:57.107",
+  "modified": "2026-12-05T23:18:34.897",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/bnxt_re: Validate SRQ max_sge at create time\n\nbnxt_re_create_srq() stored attr.max_sge into srq->qplib_srq.max_sge\nunvalidated, which defeats the num_sge check in\nbnxt_re_post_srq_recv() since that check compares against this same\nattacker-chosen value. Reject max_sge > dev_attr->max_srq_sges at\ncreate time, and clamp dev_attr->max_srq_sges to BNXT_STATIC_MAX_SGE\nsince SRQ WQEs use the fixed-size SGE array.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 7.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -556468,11 +556468,11 @@
  "CVE-2026-143463": {
   "id": "CVE-2026-143463",
   "published": "2026-12-05T03:19:58.940",
-  "modified": "2026-12-05T03:19:58.940",
+  "modified": "2026-12-05T23:18:35.057",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\narm64: dts: ti: k3-am62a7-sk: Fix wkup R5F memory region size\n\nThe wkup_r5fss0_core0_memory_region was reserved with only\n0x0f00000 but the MCU SDK linker for the wkup R5F firmware on\nAM62A defines the DM code/data DDR footprint differently:\n\n    /* DDR for DM R5F code/data [ size 27 MiB + 364 KB ] */\n    DDR                         : ORIGIN = 0x9CAA5000 LENGTH = 0x1B5B000\n\nwhich results in an end at 0x9e600000. For this memory region which\nstarts at 0x9c900000 this means a length of:\n\n    0x9e600000 - 0x9c900000 = 0x1d00000\n\nAM62A additionally has a second DM firmware for edgeai whose highest\nsection end address reaches 0x9e700000, so the region should end there:\n\n    0x9e700000 - 0x9c900000 = 0x1e00000",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 7.3,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -556486,11 +556486,11 @@
  "CVE-2026-143464": {
   "id": "CVE-2026-143464",
   "published": "2026-12-05T03:19:59.050",
-  "modified": "2026-12-05T03:19:59.050",
+  "modified": "2026-12-05T23:18:35.217",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\narm64: dts: ti: k3-am62d2-evm: Fix wkup R5F memory region size\n\nThe wkup_r5fss0_core0_memory_region was reserved with only\n0x0f00000 but the MCU SDK linker for the wkup R5F firmware on\nAM62A defines the DM code/data DDR footprint differently:\n\n    /* DDR for DM R5F code/data [ size 27 MiB + 364 KB ] */\n    DDR                         : ORIGIN = 0x9CAA5000 LENGTH = 0x1B5B000\n\nwhich results in an end at 0x9e600000. For this memory region which\nstarts at 0x9c900000 this means a length of:\n\n    0x9e600000 - 0x9c900000 = 0x1d00000\n\nAM62A additionally has a second DM firmware for edgeai whose highest\nsection end address reaches 0x9e700000, so the region should end there:\n\n    0x9e700000 - 0x9c900000 = 0x1e00000",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 7.3,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -556504,11 +556504,11 @@
  "CVE-2026-143465": {
   "id": "CVE-2026-143465",
   "published": "2026-12-05T03:19:59.160",
-  "modified": "2026-12-05T03:19:59.160",
+  "modified": "2026-12-05T23:18:35.377",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\narm64: dts: mediatek: mt8188-geralt: Enlarge SCP core0 memory region\n\nThe SCP firmware in linux-firmware for this platform\n(mediatek/mt8188/scp_c0.img) supports MDP, which the mdp3-rdma node\ndrives through scp_c0. On top of the segments it loads, the firmware\nallocates a 1 MiB DMA region at 0x50800000 at run time. That lies\noutside the 8 MiB reserved for SCP core0, so Linux is free to allocate\nover memory the firmware uses.\n\nEnlarge the region to 9 MiB. apu_mem starts at 0x55000000, so no other\nreserved region has to move.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
   "cwe": [],
   "products": [],
   "refs": [
@@ -557376,7 +557376,7 @@
  "CVE-2026-135921": {
   "id": "CVE-2026-135921",
   "published": "2026-12-05T09:17:15.363",
-  "modified": "2026-12-05T09:17:15.507",
+  "modified": "2026-12-05T23:18:32.443",
   "desc": "Missing Authorization vulnerability in HTMega HT Mega ht-mega-for-elementor allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects HT Mega: from n/a before 3.2.10.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -558042,7 +558042,7 @@
  "CVE-2026-136048": {
   "id": "CVE-2026-136048",
   "published": "2026-12-05T09:17:22.377",
-  "modified": "2026-12-05T09:17:22.520",
+  "modified": "2026-12-05T23:18:32.623",
   "desc": "Missing Authorization vulnerability in Liquid Web / StellarWP The Events Calendar the-events-calendar allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects The Events Calendar: from n/a before 6.18.5.",
   "cvss": 4.3,
   "sev": "MEDIUM",
@@ -563285,7 +563285,7 @@
  "CVE-2026-81220": {
   "id": "CVE-2026-81220",
   "published": "2026-12-05T13:18:23.913",
-  "modified": "2026-12-05T13:18:23.913",
+  "modified": "2026-12-05T23:18:42.940",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Behavior Order vulnerability. A high privileged local attacker could potentially exploit this vulnerability, leading to Session theft.",
   "cvss": 1.9,
   "sev": "LOW",
@@ -563303,7 +563303,7 @@
  "CVE-2026-81221": {
   "id": "CVE-2026-81221",
   "published": "2026-12-05T13:18:24.067",
-  "modified": "2026-12-05T13:18:24.067",
+  "modified": "2026-12-05T23:18:43.070",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
   "cvss": 3.3,
   "sev": "LOW",
@@ -563321,7 +563321,7 @@
  "CVE-2026-81222": {
   "id": "CVE-2026-81222",
   "published": "2026-12-05T13:18:24.227",
-  "modified": "2026-12-05T13:18:24.227",
+  "modified": "2026-12-05T23:18:43.210",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Denial of service and Information exposure.",
   "cvss": 3.6,
   "sev": "LOW",
@@ -563339,7 +563339,7 @@
  "CVE-2026-81223": {
   "id": "CVE-2026-81223",
   "published": "2026-12-05T13:18:24.380",
-  "modified": "2026-12-05T13:18:24.380",
+  "modified": "2026-12-05T23:18:43.343",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Execution with Unnecessary Privileges vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Elevation of privileges.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -563411,7 +563411,7 @@
  "CVE-2026-81227": {
   "id": "CVE-2026-81227",
   "published": "2026-12-05T13:18:25.040",
-  "modified": "2026-12-05T13:18:25.040",
+  "modified": "2026-12-05T23:18:43.483",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Release of Memory after Effective Lifetime vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Session theft.",
   "cvss": 4.4,
   "sev": "MEDIUM",
@@ -563429,7 +563429,7 @@
  "CVE-2026-81228": {
   "id": "CVE-2026-81228",
   "published": "2026-12-05T13:18:25.200",
-  "modified": "2026-12-05T13:18:25.200",
+  "modified": "2026-12-05T23:18:43.613",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
   "cvss": 3.3,
   "sev": "LOW",
@@ -563447,7 +563447,7 @@
  "CVE-2026-81229": {
   "id": "CVE-2026-81229",
   "published": "2026-12-05T13:18:25.353",
-  "modified": "2026-12-05T13:18:25.353",
+  "modified": "2026-12-05T23:18:43.760",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
   "cvss": 3.3,
   "sev": "LOW",
@@ -563465,7 +563465,7 @@
  "CVE-2026-81230": {
   "id": "CVE-2026-81230",
   "published": "2026-12-05T13:18:25.513",
-  "modified": "2026-12-05T13:18:25.513",
+  "modified": "2026-12-05T23:18:43.900",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Script injection.",
   "cvss": 4.4,
   "sev": "MEDIUM",
@@ -563483,7 +563483,7 @@
  "CVE-2026-81231": {
   "id": "CVE-2026-81231",
   "published": "2026-12-05T13:18:25.680",
-  "modified": "2026-12-05T13:18:25.680",
+  "modified": "2026-12-05T23:18:44.030",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Formula Elements in a CSV File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Command execution.",
   "cvss": 3.9,
   "sev": "LOW",
@@ -564435,7 +564435,7 @@
  "CVE-2026-81232": {
   "id": "CVE-2026-81232",
   "published": "2026-12-05T14:17:20.013",
-  "modified": "2026-12-05T14:17:20.013",
+  "modified": "2026-12-05T23:18:44.163",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insecure Temporary File vulnerability. A high privileged local attacker could potentially exploit this vulnerability, leading to Filesystem access for attacker.",
   "cvss": 3.0,
   "sev": "LOW",
@@ -564471,7 +564471,7 @@
  "CVE-2026-81234": {
   "id": "CVE-2026-81234",
   "published": "2026-12-05T14:17:20.320",
-  "modified": "2026-12-05T14:17:20.320",
+  "modified": "2026-12-05T23:18:44.293",
   "desc": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Denial of service.",
   "cvss": 3.3,
   "sev": "LOW",
@@ -564849,7 +564849,7 @@
  "CVE-2026-136050": {
   "id": "CVE-2026-136050",
   "published": "2026-12-05T16:18:12.660",
-  "modified": "2026-12-05T16:18:12.797",
+  "modified": "2026-12-05T23:18:32.787",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Bold Grid W3 Total Cache w3-total-cache allows Stored XSS.This issue affects W3 Total Cache: from n/a before 2.11.1.",
   "cvss": 7.1,
   "sev": "HIGH",
@@ -564867,7 +564867,7 @@
  "CVE-2026-137989": {
   "id": "CVE-2026-137989",
   "published": "2026-12-05T16:18:14.960",
-  "modified": "2026-12-05T16:18:15.093",
+  "modified": "2026-12-05T23:18:33.167",
   "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in SpeedyCache SpeedyCache speedycache allows Code Injection.This issue affects SpeedyCache: from n/a before 1.4.4.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -564885,7 +564885,7 @@
  "CVE-2026-141014": {
   "id": "CVE-2026-141014",
   "published": "2026-12-05T16:18:22.153",
-  "modified": "2026-12-05T16:18:22.293",
+  "modified": "2026-12-05T23:18:33.313",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Exactly WWW LLC EWWW Image Optimizer ewww-image-optimizer allows Stored XSS.This issue affects EWWW Image Optimizer: from n/a before 8.9.3.",
   "cvss": 7.1,
   "sev": "HIGH",
@@ -564903,7 +564903,7 @@
  "CVE-2026-141056": {
   "id": "CVE-2026-141056",
   "published": "2026-12-05T16:18:24.240",
-  "modified": "2026-12-05T16:18:24.380",
+  "modified": "2026-12-05T23:18:33.450",
   "desc": "Deserialization of Untrusted Data vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Object Injection.This issue affects Quiz And Survey Master: from n/a before 11.3.3.",
   "cvss": 9.8,
   "sev": "CRITICAL",
@@ -564921,7 +564921,7 @@
  "CVE-2026-141061": {
   "id": "CVE-2026-141061",
   "published": "2026-12-05T16:18:25.003",
-  "modified": "2026-12-05T16:18:25.150",
+  "modified": "2026-12-05T23:18:33.580",
   "desc": "Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WPFunnels: from n/a before 3.13.10.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -564939,7 +564939,7 @@
  "CVE-2026-141087": {
   "id": "CVE-2026-141087",
   "published": "2026-12-05T16:18:25.760",
-  "modified": "2026-12-05T16:18:25.940",
+  "modified": "2026-12-05T23:18:33.720",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in WPFunnels Team Mail Mint mail-mint allows Cross Site Request Forgery.This issue affects Mail Mint: from n/a before 1.32.2.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -564957,7 +564957,7 @@
  "CVE-2026-143982": {
   "id": "CVE-2026-143982",
   "published": "2026-12-05T16:18:26.460",
-  "modified": "2026-12-05T16:18:26.620",
+  "modified": "2026-12-05T23:18:35.747",
   "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP SYNTEX Polylang polylang allows Code Injection.This issue affects Polylang: from n/a before 3.9.2.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -565072,6 +565072,148 @@
    "https://vuldb.com/cve/CVE-2026-144993",
    "https://vuldb.com/submit/1097365",
    "https://vuldb.com/vuln/449769"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144994": {
+  "id": "CVE-2026-144994",
+  "published": "2026-12-05T18:17:13.453",
+  "modified": "2026-12-05T18:17:13.840",
+  "desc": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://vuldb.com/cve/CVE-2026-144994",
+   "https://vuldb.com/submit/1097371",
+   "https://vuldb.com/vuln/449770"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145098": {
+  "id": "CVE-2026-145098",
+  "published": "2026-12-05T18:17:14.080",
+  "modified": "2026-12-05T18:17:14.353",
+  "desc": "A vulnerability was detected in itsourcecode Restaurant Management System 1.0. This issue affects some unknown processing of the file /admin/combo_save.php. The manipulation of the argument Name results in sql injection. The attack can be launched remotely. The exploit is now public and may be used.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ALGEBRA10/submit/issues/1",
+   "https://itsourcecode.com/",
+   "https://vuldb.com/cve/CVE-2026-145098"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-107442": {
+  "id": "CVE-2026-107442",
+  "published": "2026-12-05T23:18:27.367",
+  "modified": "2026-12-05T23:18:27.367",
+  "desc": "Crypt::OpenPGP versions before 1.22 for Perl allow memory exhaustion via unbounded inflation of compressed data packets in decompress.\n\nA compressed data packet is inflated in a single Compress::Zlib call with no limit on the output size, and the whole output is held in memory before any packet in it is parsed. Both handle and verify inflate a leading compressed packet before any signature is checked. After decryption, decrypt inflates one too, and with public-key encryption anyone holding the recipient's public key can produce a message that decrypts.\n\nA remote attacker who supplies a message to handle, verify or decrypt can exhaust the process's memory with a small packet.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-409"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/355edb6236096834932462a0c70e18efd7b80d86.patch",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Compressed.pm",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-125429": {
+  "id": "CVE-2026-125429",
+  "published": "2026-12-05T23:18:30.630",
+  "modified": "2026-12-05T23:18:30.630",
+  "desc": "Crypt::OpenPGP versions before 1.22 for Perl accept any signature type as a document signature in verify.\n\nThe signature packet's type is read only to decide whether the data is canonicalised as text and is never checked against the document signature types. The digest covers the supplied data followed by the signature's own trailer, so a user ID certification, subkey binding, direct key or revocation signature verifies over a document consisting of the key and user ID material it covers.\n\nAn attacker holding any signature a key has issued, such as the self-certification on a published key, can pair it with that document, and verify reports a valid signature by the key.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-347"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/39327341ee14ceaecb976bd2533d4c908d5b6986.patch",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm#L368",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-134622": {
+  "id": "CVE-2026-134622",
+  "published": "2026-12-05T23:18:32.120",
+  "modified": "2026-12-05T23:18:32.120",
+  "desc": "Crypt::OpenPGP versions before 1.22 for Perl let a key with a colliding short key ID stand in for the intended key in encrypt and verify.\n\nfind_keyblock_by_keyid matches a key when the trailing bytes of its key ID equal the ID given, however short. key_by_id falls back to the last 4 bytes when the full 8-byte key ID has no match. The key server lookup cuts the key ID to its last 4 bytes before querying and takes the first key returned. No lookup compares a fingerprint.\n\nencrypt treats a Recipients entry of 8 hex digits as a 4-byte key ID and encrypts to every key in the keyring whose ID ends in those bytes. verify fetches the signer's key from the key server by its last 4 bytes when AutoKeyRetrieve is set and the keyring has no match.\n\nAn attacker who places a key with a colliding 32-bit key ID in the keyring or on the key server in use gets a copy of each message encrypted to the short ID, and has signatures made with that key reported valid under a user ID of their choosing.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-187"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/baa36d1f8fbc8ce537787c584d3e23f3a09a893d.patch",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyBlock.pm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-134727": {
+  "id": "CVE-2026-134727",
+  "published": "2026-12-05T23:18:32.223",
+  "modified": "2026-12-05T23:18:32.223",
+  "desc": "Crypt::OpenPGP versions before 1.22 for Perl decrypt messages that carry no modification detection code, so changes an attacker makes to the ciphertext alter the plaintext undetected.\n\nWhether the plaintext is checked against a modification detection code is decided by the type of the encrypted data packet in the message. A Symmetrically Encrypted Data packet carries none, and decrypt, and handle which calls it, accept one with no option to require the code. encrypt produces this packet type unless MDC is set.\n\nAn attacker who can alter a message before it is decrypted can flip chosen bits of the plaintext, as the data is encrypted in CFB mode, and the caller gets the changed plaintext with no error.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-353"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/9051cd1a739253cf5cf1c36cc487af1f5e4e001c.patch",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Ciphertext.pm",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-134728": {
+  "id": "CVE-2026-134728",
+  "published": "2026-12-05T23:18:32.333",
+  "modified": "2026-12-05T23:18:32.333",
+  "desc": "Crypt::OpenPGP versions before 1.22 for Perl use a subkey without checking its binding signature, so a signature by a subkey added to a key block verifies as the key's owner.\n\nA key block takes every subkey packet that follows its primary key as one of its keys. A subkey is tied to the primary key by a binding signature the primary key makes over both, and nothing checks for one. key_by_id, signing_key and encrypting_key return such a subkey, and find_keyblock_by_keyid matches a key block through it.\n\nAn attacker who can change a keyring file or a key server's response can add a subkey of their own to another key block. A message signed with it then verifies as signed by that key's owner, and a message encrypted to the owner can go to the attacker's subkey when the primary key cannot encrypt.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-347"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/908d64e9ee4173bde391eace78d5a86fbd275091.patch",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyBlock.pm",
+   "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
   ],
   "kev": false,
   "epss": null
