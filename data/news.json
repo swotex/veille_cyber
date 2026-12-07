@@ -12582,5 +12582,189 @@
   "lang": "en",
   "date": "2026-12-06T18:36:49+00:00",
   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]"
+ },
+ "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/": {
+  "title": "Football : une nouvelle fausse billetterie imite la FFF",
+  "url": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-07T13:27:23+00:00",
+  "summary": "Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France."
+ },
+ "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/": {
+  "title": "Linux corrige une faille de pare-feu vieille de 20 ans",
+  "url": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-07T12:58:24+00:00",
+  "summary": "CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution."
+ },
+ "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/": {
+  "title": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
+  "url": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-07T12:45:03+00:00",
+  "summary": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à ses systèmes. Des noms, des numéros de…"
+ },
+ "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/": {
+  "title": "Handala revendique le piratage de prisons américaines",
+  "url": "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-07T11:52:22+00:00",
+  "summary": "Handala revendique le piratage de prisons américaines. Données volées et menace confirmée."
+ },
+ "https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/": {
+  "title": "GTA 6 sur PC, des domaines suspects imitent Rockstar",
+  "url": "https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-07T11:03:43+00:00",
+  "summary": "GTA 6 sur PC reste sans date officielle. Des domaines imitent Rockstar. Comment repérer les pièges."
+ },
+ "https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/": {
+  "title": "Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing",
+  "url": "https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-07T09:27:57+00:00",
+  "summary": "Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing."
+ },
+ "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/": {
+  "title": "Un pirate revendique 29 publications de données « made in France » !",
+  "url": "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-07T08:57:04+00:00",
+  "summary": "Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises."
+ },
+ "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": {
+  "title": "TeamViewer urges customers to patch max severity RCE chain",
+  "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-07T12:21:42+00:00",
+  "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": {
+  "title": "NRG Energy discloses data breach exposing customer information",
+  "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-07T11:18:27+00:00",
+  "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/": {
+  "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-07T09:34:17+00:00",
+  "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": {
+  "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-07T08:30:41+00:00",
+  "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]"
+ },
+ "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html": {
+  "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+  "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-07T11:39:40+00:00",
+  "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself…"
+ },
+ "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": {
+  "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+  "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-07T08:28:10+00:00",
+  "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various…"
+ },
+ "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": {
+  "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+  "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-07T06:16:21+00:00",
+  "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail…"
+ },
+ "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": {
+  "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+  "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-07T05:42:14+00:00",
+  "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has…"
+ },
+ "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/": {
+  "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+  "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-07T13:25:47+00:00",
+  "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/": {
+  "title": "US Power Giant NRG Reveals Customer Data Theft",
+  "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-07T12:49:10+00:00",
+  "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/": {
+  "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+  "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-07T12:00:38+00:00",
+  "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/": {
+  "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+  "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-07T11:03:36+00:00",
+  "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/": {
+  "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+  "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-07T10:49:47+00:00",
+  "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/": {
+  "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+  "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-07T09:35:00+00:00",
+  "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/": {
+  "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+  "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-07T07:48:45+00:00",
+  "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek ."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html": {
+  "title": "Privacy Violations in LLMs",
+  "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-07T12:03:20+00:00",
+  "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures…"
  }
 }
