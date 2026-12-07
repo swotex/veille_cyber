@@ -12558,5 +12558,29 @@
   "lang": "en",
   "date": "2026-12-06T15:13:25+00:00",
   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/": {
+  "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+  "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-06T21:27:55+00:00",
+  "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": {
+  "title": "Liberty Mutual investigates data breach after hackers email customers",
+  "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-06T21:01:30+00:00",
+  "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": {
+  "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+  "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-06T18:36:49+00:00",
+  "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]"
  }
 }
