@@ -12942,5 +12942,309 @@
   "lang": "en",
   "date": "2026-12-07T15:55:18+00:00",
   "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/": {
+  "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-08T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/": {
+  "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-08T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/": {
+  "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-08T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/": {
+  "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-08T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/": {
+  "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-08T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/": {
+  "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-08T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/": {
+  "title": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-08T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes…"
+ },
+ "https://www.zataz.com/des-identifiants-azure-api-management-derobes/": {
+  "title": "Des identifiants Azure API Management dérobés",
+  "url": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-08T09:15:09+00:00",
+  "summary": "Une faille exploitée dans Azure API Management a exposé des identifiants."
+ },
+ "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/": {
+  "title": "NRG Energy divulgue un vol de données clients",
+  "url": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-08T09:00:10+00:00",
+  "summary": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles."
+ },
+ "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/": {
+  "title": "LG Energy Solution relance ses usines après une attaque",
+  "url": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-08T08:37:35+00:00",
+  "summary": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle."
+ },
+ "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/": {
+  "title": "Des failles dans des pilotes NVIDIA secondent des pirates",
+  "url": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-08T08:14:16+00:00",
+  "summary": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées."
+ },
+ "https://www.zataz.com/quand-lia-sattaque-aux-retraites/": {
+  "title": "Quand l’IA s’attaque aux retraités",
+  "url": "https://www.zataz.com/quand-lia-sattaque-aux-retraites/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-08T08:05:53+00:00",
+  "summary": "Une association de retraités suspend des services en ligne pour renforcer sa sécurité face à l’IA et alerte ses adhérents sur les fraudes."
+ },
+ "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/": {
+  "title": "Godfather Tech, la fraude bancaire sur Android",
+  "url": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-08T07:43:39+00:00",
+  "summary": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur !"
+ },
+ "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/": {
+  "title": "Des domaines suspects imitent des sites éducatifs",
+  "url": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-08T07:13:33+00:00",
+  "summary": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?"
+ },
+ "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": {
+  "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+  "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-08T16:41:24+00:00",
+  "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/": {
+  "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-08T15:01:11+00:00",
+  "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely…"
+ },
+ "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/": {
+  "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-08T11:35:20+00:00",
+  "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/": {
+  "title": "Australia Post discloses data breach affecting 5 million customers",
+  "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-08T09:57:06+00:00",
+  "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": {
+  "title": "Woolworths shuts down website, online shopping after new breach",
+  "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-08T08:38:40+00:00",
+  "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": {
+  "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+  "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-08T07:36:09+00:00",
+  "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]"
+ },
+ "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": {
+  "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+  "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-08T11:39:46+00:00",
+  "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed…"
+ },
+ "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": {
+  "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+  "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-08T11:20:18+00:00",
+  "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was…"
+ },
+ "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html": {
+  "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+  "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-08T10:49:13+00:00",
+  "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections…"
+ },
+ "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": {
+  "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+  "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-08T08:48:17+00:00",
+  "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation…"
+ },
+ "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": {
+  "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+  "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-08T07:44:42+00:00",
+  "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a…"
+ },
+ "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": {
+  "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+  "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-08T06:10:57+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as…"
+ },
+ "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/": {
+  "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+  "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T16:29:40+00:00",
+  "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/": {
+  "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+  "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T16:00:00+00:00",
+  "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration…"
+ },
+ "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/": {
+  "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+  "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T15:02:56+00:00",
+  "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/": {
+  "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+  "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T13:29:32+00:00",
+  "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/": {
+  "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+  "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T12:00:00+00:00",
+  "summary": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/": {
+  "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+  "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T11:53:13+00:00",
+  "summary": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/": {
+  "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+  "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T10:50:20+00:00",
+  "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following…"
+ },
+ "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/": {
+  "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+  "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T10:40:24+00:00",
+  "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/": {
+  "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+  "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T10:30:19+00:00",
+  "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/": {
+  "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+  "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-08T08:57:35+00:00",
+  "summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps": {
+  "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+  "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-08T15:35:21+00:00",
+  "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html": {
+  "title": "What Apple Knows About Its Users",
+  "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-08T12:07:27+00:00",
+  "summary": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you…"
  }
 }
