@@ -13406,5 +13406,437 @@
   "lang": "en",
   "date": "2026-12-08T18:37:33+00:00",
   "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal."
+ },
+ "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/": {
+  "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+  "source": "CERT-FR Alertes",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET.…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/": {
+  "title": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/": {
+  "title": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/": {
+  "title": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité non spécifié par l'éditeur."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/": {
+  "title": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS)."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/": {
+  "title": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/": {
+  "title": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/": {
+  "title": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/": {
+  "title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/": {
+  "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/": {
+  "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/": {
+  "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/": {
+  "title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/": {
+  "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi)."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/": {
+  "title": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/": {
+  "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/": {
+  "title": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/": {
+  "title": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS)."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/": {
+  "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/": {
+  "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/": {
+  "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/": {
+  "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-09T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.…"
+ },
+ "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/": {
+  "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+  "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T20:57:15+00:00",
+  "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/": {
+  "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+  "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T20:11:08+00:00",
+  "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/": {
+  "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+  "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T15:52:58+00:00",
+  "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations.…"
+ },
+ "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/": {
+  "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+  "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T15:01:11+00:00",
+  "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security…"
+ },
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/": {
+  "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T11:56:28+00:00",
+  "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/": {
+  "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+  "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T11:00:00+00:00",
+  "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/": {
+  "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+  "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T10:50:25+00:00",
+  "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/": {
+  "title": "Microsoft fixes boot issues caused by recent Windows updates",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T09:44:22+00:00",
+  "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/": {
+  "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T09:00:37+00:00",
+  "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange…"
+ },
+ "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/": {
+  "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+  "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T08:25:38+00:00",
+  "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]"
+ },
+ "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": {
+  "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+  "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T17:28:54+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker…"
+ },
+ "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": {
+  "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+  "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T14:54:01+00:00",
+  "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed…"
+ },
+ "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html": {
+  "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+  "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T14:27:04+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and…"
+ },
+ "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
+  "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+  "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T12:40:00+00:00",
+  "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The…"
+ },
+ "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html": {
+  "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+  "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T11:30:00+00:00",
+  "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and…"
+ },
+ "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html": {
+  "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+  "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T11:26:24+00:00",
+  "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of…"
+ },
+ "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html": {
+  "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+  "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T11:07:42+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator…"
+ },
+ "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": {
+  "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+  "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T07:04:21+00:00",
+  "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an…"
+ },
+ "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": {
+  "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+  "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T06:42:54+00:00",
+  "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw,…"
+ },
+ "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": {
+  "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+  "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T06:22:36+00:00",
+  "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in…"
+ },
+ "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": {
+  "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+  "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-09T06:22:09+00:00",
+  "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code…"
+ },
+ "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/": {
+  "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+  "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-09T14:23:45+00:00",
+  "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/": {
+  "title": "Australia Post Data Breach Impacts 5.3 Million People",
+  "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-09T13:59:31+00:00",
+  "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/": {
+  "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+  "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-09T13:39:14+00:00",
+  "summary": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/": {
+  "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+  "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-09T12:41:11+00:00",
+  "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/": {
+  "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+  "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-09T11:41:47+00:00",
+  "summary": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/": {
+  "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+  "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-09T11:30:21+00:00",
+  "summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/": {
+  "title": "Cyberattacks Hit Several Munich Re Group Companies",
+  "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-09T10:54:02+00:00",
+  "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/": {
+  "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+  "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-09T09:11:10+00:00",
+  "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images": {
+  "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-09T16:58:35+00:00",
+  "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents."
+ },
+ "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork": {
+  "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+  "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-09T15:41:45+00:00",
+  "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html": {
+  "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+  "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-09T12:03:32+00:00",
+  "summary": "This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other…"
  }
 }
