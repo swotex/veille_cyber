@@ -13838,5 +13838,101 @@
   "lang": "en",
   "date": "2026-12-09T12:03:32+00:00",
   "summary": "This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other…"
+ },
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": {
+  "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-10T08:40:20+00:00",
+  "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/": {
+  "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+  "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-10T08:01:11+00:00",
+  "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in…"
+ },
+ "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": {
+  "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-10T07:35:31+00:00",
+  "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/": {
+  "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+  "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-09T23:05:10+00:00",
+  "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]"
+ },
+ "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": {
+  "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+  "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-10T07:27:01+00:00",
+  "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse…"
+ },
+ "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": {
+  "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+  "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-10T06:41:22+00:00",
+  "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM…"
+ },
+ "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": {
+  "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+  "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-10T06:25:53+00:00",
+  "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which…"
+ },
+ "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": {
+  "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-10T06:20:08+00:00",
+  "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection…"
+ },
+ "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/": {
+  "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+  "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-10T07:40:54+00:00",
+  "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/": {
+  "title": "The Hidden Cost of Bias in Cybersecurity",
+  "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-09T23:00:00+00:00",
+  "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on…"
+ },
+ "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation": {
+  "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+  "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-09T22:52:05+00:00",
+  "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem."
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack": {
+  "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-09T21:14:07+00:00",
+  "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component."
  }
 }
