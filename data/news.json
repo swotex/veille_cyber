@@ -14750,5 +14750,61 @@
   "lang": "en",
   "date": "2026-12-11T12:04:04+00:00",
   "summary": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money. This scam is new to me. Imagine that your…"
+ },
+ "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/": {
+  "title": "Agence de communication piratée, journalistes ciblés",
+  "url": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-12T09:50:51+00:00",
+  "summary": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/": {
+  "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+  "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-12T14:10:19+00:00",
+  "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond…"
+ },
+ "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html": {
+  "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+  "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-12T11:48:35+00:00",
+  "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0,…"
+ },
+ "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": {
+  "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+  "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-12T10:53:27+00:00",
+  "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline…"
+ },
+ "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
+  "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+  "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-12T10:10:06+00:00",
+  "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second…"
+ },
+ "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": {
+  "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+  "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-12T09:44:28+00:00",
+  "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code…"
+ },
+ "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/": {
+  "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+  "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-12T10:06:50+00:00",
+  "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek ."
  }
 }
