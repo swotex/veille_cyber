@@ -14806,5 +14806,21 @@
   "lang": "en",
   "date": "2026-12-12T10:06:50+00:00",
   "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek ."
+ },
+ "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": {
+  "title": "EVE Online data breach exposes players' real-world identities",
+  "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-12T17:50:56+00:00",
+  "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/": {
+  "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-12T15:16:54+00:00",
+  "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]"
  }
 }
