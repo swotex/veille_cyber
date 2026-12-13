@@ -14822,5 +14822,29 @@
   "lang": "en",
   "date": "2026-12-12T15:16:54+00:00",
   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]"
+ },
+ "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/": {
+  "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+  "url": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-13T07:32:24+00:00",
+  "summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": {
+  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+  "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-13T15:26:13+00:00",
+  "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]"
+ },
+ "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
+  "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+  "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-13T06:14:43+00:00",
+  "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber…"
  }
 }
