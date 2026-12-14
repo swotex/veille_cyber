@@ -14846,5 +14846,221 @@
   "lang": "en",
   "date": "2026-12-13T06:14:43+00:00",
   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/": {
+  "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-14T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance."
+ },
+ "https://www.zataz.com/main-square-darras-gare-aux-arnaques/": {
+  "title": "Main Square d’Arras, gare aux arnaques",
+  "url": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-14T14:01:04+00:00",
+  "summary": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets. Cet article Main Square d’Arras, gare aux arnaques est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/": {
+  "title": "Réseaux sociaux avant 15 ans : le projet français relancé",
+  "url": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-14T13:18:49+00:00",
+  "summary": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/agent-ia-jeu-video/": {
+  "title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
+  "url": "https://www.zataz.com/agent-ia-jeu-video/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-14T11:14:17+00:00",
+  "summary": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/": {
+  "title": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
+  "url": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-14T09:27:11+00:00",
+  "summary": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/": {
+  "title": "France / Algérie : un pirate revendique des vols de données",
+  "url": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-14T08:47:54+00:00",
+  "summary": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/": {
+  "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+  "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-14T14:04:56+00:00",
+  "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/": {
+  "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-14T12:53:26+00:00",
+  "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/": {
+  "title": "Microsoft says December security updates may fail on some PCs",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-14T11:46:23+00:00",
+  "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/": {
+  "title": "Deloitte discloses data breach affecting employee payroll info",
+  "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-14T10:40:07+00:00",
+  "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": {
+  "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-14T08:44:29+00:00",
+  "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]"
+ },
+ "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": {
+  "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+  "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-14T13:16:33+00:00",
+  "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported…"
+ },
+ "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html": {
+  "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+  "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-14T13:16:08+00:00",
+  "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI…"
+ },
+ "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html": {
+  "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+  "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-14T11:40:03+00:00",
+  "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical…"
+ },
+ "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html": {
+  "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+  "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-14T10:59:08+00:00",
+  "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected…"
+ },
+ "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html": {
+  "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+  "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-14T10:03:00+00:00",
+  "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and…"
+ },
+ "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html": {
+  "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+  "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-14T09:28:23+00:00",
+  "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new…"
+ },
+ "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
+  "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+  "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-14T07:57:25+00:00",
+  "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google…"
+ },
+ "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
+  "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+  "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-14T07:48:35+00:00",
+  "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively…"
+ },
+ "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/": {
+  "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+  "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-14T13:30:05+00:00",
+  "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/": {
+  "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+  "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-14T12:53:15+00:00",
+  "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on…"
+ },
+ "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/": {
+  "title": "MedCom Solutions Data Breach Affects 500,000 People",
+  "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-14T12:19:01+00:00",
+  "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/": {
+  "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+  "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-14T12:06:52+00:00",
+  "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/": {
+  "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+  "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-14T11:03:06+00:00",
+  "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/": {
+  "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+  "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-14T09:26:25+00:00",
+  "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/": {
+  "title": "Five European Airlines Disclose Customer Data Breaches",
+  "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-14T09:02:47+00:00",
+  "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek ."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html": {
+  "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+  "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-14T12:04:40+00:00",
+  "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth;…"
  }
 }
