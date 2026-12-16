@@ -15294,5 +15294,205 @@
   "lang": "en",
   "date": "2026-12-14T17:09:37+00:00",
   "summary": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page ."
+ },
+ "https://www.zataz.com/retrospective-2026-cybercriminalite/": {
+  "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+  "url": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-15T15:00:04+00:00",
+  "summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": {
+  "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-15T20:53:52+00:00",
+  "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/": {
+  "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-15T20:00:03+00:00",
+  "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/": {
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-15T16:18:25+00:00",
+  "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/": {
+  "title": "Trend Micro discloses data breach after NemesIIS attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-15T16:00:30+00:00",
+  "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/": {
+  "title": "Cloud security: Credentials can be rotated, but trust can't",
+  "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-15T15:01:11+00:00",
+  "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict,…"
+ },
+ "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": {
+  "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+  "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-15T16:22:43+00:00",
+  "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four…"
+ },
+ "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html": {
+  "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+  "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-15T16:10:25+00:00",
+  "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is…"
+ },
+ "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": {
+  "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+  "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-15T14:27:17+00:00",
+  "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari,…"
+ },
+ "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html": {
+  "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+  "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-15T12:40:00+00:00",
+  "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the…"
+ },
+ "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": {
+  "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+  "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-15T12:35:00+00:00",
+  "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an…"
+ },
+ "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html": {
+  "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+  "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-15T11:00:00+00:00",
+  "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance…"
+ },
+ "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": {
+  "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "source": "Krebs on Security",
+  "lang": "en",
+  "date": "2026-12-16T03:00:29+00:00",
+  "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline…"
+ },
+ "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/": {
+  "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+  "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-15T17:26:33+00:00",
+  "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/": {
+  "title": "Aurascape Raises $55 Million in Series B Funding",
+  "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-15T16:32:56+00:00",
+  "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/": {
+  "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+  "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-15T13:24:51+00:00",
+  "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores…"
+ },
+ "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/": {
+  "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+  "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-15T13:19:29+00:00",
+  "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/": {
+  "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+  "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-15T12:54:33+00:00",
+  "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/": {
+  "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+  "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-15T12:28:46+00:00",
+  "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem": {
+  "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+  "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-15T22:27:20+00:00",
+  "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research."
+ },
+ "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain": {
+  "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+  "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-15T22:06:45+00:00",
+  "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
+ },
+ "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365": {
+  "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+  "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-15T21:06:58+00:00",
+  "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more."
+ },
+ "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers": {
+  "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+  "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-15T17:46:26+00:00",
+  "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation."
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses": {
+  "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-15T13:00:00+00:00",
+  "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html": {
+  "title": "AI Recovers Typing from Audio",
+  "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-15T12:03:49+00:00",
+  "summary": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone."
  }
 }
