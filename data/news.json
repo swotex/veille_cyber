@@ -15862,5 +15862,133 @@
   "lang": "en",
   "date": "2026-12-17T05:31:30+00:00",
   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek ."
+ },
+ "https://www.zataz.com/nouvelle-cyber-attaque-au-ministere-des-finances-lia-accelere-les-intrusions/": {
+  "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+  "url": "https://www.zataz.com/nouvelle-cyber-attaque-au-ministere-des-finances-lia-accelere-les-intrusions/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-13T07:32:24+00:00",
+  "summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/": {
+  "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-17T12:21:42+00:00",
+  "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": {
+  "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-17T11:19:46+00:00",
+  "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": {
+  "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+  "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-17T10:00:00+00:00",
+  "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]"
+ },
+ "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": {
+  "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+  "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-17T08:47:35+00:00",
+  "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases…"
+ },
+ "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": {
+  "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-17T08:36:28+00:00",
+  "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The…"
+ },
+ "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html": {
+  "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+  "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-17T08:30:11+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms,…"
+ },
+ "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": {
+  "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+  "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-17T08:01:26+00:00",
+  "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone…"
+ },
+ "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
+  "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+  "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-17T07:14:15+00:00",
+  "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed…"
+ },
+ "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
+  "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-17T05:16:22+00:00",
+  "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could…"
+ },
+ "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/": {
+  "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+  "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-17T12:34:51+00:00",
+  "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/": {
+  "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+  "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-17T11:53:15+00:00",
+  "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/": {
+  "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+  "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-17T10:54:33+00:00",
+  "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/": {
+  "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+  "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-17T10:37:49+00:00",
+  "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire": {
+  "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html": {
+  "title": "New Cryptanalytic Results Against ECC",
+  "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-17T12:06:30+00:00",
+  "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this…"
  }
 }
