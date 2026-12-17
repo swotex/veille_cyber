@@ -13830,8 +13830,8 @@
  "CVE-2026-112461": {
   "id": "CVE-2026-112461",
   "published": "2026-10-26T21:17:36.077",
-  "modified": "2026-11-04T17:17:27.983",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.2, visionOS 27.2. Processing a maliciously crafted 3D model may lead to memory corruption.",
+  "modified": "2026-12-17T00:18:28.627",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.2, macOS Tahoe 26.7.4, visionOS 27.2. Processing a maliciously crafted 3D model may lead to memory corruption.",
   "cvss": 7.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -212499,8 +212499,8 @@
  "CVE-2026-86919": {
   "id": "CVE-2026-86919",
   "published": "2026-10-20T01:17:27.390",
-  "modified": "2026-11-09T13:46:15.063",
-  "desc": "A stack overflow was addressed with improved input validation. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, visionOS 27. An attacker with a paired Bluetooth device may be able to execute arbitrary code.",
+  "modified": "2026-12-17T00:18:47.930",
+  "desc": "A stack overflow was addressed with improved input validation. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, iPadOS 26.7.4, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, visionOS 27. An attacker with a paired Bluetooth device may be able to execute arbitrary code.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -343913,7 +343913,7 @@
  "CVE-2026-131922": {
   "id": "CVE-2026-131922",
   "published": "2026-11-18T07:17:22.477",
-  "modified": "2026-11-18T22:17:19.830",
+  "modified": "2026-12-17T01:18:48.567",
   "desc": "In OpenStack keystonemiddleware before 13.0.3, by supplying a malicious regular expression when creating an application credential (aka AppCred) access_rules entry, an authenticated user may consume resources in the consuming process making a service unresponsive.",
   "cvss": 4.3,
   "sev": "MEDIUM",
@@ -702921,8 +702921,8 @@
  "CVE-2026-112419": {
   "id": "CVE-2026-112419",
   "published": "2026-12-14T22:17:58.853",
-  "modified": "2026-12-16T17:17:52.220",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing a maliciously crafted image may result in disclosure of process memory.",
+  "modified": "2026-12-17T00:18:27.763",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing a maliciously crafted image may result in disclosure of process memory.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
@@ -702999,8 +702999,8 @@
  "CVE-2026-112435": {
   "id": "CVE-2026-112435",
   "published": "2026-12-14T22:17:59.350",
-  "modified": "2026-12-14T22:17:59.483",
-  "desc": "An integer overflow was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2. Processing a maliciously crafted image may lead to unexpected process termination.",
+  "modified": "2026-12-17T00:18:28.160",
+  "desc": "An integer overflow was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2. Processing a maliciously crafted image may lead to unexpected process termination.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -703093,8 +703093,8 @@
  "CVE-2026-112450": {
   "id": "CVE-2026-112450",
   "published": "2026-12-14T22:18:00.073",
-  "modified": "2026-12-15T20:18:08.303",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing a maliciously crafted image may corrupt process memory.",
+  "modified": "2026-12-17T00:18:28.327",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing a maliciously crafted image may corrupt process memory.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -703113,8 +703113,8 @@
  "CVE-2026-112452": {
   "id": "CVE-2026-112452",
   "published": "2026-12-14T22:18:00.197",
-  "modified": "2026-12-16T18:18:41.263",
-  "desc": "An out-of-bounds read was addressed with improved input validation. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. Processing a maliciously crafted image may result in disclosure of process memory.",
+  "modified": "2026-12-17T00:18:28.490",
+  "desc": "An out-of-bounds read was addressed with improved input validation. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. Processing a maliciously crafted image may result in disclosure of process memory.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
@@ -703173,8 +703173,8 @@
  "CVE-2026-112463": {
   "id": "CVE-2026-112463",
   "published": "2026-12-14T22:18:00.530",
-  "modified": "2026-12-15T20:18:08.470",
-  "desc": "The issue was addressed with improved memory handling. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing a maliciously crafted image may corrupt process memory.",
+  "modified": "2026-12-17T00:18:28.837",
+  "desc": "The issue was addressed with improved memory handling. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing a maliciously crafted image may corrupt process memory.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -703213,8 +703213,8 @@
  "CVE-2026-112490": {
   "id": "CVE-2026-112490",
   "published": "2026-12-14T22:18:00.837",
-  "modified": "2026-12-14T22:18:00.977",
-  "desc": "The issue was addressed with improved memory handling. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. An attacker on the local network may be able to cause a denial-of-service.",
+  "modified": "2026-12-17T00:18:28.987",
+  "desc": "The issue was addressed with improved memory handling. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. An attacker on the local network may be able to cause a denial-of-service.",
   "cvss": 6.2,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
@@ -703292,8 +703292,8 @@
  "CVE-2026-112549": {
   "id": "CVE-2026-112549",
   "published": "2026-12-14T22:18:01.423",
-  "modified": "2026-12-16T18:18:42.067",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. An app may be able to cause unexpected system termination or write kernel memory.",
+  "modified": "2026-12-17T00:18:29.137",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. An app may be able to cause unexpected system termination or write kernel memory.",
   "cvss": 8.4,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -703312,8 +703312,8 @@
  "CVE-2026-112564": {
   "id": "CVE-2026-112564",
   "published": "2026-12-14T22:18:01.663",
-  "modified": "2026-12-16T18:18:42.243",
-  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2. An app may be able to fingerprint the user.",
+  "modified": "2026-12-17T00:18:29.277",
+  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4. An app may be able to fingerprint the user.",
   "cvss": 9.8,
   "sev": "CRITICAL",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -703331,8 +703331,8 @@
  "CVE-2026-112573": {
   "id": "CVE-2026-112573",
   "published": "2026-12-14T22:18:01.977",
-  "modified": "2026-12-16T18:18:42.400",
-  "desc": "A privacy issue was addressed with improved handling of user preferences. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. An app may be able to identify what other apps a user has installed.",
+  "modified": "2026-12-17T00:18:29.413",
+  "desc": "A privacy issue was addressed with improved handling of user preferences. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. An app may be able to identify what other apps a user has installed.",
   "cvss": 7.5,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
@@ -703666,8 +703666,8 @@
  "CVE-2026-112635": {
   "id": "CVE-2026-112635",
   "published": "2026-12-14T22:18:05.070",
-  "modified": "2026-12-15T12:19:43.357",
-  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2. An app may be able to access sensitive user data.",
+  "modified": "2026-12-17T00:18:29.553",
+  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4. An app may be able to access sensitive user data.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
@@ -703925,8 +703925,8 @@
  "CVE-2026-112674": {
   "id": "CVE-2026-112674",
   "published": "2026-12-14T22:18:07.403",
-  "modified": "2026-12-16T05:18:42.630",
-  "desc": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+  "modified": "2026-12-17T00:18:29.693",
+  "desc": "A permissions issue was addressed with additional restrictions. This issue is fixed in iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -703943,8 +703943,8 @@
  "CVE-2026-112694": {
   "id": "CVE-2026-112694",
   "published": "2026-12-14T22:18:07.770",
-  "modified": "2026-12-15T22:19:09.490",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. An app may be able to cause unexpected system termination or corrupt kernel memory.",
+  "modified": "2026-12-17T00:18:29.797",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. An app may be able to cause unexpected system termination or corrupt kernel memory.",
   "cvss": 7.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -703963,8 +703963,8 @@
  "CVE-2026-112702": {
   "id": "CVE-2026-112702",
   "published": "2026-12-14T22:18:08.140",
-  "modified": "2026-12-14T23:17:47.040",
-  "desc": "A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.",
+  "modified": "2026-12-17T00:18:29.940",
+  "desc": "A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -703983,8 +703983,8 @@
  "CVE-2026-113882": {
   "id": "CVE-2026-113882",
   "published": "2026-12-14T22:18:08.257",
-  "modified": "2026-12-14T23:17:48.347",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted image may lead to unexpected app termination.",
+  "modified": "2026-12-17T00:18:30.087",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted image may lead to unexpected app termination.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -704159,8 +704159,8 @@
  "CVE-2026-113893": {
   "id": "CVE-2026-113893",
   "published": "2026-12-14T22:18:09.253",
-  "modified": "2026-12-14T23:17:48.663",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing a maliciously crafted USD file may lead to unexpected app termination.",
+  "modified": "2026-12-17T00:18:30.230",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing a maliciously crafted USD file may lead to unexpected app termination.",
   "cvss": 3.3,
   "sev": "LOW",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
@@ -704179,8 +704179,8 @@
  "CVE-2026-113894": {
   "id": "CVE-2026-113894",
   "published": "2026-12-14T22:18:09.370",
-  "modified": "2026-12-15T15:17:56.260",
-  "desc": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. An app may be able to access sensitive user data.",
+  "modified": "2026-12-17T00:18:30.373",
+  "desc": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. An app may be able to access sensitive user data.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
@@ -704291,8 +704291,8 @@
  "CVE-2026-113920": {
   "id": "CVE-2026-113920",
   "published": "2026-12-14T22:18:10.343",
-  "modified": "2026-12-16T18:18:43.527",
-  "desc": "The issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt process memory.",
+  "modified": "2026-12-17T00:18:30.517",
+  "desc": "The issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt process memory.",
   "cvss": 9.8,
   "sev": "CRITICAL",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -704350,8 +704350,8 @@
  "CVE-2026-113925": {
   "id": "CVE-2026-113925",
   "published": "2026-12-14T22:18:10.687",
-  "modified": "2026-12-16T18:18:43.860",
-  "desc": "A type confusion issue was addressed with improved checks. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker on the local network may cause an unexpected app termination.",
+  "modified": "2026-12-17T00:18:30.667",
+  "desc": "A type confusion issue was addressed with improved checks. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker on the local network may cause an unexpected app termination.",
   "cvss": 9.8,
   "sev": "CRITICAL",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -704370,8 +704370,8 @@
  "CVE-2026-113926": {
   "id": "CVE-2026-113926",
   "published": "2026-12-14T22:18:10.793",
-  "modified": "2026-12-16T18:18:44.100",
-  "desc": "The issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app with arbitrary kernel read and write capability may be able to bypass Pointer Authentication.",
+  "modified": "2026-12-17T00:18:30.810",
+  "desc": "The issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app with arbitrary kernel read and write capability may be able to bypass Pointer Authentication.",
   "cvss": 9.8,
   "sev": "CRITICAL",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -704390,8 +704390,8 @@
  "CVE-2026-113927": {
   "id": "CVE-2026-113927",
   "published": "2026-12-14T22:18:10.903",
-  "modified": "2026-12-16T18:18:44.300",
-  "desc": "This issue was addressed with improved redaction of sensitive information. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to leak sensitive kernel state.",
+  "modified": "2026-12-17T00:18:30.953",
+  "desc": "This issue was addressed with improved redaction of sensitive information. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to leak sensitive kernel state.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
@@ -704410,8 +704410,8 @@
  "CVE-2026-113928": {
   "id": "CVE-2026-113928",
   "published": "2026-12-14T22:18:11.007",
-  "modified": "2026-12-15T22:19:10.220",
-  "desc": "An out-of-bounds write was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt kernel memory.",
+  "modified": "2026-12-17T00:18:31.097",
+  "desc": "An out-of-bounds write was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt kernel memory.",
   "cvss": 7.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -704467,8 +704467,8 @@
  "CVE-2026-113931": {
   "id": "CVE-2026-113931",
   "published": "2026-12-14T22:18:11.340",
-  "modified": "2026-12-16T18:18:44.620",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted network packet may result in disclosure of process memory.",
+  "modified": "2026-12-17T00:18:31.240",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted network packet may result in disclosure of process memory.",
   "cvss": 6.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
@@ -704526,8 +704526,8 @@
  "CVE-2026-113973": {
   "id": "CVE-2026-113973",
   "published": "2026-12-14T22:18:11.700",
-  "modified": "2026-12-14T23:17:49.283",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted 3D model may lead to memory corruption.",
+  "modified": "2026-12-17T00:18:31.387",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted 3D model may lead to memory corruption.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -704566,8 +704566,8 @@
  "CVE-2026-113975": {
   "id": "CVE-2026-113975",
   "published": "2026-12-14T22:18:11.937",
-  "modified": "2026-12-14T23:17:49.597",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory.",
+  "modified": "2026-12-17T00:18:31.563",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -704586,8 +704586,8 @@
  "CVE-2026-113977": {
   "id": "CVE-2026-113977",
   "published": "2026-12-14T22:18:12.050",
-  "modified": "2026-12-15T20:18:09.727",
-  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted 3D model may lead to memory corruption.",
+  "modified": "2026-12-17T00:18:31.703",
+  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted 3D model may lead to memory corruption.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -704764,8 +704764,8 @@
  "CVE-2026-114001": {
   "id": "CVE-2026-114001",
   "published": "2026-12-14T22:18:13.100",
-  "modified": "2026-12-14T23:17:50.090",
-  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination.",
+  "modified": "2026-12-17T00:18:31.847",
+  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -704936,8 +704936,8 @@
  "CVE-2026-114016": {
   "id": "CVE-2026-114016",
   "published": "2026-12-14T22:18:14.050",
-  "modified": "2026-12-15T15:17:56.697",
-  "desc": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to access user-sensitive data.",
+  "modified": "2026-12-17T00:18:31.997",
+  "desc": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to access user-sensitive data.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
@@ -705265,8 +705265,8 @@
  "CVE-2026-132313": {
   "id": "CVE-2026-132313",
   "published": "2026-12-14T22:18:20.430",
-  "modified": "2026-12-14T23:17:50.983",
-  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory.",
+  "modified": "2026-12-17T00:18:32.153",
+  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -705285,8 +705285,8 @@
  "CVE-2026-132314": {
   "id": "CVE-2026-132314",
   "published": "2026-12-14T22:18:20.553",
-  "modified": "2026-12-14T23:17:51.143",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Processing a maliciously crafted file may result in unexpected app termination or disclosure of process memory.",
+  "modified": "2026-12-17T00:18:32.300",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Processing a maliciously crafted file may result in unexpected app termination or disclosure of process memory.",
   "cvss": 3.3,
   "sev": "LOW",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
@@ -705402,8 +705402,8 @@
  "CVE-2026-132323": {
   "id": "CVE-2026-132323",
   "published": "2026-12-14T22:18:21.257",
-  "modified": "2026-12-14T23:17:51.300",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+  "modified": "2026-12-17T00:18:32.443",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -705478,8 +705478,8 @@
  "CVE-2026-132330": {
   "id": "CVE-2026-132330",
   "published": "2026-12-14T22:18:21.730",
-  "modified": "2026-12-14T23:17:51.593",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to an unexpected process termination.",
+  "modified": "2026-12-17T00:18:32.580",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to an unexpected process termination.",
   "cvss": 3.3,
   "sev": "LOW",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
@@ -705756,8 +705756,8 @@
  "CVE-2026-132349": {
   "id": "CVE-2026-132349",
   "published": "2026-12-14T22:18:23.513",
-  "modified": "2026-12-14T22:18:23.587",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted audio file may disclose restricted memory.",
+  "modified": "2026-12-17T00:18:32.720",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted audio file may disclose restricted memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -705774,8 +705774,8 @@
  "CVE-2026-132350": {
   "id": "CVE-2026-132350",
   "published": "2026-12-14T22:18:23.617",
-  "modified": "2026-12-14T22:18:23.707",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose process memory.",
+  "modified": "2026-12-17T00:18:32.817",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose process memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706156,8 +706156,8 @@
  "CVE-2026-132382": {
   "id": "CVE-2026-132382",
   "published": "2026-12-14T22:18:26.030",
-  "modified": "2026-12-14T22:18:26.110",
-  "desc": "A path handling issue was addressed with improved validation. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. An app may be able to modify protected parts of the file system.",
+  "modified": "2026-12-17T00:18:32.907",
+  "desc": "A path handling issue was addressed with improved validation. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. An app may be able to modify protected parts of the file system.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706190,8 +706190,8 @@
  "CVE-2026-132386": {
   "id": "CVE-2026-132386",
   "published": "2026-12-14T22:18:26.250",
-  "modified": "2026-12-14T22:18:26.390",
-  "desc": "A buffer overflow was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause a denial-of-service.",
+  "modified": "2026-12-17T00:18:33.000",
+  "desc": "A buffer overflow was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause a denial-of-service.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
@@ -706210,8 +706210,8 @@
  "CVE-2026-132387": {
   "id": "CVE-2026-132387",
   "published": "2026-12-14T22:18:26.420",
-  "modified": "2026-12-14T22:18:26.497",
-  "desc": "The issue was addressed with improved data deletion. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker with physical access to a locked device may be able to view sensitive user information.",
+  "modified": "2026-12-17T00:18:33.153",
+  "desc": "The issue was addressed with improved data deletion. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker with physical access to a locked device may be able to view sensitive user information.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706248,8 +706248,8 @@
  "CVE-2026-132400": {
   "id": "CVE-2026-132400",
   "published": "2026-12-14T22:18:26.647",
-  "modified": "2026-12-14T22:18:26.723",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Parsing a maliciously crafted file may lead to an unexpected app termination.",
+  "modified": "2026-12-17T00:18:33.253",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Parsing a maliciously crafted file may lead to an unexpected app termination.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706266,8 +706266,8 @@
  "CVE-2026-132401": {
   "id": "CVE-2026-132401",
   "published": "2026-12-14T22:18:26.773",
-  "modified": "2026-12-14T23:17:51.893",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination.",
+  "modified": "2026-12-17T00:18:33.360",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination.",
   "cvss": 3.3,
   "sev": "LOW",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
@@ -706286,8 +706286,8 @@
  "CVE-2026-132402": {
   "id": "CVE-2026-132402",
   "published": "2026-12-14T22:18:26.910",
-  "modified": "2026-12-15T12:19:47.123",
-  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to access sensitive user data.",
+  "modified": "2026-12-17T00:18:33.503",
+  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to access sensitive user data.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
@@ -706306,8 +706306,8 @@
  "CVE-2026-132403": {
   "id": "CVE-2026-132403",
   "published": "2026-12-14T22:18:27.050",
-  "modified": "2026-12-14T23:17:52.047",
-  "desc": "An out-of-bounds write was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory.",
+  "modified": "2026-12-17T00:18:33.650",
+  "desc": "An out-of-bounds write was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -706326,8 +706326,8 @@
  "CVE-2026-132404": {
   "id": "CVE-2026-132404",
   "published": "2026-12-14T22:18:27.167",
-  "modified": "2026-12-14T22:18:27.253",
-  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing maliciously crafted web content may lead to unexpected behavior.",
+  "modified": "2026-12-17T00:18:33.787",
+  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing maliciously crafted web content may lead to unexpected behavior.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706380,8 +706380,8 @@
  "CVE-2026-132408": {
   "id": "CVE-2026-132408",
   "published": "2026-12-14T22:18:27.523",
-  "modified": "2026-12-15T20:19:53.353",
-  "desc": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.",
+  "modified": "2026-12-17T00:18:34.033",
+  "desc": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -706471,8 +706471,8 @@
  "CVE-2026-132413": {
   "id": "CVE-2026-132413",
   "published": "2026-12-14T22:18:28.167",
-  "modified": "2026-12-14T22:18:28.250",
-  "desc": "A race condition was addressed with additional validation. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, visionOS 27.3. An app may be able to break out of its sandbox.",
+  "modified": "2026-12-17T00:18:34.183",
+  "desc": "A race condition was addressed with additional validation. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, visionOS 27.3. An app may be able to break out of its sandbox.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706526,8 +706526,8 @@
  "CVE-2026-132416": {
   "id": "CVE-2026-132416",
   "published": "2026-12-14T22:18:28.490",
-  "modified": "2026-12-14T22:18:28.567",
-  "desc": "A logic issue was addressed with improved checks. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to determine kernel memory layout.",
+  "modified": "2026-12-17T00:18:34.280",
+  "desc": "A logic issue was addressed with improved checks. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to determine kernel memory layout.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706560,8 +706560,8 @@
  "CVE-2026-132418": {
   "id": "CVE-2026-132418",
   "published": "2026-12-14T22:18:28.710",
-  "modified": "2026-12-14T22:18:28.790",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected process termination or disclose process memory.",
+  "modified": "2026-12-17T00:18:34.370",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected process termination or disclose process memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706614,8 +706614,8 @@
  "CVE-2026-132423": {
   "id": "CVE-2026-132423",
   "published": "2026-12-14T22:18:29.030",
-  "modified": "2026-12-14T22:18:29.113",
-  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination or corrupt process memory.",
+  "modified": "2026-12-17T00:18:34.470",
+  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, visionOS 27.3. An app may be able to cause unexpected system termination or corrupt process memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706632,8 +706632,8 @@
  "CVE-2026-132424": {
   "id": "CVE-2026-132424",
   "published": "2026-12-14T22:18:29.140",
-  "modified": "2026-12-14T23:17:52.217",
-  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted image may lead to unexpected app termination.",
+  "modified": "2026-12-17T00:18:34.560",
+  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted image may lead to unexpected app termination.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -706652,8 +706652,8 @@
  "CVE-2026-132426": {
   "id": "CVE-2026-132426",
   "published": "2026-12-14T22:18:29.247",
-  "modified": "2026-12-14T23:17:52.373",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted image may lead to unexpected app termination.",
+  "modified": "2026-12-17T00:18:35.033",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted image may lead to unexpected app termination.",
   "cvss": 3.3,
   "sev": "LOW",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
@@ -706672,8 +706672,8 @@
  "CVE-2026-132427": {
   "id": "CVE-2026-132427",
   "published": "2026-12-14T22:18:29.357",
-  "modified": "2026-12-14T23:17:52.530",
-  "desc": "A buffer overflow was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted image may lead to unexpected app termination.",
+  "modified": "2026-12-17T00:18:35.180",
+  "desc": "A buffer overflow was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted image may lead to unexpected app termination.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -706710,8 +706710,8 @@
  "CVE-2026-132430": {
   "id": "CVE-2026-132430",
   "published": "2026-12-14T22:18:29.577",
-  "modified": "2026-12-14T22:18:29.663",
-  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to modify protected parts of the file system.",
+  "modified": "2026-12-17T00:18:35.317",
+  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to modify protected parts of the file system.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706728,8 +706728,8 @@
  "CVE-2026-132434": {
   "id": "CVE-2026-132434",
   "published": "2026-12-14T22:18:29.693",
-  "modified": "2026-12-14T22:18:29.780",
-  "desc": "An out-of-bounds write was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination or corrupt process memory.",
+  "modified": "2026-12-17T00:18:35.407",
+  "desc": "An out-of-bounds write was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination or corrupt process memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706746,8 +706746,8 @@
  "CVE-2026-132436": {
   "id": "CVE-2026-132436",
   "published": "2026-12-14T22:18:29.810",
-  "modified": "2026-12-15T06:20:20.030",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution.",
+  "modified": "2026-12-17T00:18:35.500",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -706766,8 +706766,8 @@
  "CVE-2026-132437": {
   "id": "CVE-2026-132437",
   "published": "2026-12-14T22:18:29.987",
-  "modified": "2026-12-14T22:18:30.063",
-  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. An app may be able to bypass certain Privacy preferences.",
+  "modified": "2026-12-17T00:18:35.633",
+  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. An app may be able to bypass certain Privacy preferences.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -706784,8 +706784,8 @@
  "CVE-2026-132438": {
   "id": "CVE-2026-132438",
   "published": "2026-12-14T22:18:30.093",
-  "modified": "2026-12-15T22:19:38.847",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing maliciously crafted web content may result in the disclosure of process memory.",
+  "modified": "2026-12-17T00:18:35.723",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing maliciously crafted web content may result in the disclosure of process memory.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
@@ -706804,8 +706804,8 @@
  "CVE-2026-132439": {
   "id": "CVE-2026-132439",
   "published": "2026-12-14T22:18:30.210",
-  "modified": "2026-12-15T22:19:39.000",
-  "desc": "A race condition was addressed with improved locking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt kernel memory.",
+  "modified": "2026-12-17T00:18:35.863",
+  "desc": "A race condition was addressed with improved locking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt kernel memory.",
   "cvss": 7.0,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -706844,8 +706844,8 @@
  "CVE-2026-132442": {
   "id": "CVE-2026-132442",
   "published": "2026-12-14T22:18:30.433",
-  "modified": "2026-12-14T23:17:52.710",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted image may lead to unexpected app termination.",
+  "modified": "2026-12-17T00:18:36.013",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted image may lead to unexpected app termination.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -706902,8 +706902,8 @@
  "CVE-2026-132445": {
   "id": "CVE-2026-132445",
   "published": "2026-12-14T22:18:30.903",
-  "modified": "2026-12-15T15:18:00.663",
-  "desc": "An issue in code signature validation was addressed with improved checks. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to access sensitive user data.",
+  "modified": "2026-12-17T00:18:36.163",
+  "desc": "An issue in code signature validation was addressed with improved checks. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to access sensitive user data.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
@@ -706922,8 +706922,8 @@
  "CVE-2026-132447": {
   "id": "CVE-2026-132447",
   "published": "2026-12-14T22:18:31.023",
-  "modified": "2026-12-14T22:18:31.097",
-  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3. An attacker on the local network may be able to cause unexpected system termination or corrupt process memory.",
+  "modified": "2026-12-17T00:18:36.313",
+  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3. An attacker on the local network may be able to cause unexpected system termination or corrupt process memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -707086,8 +707086,8 @@
  "CVE-2026-132459": {
   "id": "CVE-2026-132459",
   "published": "2026-12-14T22:18:32.097",
-  "modified": "2026-12-14T23:17:52.860",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted file may lead to unexpected app termination.",
+  "modified": "2026-12-17T00:18:36.410",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted file may lead to unexpected app termination.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -707106,8 +707106,8 @@
  "CVE-2026-132460": {
   "id": "CVE-2026-132460",
   "published": "2026-12-14T22:18:32.210",
-  "modified": "2026-12-14T22:18:32.287",
-  "desc": "An integer underflow was addressed with improved memory handling. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A remote attacker may be able to cause unexpected system termination or corrupt kernel memory.",
+  "modified": "2026-12-17T00:18:36.550",
+  "desc": "An integer underflow was addressed with improved memory handling. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A remote attacker may be able to cause unexpected system termination or corrupt kernel memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -707177,8 +707177,8 @@
  "CVE-2026-132466": {
   "id": "CVE-2026-132466",
   "published": "2026-12-14T22:18:32.657",
-  "modified": "2026-12-14T22:18:32.737",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. A malicious app may be able to break out of its sandbox.",
+  "modified": "2026-12-17T00:18:36.657",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. A malicious app may be able to break out of its sandbox.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -707195,8 +707195,8 @@
  "CVE-2026-132467": {
   "id": "CVE-2026-132467",
   "published": "2026-12-14T22:18:32.767",
-  "modified": "2026-12-14T22:18:32.857",
-  "desc": "A heap buffer overflow was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt process memory.",
+  "modified": "2026-12-17T00:18:36.783",
+  "desc": "A heap buffer overflow was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt process memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -707213,8 +707213,8 @@
  "CVE-2026-132470": {
   "id": "CVE-2026-132470",
   "published": "2026-12-14T22:18:32.883",
-  "modified": "2026-12-14T22:18:32.973",
-  "desc": "A memory initialization issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose kernel memory.",
+  "modified": "2026-12-17T00:18:36.903",
+  "desc": "A memory initialization issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose kernel memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -707359,8 +707359,8 @@
  "CVE-2026-132485": {
   "id": "CVE-2026-132485",
   "published": "2026-12-14T22:18:33.897",
-  "modified": "2026-12-16T22:20:55.560",
-  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination.",
+  "modified": "2026-12-17T00:18:37.000",
+  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
@@ -707435,8 +707435,8 @@
  "CVE-2026-132489": {
   "id": "CVE-2026-132489",
   "published": "2026-12-14T22:18:34.317",
-  "modified": "2026-12-16T21:21:25.810",
-  "desc": "A permissions issue was addressed with improved validation. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3. An app may be able to access information about a user’s contacts.",
+  "modified": "2026-12-17T00:18:37.160",
+  "desc": "A permissions issue was addressed with improved validation. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4. An app may be able to access information about a user’s contacts.",
   "cvss": 3.3,
   "sev": "LOW",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
@@ -707454,8 +707454,8 @@
  "CVE-2026-132490": {
   "id": "CVE-2026-132490",
   "published": "2026-12-14T22:18:34.433",
-  "modified": "2026-12-15T22:19:39.143",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt kernel memory.",
+  "modified": "2026-12-17T00:18:37.300",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt kernel memory.",
   "cvss": 7.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -707494,8 +707494,8 @@
  "CVE-2026-132508": {
   "id": "CVE-2026-132508",
   "published": "2026-12-14T22:18:34.660",
-  "modified": "2026-12-16T21:21:26.103",
-  "desc": "A race condition was addressed with improved state handling. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. An attacker may be able to cause unexpected system termination or read kernel memory.",
+  "modified": "2026-12-17T00:18:37.447",
+  "desc": "A race condition was addressed with improved state handling. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. An attacker may be able to cause unexpected system termination or read kernel memory.",
   "cvss": 9.8,
   "sev": "CRITICAL",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -707554,8 +707554,8 @@
  "CVE-2026-132511": {
   "id": "CVE-2026-132511",
   "published": "2026-12-14T22:18:34.997",
-  "modified": "2026-12-14T23:17:53.183",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory.",
+  "modified": "2026-12-17T00:18:37.580",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
@@ -707694,8 +707694,8 @@
  "CVE-2026-132519": {
   "id": "CVE-2026-132519",
   "published": "2026-12-14T22:18:35.760",
-  "modified": "2026-12-14T23:17:53.557",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+  "modified": "2026-12-17T00:18:37.720",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -707831,8 +707831,8 @@
  "CVE-2026-132526": {
   "id": "CVE-2026-132526",
   "published": "2026-12-14T22:18:36.653",
-  "modified": "2026-12-14T22:18:36.737",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker in physical proximity may be able to corrupt process memory.",
+  "modified": "2026-12-17T00:18:37.860",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker in physical proximity may be able to corrupt process memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -707904,8 +707904,8 @@
  "CVE-2026-132531": {
   "id": "CVE-2026-132531",
   "published": "2026-12-14T22:18:37.100",
-  "modified": "2026-12-15T22:19:39.583",
-  "desc": "An uninitialized memory issue was addressed with improved memory initialization. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted media file may lead to disclosure of process memory.",
+  "modified": "2026-12-17T00:18:37.953",
+  "desc": "An uninitialized memory issue was addressed with improved memory initialization. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted media file may lead to disclosure of process memory.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
@@ -707942,8 +707942,8 @@
  "CVE-2026-132534": {
   "id": "CVE-2026-132534",
   "published": "2026-12-14T22:18:37.367",
-  "modified": "2026-12-14T22:18:37.453",
-  "desc": "A race condition was addressed with improved state handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. A remote attacker may be able to cause unexpected system termination.",
+  "modified": "2026-12-17T00:18:38.113",
+  "desc": "A race condition was addressed with improved state handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. A remote attacker may be able to cause unexpected system termination.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -707960,8 +707960,8 @@
  "CVE-2026-132537": {
   "id": "CVE-2026-132537",
   "published": "2026-12-14T22:18:37.483",
-  "modified": "2026-12-15T22:19:39.727",
-  "desc": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt kernel memory.",
+  "modified": "2026-12-17T00:18:38.217",
+  "desc": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt kernel memory.",
   "cvss": 7.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -707997,8 +707997,8 @@
  "CVE-2026-132541": {
   "id": "CVE-2026-132541",
   "published": "2026-12-14T22:18:37.713",
-  "modified": "2026-12-14T22:18:37.800",
-  "desc": "A session management issue was addressed with improved checks. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, visionOS 27.3. An app may be able to fingerprint the user.",
+  "modified": "2026-12-17T00:18:38.360",
+  "desc": "A session management issue was addressed with improved checks. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, visionOS 27.3. An app may be able to fingerprint the user.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -708069,8 +708069,8 @@
  "CVE-2026-132546": {
   "id": "CVE-2026-132546",
   "published": "2026-12-14T22:18:38.363",
-  "modified": "2026-12-14T22:18:38.453",
-  "desc": "This issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. A remote attacker may be able to cause unexpected app termination.",
+  "modified": "2026-12-17T00:18:38.453",
+  "desc": "This issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. A remote attacker may be able to cause unexpected app termination.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -708137,8 +708137,8 @@
  "CVE-2026-132551": {
   "id": "CVE-2026-132551",
   "published": "2026-12-14T22:18:38.830",
-  "modified": "2026-12-14T22:18:38.963",
-  "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. A remote attacker may be able to cause a denial-of-service.",
+  "modified": "2026-12-17T00:18:38.550",
+  "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. A remote attacker may be able to cause a denial-of-service.",
   "cvss": 7.5,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
@@ -708157,8 +708157,8 @@
  "CVE-2026-132552": {
   "id": "CVE-2026-132552",
   "published": "2026-12-14T22:18:38.993",
-  "modified": "2026-12-14T22:18:39.130",
-  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. A remote attacker may be able to cause a denial-of-service.",
+  "modified": "2026-12-17T00:18:38.690",
+  "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. A remote attacker may be able to cause a denial-of-service.",
   "cvss": 7.5,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
@@ -708177,8 +708177,8 @@
  "CVE-2026-132553": {
   "id": "CVE-2026-132553",
   "published": "2026-12-14T22:18:39.157",
-  "modified": "2026-12-14T22:18:39.300",
-  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause a denial-of-service.",
+  "modified": "2026-12-17T00:18:38.827",
+  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause a denial-of-service.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
@@ -708647,8 +708647,8 @@
  "CVE-2026-145396": {
   "id": "CVE-2026-145396",
   "published": "2026-12-14T22:18:53.703",
-  "modified": "2026-12-14T22:18:53.847",
-  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections.",
+  "modified": "2026-12-17T00:18:39.450",
+  "desc": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections.",
   "cvss": 7.4,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -708723,8 +708723,8 @@
  "CVE-2026-145400": {
   "id": "CVE-2026-145400",
   "published": "2026-12-14T22:18:54.197",
-  "modified": "2026-12-15T22:19:46.337",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted media file may lead to disclosure of process memory.",
+  "modified": "2026-12-17T00:18:39.590",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing a maliciously crafted media file may lead to disclosure of process memory.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
@@ -708761,8 +708761,8 @@
  "CVE-2026-145402": {
   "id": "CVE-2026-145402",
   "published": "2026-12-14T22:18:54.410",
-  "modified": "2026-12-14T22:18:54.547",
-  "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections.",
+  "modified": "2026-12-17T00:18:39.730",
+  "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections.",
   "cvss": 7.4,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -708801,8 +708801,8 @@
  "CVE-2026-145404": {
   "id": "CVE-2026-145404",
   "published": "2026-12-14T22:18:54.673",
-  "modified": "2026-12-15T20:20:55.440",
-  "desc": "A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+  "modified": "2026-12-17T00:18:39.867",
+  "desc": "A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -708839,8 +708839,8 @@
  "CVE-2026-145406": {
   "id": "CVE-2026-145406",
   "published": "2026-12-14T22:18:54.880",
-  "modified": "2026-12-15T20:20:55.580",
-  "desc": "A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+  "modified": "2026-12-17T00:18:40.007",
+  "desc": "A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -708859,8 +708859,8 @@
  "CVE-2026-145407": {
   "id": "CVE-2026-145407",
   "published": "2026-12-14T22:18:54.990",
-  "modified": "2026-12-14T22:18:55.070",
-  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.",
+  "modified": "2026-12-17T00:18:40.150",
+  "desc": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -708877,8 +708877,8 @@
  "CVE-2026-145409": {
   "id": "CVE-2026-145409",
   "published": "2026-12-14T22:18:55.100",
-  "modified": "2026-12-15T20:20:55.727",
-  "desc": "A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+  "modified": "2026-12-17T00:18:40.237",
+  "desc": "A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -708897,8 +708897,8 @@
  "CVE-2026-145410": {
   "id": "CVE-2026-145410",
   "published": "2026-12-14T22:18:55.203",
-  "modified": "2026-12-15T20:20:55.867",
-  "desc": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+  "modified": "2026-12-17T00:18:40.377",
+  "desc": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
   "cvss": 8.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -709010,8 +709010,8 @@
  "CVE-2026-145419": {
   "id": "CVE-2026-145419",
   "published": "2026-12-14T22:18:55.840",
-  "modified": "2026-12-15T12:19:56.170",
-  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. An app may be able to access sensitive user data.",
+  "modified": "2026-12-17T00:18:40.523",
+  "desc": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. An app may be able to access sensitive user data.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
@@ -709046,8 +709046,8 @@
  "CVE-2026-145421": {
   "id": "CVE-2026-145421",
   "published": "2026-12-14T22:18:56.050",
-  "modified": "2026-12-15T12:19:56.320",
-  "desc": "A permissions issue was addressed with additional restrictions. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker may be able to elevate their privileges.",
+  "modified": "2026-12-17T00:18:40.677",
+  "desc": "A permissions issue was addressed with additional restrictions. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker may be able to elevate their privileges.",
   "cvss": 7.8,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -709084,8 +709084,8 @@
  "CVE-2026-145424": {
   "id": "CVE-2026-145424",
   "published": "2026-12-14T22:18:56.267",
-  "modified": "2026-12-15T20:20:56.160",
-  "desc": "A cross-origin issue was addressed with improved tracking of security origins. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. A malicious website may exfiltrate data cross-origin.",
+  "modified": "2026-12-17T00:18:40.857",
+  "desc": "A cross-origin issue was addressed with improved tracking of security origins. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. A malicious website may exfiltrate data cross-origin.",
   "cvss": 4.3,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
@@ -709104,8 +709104,8 @@
  "CVE-2026-145426": {
   "id": "CVE-2026-145426",
   "published": "2026-12-14T22:18:56.373",
-  "modified": "2026-12-14T22:18:56.453",
-  "desc": "An out-of-bounds write issue was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination or write kernel memory.",
+  "modified": "2026-12-17T00:18:41.007",
+  "desc": "An out-of-bounds write issue was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination or write kernel memory.",
   "cvss": null,
   "sev": null,
   "vector": null,
@@ -710472,8 +710472,8 @@
  "CVE-2026-65387": {
   "id": "CVE-2026-65387",
   "published": "2026-12-14T22:19:29.973",
-  "modified": "2026-12-15T14:18:17.383",
-  "desc": "An out-of-bounds read issue existed that led to the disclosure of kernel memory. This was addressed with improved input validation. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. An app may be able to disclose kernel memory.",
+  "modified": "2026-12-17T00:18:47.427",
+  "desc": "An out-of-bounds read issue existed that led to the disclosure of kernel memory. This was addressed with improved input validation. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. An app may be able to disclose kernel memory.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
@@ -710506,8 +710506,8 @@
  "CVE-2026-86980": {
   "id": "CVE-2026-86980",
   "published": "2026-12-14T22:19:32.107",
-  "modified": "2026-12-15T14:18:19.257",
-  "desc": "The issue was addressed with improved memory handling. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. An attacker in physical proximity may be able to corrupt process memory.",
+  "modified": "2026-12-17T00:18:48.260",
+  "desc": "The issue was addressed with improved memory handling. This issue is fixed in iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. An attacker in physical proximity may be able to corrupt process memory.",
   "cvss": 6.8,
   "sev": "MEDIUM",
   "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -739698,7 +739698,7 @@
  "CVE-2026-145930": {
   "id": "CVE-2026-145930",
   "published": "2026-12-16T16:19:03.337",
-  "modified": "2026-12-16T21:21:35.853",
+  "modified": "2026-12-17T01:19:33.090",
   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak\nas left by whatever last added to the record. The copy trusts other\npaths to leave that cursor in the right state, and they have not.\n\nSince commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"),\nthe path that adds the caller's own pages (sendpage, later splice) did\nnot move sg.curr, so the next copy wrote into those pages. Commit\nc5a595000e26 (\"net: tls, update curr on splice as well\") fixed that by\nmaking the splice path leave sg.curr at sg.end with copybreak 0. That\nis only correct if the clone adds a new element. sk_msg_clone() instead\ngrows the last element when the cloned range is contiguous with it, so\nsg.end does not move, and the copy starts at an unused slot, wraps\naround the ring and writes from sg.start, into the spliced pages again.\n\nThe spliced pages can be page cache pages of a file the caller opened\nread-only, so an unprivileged user can change the cached contents of a\nfile it cannot write.\n\nThe copy path always appends after the data already in the record, so\nset the cursor there before cloning: on the last element with copybreak\nat its length, or at sg.start when the record is empty, as\nsk_msg_reset_curr() does. That holds whether the clone grows the last\nelement or adds a new one, and it covers every path that adds to the\nrecord, whatever state it left the cursor in.\n\nThis is where the cursor should have been set all along. With it set\nhere, the copy never depended on the splice path moving sg.curr, so\nneither the original bug nor the one introduced by its fix would\nhave existed.\n\nI found this bug during an LLM-based audit. Kyle Zeng and Eddy\nTsalolikhin independently reported it before and are credited below.",
   "cvss": null,
   "sev": null,
@@ -748035,12 +748035,14 @@
  "CVE-2026-151259": {
   "id": "CVE-2026-151259",
   "published": "2026-12-16T21:21:55.330",
-  "modified": "2026-12-16T21:21:55.330",
+  "modified": "2026-12-17T00:18:42.003",
   "desc": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/EditPage/Constraint/ImageRedirectConstraint.php, includes/editpage/Constraint/ImageRedirectConstraint.php. This issue affects MediaWiki: from 1.43.0 before 1.43.14, from 1.45.0 before 1.45.9, from 1.46.0 before 1.46.5, from 1.47.0 before 1.47.1.",
   "cvss": 5.3,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-  "cwe": [],
+  "cwe": [
+   "CWE-863"
+  ],
   "products": [],
   "refs": [
    "https://gerrit.wikimedia.org/r/q/I9bfeb3710dd5f25f41515b7eb13b5edc2572b311",
@@ -748073,12 +748075,14 @@
  "CVE-2026-151261": {
   "id": "CVE-2026-151261",
   "published": "2026-12-16T21:21:55.607",
-  "modified": "2026-12-16T21:21:55.607",
+  "modified": "2026-12-17T00:18:42.160",
   "desc": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Storage/EditResultBuilder.php. This issue affects MediaWiki: from 1.43.0 before 1.43.14, from 1.45.0 before 1.45.9, from 1.46.0 before 1.46.5, from 1.47.0 before 1.47.1.",
   "cvss": 6.9,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-  "cwe": [],
+  "cwe": [
+   "CWE-345"
+  ],
   "products": [],
   "refs": [
    "https://gerrit.wikimedia.org/r/q/I28980f7bc8ed1b4a0b5c18410e26507a4a883b33",
@@ -748090,12 +748094,14 @@
  "CVE-2026-151262": {
   "id": "CVE-2026-151262",
   "published": "2026-12-16T21:21:55.717",
-  "modified": "2026-12-16T21:21:55.717",
+  "modified": "2026-12-17T00:18:42.257",
   "desc": "Vulnerability in Wikimedia Foundation MediaWiki - CheckUser Extension. This vulnerability is associated with program files extension.json, src/GlobalContributions/CheckUserGlobalContributionsLookup.php, src/HookHandler/GlobalContributionsBlockHandler.php, src/HookHandler/GlobalContributionsGlobalBlockHandler.php. This issue affects MediaWiki - CheckUser Extension: 1.45, 1.46, 1.47.",
   "cvss": 5.1,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-  "cwe": [],
+  "cwe": [
+   "CWE-863"
+  ],
   "products": [],
   "refs": [
    "https://gerrit.wikimedia.org/r/q/Iaf4d39cdd71b4ee073a8144f16225c1045acccbb",
@@ -748433,12 +748439,14 @@
  "CVE-2026-151281": {
   "id": "CVE-2026-151281",
   "published": "2026-12-16T21:21:57.910",
-  "modified": "2026-12-16T21:21:57.910",
+  "modified": "2026-12-17T00:18:43.277",
   "desc": "Vulnerability in Wikimedia Foundation MediaWiki - WikimediaCustomizations Extension. This vulnerability is associated with program files src/BadEmailDomain/BadEmailDomainChecker.php. This issue affects MediaWiki - WikimediaCustomizations Extension: 1.46, 1.47.",
   "cvss": 6.9,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-  "cwe": [],
+  "cwe": [
+   "CWE-184"
+  ],
   "products": [],
   "refs": [
    "https://gerrit.wikimedia.org/r/q/I336f6f92d8cfebef753b0a22ac889fdc45915e5f",
@@ -748564,12 +748572,14 @@
  "CVE-2026-151288": {
   "id": "CVE-2026-151288",
   "published": "2026-12-16T21:21:58.950",
-  "modified": "2026-12-16T21:21:58.950",
+  "modified": "2026-12-17T00:18:43.730",
   "desc": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Actions/ActionEntryPoint.php, includes/actions/ActionEntryPoint.php. This issue affects MediaWiki: from 1.43.0 before 1.43.14, from 1.45.0 before 1.45.9, from 1.46.0 before 1.46.5, from 1.47.0 before 1.47.1.",
   "cvss": 5.9,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-  "cwe": [],
+  "cwe": [
+   "CWE-1021"
+  ],
   "products": [],
   "refs": [
    "https://gerrit.wikimedia.org/r/q/I8fe383b8e4bc69bbd3feccef442b19c202423763",
@@ -748718,12 +748728,14 @@
  "CVE-2026-151296": {
   "id": "CVE-2026-151296",
   "published": "2026-12-16T21:21:59.953",
-  "modified": "2026-12-16T21:21:59.953",
+  "modified": "2026-12-17T00:18:44.240",
   "desc": "Vulnerability in Wikimedia Foundation MediaWiki. This issue affects MediaWiki: from 1.43.0 before 1.43.14, from 1.45.0 before 1.45.9, from 1.46.0 before 1.46.5, from 1.47.0 before 1.47.1.",
   "cvss": 6.3,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-  "cwe": [],
+  "cwe": [
+   "CWE-640"
+  ],
   "products": [],
   "refs": [
    "https://phabricator.wikimedia.org/T192727"
@@ -751129,7 +751141,7 @@
  "CVE-2026-153332": {
   "id": "CVE-2026-153332",
   "published": "2026-12-16T22:22:20.303",
-  "modified": "2026-12-16T22:22:20.303",
+  "modified": "2026-12-17T01:19:33.260",
   "desc": "A security issue was discovered in @kubernetes/client-node version 2.0.2 where the legacy gcp and azure kubeconfig auth-provider authenticators bypass the opt-in, defense-in-depth ExecCredentialPluginPolicy (DenyAll or Allowlist). Kubeconfigs are normally trusted executable input, and default configurations (AllowAll) are unaffected. However, KubeConfig.setExecCredentialPluginPolicy() and KubeConfig.loadExecCredentialPluginPolicyFromKuberc() only apply the policy to exec credential plugins, while AzureAuth and GoogleCloudPlatformAuth are registered ahead of ExecAuth and execute cmd-path and cmd-args via Node's child_process.execSync (through a shell) without consulting the policy whenever an access token is missing or expired. A low-privileged user permitted to supply a crafted local kubeconfig to an application that enabled DenyAll or Allowlist may still be able to execute arbitrary local commands as the application process. Versions 2.0.1 and earlier did not include ExecCredentialPluginPolicy. This issue is fixed in 2.0.3 by removing the deprecated gcp and azure authenticators.",
   "cvss": 6.7,
   "sev": "MEDIUM",
@@ -751718,6 +751730,243 @@
   "refs": [
    "https://github.com/cpan-authors/Clone/commit/0909f37bdc27891dee80a72cd0d0ddd66892d338.patch",
    "https://metacpan.org/release/ATOOMIC/Clone-0.53/changes"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132405": {
+  "id": "CVE-2026-132405",
+  "published": "2026-12-17T00:18:33.877",
+  "modified": "2026-12-17T00:18:33.963",
+  "desc": "A memory initialization issue was addressed with improved memory handling. This issue is fixed in iPadOS 26.7.4, macOS Tahoe 26.7.4. Processing a maliciously crafted movie may result in the disclosure of process memory.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://support.apple.com/en-us/150142",
+   "https://support.apple.com/en-us/150144"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145394": {
+  "id": "CVE-2026-145394",
+  "published": "2026-12-17T00:18:39.337",
+  "modified": "2026-12-17T00:18:39.417",
+  "desc": "A logic issue was addressed with improved checks. This issue is fixed in iPadOS 26.7.4. An attacker in physical proximity may be able to cause a denial-of-service.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://support.apple.com/en-us/150142"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149332": {
+  "id": "CVE-2026-149332",
+  "published": "2026-12-17T00:18:41.103",
+  "modified": "2026-12-17T00:18:41.103",
+  "desc": "Joomla Extension - joomboost.com - Path traversal and unrestricted file upload in documents in JoomCRM extension 1.0.0-6.4.9 - The documents feature did not prevent path traversal, checked only a part of the file extension, allowed shared documents to be changed by other members and stored documents in a folder accessible by URL.",
+  "cvss": 7.2,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22",
+   "CWE-434"
+  ],
+  "products": [],
+  "refs": [
+   "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+   "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+   "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149333": {
+  "id": "CVE-2026-149333",
+  "published": "2026-12-17T00:18:41.223",
+  "modified": "2026-12-17T00:18:41.223",
+  "desc": "Joomla Extension - joomboost.com - Improper validation of lead form submissions in JoomCRM extension 1.0.0-6.4.9 - Lead form submissions could set the owner, status, source and type of a lead and unknown fields, skip the captcha check, redirect to external sites and link the lead to an existing Joomla account by email address.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-915"
+  ],
+  "products": [],
+  "refs": [
+   "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+   "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+   "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149334": {
+  "id": "CVE-2026-149334",
+  "published": "2026-12-17T00:18:41.343",
+  "modified": "2026-12-17T00:18:41.343",
+  "desc": "Joomla Extension - joomboost.com - SQL injection in lead notifier in JoomCRM extension 1.0.0-6.4.9 - The lead notifier used form field values in SQL statements.",
+  "cvss": 9.2,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+   "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+   "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149338": {
+  "id": "CVE-2026-149338",
+  "published": "2026-12-17T00:18:41.467",
+  "modified": "2026-12-17T00:18:41.467",
+  "desc": "Joomla Extension - joomboost.com - CSRF in data changing tasks in JoomCRM extension 1.0.0-6.4.9 - Tasks changing data in the site and administrator applications lacked a CSRF token check.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+   "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+   "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149339": {
+  "id": "CVE-2026-149339",
+  "published": "2026-12-17T00:18:41.583",
+  "modified": "2026-12-17T00:18:41.583",
+  "desc": "Joomla Extension - joomboost.com - Stored XSS in names, descriptions, social links and custom fields in JoomCRM extension 1.0.0-6.4.9 - Names, descriptions and social links in item headers, lists, print views and reports and custom field names and values on company, contact and deal pages were output without escaping.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+   "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+   "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-14473": {
+  "id": "CVE-2026-14473",
+  "published": "2026-12-17T00:18:41.703",
+  "modified": "2026-12-17T00:18:41.840",
+  "desc": "Baserow 2.2.2 contains a stored cross-site scripting vulnerability in the Application Builder Text element when configured for Markdown. A user who can edit a Builder page can store a code-span payload whose content is inserted into generated HTML without escaping by the custom code_inline renderer. MarkdownIt.vue inserts that HTML into the page with v-html. When another user opens the affected preview or page, the attacker's JavaScript executes in that user's browser context.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://fluidattacks.com/advisories/thriller",
+   "https://github.com/baserow/baserow",
+   "https://github.com/baserow/baserow/commit/d709d82920d041cdb308f1e10277c3b21b3a924f"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-154417": {
+  "id": "CVE-2026-154417",
+  "published": "2026-12-17T00:18:46.670",
+  "modified": "2026-12-17T00:18:47.060",
+  "desc": "A security flaw has been discovered in awinogrodzki next-firebase-auth-edge 1.12.0/1.12.1/1.13.0-canary.1. This vulnerability affects unknown code. The manipulation results in improper handling of url encoding. The exploit has been released to the public and may be used for attacks. Upgrading to version 1.13.0-canary.2 and 1.13.0 is able to resolve this issue. The patch is identified as e50b5c42df52c8025bf02407fb51cfae0d0efc6f. Upgrading the affected component is advised.",
+  "cvss": 2.0,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-172",
+   "CWE-177"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/awinogrodzki/next-firebase-auth-edge/",
+   "https://github.com/awinogrodzki/next-firebase-auth-edge/commit/e50b5c42df52c8025bf02407fb51cfae0d0efc6f",
+   "https://github.com/awinogrodzki/next-firebase-auth-edge/issues/365"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-154418": {
+  "id": "CVE-2026-154418",
+  "published": "2026-12-17T01:19:33.447",
+  "modified": "2026-12-17T01:19:33.710",
+  "desc": "A weakness has been identified in awinogrodzki next-firebase-auth-edge 1.12.0/1.12.1/1.13.0-canary.1. This issue affects the function setAuthCookies/getCustomIdAndRefreshTokens of the file src/next/cookies/index.ts of the component authMiddleware. This manipulation causes session expiration. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 1.13.0-canary.2 and 1.13.0 is capable of addressing this issue. Patch name: 05ac24e2ebf7c9f06456d6f41f8f6a1d19fbc228. It is advisable to upgrade the affected component.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-613"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/awinogrodzki/next-firebase-auth-edge/",
+   "https://github.com/awinogrodzki/next-firebase-auth-edge/commit/05ac24e2ebf7c9f06456d6f41f8f6a1d19fbc228",
+   "https://github.com/awinogrodzki/next-firebase-auth-edge/issues/365"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-154419": {
+  "id": "CVE-2026-154419",
+  "published": "2026-12-17T01:19:33.750",
+  "modified": "2026-12-17T01:19:34.027",
+  "desc": "A security vulnerability has been detected in vgmstream r2083/r2117/r2168. Impacted is the function init_vgmstream_wbnd_sdbk of the file src/meta/xwb.c of the component XWB Parser. Such manipulation leads to divide by zero. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The name of the patch is fdff0f485ca39658f19372eb298ac1eabc3e6210. It is advisable to implement a patch to correct this issue.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-369",
+   "CWE-404"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/user-attachments/files/35720037/xwb_crash_365_examples.zip",
+   "https://github.com/vgmstream/vgmstream/",
+   "https://github.com/vgmstream/vgmstream/commit/fdff0f485ca39658f19372eb298ac1eabc3e6210"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-154420": {
+  "id": "CVE-2026-154420",
+  "published": "2026-12-17T01:19:34.067",
+  "modified": "2026-12-17T01:19:34.310",
+  "desc": "A vulnerability was detected in langgenius dify up to 1.21.0. The affected element is the function check_workspace_member_invite_permission in the library api/libs/workspace_permission.py of the component Workspace Member Invitation Authorization. Performing a manipulation results in incorrect authorization. The attack can be initiated remotely. The pull request to fix this issue awaits acceptance.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-285",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/langgenius/dify/",
+   "https://github.com/langgenius/dify/pull/47608",
+   "https://vuldb.com/cve/CVE-2026-154420"
   ],
   "kev": false,
   "epss": null
