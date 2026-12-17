@@ -15766,5 +15766,85 @@
   "lang": "en",
   "date": "2026-12-16T12:02:57+00:00",
   "summary": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days…"
+ },
+ "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/": {
+  "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+  "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-16T22:32:21+00:00",
+  "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/": {
+  "title": "Hostelworld data breach exposes guest bookings, contact details",
+  "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-16T21:37:40+00:00",
+  "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/": {
+  "title": "Resy dining reservation service taken offline after security incident",
+  "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-16T20:46:03+00:00",
+  "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/": {
+  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-16T20:42:34+00:00",
+  "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/": {
+  "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-16T19:04:36+00:00",
+  "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/": {
+  "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+  "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-16T18:15:05+00:00",
+  "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]"
+ },
+ "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html": {
+  "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+  "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-16T19:26:51+00:00",
+  "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is…"
+ },
+ "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": {
+  "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+  "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-16T18:49:03+00:00",
+  "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the…"
+ },
+ "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks": {
+  "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+  "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-16T22:23:17+00:00",
+  "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem": {
+  "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-16T20:38:20+00:00",
+  "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication."
  }
 }
