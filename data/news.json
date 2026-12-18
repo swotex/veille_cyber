@@ -16310,5 +16310,197 @@
   "lang": "en",
   "date": "2026-12-18T09:06:31+00:00",
   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/": {
+  "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+  "source": "CERT-FR Alertes",
+  "lang": "fr",
+  "date": "2026-12-18T00:00:00+00:00",
+  "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/": {
+  "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-18T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/": {
+  "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-18T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges."
+ },
+ "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/": {
+  "title": "Booking.com : alerte sur les données d’identité",
+  "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-18T15:25:28+00:00",
+  "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/": {
+  "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
+  "url": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-18T15:10:38+00:00",
+  "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/": {
+  "title": "Paiement en ligne : cloisonner pour mieux se protéger",
+  "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-18T13:31:00+00:00",
+  "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/": {
+  "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
+  "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-18T10:06:09+00:00",
+  "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": {
+  "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+  "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-18T15:00:10+00:00",
+  "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails…"
+ },
+ "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": {
+  "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-18T11:24:48+00:00",
+  "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
+  "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+  "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-18T10:20:40+00:00",
+  "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]"
+ },
+ "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html": {
+  "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+  "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-18T12:02:23+00:00",
+  "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security…"
+ },
+ "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html": {
+  "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+  "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-18T11:37:38+00:00",
+  "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former…"
+ },
+ "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html": {
+  "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+  "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-18T11:25:19+00:00",
+  "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard…"
+ },
+ "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": {
+  "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+  "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-18T11:13:35+00:00",
+  "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a…"
+ },
+ "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/": {
+  "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+  "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-18T14:36:17+00:00",
+  "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared…"
+ },
+ "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/": {
+  "title": "Fake Job Interview Led to 1Password Data Breach",
+  "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-18T14:31:09+00:00",
+  "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/": {
+  "title": "Microsoft Security Scan Triggered Major Azure Outage",
+  "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-18T12:53:57+00:00",
+  "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/": {
+  "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+  "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-18T12:20:42+00:00",
+  "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on…"
+ },
+ "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/": {
+  "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+  "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-18T11:41:57+00:00",
+  "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/": {
+  "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+  "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-18T11:04:15+00:00",
+  "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk": {
+  "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+  "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-18T15:00:00+00:00",
+  "summary": "If your team can't report time to ownership, you need to build that metric."
+ },
+ "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support": {
+  "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+  "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-18T14:00:00+00:00",
+  "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk."
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean": {
+  "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-17T22:55:02+00:00",
+  "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html": {
+  "title": "AI Used to Recover Shredded Documents",
+  "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-18T12:01:55+00:00",
+  "summary": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20…"
  }
 }
