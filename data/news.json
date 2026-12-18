@@ -16182,5 +16182,37 @@
   "lang": "en",
   "date": "2026-12-17T14:41:17+00:00",
   "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek ."
+ },
+ "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
+  "title": "Booking.com warns of third-party breach exposing ID verification data",
+  "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-17T20:19:23+00:00",
+  "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]"
+ },
+ "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": {
+  "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+  "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-17T19:48:21+00:00",
+  "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran…"
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall": {
+  "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-17T22:35:32+00:00",
+  "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions."
+ },
+ "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one": {
+  "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+  "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-17T21:30:07+00:00",
+  "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety."
  }
 }
