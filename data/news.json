@@ -16502,5 +16502,77 @@
   "lang": "en",
   "date": "2026-12-18T12:01:55+00:00",
   "summary": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20…"
+ },
+ "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": {
+  "title": "FreshBooks takes accounting platform offline after security threat",
+  "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-18T21:11:31+00:00",
+  "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": {
+  "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+  "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-18T20:12:09+00:00",
+  "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": {
+  "title": "Side-channel attack could leak 1Password vault data to any site",
+  "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-18T19:54:51+00:00",
+  "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
+ },
+ "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": {
+  "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+  "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-18T17:45:31+00:00",
+  "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that…"
+ },
+ "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": {
+  "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-18T17:44:35+00:00",
+  "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list…"
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption": {
+  "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-18T21:36:22+00:00",
+  "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
+ },
+ "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack": {
+  "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+  "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-18T18:38:26+00:00",
+  "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean": {
+  "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-17T22:55:02+00:00",
+  "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html": {
+  "title": "Friday Squid Blogging: Two Hours of Squid",
+  "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-18T22:03:46+00:00",
+  "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk…"
  }
 }
