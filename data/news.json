@@ -16622,5 +16622,69 @@
   "lang": "en",
   "date": "2026-12-19T06:49:06+00:00",
   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog,…"
+ },
+ "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/": {
+  "title": "Leocare piraté : les données d’assurés dérobées",
+  "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-19T13:38:13+00:00",
+  "summary": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d’assurés dérobées est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/": {
+  "title": "Jacquie et Michel : deux fuites affichées !",
+  "url": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-19T13:05:38+00:00",
+  "summary": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/pirate-informatique-waltio-auchan/": {
+  "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
+  "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-19T12:51:40+00:00",
+  "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/": {
+  "title": "Magic Box : quand les pirates jouent à la boîte mystère",
+  "url": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-19T12:29:11+00:00",
+  "summary": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": {
+  "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+  "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-19T15:26:32+00:00",
+  "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens…"
+ },
+ "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": {
+  "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-19T15:17:34+00:00",
+  "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]"
+ },
+ "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/": {
+  "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+  "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-19T12:58:06+00:00",
+  "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/": {
+  "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+  "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-19T12:24:27+00:00",
+  "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek ."
  }
 }
