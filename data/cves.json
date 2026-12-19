@@ -768969,11 +768969,11 @@
  "CVE-2026-154393": {
   "id": "CVE-2026-154393",
   "published": "2026-12-17T21:18:07.477",
-  "modified": "2026-12-18T22:14:28.933",
+  "modified": "2026-12-19T06:40:31.350",
   "desc": "VINCE (Vulnerability Information and Coordination Environment) exposes two VinceComm views, ViewStatusView (/vince/comm/case/<pk>/<vendor_id>/status/) and AddStatement (/vince/comm/vul/<pk>/providestmt/<vendor_id>/), that accept a vendor_id path parameter identifying the CaseMember to act as. This is a same weakness class previously fixed in GetStatementView (CVE-2026-18744); these two sibling views were not covered",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
   "cwe": [
    "CWE-639"
   ],
@@ -776640,16 +776640,17 @@
  "CVE-2026-129697": {
   "id": "CVE-2026-129697",
   "published": "2026-12-18T14:18:02.487",
-  "modified": "2026-12-18T17:20:46.730",
+  "modified": "2026-12-19T06:08:35.200",
   "desc": "Missing authentication for critical function vulnerability in Myddleware allows unauthenticated attackers with network access to create users with role ROLE_SUPER_ADMIN, thereby take over the Myddleware instance.\n\nThis issue affects Myddleware: from 4.2.0 through 4.3.1.",
-  "cvss": null,
-  "sev": null,
-  "vector": null,
+  "cvss": 9.8,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "cwe": [
    "CWE-306"
   ],
   "products": [],
   "refs": [
+   "https://github.com/sbaresearch/advisories/tree/public/2026/SBA-ADV-20261110-01_Myddleware_Missing_Authentication",
    "https://github.com/sbaresearch/advisories/tree/public/2026/SBA-ADV-20261110-01_Myddleware_Missing_Authentication"
   ],
   "kev": false,
@@ -777596,7 +777597,7 @@
  "CVE-2026-155117": {
   "id": "CVE-2026-155117",
   "published": "2026-12-18T15:18:32.153",
-  "modified": "2026-12-18T22:32:08.437",
+  "modified": "2026-12-19T06:40:58.890",
   "desc": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "cvss": 7.8,
   "sev": "HIGH",
@@ -777898,7 +777899,7 @@
  "CVE-2026-146857": {
   "id": "CVE-2026-146857",
   "published": "2026-12-18T16:18:00.427",
-  "modified": "2026-12-18T22:32:08.437",
+  "modified": "2026-12-19T06:31:01.900",
   "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -778458,7 +778459,7 @@
  "CVE-2026-155111": {
   "id": "CVE-2026-155111",
   "published": "2026-12-18T16:18:15.587",
-  "modified": "2026-12-18T22:32:08.437",
+  "modified": "2026-12-19T06:40:57.597",
   "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
   "cvss": 8.1,
   "sev": "HIGH",
@@ -781220,6 +781221,147 @@
    "https://github.com/ggml-org/llama.cpp/blob/b13467/ggml/src/ggml-rpc/ggml-rpc.cpp#L1517-L1540",
    "https://github.com/ggml-org/llama.cpp/blob/b13467/ggml/src/ggml-rpc/ggml-rpc.cpp#L2006-L2030",
    "https://github.com/ggml-org/llama.cpp/pull/34105"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128977": {
+  "id": "CVE-2026-128977",
+  "published": "2026-12-19T06:07:42.990",
+  "modified": "2026-12-19T06:07:42.990",
+  "desc": "Use-after-free in the NXP Vivante/Galcore GPU kernel\ndriver's DRM/Galcore bridge may allow a local low-privileged attacker to\nrelease video memory prematurely through the DRM interface, potentially\nresulting in arbitrary kernel memory modification and privilege escalation. The\naffected code is built only when gcdENABLE_DRM is enabled, a setting\nintended for Android configurations of NXP i.MX SoCs that integrate a Vivante\nGPU. \n\nAffected versions: 6.4.11.p3 and before. Fixed in version\n6.4.11.p4.",
+  "cvss": 7.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/nxp-imx/imx-manifest/blob/imx-linux-wrynose/GraphicsChangeLog"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-150281": {
+  "id": "CVE-2026-150281",
+  "published": "2026-12-19T06:36:42.570",
+  "modified": "2026-12-19T06:36:42.570",
+  "desc": "a-template.js is a JavaScript template engine. In versions up to and including 0.8.1, the updateDataByString, remove, and removeDataByString helpers walk attacker-controlled paths from template data attributes without blocking prototype names such as __proto__, constructor, or prototype. When an application renders untrusted markup, this can modify Object.prototype or Function.prototype and affect later template updates and other code in the page. Version 0.8.2 fixes the issue.",
+  "cvss": 5.4,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L",
+  "cwe": [
+   "CWE-1321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/appleple/a-template.js/commit/4ab84158d049c321b774b239ed21d546b90308bf",
+   "https://github.com/appleple/a-template.js/releases/tag/v0.8.2",
+   "https://github.com/appleple/a-template.js/security/advisories/GHSA-8rc5-9c93-g86f"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152009": {
+  "id": "CVE-2026-152009",
+  "published": "2026-12-19T06:38:47.637",
+  "modified": "2026-12-19T06:38:48.240",
+  "desc": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the default container. Version 4.0.0 fixes the issue.",
+  "cvss": 9.4,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-829",
+   "CWE-94"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Budibase/budibase/commit/7eafecf33c44297283c72e5c32cc73aa1de0f239",
+   "https://github.com/Budibase/budibase/security/advisories/GHSA-6wc7-w493-mw5m"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155713": {
+  "id": "CVE-2026-155713",
+  "published": "2026-12-19T06:41:30.687",
+  "modified": "2026-12-19T06:41:30.687",
+  "desc": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) may allow an unauthorized access to protected firmware contents.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155714": {
+  "id": "CVE-2026-155714",
+  "published": "2026-12-19T06:41:31.410",
+  "modified": "2026-12-19T06:41:31.410",
+  "desc": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) SSH configuration access controls may allow to potentially execute code\nwith elevated permissions.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155715": {
+  "id": "CVE-2026-155715",
+  "published": "2026-12-19T06:41:31.583",
+  "modified": "2026-12-19T06:41:31.583",
+  "desc": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) in webserver privilege management may allow to potentially execute code with\nelevated permissions.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155716": {
+  "id": "CVE-2026-155716",
+  "published": "2026-12-19T06:41:31.747",
+  "modified": "2026-12-19T06:41:31.747",
+  "desc": "A vulnerability in HPE Integrated\nLights-Out 7 (iLO 7) Firmware Update Manager (FUM)  may allow an\nauthenticated privileged user  to cause memory corruption, potentially\nleading to arbitrary code\nexecution or denial of service through a specially crafted firmware\npackage.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155940": {
+  "id": "CVE-2026-155940",
+  "published": "2026-12-19T06:41:38.533",
+  "modified": "2026-12-19T06:41:38.533",
+  "desc": "### Summary\n\nStarlette's router accepted request paths with a trailing newline (`%0A`), allowing a request such as `/admin%0A` to match the `/admin` route.\n\n### Impact\n\nApplications relying on an upstream reverse proxy, API gateway, ingress controller, or middleware to enforce exact path-based access controls can have those rules bypassed when the front layer forwards `/admin%0A` and Starlette dispatches it to `/admin` ([CWE-436](https://cwe.mitre.org/data/definitions/436.html)). Frameworks built on Starlette, such as FastAPI, are also affected.\n\nApplications that enforce authorization on endpoints or route dependencies rather than exact path matching are not affected.\n\n### Mitigation\n\nUpgrade to Starlette `1.11.1` or later. As defense in depth, do not rely solely on exact path-string comparisons in proxies or middleware for authorization.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-436"
+  ],
+  "products": [],
+  "refs": [
+   "https://cwe.mitre.org/data/definitions/436.html",
+   "https://github.com/Kludex/starlette/security/advisories/GHSA-r9ph-x68w-rx5r"
   ],
   "kev": false,
   "epss": null
