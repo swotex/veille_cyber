@@ -367374,7 +367374,7 @@
    "https://git.kernel.org/stable/c/5c1096d6d24aa595decdb229542cf772a7a9e21e"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00166
  },
  "CVE-2026-99501": {
   "id": "CVE-2026-99501",
@@ -367391,7 +367391,7 @@
    "https://git.kernel.org/stable/c/b4d2ce74ee1270abd89c39bdf26116902549b46c"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00166
  },
  "CVE-2026-99502": {
   "id": "CVE-2026-99502",
@@ -367408,7 +367408,7 @@
    "https://git.kernel.org/stable/c/5259b258f234cca127651cd983ea879a7ad4ea8c"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00166
  },
  "CVE-2026-99503": {
   "id": "CVE-2026-99503",
@@ -474406,7 +474406,7 @@
    "https://git.kernel.org/stable/c/e7e089b61901be0f4bac6b1d8c8f8e25cf178280"
   ],
   "kev": false,
-  "epss": 0.01207
+  "epss": 0.01248
  },
  "CVE-2026-139121": {
   "id": "CVE-2026-139121",
@@ -475686,7 +475686,7 @@
    "https://git.kernel.org/stable/c/d3873b45bea4cc99d135922cdc89841164f33855"
   ],
   "kev": false,
-  "epss": 0.0019
+  "epss": 0.00199
  },
  "CVE-2026-139193": {
   "id": "CVE-2026-139193",
@@ -475721,7 +475721,7 @@
    "https://git.kernel.org/stable/c/c0189e75d3b8355ed29fea33c184c3eb00dc273d"
   ],
   "kev": false,
-  "epss": 0.0019
+  "epss": 0.00198
  },
  "CVE-2026-139195": {
   "id": "CVE-2026-139195",
@@ -483227,7 +483227,7 @@
    "https://git.kernel.org/stable/c/e5026289a555bc89647dd6476b8ab86556cf7adc"
   ],
   "kev": false,
-  "epss": 0.00198
+  "epss": 0.002
  },
  "CVE-2026-139616": {
   "id": "CVE-2026-139616",
@@ -492456,7 +492456,7 @@
    "https://github.com/remix-run/react-router/commit/308d206e9afe75f8ac20f1028fe93491302bbf8c"
   ],
   "kev": false,
-  "epss": 0.00747
+  "epss": 0.01014
  },
  "CVE-2026-139999": {
   "id": "CVE-2026-139999",
@@ -532002,7 +532002,7 @@
    "https://git.kernel.org/stable/c/d27d0039bc1334be8a72c769e14c0b0c3efc317d"
   ],
   "kev": false,
-  "epss": 0.00216
+  "epss": 0.00231
  },
  "CVE-2026-143167": {
   "id": "CVE-2026-143167",
@@ -532720,7 +532720,7 @@
    "https://git.kernel.org/stable/c/4ecbafd936f435e7cb7e1eb39ba2d7acf4d7ae24"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.002
  },
  "CVE-2026-143207": {
   "id": "CVE-2026-143207",
@@ -533384,7 +533384,7 @@
    "https://git.kernel.org/stable/c/a5639ba463867ad47bfab44e36c74cff0510d024"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.002
  },
  "CVE-2026-143244": {
   "id": "CVE-2026-143244",
@@ -534190,7 +534190,7 @@
    "https://git.kernel.org/stable/c/9c7c2780aae47159135480e66d31e477c00b3f8a"
   ],
   "kev": false,
-  "epss": 0.00221
+  "epss": 0.00227
  },
  "CVE-2026-143289": {
   "id": "CVE-2026-143289",
@@ -535779,7 +535779,7 @@
    "https://git.kernel.org/stable/c/904647858668e08f8983f817e97fc356c2ff931e"
   ],
   "kev": false,
-  "epss": 0.00306
+  "epss": 0.00365
  },
  "CVE-2026-143378": {
   "id": "CVE-2026-143378",
@@ -547941,7 +547941,7 @@
    "https://access.redhat.com/security/cve/CVE-2026-119614"
   ],
   "kev": false,
-  "epss": 0.00347
+  "epss": 0.00356
  },
  "CVE-2026-121827": {
   "id": "CVE-2026-121827",
@@ -570370,7 +570370,7 @@
    "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/DjVuDocument.cpp"
   ],
   "kev": false,
-  "epss": 0.00213
+  "epss": 0.00287
  },
  "CVE-2026-145799": {
   "id": "CVE-2026-145799",
@@ -570390,7 +570390,7 @@
    "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/DjVuMessageLite.cpp"
   ],
   "kev": false,
-  "epss": 0.00213
+  "epss": 0.00412
  },
  "CVE-2026-145800": {
   "id": "CVE-2026-145800",
@@ -573445,7 +573445,7 @@
    "https://git.kernel.org/stable/c/a99889cb1c9a315fe061a935349a7afbac9ad8d6"
   ],
   "kev": false,
-  "epss": 0.00378
+  "epss": 0.00388
  },
  "CVE-2026-143582": {
   "id": "CVE-2026-143582",
@@ -574864,7 +574864,7 @@
    "https://git.kernel.org/stable/c/6ca87397aeebcfae3057653c3e7c008ccb0bb926"
   ],
   "kev": false,
-  "epss": 0.00221
+  "epss": 0.00227
  },
  "CVE-2026-143661": {
   "id": "CVE-2026-143661",
@@ -575202,7 +575202,7 @@
    "https://git.kernel.org/stable/c/8a55873315392877a9bfab514890be1f1808eada"
   ],
   "kev": false,
-  "epss": 0.00221
+  "epss": 0.00227
  },
  "CVE-2026-143680": {
   "id": "CVE-2026-143680",
@@ -575274,7 +575274,7 @@
    "https://git.kernel.org/stable/c/79a997615aa46ba57ae9ab4acfd9c2098854b434"
   ],
   "kev": false,
-  "epss": 0.00353
+  "epss": 0.00378
  },
  "CVE-2026-143684": {
   "id": "CVE-2026-143684",
@@ -576924,7 +576924,7 @@
    "https://git.kernel.org/stable/c/6a53766a23b0892681d7dbc2f557c65dde46cafd"
   ],
   "kev": false,
-  "epss": 0.00296
+  "epss": 0.00353
  },
  "CVE-2026-143776": {
   "id": "CVE-2026-143776",
@@ -586988,7 +586988,7 @@
    "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/GURL.cpp"
   ],
   "kev": false,
-  "epss": 0.00301
+  "epss": 0.00296
  },
  "CVE-2026-146834": {
   "id": "CVE-2026-146834",
@@ -639454,7 +639454,7 @@
    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
   ],
   "kev": false,
-  "epss": 0.00404
+  "epss": 0.0037
  },
  "CVE-2026-141733": {
   "id": "CVE-2026-141733",
@@ -647608,7 +647608,7 @@
    "https://issues.chromium.org/issues/579591026"
   ],
   "kev": false,
-  "epss": 0.00568
+  "epss": 0.00546
  },
  "CVE-2026-147972": {
   "id": "CVE-2026-147972",
@@ -656590,7 +656590,7 @@
    "http://www.openwall.com/lists/oss-security/2026/12/09/14"
   ],
   "kev": false,
-  "epss": 0.00394
+  "epss": 0.00389
  },
  "CVE-2026-147373": {
   "id": "CVE-2026-147373",
@@ -678183,7 +678183,7 @@
    "https://github.com/moby/buildkit/security/advisories/GHSA-5xgc-gv33-27m7"
   ],
   "kev": false,
-  "epss": 0.00292
+  "epss": 0.00302
  },
  "CVE-2026-147363": {
   "id": "CVE-2026-147363",
@@ -678402,7 +678402,7 @@
    "https://github.com/moby/buildkit/security/advisories/GHSA-q3w6-f9jc-6rqw"
   ],
   "kev": false,
-  "epss": 0.00183
+  "epss": 0.0019
  },
  "CVE-2026-149311": {
   "id": "CVE-2026-149311",
@@ -680747,7 +680747,7 @@
    "https://go.dev/cl/868821"
   ],
   "kev": false,
-  "epss": 0.01302
+  "epss": 0.01254
  },
  "CVE-2026-97047": {
   "id": "CVE-2026-97047",
@@ -680767,7 +680767,7 @@
    "https://go.dev/cl/868481"
   ],
   "kev": false,
-  "epss": 0.01302
+  "epss": 0.01254
  },
  "CVE-2026-97048": {
   "id": "CVE-2026-97048",
@@ -701075,7 +701075,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2597860"
   ],
   "kev": false,
-  "epss": 0.00241
+  "epss": 0.00249
  },
  "CVE-2026-53443": {
   "id": "CVE-2026-53443",
@@ -701132,7 +701132,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2597861"
   ],
   "kev": false,
-  "epss": 0.00223
+  "epss": 0.00231
  },
  "CVE-2026-5763": {
   "id": "CVE-2026-5763",
@@ -701151,7 +701151,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2597862"
   ],
   "kev": false,
-  "epss": 0.00259
+  "epss": 0.00268
  },
  "CVE-2026-63049": {
   "id": "CVE-2026-63049",
@@ -702813,7 +702813,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2597865"
   ],
   "kev": false,
-  "epss": 0.00425
+  "epss": 0.00458
  },
  "CVE-2026-115487": {
   "id": "CVE-2026-115487",
@@ -703942,7 +703942,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2597994"
   ],
   "kev": false,
-  "epss": 0.00572
+  "epss": 0.00617
  },
  "CVE-2026-48004": {
   "id": "CVE-2026-48004",
@@ -703961,7 +703961,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2597995"
   ],
   "kev": false,
-  "epss": 0.00247
+  "epss": 0.00246
  },
  "CVE-2026-48915": {
   "id": "CVE-2026-48915",
@@ -703980,7 +703980,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2597996"
   ],
   "kev": false,
-  "epss": 0.00259
+  "epss": 0.00267
  },
  "CVE-2026-50624": {
   "id": "CVE-2026-50624",
@@ -703999,7 +703999,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2597997"
   ],
   "kev": false,
-  "epss": 0.00239
+  "epss": 0.00247
  },
  "CVE-2026-50625": {
   "id": "CVE-2026-50625",
@@ -719777,7 +719777,7 @@
    "https://access.redhat.com/errata/RHSA-2026:115627"
   ],
   "kev": false,
-  "epss": 0.01045
+  "epss": 0.01244
  },
  "CVE-2026-115235": {
   "id": "CVE-2026-115235",
@@ -723440,7 +723440,7 @@
    "https://gitlab.com/qemu-project/qemu/-/work_items/3875"
   ],
   "kev": false,
-  "epss": 0.00213
+  "epss": 0.0029
  },
  "CVE-2026-65928": {
   "id": "CVE-2026-65928",
@@ -742002,7 +742002,7 @@
    "https://git.kernel.org/stable/c/ea03575fe33e87cf8ee01414ed431810042c41dc"
   ],
   "kev": false,
-  "epss": 0.00319
+  "epss": 0.00324
  },
  "CVE-2026-145932": {
   "id": "CVE-2026-145932",
@@ -742054,7 +742054,7 @@
    "https://git.kernel.org/stable/c/7c170ac348cddf8263e85d658ca91655a6a96f40"
   ],
   "kev": false,
-  "epss": 0.00371
+  "epss": 0.00372
  },
  "CVE-2026-145935": {
   "id": "CVE-2026-145935",
@@ -742107,7 +742107,7 @@
    "https://git.kernel.org/stable/c/2897307f98c917017426e352bb94a998b93af310"
   ],
   "kev": false,
-  "epss": 0.00371
+  "epss": 0.00382
  },
  "CVE-2026-145938": {
   "id": "CVE-2026-145938",
@@ -742125,7 +742125,7 @@
    "https://git.kernel.org/stable/c/4d4b7e1eaefc188b7fa1289c9c1c229139b66453"
   ],
   "kev": false,
-  "epss": 0.00363
+  "epss": 0.00373
  },
  "CVE-2026-145939": {
   "id": "CVE-2026-145939",
@@ -742143,7 +742143,7 @@
    "https://git.kernel.org/stable/c/6b792577595553da5aacea42e333cd9be62a4a53"
   ],
   "kev": false,
-  "epss": 0.00373
+  "epss": 0.004
  },
  "CVE-2026-145940": {
   "id": "CVE-2026-145940",
@@ -742197,7 +742197,7 @@
    "https://git.kernel.org/stable/c/8fe4d18f7600a479e17d6e1bcaee730518984c1c"
   ],
   "kev": false,
-  "epss": 0.00353
+  "epss": 0.00363
  },
  "CVE-2026-145943": {
   "id": "CVE-2026-145943",
@@ -742233,7 +742233,7 @@
    "https://git.kernel.org/stable/c/3fc2e8afcaed6ad571fa2a8d0ef0ce46b2b56506"
   ],
   "kev": false,
-  "epss": 0.00304
+  "epss": 0.00305
  },
  "CVE-2026-145945": {
   "id": "CVE-2026-145945",
@@ -742269,7 +742269,7 @@
    "https://git.kernel.org/stable/c/8af63da2c1788f9d2d24e7f1cf49389e06f5e6c4"
   ],
   "kev": false,
-  "epss": 0.00363
+  "epss": 0.00373
  },
  "CVE-2026-145947": {
   "id": "CVE-2026-145947",
@@ -742341,7 +742341,7 @@
    "https://git.kernel.org/stable/c/25f24044f60e5ceee9ef65d05e871a37146ad6ef"
   ],
   "kev": false,
-  "epss": 0.00371
+  "epss": 0.00372
  },
  "CVE-2026-145951": {
   "id": "CVE-2026-145951",
@@ -742359,7 +742359,7 @@
    "https://git.kernel.org/stable/c/528e7d4b0400aee07f8ae9a1118676c3ecc4f8cf"
   ],
   "kev": false,
-  "epss": 0.00291
+  "epss": 0.00299
  },
  "CVE-2026-145952": {
   "id": "CVE-2026-145952",
@@ -742484,7 +742484,7 @@
    "https://git.kernel.org/stable/c/4050917cfb76fc590fcc6307026540c3a840e77a"
   ],
   "kev": false,
-  "epss": 0.00311
+  "epss": 0.00312
  },
  "CVE-2026-145959": {
   "id": "CVE-2026-145959",
@@ -742502,7 +742502,7 @@
    "https://git.kernel.org/stable/c/69b8ff4f1d99aa4d4cb6b3d4ffa808940db0575d"
   ],
   "kev": false,
-  "epss": 0.00353
+  "epss": 0.00363
  },
  "CVE-2026-145960": {
   "id": "CVE-2026-145960",
@@ -742520,7 +742520,7 @@
    "https://git.kernel.org/stable/c/652a50ecd933033a6bc58668d3f0aa65f5d651cc"
   ],
   "kev": false,
-  "epss": 0.00371
+  "epss": 0.00372
  },
  "CVE-2026-145961": {
   "id": "CVE-2026-145961",
@@ -742590,7 +742590,7 @@
    "https://git.kernel.org/stable/c/6c3cd41675afbfbe930ff831368da64f82027cc2"
   ],
   "kev": false,
-  "epss": 0.00941
+  "epss": 0.00966
  },
  "CVE-2026-145965": {
   "id": "CVE-2026-145965",
@@ -742644,7 +742644,7 @@
    "https://git.kernel.org/stable/c/f6bcfe0ac0e091d8f1bb5a50480903aed3b88382"
   ],
   "kev": false,
-  "epss": 0.00324
+  "epss": 0.00333
  },
  "CVE-2026-145968": {
   "id": "CVE-2026-145968",
@@ -742697,7 +742697,7 @@
    "https://git.kernel.org/stable/c/99598587d1b17b1ea2c9306579f4e40b93d62c6d"
   ],
   "kev": false,
-  "epss": 0.00293
+  "epss": 0.00349
  },
  "CVE-2026-145971": {
   "id": "CVE-2026-145971",
@@ -742733,7 +742733,7 @@
    "https://git.kernel.org/stable/c/3cf87fb868b492b11be4a6c4fbf0841bd6175fca"
   ],
   "kev": false,
-  "epss": 0.00304
+  "epss": 0.00305
  },
  "CVE-2026-145973": {
   "id": "CVE-2026-145973",
@@ -742751,7 +742751,7 @@
    "https://git.kernel.org/stable/c/36055cb8c1d37f7d35d2bc60372b91223b99ff3c"
   ],
   "kev": false,
-  "epss": 0.00304
+  "epss": 0.00305
  },
  "CVE-2026-145974": {
   "id": "CVE-2026-145974",
@@ -742769,7 +742769,7 @@
    "https://git.kernel.org/stable/c/62ce827e7b5c046f40b28a2869223f82f4e3c7ed"
   ],
   "kev": false,
-  "epss": 0.00304
+  "epss": 0.00305
  },
  "CVE-2026-145975": {
   "id": "CVE-2026-145975",
@@ -742787,7 +742787,7 @@
    "https://git.kernel.org/stable/c/675b0f9cda2e5deb83eda826c502ca11407a08e6"
   ],
   "kev": false,
-  "epss": 0.00305
+  "epss": 0.00363
  },
  "CVE-2026-145976": {
   "id": "CVE-2026-145976",
@@ -742913,7 +742913,7 @@
    "https://git.kernel.org/stable/c/bc9b3a96942313979b607827da712ce052181cd3"
   ],
   "kev": false,
-  "epss": 0.00304
+  "epss": 0.00305
  },
  "CVE-2026-145983": {
   "id": "CVE-2026-145983",
@@ -742949,7 +742949,7 @@
    "https://git.kernel.org/stable/c/8f86ef4831ed8bae653589c39b68bb47c0ae7332"
   ],
   "kev": false,
-  "epss": 0.00304
+  "epss": 0.00305
  },
  "CVE-2026-145985": {
   "id": "CVE-2026-145985",
@@ -742985,7 +742985,7 @@
    "https://git.kernel.org/stable/c/648180a5a853cf362ab75ecac5fe61e47ba16044"
   ],
   "kev": false,
-  "epss": 0.00304
+  "epss": 0.00305
  },
  "CVE-2026-145987": {
   "id": "CVE-2026-145987",
@@ -743003,7 +743003,7 @@
    "https://git.kernel.org/stable/c/5cc06b68cd26c492eb0ddd294baefee49ed0dfd1"
   ],
   "kev": false,
-  "epss": 0.00304
+  "epss": 0.00305
  },
  "CVE-2026-145988": {
   "id": "CVE-2026-145988",
@@ -743074,7 +743074,7 @@
    "https://git.kernel.org/stable/c/3cec76ca2c4ca4c52301481df3f24aa81f8264d6"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00167
  },
  "CVE-2026-145992": {
   "id": "CVE-2026-145992",
@@ -743200,7 +743200,7 @@
    "https://git.kernel.org/stable/c/aa069aa7b1ae480d90b08fb220632720a37b4889"
   ],
   "kev": false,
-  "epss": 0.00201
+  "epss": 0.00221
  },
  "CVE-2026-145999": {
   "id": "CVE-2026-145999",
@@ -743325,7 +743325,7 @@
    "https://git.kernel.org/stable/c/7ad760b1be330ae39e67fa0f405bb6518f82c861"
   ],
   "kev": false,
-  "epss": 0.0019
+  "epss": 0.00221
  },
  "CVE-2026-146006": {
   "id": "CVE-2026-146006",
@@ -743360,7 +743360,7 @@
    "https://git.kernel.org/stable/c/dabcbf01d1e7c3943a044753d634d8d666c1bd49"
   ],
   "kev": false,
-  "epss": 0.00501
+  "epss": 0.00617
  },
  "CVE-2026-146008": {
   "id": "CVE-2026-146008",
@@ -743395,7 +743395,7 @@
    "https://git.kernel.org/stable/c/c6783ee14ee9695eb600f527034f988bdddac4ac"
   ],
   "kev": false,
-  "epss": 0.00195
+  "epss": 0.00227
  },
  "CVE-2026-146010": {
   "id": "CVE-2026-146010",
@@ -743431,7 +743431,7 @@
    "https://git.kernel.org/stable/c/ba7d8a3f364cce2368672bc5c2b7bad66fd2f822"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146012": {
   "id": "CVE-2026-146012",
@@ -743467,7 +743467,7 @@
    "https://git.kernel.org/stable/c/7f4064df8691895751fbe6a2470088301a15ab2d"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146014": {
   "id": "CVE-2026-146014",
@@ -743539,7 +743539,7 @@
    "https://git.kernel.org/stable/c/b31ad78b6fc87209556621f615020fc02390f005"
   ],
   "kev": false,
-  "epss": 0.00201
+  "epss": 0.00221
  },
  "CVE-2026-146018": {
   "id": "CVE-2026-146018",
@@ -743557,7 +743557,7 @@
    "https://git.kernel.org/stable/c/f44097c0b7dc8a60a71cb9fb75eebfa3d705b7d8"
   ],
   "kev": false,
-  "epss": 0.00216
+  "epss": 0.00223
  },
  "CVE-2026-146019": {
   "id": "CVE-2026-146019",
@@ -743575,7 +743575,7 @@
    "https://git.kernel.org/stable/c/41285da14071a31729220bda683c0983246c011f"
   ],
   "kev": false,
-  "epss": 0.00206
+  "epss": 0.00257
  },
  "CVE-2026-146020": {
   "id": "CVE-2026-146020",
@@ -743593,7 +743593,7 @@
    "https://git.kernel.org/stable/c/773a2ed8600e86905d15b573e1effee0ee096926"
   ],
   "kev": false,
-  "epss": 0.00173
+  "epss": 0.00206
  },
  "CVE-2026-146021": {
   "id": "CVE-2026-146021",
@@ -743645,7 +743645,7 @@
    "https://git.kernel.org/stable/c/d393963cf13626cd1b55a9f5f76b90428a2e958b"
   ],
   "kev": false,
-  "epss": 0.00501
+  "epss": 0.00617
  },
  "CVE-2026-146024": {
   "id": "CVE-2026-146024",
@@ -743680,7 +743680,7 @@
    "https://git.kernel.org/stable/c/c947a2fcc46d41be6b4e01c9b9c0cc0ae8634dc9"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00206
  },
  "CVE-2026-146026": {
   "id": "CVE-2026-146026",
@@ -743698,7 +743698,7 @@
    "https://git.kernel.org/stable/c/81fd17c03294a9fada6e645fcb8b160140a56146"
   ],
   "kev": false,
-  "epss": 0.00186
+  "epss": 0.00229
  },
  "CVE-2026-146027": {
   "id": "CVE-2026-146027",
@@ -743734,7 +743734,7 @@
    "https://git.kernel.org/stable/c/d108eea625fd25c4b3508b79f23fa8a32b0d6125"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00207
  },
  "CVE-2026-146029": {
   "id": "CVE-2026-146029",
@@ -743752,7 +743752,7 @@
    "https://git.kernel.org/stable/c/f0c21f107b22100840b176b244a54b21bdba8aa9"
   ],
   "kev": false,
-  "epss": 0.00775
+  "epss": 0.00801
  },
  "CVE-2026-146030": {
   "id": "CVE-2026-146030",
@@ -743770,7 +743770,7 @@
    "https://git.kernel.org/stable/c/af0ab5ce2efa08e7a78d08badf610a27ac24a5ca"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00206
  },
  "CVE-2026-146031": {
   "id": "CVE-2026-146031",
@@ -743806,7 +743806,7 @@
    "https://git.kernel.org/stable/c/dc7ee72bb34aa69ce13cfc3be85ea30cc8115d52"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146033": {
   "id": "CVE-2026-146033",
@@ -743877,7 +743877,7 @@
    "https://git.kernel.org/stable/c/c2cadfee5c7899081cb7c8b7f8123cf58511bb2f"
   ],
   "kev": false,
-  "epss": 0.00153
+  "epss": 0.00159
  },
  "CVE-2026-146037": {
   "id": "CVE-2026-146037",
@@ -743913,7 +743913,7 @@
    "https://git.kernel.org/stable/c/ee5c8fcd02634e5a694f7fdcd352a0b0eb90de6a"
   ],
   "kev": false,
-  "epss": 0.00161
+  "epss": 0.00163
  },
  "CVE-2026-146039": {
   "id": "CVE-2026-146039",
@@ -743930,7 +743930,7 @@
    "https://git.kernel.org/stable/c/65f208e1e60850d6cb812661289d67ac12da37cd"
   ],
   "kev": false,
-  "epss": 0.00165
+  "epss": 0.00166
  },
  "CVE-2026-146040": {
   "id": "CVE-2026-146040",
@@ -743965,7 +743965,7 @@
    "https://git.kernel.org/stable/c/b4f63023d7cc2cd824f982a6f76ceb462b51fed7"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00213
  },
  "CVE-2026-146042": {
   "id": "CVE-2026-146042",
@@ -743983,7 +743983,7 @@
    "https://git.kernel.org/stable/c/da4d3b7a809a62d230d05aea80272f7682e890e2"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00213
  },
  "CVE-2026-146043": {
   "id": "CVE-2026-146043",
@@ -744001,7 +744001,7 @@
    "https://git.kernel.org/stable/c/d74ee755e753cbb1a50b02bc9a1b08c01eaca762"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00213
  },
  "CVE-2026-146044": {
   "id": "CVE-2026-146044",
@@ -744019,7 +744019,7 @@
    "https://git.kernel.org/stable/c/68115cfba46aa93b322d4c995b8eba033866cca1"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00213
  },
  "CVE-2026-146045": {
   "id": "CVE-2026-146045",
@@ -744109,7 +744109,7 @@
    "https://git.kernel.org/stable/c/dd6ff53a2706628cdd08edb202e36153de22fec9"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00167
  },
  "CVE-2026-146050": {
   "id": "CVE-2026-146050",
@@ -744162,7 +744162,7 @@
    "https://git.kernel.org/stable/c/bcabc2555b14b057aa5abc7aa099169e185a34ee"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00201
  },
  "CVE-2026-146053": {
   "id": "CVE-2026-146053",
@@ -744215,7 +744215,7 @@
    "https://git.kernel.org/stable/c/83df541b1f18c8cfde571fe1a9e23ecb61c93613"
   ],
   "kev": false,
-  "epss": 0.00173
+  "epss": 0.00205
  },
  "CVE-2026-146056": {
   "id": "CVE-2026-146056",
@@ -744250,7 +744250,7 @@
    "https://git.kernel.org/stable/c/cba67732fca175a59917400d42188c923687fe1d"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146058": {
   "id": "CVE-2026-146058",
@@ -744267,7 +744267,7 @@
    "https://git.kernel.org/stable/c/c66912d6e0beb291786154849f4ab69901d1e607"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00198
  },
  "CVE-2026-146059": {
   "id": "CVE-2026-146059",
@@ -744301,7 +744301,7 @@
    "https://git.kernel.org/stable/c/4d179eeb91a0ffd1e9c86484e2febf4dcca1137f"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00186
  },
  "CVE-2026-146061": {
   "id": "CVE-2026-146061",
@@ -744318,7 +744318,7 @@
    "https://git.kernel.org/stable/c/9813f898a079c452a70d8a1a45f28c64d4226625"
   ],
   "kev": false,
-  "epss": 0.00161
+  "epss": 0.00171
  },
  "CVE-2026-146062": {
   "id": "CVE-2026-146062",
@@ -744353,7 +744353,7 @@
    "https://git.kernel.org/stable/c/f6f85b59efbda05fcc03472f57012759879f9875"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00206
  },
  "CVE-2026-146064": {
   "id": "CVE-2026-146064",
@@ -744443,7 +744443,7 @@
    "https://git.kernel.org/stable/c/66ac0cbeed6b6b6122d82537265ea8c27bbf9baa"
   ],
   "kev": false,
-  "epss": 0.00201
+  "epss": 0.00215
  },
  "CVE-2026-146069": {
   "id": "CVE-2026-146069",
@@ -744497,7 +744497,7 @@
    "https://git.kernel.org/stable/c/91dd55f232cd57e5c5deb6edc58d8a779244f4dd"
   ],
   "kev": false,
-  "epss": 0.00201
+  "epss": 0.00221
  },
  "CVE-2026-146072": {
   "id": "CVE-2026-146072",
@@ -744515,7 +744515,7 @@
    "https://git.kernel.org/stable/c/539b7b053a247ccc6cd2eec6978d794730cd6d64"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146073": {
   "id": "CVE-2026-146073",
@@ -744586,7 +744586,7 @@
    "https://git.kernel.org/stable/c/d02651029237022945bf0321f859a289bd88415e"
   ],
   "kev": false,
-  "epss": 0.00198
+  "epss": 0.00221
  },
  "CVE-2026-146077": {
   "id": "CVE-2026-146077",
@@ -744621,7 +744621,7 @@
    "https://git.kernel.org/stable/c/dfcbf311d9e597fa0db928f320c36ea0bdb0c9de"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00201
  },
  "CVE-2026-146079": {
   "id": "CVE-2026-146079",
@@ -744674,7 +744674,7 @@
    "https://git.kernel.org/stable/c/eba5598aa07d1f49a0f0e89090cce8befcfababb"
   ],
   "kev": false,
-  "epss": 0.00198
+  "epss": 0.00199
  },
  "CVE-2026-146082": {
   "id": "CVE-2026-146082",
@@ -744710,7 +744710,7 @@
    "https://git.kernel.org/stable/c/c1c39137dcc3134010566ff29a81c93124efa539"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00206
  },
  "CVE-2026-146084": {
   "id": "CVE-2026-146084",
@@ -744745,7 +744745,7 @@
    "https://git.kernel.org/stable/c/a309f55fcd23e7ad17fb18c57b58aa036fa4b446"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00201
  },
  "CVE-2026-146086": {
   "id": "CVE-2026-146086",
@@ -744763,7 +744763,7 @@
    "https://git.kernel.org/stable/c/77da324dd52f082f628350eebfaaaa4c5a86463d"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146087": {
   "id": "CVE-2026-146087",
@@ -744817,7 +744817,7 @@
    "https://git.kernel.org/stable/c/723bc2617ccfe0750a1e9a733589199369360003"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146090": {
   "id": "CVE-2026-146090",
@@ -744924,7 +744924,7 @@
    "https://git.kernel.org/stable/c/a302736c8c0a9311280ee6b354eb10776bf68f2d"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146096": {
   "id": "CVE-2026-146096",
@@ -744960,7 +744960,7 @@
    "https://git.kernel.org/stable/c/cba5965129e9509c86b781ae72ce622d62d9827d"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00167
  },
  "CVE-2026-146098": {
   "id": "CVE-2026-146098",
@@ -745031,7 +745031,7 @@
    "https://git.kernel.org/stable/c/fe32ee624fcc48f85bd798e37929ad110216ca71"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00206
  },
  "CVE-2026-146102": {
   "id": "CVE-2026-146102",
@@ -745211,7 +745211,7 @@
    "https://git.kernel.org/stable/c/cde9c8d5e71330d035a86c79be88e6720cc4927f"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146112": {
   "id": "CVE-2026-146112",
@@ -745301,7 +745301,7 @@
    "https://git.kernel.org/stable/c/fee0b300b693f5dcfdc5dd9170a4990558d16640"
   ],
   "kev": false,
-  "epss": 0.00166
+  "epss": 0.00172
  },
  "CVE-2026-146117": {
   "id": "CVE-2026-146117",
@@ -745319,7 +745319,7 @@
    "https://git.kernel.org/stable/c/ae12bd0175b218deb33f013587d56e17dcd7d2bb"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146118": {
   "id": "CVE-2026-146118",
@@ -745355,7 +745355,7 @@
    "https://git.kernel.org/stable/c/e5990fc3d6910d5bd340f83b84359d7664d57b4e"
   ],
   "kev": false,
-  "epss": 0.00176
+  "epss": 0.00182
  },
  "CVE-2026-146120": {
   "id": "CVE-2026-146120",
@@ -745373,7 +745373,7 @@
    "https://git.kernel.org/stable/c/84dca09a3f87d27009f610cd2d02f9153bf3f3be"
   ],
   "kev": false,
-  "epss": 0.00199
+  "epss": 0.00221
  },
  "CVE-2026-146121": {
   "id": "CVE-2026-146121",
@@ -745409,7 +745409,7 @@
    "https://git.kernel.org/stable/c/afd64214211ef53ff6488a809409800641157f79"
   ],
   "kev": false,
-  "epss": 0.0021
+  "epss": 0.00231
  },
  "CVE-2026-146123": {
   "id": "CVE-2026-146123",
@@ -745463,7 +745463,7 @@
    "https://git.kernel.org/stable/c/cb5a994d865c26b926b46b1b4768acd01a167de6"
   ],
   "kev": false,
-  "epss": 0.00201
+  "epss": 0.00221
  },
  "CVE-2026-146126": {
   "id": "CVE-2026-146126",
@@ -745516,7 +745516,7 @@
    "https://git.kernel.org/stable/c/8c3d1c20617ed449290075db7ad09bde0059b80c"
   ],
   "kev": false,
-  "epss": 0.0014
+  "epss": 0.0016
  },
  "CVE-2026-146129": {
   "id": "CVE-2026-146129",
@@ -745623,7 +745623,7 @@
    "https://git.kernel.org/stable/c/ccfdc959db58a28fabc3643d848a7f1e793f9f1c"
   ],
   "kev": false,
-  "epss": 0.00161
+  "epss": 0.00205
  },
  "CVE-2026-146135": {
   "id": "CVE-2026-146135",
@@ -745641,7 +745641,7 @@
    "https://git.kernel.org/stable/c/8b55108e8ebf0c8b670035066afc42f70e9543e0"
   ],
   "kev": false,
-  "epss": 0.00201
+  "epss": 0.00221
  },
  "CVE-2026-146136": {
   "id": "CVE-2026-146136",
@@ -745659,7 +745659,7 @@
    "https://git.kernel.org/stable/c/a803233ce7a020f8156bf7ebf44ca3b7babf34ad"
   ],
   "kev": false,
-  "epss": 0.00172
+  "epss": 0.00207
  },
  "CVE-2026-146137": {
   "id": "CVE-2026-146137",
@@ -745677,7 +745677,7 @@
    "https://git.kernel.org/stable/c/4d4a9dd600dfdb958465771cdcc6e470f7363c37"
   ],
   "kev": false,
-  "epss": 0.00168
+  "epss": 0.00206
  },
  "CVE-2026-146138": {
   "id": "CVE-2026-146138",
@@ -745802,7 +745802,7 @@
    "https://git.kernel.org/stable/c/55852b30d5f76746cca7a183d237f2219d91e1a3"
   ],
   "kev": false,
-  "epss": 0.00156
+  "epss": 0.00206
  },
  "CVE-2026-146145": {
   "id": "CVE-2026-146145",
@@ -745927,7 +745927,7 @@
    "https://git.kernel.org/stable/c/f0e68014f4ac1653b2980ab76744f4dfdffdbac5"
   ],
   "kev": false,
-  "epss": 0.00277
+  "epss": 0.00291
  },
  "CVE-2026-146152": {
   "id": "CVE-2026-146152",
@@ -745998,7 +745998,7 @@
    "https://git.kernel.org/stable/c/8506a8031ebfa0e60aaffe7cf4170826399b1f24"
   ],
   "kev": false,
-  "epss": 0.00274
+  "epss": 0.00353
  },
  "CVE-2026-146156": {
   "id": "CVE-2026-146156",
@@ -746033,7 +746033,7 @@
    "https://git.kernel.org/stable/c/25b9db2f61fdd51decf4cf897c25dcfd6aa355da"
   ],
   "kev": false,
-  "epss": 0.00296
+  "epss": 0.00363
  },
  "CVE-2026-146158": {
   "id": "CVE-2026-146158",
@@ -746069,7 +746069,7 @@
    "https://git.kernel.org/stable/c/d5b84a594faaaa61b7f0797a78a5f574261ba909"
   ],
   "kev": false,
-  "epss": 0.00296
+  "epss": 0.00363
  },
  "CVE-2026-146160": {
   "id": "CVE-2026-146160",
@@ -746122,7 +746122,7 @@
    "https://git.kernel.org/stable/c/b8cad38231e390aea416b69ca1522a926e6b877d"
   ],
   "kev": false,
-  "epss": 0.00296
+  "epss": 0.00363
  },
  "CVE-2026-146163": {
   "id": "CVE-2026-146163",
@@ -746140,7 +746140,7 @@
    "https://git.kernel.org/stable/c/e895befd7724f42f593e35bab096affe20f17280"
   ],
   "kev": false,
-  "epss": 0.00276
+  "epss": 0.0028
  },
  "CVE-2026-146164": {
   "id": "CVE-2026-146164",
@@ -746212,7 +746212,7 @@
    "https://git.kernel.org/stable/c/e8f0ff0032ee14adef7e6dcd675886c813847585"
   ],
   "kev": false,
-  "epss": 0.00303
+  "epss": 0.00375
  },
  "CVE-2026-146168": {
   "id": "CVE-2026-146168",
@@ -746230,7 +746230,7 @@
    "https://git.kernel.org/stable/c/e6d7feb20e5451f7f725e1408851888ef4cffca0"
   ],
   "kev": false,
-  "epss": 0.00271
+  "epss": 0.00275
  },
  "CVE-2026-146169": {
   "id": "CVE-2026-146169",
@@ -746317,7 +746317,7 @@
    "https://git.kernel.org/stable/c/e06dbc7612f3f9476c95ec69b32f5619bbace345"
   ],
   "kev": false,
-  "epss": 0.00349
+  "epss": 0.00378
  },
  "CVE-2026-146174": {
   "id": "CVE-2026-146174",
@@ -746407,7 +746407,7 @@
    "https://git.kernel.org/stable/c/ee511454c59ba3d8a5a8e4118dcc659204db81ba"
   ],
   "kev": false,
-  "epss": 0.00325
+  "epss": 0.0033
  },
  "CVE-2026-146179": {
   "id": "CVE-2026-146179",
@@ -746442,7 +746442,7 @@
    "https://git.kernel.org/stable/c/cfef6eb14bd4017a7b924c5d40815bb615e8d6c0"
   ],
   "kev": false,
-  "epss": 0.00315
+  "epss": 0.0032
  },
  "CVE-2026-146181": {
   "id": "CVE-2026-146181",
@@ -746460,7 +746460,7 @@
    "https://git.kernel.org/stable/c/6118e79f1dd50816fa89ffc2094c4ac21faa6c0b"
   ],
   "kev": false,
-  "epss": 0.00293
+  "epss": 0.00363
  },
  "CVE-2026-146182": {
   "id": "CVE-2026-146182",
@@ -746581,7 +746581,7 @@
    "https://git.kernel.org/stable/c/a5f78ea74a077aeac399847dbcfff97fcc0ac617"
   ],
   "kev": false,
-  "epss": 0.00353
+  "epss": 0.00389
  },
  "CVE-2026-146189": {
   "id": "CVE-2026-146189",
@@ -746599,7 +746599,7 @@
    "https://git.kernel.org/stable/c/d035bdbdc3ebbc3102f9335fcbad1201f63c9684"
   ],
   "kev": false,
-  "epss": 0.00349
+  "epss": 0.00389
  },
  "CVE-2026-146190": {
   "id": "CVE-2026-146190",
@@ -746635,7 +746635,7 @@
    "https://git.kernel.org/stable/c/f95beede7687ba9f985df22305dbdef021d3ed2f"
   ],
   "kev": false,
-  "epss": 0.00349
+  "epss": 0.00378
  },
  "CVE-2026-146192": {
   "id": "CVE-2026-146192",
@@ -746653,7 +746653,7 @@
    "https://git.kernel.org/stable/c/e81dfb6df941a84ec004b1eff0a5492ca919d537"
   ],
   "kev": false,
-  "epss": 0.00293
+  "epss": 0.00363
  },
  "CVE-2026-146193": {
   "id": "CVE-2026-146193",
@@ -746671,7 +746671,7 @@
    "https://git.kernel.org/stable/c/448109817a999633e7c68fdf393e08037760be16"
   ],
   "kev": false,
-  "epss": 0.00349
+  "epss": 0.00389
  },
  "CVE-2026-146194": {
   "id": "CVE-2026-146194",
@@ -746706,7 +746706,7 @@
    "https://git.kernel.org/stable/c/81f976ffb7b603f70fe423c5491029b2911b63a5"
   ],
   "kev": false,
-  "epss": 0.00287
+  "epss": 0.00288
  },
  "CVE-2026-146196": {
   "id": "CVE-2026-146196",
@@ -746742,7 +746742,7 @@
    "https://git.kernel.org/stable/c/3f39d4730b7e0d396e1867d9c2247391afdfc032"
   ],
   "kev": false,
-  "epss": 0.00328
+  "epss": 0.0033
  },
  "CVE-2026-146198": {
   "id": "CVE-2026-146198",
@@ -746939,7 +746939,7 @@
    "https://git.kernel.org/stable/c/ff73a2bb558f1279aa7d9c83285f93d2d644e558"
   ],
   "kev": false,
-  "epss": 0.00293
+  "epss": 0.00363
  },
  "CVE-2026-146209": {
   "id": "CVE-2026-146209",
@@ -747011,7 +747011,7 @@
    "https://git.kernel.org/stable/c/ab3bd0ac7687588dd62d6336536fc7f2010dbdbd"
   ],
   "kev": false,
-  "epss": 0.00916
+  "epss": 0.01028
  },
  "CVE-2026-146213": {
   "id": "CVE-2026-146213",
@@ -747047,7 +747047,7 @@
    "https://git.kernel.org/stable/c/f64cabaaef14281a59cc83a56f39dee49990678c"
   ],
   "kev": false,
-  "epss": 0.00293
+  "epss": 0.00353
  },
  "CVE-2026-146215": {
   "id": "CVE-2026-146215",
@@ -747137,7 +747137,7 @@
    "https://git.kernel.org/stable/c/bd908317cd88ad6f32563f5efb1fc8093f96323d"
   ],
   "kev": false,
-  "epss": 0.00293
+  "epss": 0.00363
  },
  "CVE-2026-146220": {
   "id": "CVE-2026-146220",
@@ -747209,7 +747209,7 @@
    "https://git.kernel.org/stable/c/3d679555a3207d3f6bca60acc6f35f951dc04b48"
   ],
   "kev": false,
-  "epss": 0.00305
+  "epss": 0.00363
  },
  "CVE-2026-146224": {
   "id": "CVE-2026-146224",
@@ -747317,7 +747317,7 @@
    "https://git.kernel.org/stable/c/98d7c3da6a83babc4b209656411adde144ba9ece"
   ],
   "kev": false,
-  "epss": 0.00329
+  "epss": 0.00372
  },
  "CVE-2026-146230": {
   "id": "CVE-2026-146230",
@@ -747335,7 +747335,7 @@
    "https://git.kernel.org/stable/c/28743b52a883547367ca1a8de86ecbc30fd9a660"
   ],
   "kev": false,
-  "epss": 0.00276
+  "epss": 0.00347
  },
  "CVE-2026-146231": {
   "id": "CVE-2026-146231",
@@ -747353,7 +747353,7 @@
    "https://git.kernel.org/stable/c/6a1704dfed3bbc5e1d8fc064ae73048929abde5f"
   ],
   "kev": false,
-  "epss": 0.00267
+  "epss": 0.00268
  },
  "CVE-2026-146232": {
   "id": "CVE-2026-146232",
@@ -747371,7 +747371,7 @@
    "https://git.kernel.org/stable/c/5997a24d50908540479fead87f11ec13ca2b5804"
   ],
   "kev": false,
-  "epss": 0.00267
+  "epss": 0.00268
  },
  "CVE-2026-146233": {
   "id": "CVE-2026-146233",
@@ -747389,7 +747389,7 @@
    "https://git.kernel.org/stable/c/d45e22ea2d8180208ff1cc75d794f3cc73c81be6"
   ],
   "kev": false,
-  "epss": 0.00277
+  "epss": 0.00278
  },
  "CVE-2026-146234": {
   "id": "CVE-2026-146234",
@@ -747442,7 +747442,7 @@
    "https://git.kernel.org/stable/c/97433dc6cf5686afb32084eac02d8b5a64d63fa8"
   ],
   "kev": false,
-  "epss": 0.00345
+  "epss": 0.0039
  },
  "CVE-2026-146237": {
   "id": "CVE-2026-146237",
@@ -747478,7 +747478,7 @@
    "https://git.kernel.org/stable/c/675d6e57492318f02cc7682a02f19679ab046df2"
   ],
   "kev": false,
-  "epss": 0.00274
+  "epss": 0.00275
  },
  "CVE-2026-146239": {
   "id": "CVE-2026-146239",
@@ -748360,7 +748360,7 @@
    "https://github.com/grpc/grpc/security/advisories/GHSA-7cp4-9h55-9589"
   ],
   "kev": false,
-  "epss": 0.00844
+  "epss": 0.01019
  },
  "CVE-2026-152348": {
   "id": "CVE-2026-152348",
@@ -749560,7 +749560,7 @@
    "https://bugzilla.redhat.com/show_bug.cgi?id=2528216"
   ],
   "kev": false,
-  "epss": 0.00422
+  "epss": 0.00689
  },
  "CVE-2026-128092": {
   "id": "CVE-2026-128092",
@@ -752189,7 +752189,7 @@
    "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
   ],
   "kev": false,
-  "epss": 0.01039
+  "epss": 0.01063
  },
  "CVE-2026-154395": {
   "id": "CVE-2026-154395",
@@ -753680,7 +753680,7 @@
    "https://www.tzportfolio.com/"
   ],
   "kev": false,
-  "epss": 0.00675
+  "epss": 0.00737
  },
  "CVE-2026-149327": {
   "id": "CVE-2026-149327",
@@ -762928,7 +762928,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133146"
   ],
   "kev": true,
-  "epss": 0.02388,
+  "epss": 0.02714,
   "kev_added": "2026-12-17",
   "kev_ransom": false,
   "kev_name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability"
@@ -768189,7 +768189,7 @@
    "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
   ],
   "kev": false,
-  "epss": 0.00899
+  "epss": 0.01925
  },
  "CVE-2026-155242": {
   "id": "CVE-2026-155242",
@@ -768284,7 +768284,7 @@
    "https://issues.chromium.org/issues/583365959"
   ],
   "kev": false,
-  "epss": 0.00786
+  "epss": 0.00809
  },
  "CVE-2026-155247": {
   "id": "CVE-2026-155247",
@@ -768303,7 +768303,7 @@
    "https://issues.chromium.org/issues/588924711"
   ],
   "kev": false,
-  "epss": 0.00918
+  "epss": 0.00945
  },
  "CVE-2026-155248": {
   "id": "CVE-2026-155248",
@@ -768322,7 +768322,7 @@
    "https://issues.chromium.org/issues/589455408"
   ],
   "kev": false,
-  "epss": 0.00918
+  "epss": 0.00945
  },
  "CVE-2026-155249": {
   "id": "CVE-2026-155249",
@@ -768453,7 +768453,7 @@
    "https://issues.chromium.org/issues/595879738"
   ],
   "kev": false,
-  "epss": 0.00366
+  "epss": 0.00377
  },
  "CVE-2026-155256": {
   "id": "CVE-2026-155256",
@@ -768585,7 +768585,7 @@
    "https://www.ibm.com/support/pages/node/7299630"
   ],
   "kev": false,
-  "epss": 0.00257
+  "epss": 0.00293
  },
  "CVE-2026-84029": {
   "id": "CVE-2026-84029",
@@ -768657,7 +768657,7 @@
    "https://www.ibm.com/support/pages/node/7299632"
   ],
   "kev": false,
-  "epss": 0.00442
+  "epss": 0.00505
  },
  "CVE-2026-84227": {
   "id": "CVE-2026-84227",
@@ -768853,7 +768853,7 @@
    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269"
   ],
   "kev": true,
-  "epss": 0.01575,
+  "epss": 0.01687,
   "kev_added": "2026-12-17",
   "kev_ransom": false,
   "kev_name": "Drupal Core Missing Authorization Vulnerability"
@@ -769188,7 +769188,7 @@
    "https://github.com/kata-containers/kata-containers/security/advisories/GHSA-7fhf-v3p3-rp56"
   ],
   "kev": false,
-  "epss": 0.00479
+  "epss": 0.00547
  },
  "CVE-2026-93417": {
   "id": "CVE-2026-93417",
@@ -774574,7 +774574,7 @@
    "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
   ],
   "kev": false,
-  "epss": 0.00554
+  "epss": 0.00731
  },
  "CVE-2026-155240": {
   "id": "CVE-2026-155240",
@@ -774715,7 +774715,7 @@
    "https://www.mediatek.com/product-security-bulletin/December-2026"
   ],
   "kev": false,
-  "epss": 0.0043
+  "epss": 0.00475
  },
  "CVE-2027-20594": {
   "id": "CVE-2027-20594",
@@ -776489,7 +776489,7 @@
    "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavcodec/bsf/setts.c#L173-L199"
   ],
   "kev": false,
-  "epss": 0.00213
+  "epss": 0.0021
  },
  "CVE-2026-155676": {
   "id": "CVE-2026-155676",
@@ -777082,7 +777082,7 @@
    "https://github.com/kamailio/kamailio/blob/6.1.5/src/modules/lcr/lcr_mod.c#L2480-L2498"
   ],
   "kev": false,
-  "epss": 0.01379
+  "epss": 0.01362
  },
  "CVE-2026-155680": {
   "id": "CVE-2026-155680",
@@ -777475,7 +777475,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-3256-5vrr-c829"
   ],
   "kev": false,
-  "epss": 0.00254
+  "epss": 0.00255
  },
  "CVE-2026-153036": {
   "id": "CVE-2026-153036",
@@ -777573,7 +777573,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-m54q-27pq-hw2f"
   ],
   "kev": false,
-  "epss": 0.00296
+  "epss": 0.00297
  },
  "CVE-2026-153052": {
   "id": "CVE-2026-153052",
@@ -777668,7 +777668,7 @@
    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
   ],
   "kev": false,
-  "epss": 0.05255
+  "epss": 0.05357
  },
  "CVE-2026-155683": {
   "id": "CVE-2026-155683",
@@ -778043,7 +778043,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-vgqq-8mqx-j7j3"
   ],
   "kev": false,
-  "epss": 0.00791
+  "epss": 0.00792
  },
  "CVE-2026-153034": {
   "id": "CVE-2026-153034",
@@ -778063,7 +778063,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-9423-rjr5-j2vw"
   ],
   "kev": false,
-  "epss": 0.04538
+  "epss": 0.04456
  },
  "CVE-2026-153038": {
   "id": "CVE-2026-153038",
@@ -778104,7 +778104,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-gwfc-v34g-cgvr"
   ],
   "kev": false,
-  "epss": 0.00628
+  "epss": 0.00629
  },
  "CVE-2026-153040": {
   "id": "CVE-2026-153040",
@@ -778142,7 +778142,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-5xhv-jp7g-fwpq"
   ],
   "kev": false,
-  "epss": 0.00532
+  "epss": 0.00543
  },
  "CVE-2026-153048": {
   "id": "CVE-2026-153048",
@@ -778181,7 +778181,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-3c2x-m6h4-vw6w"
   ],
   "kev": false,
-  "epss": 0.00659
+  "epss": 0.0066
  },
  "CVE-2026-153050": {
   "id": "CVE-2026-153050",
@@ -778200,7 +778200,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-pvgj-qmxc-244m"
   ],
   "kev": false,
-  "epss": 0.00542
+  "epss": 0.00543
  },
  "CVE-2026-153051": {
   "id": "CVE-2026-153051",
@@ -778221,7 +778221,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-cjjm-89w7-h7hc"
   ],
   "kev": false,
-  "epss": 0.00727
+  "epss": 0.00728
  },
  "CVE-2026-153053": {
   "id": "CVE-2026-153053",
@@ -778263,7 +778263,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-wg3h-2cvm-6756"
   ],
   "kev": false,
-  "epss": 0.0065
+  "epss": 0.00651
  },
  "CVE-2026-153055": {
   "id": "CVE-2026-153055",
@@ -778283,7 +778283,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-pv89-jf8c-f8gw"
   ],
   "kev": false,
-  "epss": 0.00659
+  "epss": 0.0066
  },
  "CVE-2026-153056": {
   "id": "CVE-2026-153056",
@@ -778303,7 +778303,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-6vv6-2xcf-pj85"
   ],
   "kev": false,
-  "epss": 0.00502
+  "epss": 0.00503
  },
  "CVE-2026-153057": {
   "id": "CVE-2026-153057",
@@ -778323,7 +778323,7 @@
    "https://github.com/canonical/lxd/security/advisories/GHSA-ffpr-72fp-7qmj"
   ],
   "kev": false,
-  "epss": 0.00626
+  "epss": 0.00627
  },
  "CVE-2026-154256": {
   "id": "CVE-2026-154256",
@@ -778613,7 +778613,7 @@
    "https://github.com/Kludex/starlette/security/advisories/GHSA-g2cf-gvmv-xqv6"
   ],
   "kev": false,
-  "epss": 0.01116
+  "epss": 0.01102
  },
  "CVE-2026-155726": {
   "id": "CVE-2026-155726",
@@ -778710,7 +778710,7 @@
    "https://github.com/phaag/nfdump/security/advisories/GHSA-4x68-h7hg-9gh4"
   ],
   "kev": false,
-  "epss": 0.00791
+  "epss": 0.00792
  },
  "CVE-2026-96621": {
   "id": "CVE-2026-96621",
@@ -779154,7 +779154,7 @@
    "https://github.com/phaag/nfdump/security/advisories/GHSA-7rq7-vj35-pw96"
   ],
   "kev": false,
-  "epss": 0.00645
+  "epss": 0.00646
  },
  "CVE-2026-102526": {
   "id": "CVE-2026-102526",
@@ -779317,7 +779317,7 @@
    "https://github.com/tecnickcom/TCPDF/issues/801"
   ],
   "kev": false,
-  "epss": 0.00429
+  "epss": 0.00391
  },
  "CVE-2026-155266": {
   "id": "CVE-2026-155266",
@@ -779865,7 +779865,7 @@
    "https://github.com/deeplook/svglib/pull/625"
   ],
   "kev": false,
-  "epss": 0.00662
+  "epss": 0.00653
  },
  "CVE-2026-155795": {
   "id": "CVE-2026-155795",
@@ -781183,7 +781183,7 @@
    "https://github.com/sudo-project/sudo/commit/202323bcec3d0b150a24e0f50873ffc98e55ee74"
   ],
   "kev": false,
-  "epss": 0.00214
+  "epss": 0.00215
  },
  "CVE-2026-155919": {
   "id": "CVE-2026-155919",
@@ -781297,7 +781297,7 @@
    "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
   ],
   "kev": false,
-  "epss": 0.00213
+  "epss": 0.00187
  },
  "CVE-2026-155714": {
   "id": "CVE-2026-155714",
@@ -781313,7 +781313,7 @@
    "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
   ],
   "kev": false,
-  "epss": 0.00233
+  "epss": 0.00205
  },
  "CVE-2026-155715": {
   "id": "CVE-2026-155715",
@@ -781329,7 +781329,7 @@
    "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
   ],
   "kev": false,
-  "epss": 0.00233
+  "epss": 0.00205
  },
  "CVE-2026-155716": {
   "id": "CVE-2026-155716",
@@ -781345,7 +781345,7 @@
    "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
   ],
   "kev": false,
-  "epss": 0.00602
+  "epss": 0.00528
  },
  "CVE-2026-155940": {
   "id": "CVE-2026-155940",
@@ -781365,5 +781365,21 @@
   ],
   "kev": false,
   "epss": 0.00396
+ },
+ "CVE-2025-15704": {
+  "id": "CVE-2025-15704",
+  "published": "2026-12-20T18:54:16.100",
+  "modified": "2026-12-20T18:54:16.100",
+  "desc": "The Countdown Timer & CountUp, Sales Countdown for WooCommerce WordPress plugin before 3.1.0 does not sanitise and escape some of its widget settings, which could allow high privilege users such as administrators to perform Stored Cross-Site Scripting attacks even when the unfiltered_html capability is disallowed, for example in a multisite setup.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/47be9e98-54b4-4d7a-91d2-cb2bc642dc9d/"
+  ],
+  "kev": false,
+  "epss": 0.00351
  }
 }

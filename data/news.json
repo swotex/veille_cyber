@@ -16726,5 +16726,21 @@
   "lang": "en",
   "date": "2026-12-20T11:00:00+00:00",
   "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek ."
+ },
+ "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": {
+  "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+  "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-20T15:26:44+00:00",
+  "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]"
+ },
+ "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans": {
+  "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+  "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-18T20:11:56+00:00",
+  "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard."
  }
 }
