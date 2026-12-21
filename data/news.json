@@ -16742,5 +16742,45 @@
   "lang": "en",
   "date": "2026-12-18T20:11:56+00:00",
   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard."
+ },
+ "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": {
+  "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-21T03:53:54+00:00",
+  "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication…"
+ },
+ "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html": {
+  "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+  "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-21T07:27:23+00:00",
+  "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of…"
+ },
+ "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/": {
+  "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+  "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-21T09:50:31+00:00",
+  "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/": {
+  "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+  "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-21T08:37:18+00:00",
+  "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/": {
+  "title": "Konami Data Breach May Affect 2.2 Million Records",
+  "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-21T08:26:35+00:00",
+  "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek ."
  }
 }
