@@ -17158,5 +17158,189 @@
   "lang": "en",
   "date": "2026-12-22T07:06:58+00:00",
   "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek ."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/": {
+  "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-22T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/": {
+  "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-22T00:00:00+00:00",
+  "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/": {
+  "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-22T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/": {
+  "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-22T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+ },
+ "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": {
+  "title": "German police investigate teen behind AI-built Prime Market drug platform",
+  "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-22T18:50:58+00:00",
+  "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": {
+  "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+  "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-22T16:32:08+00:00",
+  "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
+  "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+  "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-22T15:36:47+00:00",
+  "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/": {
+  "title": "Archetyp dark web marketplace admin gets nine years in prison",
+  "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-22T12:17:34+00:00",
+  "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
+  "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+  "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-22T11:11:31+00:00",
+  "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
+ },
+ "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
+  "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+  "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-22T17:42:41+00:00",
+  "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said…"
+ },
+ "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
+  "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+  "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-22T17:31:20+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The…"
+ },
+ "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
+  "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+  "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-22T14:53:38+00:00",
+  "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity,…"
+ },
+ "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
+  "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+  "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-22T12:01:04+00:00",
+  "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said…"
+ },
+ "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html": {
+  "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+  "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-22T12:00:00+00:00",
+  "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive…"
+ },
+ "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/": {
+  "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+  "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-22T16:33:51+00:00",
+  "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/game-over-continue/": {
+  "title": "Game Over: Continue?",
+  "url": "https://www.securityweek.com/game-over-continue/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-22T14:30:00+00:00",
+  "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/": {
+  "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+  "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-22T13:47:29+00:00",
+  "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/": {
+  "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+  "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-22T13:33:46+00:00",
+  "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks…"
+ },
+ "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
+  "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+  "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-22T12:26:58+00:00",
+  "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/": {
+  "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+  "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-22T12:18:55+00:00",
+  "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/": {
+  "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+  "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-22T11:52:33+00:00",
+  "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/": {
+  "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+  "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-22T10:50:26+00:00",
+  "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement": {
+  "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+  "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-21T23:18:38+00:00",
+  "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced."
  }
 }
