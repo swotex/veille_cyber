@@ -17030,5 +17030,61 @@
   "lang": "en",
   "date": "2026-12-21T12:02:10+00:00",
   "summary": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with…"
+ },
+ "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/": {
+  "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
+  "url": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-22T00:07:00+00:00",
+  "summary": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/": {
+  "title": "ShinyHunters : les révélations de la justice néerlandaise",
+  "url": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-21T23:38:19+00:00",
+  "summary": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/alphatango/": {
+  "title": "Cyberattaque : les données d’AlphaTango dérobées",
+  "url": "https://www.zataz.com/alphatango/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-21T23:11:33+00:00",
+  "summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/": {
+  "title": "ShinyHunters : deux Français inculpés aux États-Unis",
+  "url": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-21T21:46:33+00:00",
+  "summary": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
+  "title": "Yazio data breach exposes personal data of 26.5 million users",
+  "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-21T23:00:16+00:00",
+  "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]"
+ },
+ "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/": {
+  "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+  "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+  "source": "Krebs on Security",
+  "lang": "en",
+  "date": "2026-12-21T23:05:56+00:00",
+  "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced…"
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews": {
+  "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-21T21:48:37+00:00",
+  "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps."
  }
 }
