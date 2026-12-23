@@ -17342,5 +17342,37 @@
   "lang": "en",
   "date": "2026-12-21T23:18:38+00:00",
   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced."
+ },
+ "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/": {
+  "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+  "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-22T22:32:06+00:00",
+  "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": {
+  "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-22T21:25:12+00:00",
+  "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted": {
+  "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-22T22:27:55+00:00",
+  "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace."
+ },
+ "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages": {
+  "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+  "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-22T19:22:06+00:00",
+  "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction."
  }
 }
