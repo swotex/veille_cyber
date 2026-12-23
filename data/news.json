@@ -17422,5 +17422,197 @@
   "lang": "en",
   "date": "2026-12-23T06:47:22+00:00",
   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/": {
+  "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-23T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/": {
+  "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-23T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+ },
+ "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": {
+  "title": "W3C resets all account passwords after hackers breach its systems",
+  "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-23T18:33:14+00:00",
+  "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": {
+  "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+  "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-23T17:40:49+00:00",
+  "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": {
+  "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-23T15:00:10+00:00",
+  "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
+  "title": "Game marketplace itch.io discloses data breach affecting early users",
+  "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-23T13:54:39+00:00",
+  "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
+  "title": "Financial services giant Voya discloses data breach affecting advisors",
+  "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-23T10:40:05+00:00",
+  "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/": {
+  "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-23T09:34:17+00:00",
+  "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]"
+ },
+ "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": {
+  "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+  "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T16:50:51+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat…"
+ },
+ "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html": {
+  "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+  "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T16:09:00+00:00",
+  "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101,…"
+ },
+ "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": {
+  "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+  "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T15:43:25+00:00",
+  "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is…"
+ },
+ "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": {
+  "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+  "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T15:29:06+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate…"
+ },
+ "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
+  "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+  "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T12:56:04+00:00",
+  "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their…"
+ },
+ "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": {
+  "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+  "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T12:16:48+00:00",
+  "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that…"
+ },
+ "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
+  "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+  "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T12:09:21+00:00",
+  "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has…"
+ },
+ "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html": {
+  "title": "Why Helpdesk Verification Has to Work Both Ways",
+  "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T11:43:04+00:00",
+  "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code…"
+ },
+ "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": {
+  "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+  "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T11:41:17+00:00",
+  "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest…"
+ },
+ "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": {
+  "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+  "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T10:00:46+00:00",
+  "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate.…"
+ },
+ "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/": {
+  "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+  "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-23T13:49:52+00:00",
+  "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/": {
+  "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+  "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-23T11:49:58+00:00",
+  "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza": {
+  "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+  "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-23T17:05:31+00:00",
+  "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers."
+ },
+ "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats": {
+  "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+  "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2027-02-09T16:00:00+00:00",
+  "summary": ""
+ },
+ "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations": {
+  "title": "Identity Security 2027: Four Predictions and Recommendations",
+  "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-22T21:30:16+00:00",
+  "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html": {
+  "title": "Anthropic’s Offer to Fund Biology Research",
+  "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-23T12:01:00+00:00",
+  "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling…"
  }
 }
