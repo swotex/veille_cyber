@@ -17702,5 +17702,157 @@
   "lang": "en",
   "date": "2026-12-24T06:29:15+00:00",
   "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek ."
+ },
+ "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/": {
+  "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+  "source": "CERT-FR Alertes",
+  "lang": "fr",
+  "date": "2026-12-24T00:00:00+00:00",
+  "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités…"
+ },
+ "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/": {
+  "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+  "source": "CERT-FR Avis",
+  "lang": "fr",
+  "date": "2026-12-24T00:00:00+00:00",
+  "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+ },
+ "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/": {
+  "title": "MaQuestionMedicale : une fuite de données revendiquée",
+  "url": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-24T16:33:58+00:00",
+  "summary": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/": {
+  "title": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
+  "url": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-24T16:12:01+00:00",
+  "summary": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/": {
+  "title": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
+  "url": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-24T15:46:14+00:00",
+  "summary": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
+  "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+  "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-24T14:00:43+00:00",
+  "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
+  "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-24T13:02:50+00:00",
+  "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": {
+  "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+  "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-24T10:50:25+00:00",
+  "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]"
+ },
+ "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
+  "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+  "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-24T16:02:30+00:00",
+  "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated…"
+ },
+ "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
+  "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+  "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-24T14:09:37+00:00",
+  "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which…"
+ },
+ "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
+  "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+  "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-24T14:06:20+00:00",
+  "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks,…"
+ },
+ "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/": {
+  "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+  "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-24T12:34:14+00:00",
+  "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/": {
+  "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+  "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-24T12:25:47+00:00",
+  "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
+  "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+  "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-24T12:19:04+00:00",
+  "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek ."
+ },
+ "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting": {
+  "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+  "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-24T14:30:00+00:00",
+  "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do."
+ },
+ "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk": {
+  "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+  "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-24T14:00:33+00:00",
+  "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate."
+ },
+ "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control": {
+  "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+  "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-23T22:51:14+00:00",
+  "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
+ },
+ "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks": {
+  "title": "Healthcare Gets New AI-Focused Playbooks",
+  "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-23T18:49:38+00:00",
+  "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations."
+ },
+ "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html": {
+  "title": "Anthropic’s 222 Cryptography Research Results",
+  "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2026-12-24T12:07:46+00:00",
+  "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of…"
  }
 }
