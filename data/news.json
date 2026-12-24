@@ -17646,5 +17646,61 @@
   "lang": "en",
   "date": "2026-12-23T20:00:16+00:00",
   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
+ },
+ "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": {
+  "title": "MongoDB warns of critical flaw enabling admin password resets",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-24T09:49:51+00:00",
+  "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]"
+ },
+ "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": {
+  "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+  "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-24T09:24:19+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40…"
+ },
+ "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": {
+  "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+  "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-24T09:24:16+00:00",
+  "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An…"
+ },
+ "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
+  "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+  "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-24T06:32:03+00:00",
+  "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC…"
+ },
+ "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
+  "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-24T05:48:28+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…"
+ },
+ "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/": {
+  "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+  "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-24T08:59:53+00:00",
+  "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/": {
+  "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+  "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-24T06:29:15+00:00",
+  "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek ."
  }
 }
