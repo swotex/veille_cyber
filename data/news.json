@@ -17614,5 +17614,37 @@
   "lang": "en",
   "date": "2026-12-23T12:01:00+00:00",
   "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling…"
+ },
+ "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": {
+  "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+  "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-23T20:56:29+00:00",
+  "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/": {
+  "title": "Australian agencies pause online services over holidays to thwart hackers",
+  "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-23T20:19:22+00:00",
+  "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]"
+ },
+ "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
+  "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+  "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-23T19:36:16+00:00",
+  "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated…"
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks": {
+  "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-23T20:00:16+00:00",
+  "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
  }
 }
