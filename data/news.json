@@ -17902,5 +17902,45 @@
   "lang": "en",
   "date": "2026-12-25T05:46:28+00:00",
   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46…"
+ },
+ "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": {
+  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+  "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-25T15:21:32+00:00",
+  "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
+ },
+ "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": {
+  "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+  "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-25T18:28:52+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and…"
+ },
+ "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": {
+  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-25T17:19:21+00:00",
+  "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its…"
+ },
+ "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+  "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-25T15:53:47+00:00",
+  "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates…"
+ },
+ "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/": {
+  "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+  "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-25T12:33:46+00:00",
+  "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched…"
  }
 }
