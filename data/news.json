@@ -17862,5 +17862,45 @@
   "lang": "en",
   "date": "2026-12-24T20:35:45+00:00",
   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
+ },
+ "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": {
+  "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+  "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-25T10:01:01+00:00",
+  "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and…"
+ },
+ "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html": {
+  "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+  "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-25T09:15:38+00:00",
+  "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav…"
+ },
+ "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": {
+  "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+  "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-25T06:53:34+00:00",
+  "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as…"
+ },
+ "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
+  "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+  "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-25T06:09:38+00:00",
+  "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing…"
+ },
+ "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
+  "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+  "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-25T05:46:28+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46…"
  }
 }
