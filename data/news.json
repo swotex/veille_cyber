@@ -17854,5 +17854,13 @@
   "lang": "en",
   "date": "2026-12-24T12:07:46+00:00",
   "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of…"
+ },
+ "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": {
+  "title": "Singapore healthcare data breach impacts 1.1 million people",
+  "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-24T20:35:45+00:00",
+  "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
  }
 }
