@@ -857325,5 +857325,395 @@
   ],
   "kev": false,
   "epss": null
+ },
+ "CVE-2026-132811": {
+  "id": "CVE-2026-132811",
+  "published": "2026-12-25T20:18:17.443",
+  "modified": "2026-12-25T20:18:17.443",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in leaking the client's password.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-522"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132811.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132812": {
+  "id": "CVE-2026-132812",
+  "published": "2026-12-25T20:18:17.617",
+  "modified": "2026-12-25T20:18:17.617",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in libcharon, libstrongswan, and the revocation plugin related to the handling of received CRLs can prevent a revoked peer's certificate from being rejected.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-299"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132812.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132813": {
+  "id": "CVE-2026-132813",
+  "published": "2026-12-25T20:18:17.813",
+  "modified": "2026-12-25T20:18:17.813",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-789"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132813.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132815": {
+  "id": "CVE-2026-132815",
+  "published": "2026-12-25T20:18:17.973",
+  "modified": "2026-12-25T20:18:17.973",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery (SSRF) or a denial of service.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132815.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132816": {
+  "id": "CVE-2026-132816",
+  "published": "2026-12-25T20:18:18.140",
+  "modified": "2026-12-25T20:18:18.140",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKEv1 fragments of the initial message can result in resource exhaustion due to the unlimited creation of IKE SA objects.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132816.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132817": {
+  "id": "CVE-2026-132817",
+  "published": "2026-12-25T20:18:18.300",
+  "modified": "2026-12-25T21:17:20.647",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-476"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132817.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132818": {
+  "id": "CVE-2026-132818",
+  "published": "2026-12-25T20:18:18.467",
+  "modified": "2026-12-25T20:18:18.467",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in the gmp and botan plugins related to the handling of very large RSA public keys can result in a denial of service.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132818.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132819": {
+  "id": "CVE-2026-132819",
+  "published": "2026-12-25T20:18:18.623",
+  "modified": "2026-12-25T21:17:20.897",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in the ha plugin related to the handling of long IKE and EAP identities can result in a deadlock or potential state manipulation.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-833"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132819.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132820": {
+  "id": "CVE-2026-132820",
+  "published": "2026-12-25T20:18:18.783",
+  "modified": "2026-12-25T20:18:18.783",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can result in a potential authentication bypass.",
+  "cvss": 8.2,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-295"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132820.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132821": {
+  "id": "CVE-2026-132821",
+  "published": "2026-12-25T20:18:18.943",
+  "modified": "2026-12-25T20:18:18.943",
+  "desc": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of unprotected IKEv1 INFORMATIONAL messages can result in a crash on a responder or redirection of a client.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+  "cwe": [
+   "CWE-476"
+  ],
+  "products": [],
+  "refs": [
+   "https://strongswan.org/security/CVE-2026-132821.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-108172": {
+  "id": "CVE-2026-108172",
+  "published": "2026-12-25T23:18:12.170",
+  "modified": "2026-12-25T23:18:12.170",
+  "desc": "Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to the Docusnap HTTPS API could send malicious snapshots to run arbitrary system commands.",
+  "cvss": 9.6,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-502"
+  ],
+  "products": [],
+  "refs": [
+   "https://blog.redteam-pentesting.de/2026/docusnap-deserialization/",
+   "https://www.docusnap.com/de/on-premises/docs/release-notes/2026-10-27/",
+   "https://www.docusnap.com/en/on-premises/download"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-111426": {
+  "id": "CVE-2026-111426",
+  "published": "2026-12-25T23:18:13.343",
+  "modified": "2026-12-25T23:18:13.343",
+  "desc": "In KDE Connect before 26.0.3, malformed packets can flood the D-Bus and freeze the desktop. KDE Connect would emit a D-Bus signal every time a malformed packet was received, e.g., by an attacker on the local network sending bad packets repeatedly, causing a flood of D-Bus events and making KDE Connect slow and unresponsive. When using the Plasma desktop and the KDE Connect plasmoid, this would affect the desktop as well.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/KDE/kdeconnect-kde/tags",
+   "https://invent.kde.org/network/kdeconnect-kde/-/commit/71c63c47b51047533f5d9533f27be4375778b21d"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-111431": {
+  "id": "CVE-2026-111431",
+  "published": "2026-12-25T23:18:13.510",
+  "modified": "2026-12-25T23:18:13.510",
+  "desc": "In KDE Connect before 1.37.0 on Android, malformed packets can crash the app, causing a denial of service. It is possible to crash KDE Connect Android by sending a packet that contains a deeply nested JSON document via the local network. After Android restarts KDE Connect, the attack can be repeated, causing a denial of service.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-674"
+  ],
+  "products": [],
+  "refs": [
+   "https://invent.kde.org/network/kdeconnect-android/-/commit/5c3b90cfa462b3cc28a2b2409c1c92c61ce6a4cc"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-131961": {
+  "id": "CVE-2026-131961",
+  "published": "2026-12-25T23:18:13.683",
+  "modified": "2026-12-25T23:18:13.683",
+  "desc": "In KDE Ark before 26.08.3, a crafted archive can write files outside the extraction directory. Ark passes archive entry names as arguments to command-line archive utilities. With several plugins, a crafted entry name can be interpreted as an output-directory option by the utility, overriding the destination selected by Ark during extraction. Extracting a malicious archive with the affected plugins can write arbitrary files to directories writable by the user running Ark, outside the selected extraction directory.",
+  "cvss": 2.5,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-88"
+  ],
+  "products": [],
+  "refs": [
+   "https://invent.kde.org/utilities/ark/-/commit/3e830124cde46d41666849def989547f485a3f91"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144715": {
+  "id": "CVE-2026-144715",
+  "published": "2026-12-25T23:18:13.850",
+  "modified": "2026-12-25T23:18:13.850",
+  "desc": "In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory corruption when a database entry contains an oversized long-term key (which might exist if the set-key privilege were used to created it).",
+  "cvss": 8.0,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/krb5/krb5/commit/ed42e81d88751c73e7ebf02d9c34a43e52f93db2",
+   "https://web.mit.edu/kerberos/",
+   "https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.4.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-110355": {
+  "id": "CVE-2026-110355",
+  "published": "2026-12-26T00:18:26.963",
+  "modified": "2026-12-26T00:18:26.963",
+  "desc": "In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive->process, where the TEMPLATE parameter can be used as an Imperia view template name. A crafted {SITE_ACTIVE} template value escapes the generated include wrapper, injects attacker-controlled template output, and then reaches the post-conversion pipeline. This allows unauthenticated server-side template injection and can trigger the PHPExec converter for command execution when a PHP binary is available.",
+  "cvss": 9.2,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1336"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.pirobase-imperia.com/de/solutions/imperia-cms",
+   "https://www.rcesecurity.com/advisories/cve-2026-110355/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-112890": {
+  "id": "CVE-2026-112890",
+  "published": "2026-12-26T00:18:27.103",
+  "modified": "2026-12-26T00:18:27.103",
+  "desc": "InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://supportinfoscale.cloud.com/support-home/kbsearch/article?articleNumber=1000766234&articleTitle=InfoScale_License_Management_Service_LMS_Security_Bulletin_for_CVE_2026_112890&",
+   "https://www.infoscale.com",
+   "https://www.veritas.com/support/en_US/doc/170200499-170200512-1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124454": {
+  "id": "CVE-2026-124454",
+  "published": "2026-12-26T00:18:27.240",
+  "modified": "2026-12-26T00:18:27.240",
+  "desc": "KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a use-after-free.",
+  "cvss": 8.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://invent.kde.org/graphics/okular/-/commit/28eec549c5aaaddc11b089353332b3cf82962222",
+   "https://invent.kde.org/graphics/okular/-/commit/601e76fcc1e5fbab793b970b2742a5e00d68ca94",
+   "https://invent.kde.org/graphics/okular/-/commit/69afb8e794358bfafc8e0c1ab3261cc16f82ae7e"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-150061": {
+  "id": "CVE-2026-150061",
+  "published": "2026-12-26T00:18:27.417",
+  "modified": "2026-12-26T00:18:27.417",
+  "desc": "Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user to remotely execute a Linux command under specific circumstances when updating the Samba/FTP password. This allows for the remote execution of any command on the system with administrator privileges.",
+  "cvss": 9.1,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.haivision.com/s/vulnerabilities#target-CVE-2026-150061",
+   "https://www.haivision.com/products/streamhub-receiver-decoder/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-150062": {
+  "id": "CVE-2026-150062",
+  "published": "2026-12-26T00:18:27.600",
+  "modified": "2026-12-26T00:18:27.600",
+  "desc": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration data and the ability to affect the system.",
+  "cvss": 9.8,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-798"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.haivision.com/s/vulnerabilities#target-CVE-2026-150062",
+   "https://www.haivision.com/products/streamhub-receiver-decoder/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-90649": {
+  "id": "CVE-2026-90649",
+  "published": "2026-12-26T00:18:28.013",
+  "modified": "2026-12-26T00:18:28.013",
+  "desc": "YoSmart Raedius 2.0.6 through 2.2.x before 2.2.5.4 mishandles authorization for the \"GET /api/project/{projectId}/plan\" endpoint. An unauthenticated remote attacker can combine reusable OAuth client credentials exposed in the public Raedius SPA with predictable or enumerable project identifiers to obtain a service bearer token and retrieve subscription metadata belonging to another tenant. The endpoint does not verify that the requesting principal is a member of, or otherwise authorized to access, the requested project. The exposed data may include project identifiers and codes, subscription plan type, licensed device allowance, annual fee, issue date, expiration date, and service end date. The demonstrated vulnerability is read-only and affects confidentiality; no integrity or availability impact was established.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-425"
+  ],
+  "products": [],
+  "refs": [
+   "https://shop.yosmart.com/pages/sa-2026-001"
+  ],
+  "kev": false,
+  "epss": null
  }
 }
