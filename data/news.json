@@ -17974,5 +17974,29 @@
   "lang": "en",
   "date": "2026-12-26T06:46:11+00:00",
   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the…"
+ },
+ "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": {
+  "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+  "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-26T16:49:38+00:00",
+  "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/": {
+  "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+  "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-26T15:32:34+00:00",
+  "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": {
+  "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+  "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-26T14:31:40+00:00",
+  "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]"
  }
 }
