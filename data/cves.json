@@ -853590,8 +853590,8 @@
  "CVE-2026-159651": {
   "id": "CVE-2026-159651",
   "published": "2026-12-25T00:21:07.937",
-  "modified": "2026-12-25T18:18:57.640",
-  "desc": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
+  "modified": "2026-12-26T19:18:00.070",
+  "desc": "anacron 2.3-46 through 2.3-53, including 2.3 before 2.3-50ubuntu1.1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executed by default, as root, in a current production non-LTS Linux desktop distribution (on initial release; later patched). A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
   "cvss": 7.0,
   "sev": "HIGH",
   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -860907,7 +860907,7 @@
  "CVE-2026-160301": {
   "id": "CVE-2026-160301",
   "published": "2026-12-26T16:19:27.297",
-  "modified": "2026-12-26T16:19:27.297",
+  "modified": "2026-12-26T19:18:00.243",
   "desc": "Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle.\n\nCatalyst::Plugin::CSRFToken provides CSRF protection for Catalyst applications.\n\ncsrf_token generates one token per session and form ID and returns the same value on every call for that token's lifetime. When a response carrying the token also echoes attacker-controlled input and is compressed, the chosen values and the resulting compressed lengths form a BREACH oracle.\n\nAn attacker able to query it can recover the token and pass the CSRF check.",
   "cvss": null,
   "sev": null,
@@ -860918,7 +860918,8 @@
   ],
   "products": [],
   "refs": [
-   "https://metacpan.org/release/JJNAPIORK/Catalyst-Plugin-CSRFToken-1.100/changes"
+   "https://metacpan.org/release/JJNAPIORK/Catalyst-Plugin-CSRFToken-1.100/changes",
+   "http://www.openwall.com/lists/oss-security/2026/12/26/5"
   ],
   "kev": false,
   "epss": null
@@ -861279,6 +861280,328 @@
    "https://vuldb.com/cve/CVE-2026-160079",
    "https://vuldb.com/submit/1123621",
    "https://vuldb.com/vuln/465338"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156685": {
+  "id": "CVE-2026-156685",
+  "published": "2026-12-26T18:18:58.910",
+  "modified": "2026-12-26T18:18:58.910",
+  "desc": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 - The resume save task stored and removed sections of the resume id submitted with the request without an ownership check for unauthenticated users. Unauthenticated users can change and delete resume data of other users. The issue is fixed in version 1.6.0.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.joomsky.com/products/js-jobs.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156687": {
+  "id": "CVE-2026-156687",
+  "published": "2026-12-26T18:18:59.027",
+  "modified": "2026-12-26T18:18:59.027",
+  "desc": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, latitude, longitude and radius values of a saved job search were inserted into the job list query without sanitization. Registered users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.joomsky.com/products/js-jobs.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156691": {
+  "id": "CVE-2026-156691",
+  "published": "2026-12-26T18:18:59.147",
+  "modified": "2026-12-26T18:18:59.147",
+  "desc": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the job list query with HTML escaping only, which does not escape single quotes on PHP versions below 8.1. On such sites with a published field of that type, unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0.",
+  "cvss": 9.2,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.joomsky.com/products/js-jobs.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156700": {
+  "id": "CVE-2026-156700",
+  "published": "2026-12-26T18:18:59.383",
+  "modified": "2026-12-26T18:18:59.383",
+  "desc": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5 - After an express payment, the PayPal Checkout payment plugin looked up the shop customer by the e-mail address of the PayPal account and preferred a registered customer over a guest record, storing that customer in the session of the visitor. With an express button enabled, unauthenticated users who pay with a PayPal account carrying the e-mail address of a registered customer are treated as that customer for the rest of the session and can access the orders and saved addresses of that customer. The issue is fixed in version 6.8.6.",
+  "cvss": 8.3,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.hikashop.com/",
+   "https://www.hikashop.com/blog/hikashop-6-8-6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156701": {
+  "id": "CVE-2026-156701",
+  "published": "2026-12-26T18:18:59.503",
+  "modified": "2026-12-26T18:18:59.503",
+  "desc": "Joomla Extension - hikashop.com - Guest orders attached to registered customers in the PayPal Express payment plugin in HikaShop extension 1.0.0-6.8.5 - After payment, the PayPal Express payment plugin attached an order placed by a visitor without account to the shop customer that has the e-mail address of the PayPal account, including registered customers. Unauthenticated users can place orders into the account of a registered customer. The issue is fixed in version 6.8.6.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.hikashop.com/",
+   "https://www.hikashop.com/blog/hikashop-6-8-6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-157922": {
+  "id": "CVE-2026-157922",
+  "published": "2026-12-26T18:18:59.620",
+  "modified": "2026-12-26T18:18:59.620",
+  "desc": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5 - Mass actions did not check the permissions of the user running them or the selected user group, and the group value was used in a database query without being cast to a number. Backend users who can run mass actions can add arbitrary users, including themselves, to a Super User group or replace the groups of a Super User. The issue is fixed in version 6.8.6.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.hikashop.com/",
+   "https://www.hikashop.com/blog/hikashop-6-8-6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160329": {
+  "id": "CVE-2026-160329",
+  "published": "2026-12-26T18:19:00.053",
+  "modified": "2026-12-26T18:19:00.053",
+  "desc": "Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders user-written signature text as a Django template with request context. Authenticated managers can save signatures with template tags traversing request.user relations to read group members' password hashes and plaintext SMTP/IMAP passwords, including superusers.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1336"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DjangoCRM/django-crm",
+   "https://github.com/DjangoCRM/django-crm/blob/v3.1.1/massmail/views/signature_previews.py#L13-L50",
+   "https://github.com/DjangoCRM/django-crm/pull/595"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160330": {
+  "id": "CVE-2026-160330",
+  "published": "2026-12-26T18:19:00.237",
+  "modified": "2026-12-26T18:19:00.397",
+  "desc": "Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render uploaded attachments as Thymeleaf templates. Attackers can set spec.template to a relative path pointing at an uploaded HTML attachment, evaluating server-side expressions that expose environment and system properties to visitors.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/halo-dev/halo/blob/v2.27.1/application/src/main/java/run/halo/app/theme/DefaultViewNameResolver.java#L37-L39",
+   "https://github.com/halo-dev/halo/commit/4c5f8bbe929aac636341cf19078697e9459440f8",
+   "https://github.com/halo-dev/halo/pull/10435"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160331": {
+  "id": "CVE-2026-160331",
+  "published": "2026-12-26T18:19:00.440",
+  "modified": "2026-12-26T18:19:00.440",
+  "desc": "Shelf.nu before 2.5.1 contains an authorization bypass vulnerability in the createAsset and updateAsset services that allows workspace owners or administrators to link tags from other organizations. Attackers can submit a foreign tag id through the asset create or edit forms to read that tag's name and color on the asset page.",
+  "cvss": 2.3,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Shelf-nu/shelf.nu/blob/shelf%402.5.0/apps/webapp/app/modules/asset/service.server.ts#L1216-L1221",
+   "https://github.com/Shelf-nu/shelf.nu/commit/80fc2787136226404131dcf7cad5e53f60fa6a0b",
+   "https://github.com/Shelf-nu/shelf.nu/releases/tag/shelf%402.5.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160332": {
+  "id": "CVE-2026-160332",
+  "published": "2026-12-26T18:19:00.657",
+  "modified": "2026-12-26T18:19:00.810",
+  "desc": "Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket through DNS rebinding in no-authentication mode. A victim visiting a malicious page lets attackers read /api/events/stream and, with --enable-shell, run commands in containers via /api/hosts/{host}/containers/{id}/exec.",
+  "cvss": 7.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-346"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/amir20/dozzle/blob/v11.5.0/internal/web/terminal.go#L22-L31",
+   "https://github.com/amir20/dozzle/commit/3ae062cd19a7a2493611fa9f1c8cb5113082247b",
+   "https://github.com/amir20/dozzle/releases/tag/v11.6.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160333": {
+  "id": "CVE-2026-160333",
+  "published": "2026-12-26T18:19:00.853",
+  "modified": "2026-12-26T18:19:01.033",
+  "desc": "Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook dispatchers and notification rules by sending text/plain no-cors POSTs. Attackers can plant persistent rules exfiltrating all container logs and metadata to their server, and stop or remove containers when actions are enabled.",
+  "cvss": 7.2,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/amir20/dozzle/blob/v11.5.0/internal/web/notifications.go#L283-L285",
+   "https://github.com/amir20/dozzle/blob/v11.5.0/internal/web/notifications.go#L449-L451",
+   "https://github.com/amir20/dozzle/commit/1b4efba27c4ceacb604bfc4ca97b58698d6aca4d"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-158706": {
+  "id": "CVE-2026-158706",
+  "published": "2026-12-26T19:17:59.940",
+  "modified": "2026-12-26T19:17:59.940",
+  "desc": "Joomla Extension - extensionsforjoomla.com - Unauthenticated creation and overwriting of text files in E4J - Monetico Checkout extension 1.0-1.0 - The notification script of the payment plugin can be called directly without authentication and used the reference request value in the path of the transaction file without filtering. Unauthenticated users can create or overwrite arbitrary .txt files that the web server may write. No fixed version is available.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://extensionsforjoomla.com/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160384": {
+  "id": "CVE-2026-160384",
+  "published": "2026-12-26T20:18:31.780",
+  "modified": "2026-12-26T20:18:31.780",
+  "desc": "Pandora generates document previews by opening uploaded documents with LibreOffice through the unoserver launcher (bin/unoserver_launcher.py). Before this change, the launcher only removed LibreOffice's database drivers (com.sun.star.sdbc.Driver) prior to opening a document. The network-capable content providers (com.sun.star.ucb.WebDAVContentProvider, com.sun.star.ucb.CmisContentProvider, com.sun.star.ucb.GIOContentProvider, which handle http(s), WebDAV, CMIS and GIO resources) remained enabled, and untrusted referer links embedded in documents were not blocked. As a result, a crafted document could cause the server-side LibreOffice instance to initiate outbound network requests when the document is opened for preview. This can be abused for server-side request forgery against internal or attacker-controlled endpoints and for potential data disclosure via embedded external references. The exact impact depends on how documents are submitted and previewed in a given deployment; the patch itself only demonstrates that the network-accessing services were previously reachable. No authentication requirements, exploit maturity, or affected version boundaries beyond the supplied context are established by the patch.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-668",
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pandora-analysis/pandora/commit/3d1ca6e1c3d79d28c5e26c371d4e0459a139ea79"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160385": {
+  "id": "CVE-2026-160385",
+  "published": "2026-12-26T21:18:30.573",
+  "modified": "2026-12-26T21:18:30.573",
+  "desc": "Pandora's 7z archive extractor (pandora/workers/extractor.py, _extract_7z method) did not validate whether archive members were symlinks or junctions before extraction. A maliciously crafted 7z archive containing symlink or junction members could cause the extraction process to follow those links, potentially writing files to arbitrary locations on the filesystem outside the intended extraction directory. This is a link-following/path-traversal issue in the archive handling pipeline. The vulnerability is triggered when a user submits a crafted 7z archive for analysis; the extractor would call archive.extractall() without checking member types, and subsequently list extracted files without filtering out symlinks, potentially propagating link-based writes into downstream processing stages.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22",
+   "CWE-59"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pandora-analysis/pandora/commit/f3099a0f0973b3967a19a83c002b9bfab92882e9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160386": {
+  "id": "CVE-2026-160386",
+  "published": "2026-12-26T21:18:31.247",
+  "modified": "2026-12-26T21:18:31.247",
+  "desc": "Pandora generates document previews by converting Office files to PDF through unoserver, which drives a headless LibreOffice instance. Prior to this change, the deployment installed the full LibreOffice component set (libreoffice-nogui) and left the LibreOffice SDBC (database connectivity) drivers enabled. When Pandora opens an untrusted document for preview, the enabled SDBC drivers expand the functionality available to the document-processing engine, so a crafted document could potentially cause LibreOffice to enumerate or invoke database driver components that are not required for preview generation. The patch treats these drivers as unnecessary attack surface for the preview workflow and removes them. The security impact is a reduction of the component/functionality exposed to attacker-controlled documents; the exact exploitability, authentication requirements, and downstream consequences (for example unauthorized data access or outbound connections) are not established by the patch evidence and remain uncertain.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-668"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pandora-analysis/pandora/commit/69b3c3d6341195995df321d0ecde97a87410b1df"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160387": {
+  "id": "CVE-2026-160387",
+  "published": "2026-12-26T21:18:31.453",
+  "modified": "2026-12-26T21:18:31.453",
+  "desc": "The Pandora web application's analysis page constructs URLs using a 'seed' value that is interpolated directly into URL path segments without server-side format validation. The seed is expected to originate from Python's secrets.token_urlsafe, producing only base64url characters ([A-Za-z0-9_-]), but the application did not enforce this constraint on the seed value received in request view arguments. Additionally, the client-side JavaScript in analysis.js built URLs (for previews, observables, extracted data, and worker results) by directly concatenating this.seed without percent-encoding. An attacker able to influence the seed value in a crafted URL could inject arbitrary characters such as path separators or other URL-special characters, potentially manipulating URL structure, injecting additional path segments, or reaching unintended server-side routes. The precise security impact (e.g., authorization bypass, path traversal, or reflected content injection) depends on how the seed is consumed downstream, which is not fully evidenced by the patch alone.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-20"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pandora-analysis/pandora/commit/07b8b5f95239bbaaa35dad2b9e115e6ff0bed27f"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160389": {
+  "id": "CVE-2026-160389",
+  "published": "2026-12-26T21:18:31.650",
+  "modified": "2026-12-26T21:18:31.650",
+  "desc": "The Lookyloo web application's generic API endpoints for querying capture occurrences (body hash, favicon, IP, URL, and hostname lookups) did not enforce limits on the size or cost of queries submitted by unauthenticated (anonymous) users. The 'limit' parameter was not validated or bounded for anonymous requests, allowing an attacker to supply arbitrarily large values. Additionally, anonymous users could trigger expensive searches over all captures (including non-cached ones) rather than being restricted to the cached capture set, and could submit search requests with an unbounded number of include/exclude values. These conditions allowed an unauthenticated remote attacker to cause excessive resource consumption on the server—consuming CPU, memory, and I/O—potentially resulting in a denial of service. The affected components are the web API layer in website/web/genericapi.py and the index retrieval logic in website/web/__init__.py.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-400",
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Lookyloo/lookyloo/commit/142e492d7dca568db5025d832bf28ddc2e4a6267"
   ],
   "kev": false,
   "epss": null
