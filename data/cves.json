@@ -726604,7 +726604,7 @@
  "CVE-2026-152760": {
   "id": "CVE-2026-152760",
   "published": "2026-12-15T19:19:36.547",
-  "modified": "2026-12-23T11:18:05.963",
+  "modified": "2026-12-27T13:18:00.663",
   "desc": "A flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a shared Cipher instance without synchronization, which can produce incorrect decryption results when multiple members join concurrently. Join tokens are not bound to a nonce, timestamp, or sender address, so a captured AUTH message can be replayed to impersonate a cluster member, and decrypted secrets are compared case-insensitively while RSA (PKCS#1 v1.5) is used by default. Exploitation requires AUTH to be explicitly configured with X509Token without transport-layer encryption.",
   "cvss": 7.7,
   "sev": "HIGH",
@@ -834327,7 +834327,7 @@
  "CVE-2026-158087": {
   "id": "CVE-2026-158087",
   "published": "2026-12-23T02:19:14.053",
-  "modified": "2026-12-23T02:19:14.273",
+  "modified": "2026-12-27T10:17:59.480",
   "desc": "A vulnerability has been found in NASA CryptoLib up to 1.5.2. This issue affects the function sa_create of the file src/sa/internal/sa_interface_inmemory.template.c of the component SDLS Extended Procedures SA interface. The manipulation leads to out-of-bounds write. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
   "cvss": 2.1,
   "sev": "LOW",
@@ -834340,7 +834340,7 @@
   "refs": [
    "https://github.com/nasa/CryptoLib/",
    "https://github.com/nasa/CryptoLib/issues/568",
-   "https://vuldb.com/cve/CVE-2026-158087"
+   "https://github.com/nasa/CryptoLib/issues/569#issuecomment-8110388938"
   ],
   "kev": false,
   "epss": 0.00375
@@ -834548,7 +834548,7 @@
  "CVE-2026-158088": {
   "id": "CVE-2026-158088",
   "published": "2026-12-23T03:18:20.980",
-  "modified": "2026-12-23T14:19:34.890",
+  "modified": "2026-12-27T10:18:01.180",
   "desc": "A vulnerability was found in NASA CryptoLib 1.5.0/1.5.1/1.5.2. Impacted is the function Crypto_Key_verify of the file src/core/crypto_key_mgmt.c of the component SDLS Extended Procedures Key Management. The manipulation results in out-of-bounds write. The attack can be launched remotely. The exploit has been made public and could be used. The project was informed of the problem early through an issue report but has not responded yet.",
   "cvss": 2.1,
   "sev": "LOW",
@@ -834561,7 +834561,7 @@
   "refs": [
    "https://github.com/nasa/CryptoLib/",
    "https://github.com/nasa/CryptoLib/issues/569",
-   "https://vuldb.com/cve/CVE-2026-158088"
+   "https://github.com/nasa/CryptoLib/issues/569#issuecomment-8110388938"
   ],
   "kev": false,
   "epss": 0.00412
@@ -853631,7 +853631,7 @@
  "CVE-2026-159333": {
   "id": "CVE-2026-159333",
   "published": "2026-12-25T00:21:07.487",
-  "modified": "2026-12-25T00:21:07.713",
+  "modified": "2026-12-27T08:18:31.323",
   "desc": "A weakness has been identified in BlueWave Labs Checkmate up to 4.3.0. This vulnerability affects the function createStatusPage/updateStatusPage of the file server/src/domain/status-pages/status-page.service.ts of the component StatusPageService. Executing a manipulation of the argument monitors can lead to incorrect authorization. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. This patch is called c23d7b52b1723cc8ea5782df541aa2ee32d4d87e. A patch should be applied to remediate this issue.",
   "cvss": 2.1,
   "sev": "LOW",
@@ -863338,6 +863338,1783 @@
    "https://github.com/Baiyuetribe/kamiFaka/",
    "https://github.com/Baiyuetribe/kamiFaka/issues/167",
    "https://vuldb.com/cve/CVE-2026-160149"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2025-15676": {
+  "id": "CVE-2025-15676",
+  "published": "2026-12-27T06:18:00.727",
+  "modified": "2026-12-27T06:18:00.727",
+  "desc": "The URL Image Importer  WordPress plugin before 1.2.3 does not validate a user-supplied URL against internal and private network ranges before fetching it server-side, allowing users with the upload capability (Author and above) to make the server issue requests to arbitrary internal, loopback and link-local hosts.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/893da74a-61cc-49e9-9c46-4a139c9fb105/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-100743": {
+  "id": "CVE-2026-100743",
+  "published": "2026-12-27T06:18:01.783",
+  "modified": "2026-12-27T06:18:01.783",
+  "desc": "The miniOrange OTP Login, Verification and SMS Notifications WordPress plugin before 5.5.8 does not properly restrict its passwordless phone login flow, allowing an unauthenticated attacker to have a victim's login one-time code sent to a phone number the attacker controls and then authenticate as that victim, including as an administrator, by supplying only the victim's username. Exploitation requires the miniOrange OTP Login, Verification and SMS Notifications WordPress plugin before 5.5.8 to be configured for OTP-only login using phone verification.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/4b742ed7-6b9c-4072-9d85-60ba38bc2f2a/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-101163": {
+  "id": "CVE-2026-101163",
+  "published": "2026-12-27T06:18:01.907",
+  "modified": "2026-12-27T06:18:01.907",
+  "desc": "The SVG Support WordPress plugin before 2.6.2 does not sanitize SVG files uploaded through XML-RPC, allowing users permitted to upload SVG files, such as authors when granted access in the SVG Support WordPress plugin before 2.6.2's settings, to perform Stored Cross-Site Scripting attacks.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/2051eb1a-541a-49c0-920c-f96c2062416f/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-101164": {
+  "id": "CVE-2026-101164",
+  "published": "2026-12-27T06:18:02.033",
+  "modified": "2026-12-27T06:18:02.033",
+  "desc": "The SVG Support WordPress plugin before 2.6.2 does not adequately sanitize uploaded SVG files, allowing users permitted to upload SVG files, such as authors when granted access in the SVG Support WordPress plugin before 2.6.2's settings, to perform Stored Cross-Site Scripting attacks against users opening the file in a WebKit-based browser such as Safari.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/3d8a2104-9819-487f-b1ea-c2c23971ed3e/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-105951": {
+  "id": "CVE-2026-105951",
+  "published": "2026-12-27T06:18:02.137",
+  "modified": "2026-12-27T06:18:02.137",
+  "desc": "The Pods  WordPress plugin before 3.3.9.3 does not escape the stored values of several of its field types before outputting them on the front end, allowing users with the Subscriber role and above to store a payload that executes as Cross-Site Scripting in the session of any visitor, including administrators, when the value is rendered.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/38ced0ab-f0a9-4568-bf50-7cf216b6817c/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-110947": {
+  "id": "CVE-2026-110947",
+  "published": "2026-12-27T06:18:02.250",
+  "modified": "2026-12-27T06:18:02.250",
+  "desc": "The Download Manager WordPress plugin before 3.3.78 does not prevent sensitive stored fields from being output through one of its package listings, allowing users with at least the Contributor role to read the passwords and the protected content of password-protected packages created by other users.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/e3c2a532-4cba-4fb2-9f13-874a641375ad/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-111977": {
+  "id": "CVE-2026-111977",
+  "published": "2026-12-27T06:18:02.347",
+  "modified": "2026-12-27T06:18:02.430",
+  "desc": "The GiveWP  WordPress plugin before 4.19.1.1 does not verify ownership of an email address before associating it with a donor's own record, allowing users with subscriber-level access and above to bind an arbitrary unverified email to their donor account and capture another person's future donations and the associated personal information.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/7d04576e-9c80-4d1e-a111-9f9a8c78cbd1/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-112225": {
+  "id": "CVE-2026-112225",
+  "published": "2026-12-27T06:18:02.470",
+  "modified": "2026-12-27T06:18:02.470",
+  "desc": "The Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not verify that a user is authorized to act on the image they reference before generating a derived thumbnail and recording it in that image's attachment metadata, allowing users with author-level access or above to modify the attachment metadata of images belonging to other, higher-privileged users. The missing anti-forgery token further allows the action to be triggered via a cross-site request against a logged-in privileged user.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/a4eb9a88-3f7b-413b-9a8f-c73caf28443a/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-112226": {
+  "id": "CVE-2026-112226",
+  "published": "2026-12-27T06:18:02.577",
+  "modified": "2026-12-27T06:18:02.577",
+  "desc": "The Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not restrict which query arguments a template-library listing request may set, nor verify that the requesting user is allowed to view the returned posts, allowing users with contributor-level access and above to disclose the title, author, status, dates and permalink of other users' private, draft and pending content. The exposed data is limited to these listing fields and does not include the posts' full content.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/6bf8b821-4878-4b20-ae8b-9cb18690fd51/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-112227": {
+  "id": "CVE-2026-112227",
+  "published": "2026-12-27T06:18:02.673",
+  "modified": "2026-12-27T06:18:02.673",
+  "desc": "The Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not perform a capability check before allowing a user to take, hold or release a post's edit lock, allowing any authenticated user such as a Subscriber to seize the edit lock of any post, forcibly interrupting the editor or administrator who is editing it, and to learn which user is editing any given post.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/c128f39b-45b7-4627-8a33-56fa7e51c2f8/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-113483": {
+  "id": "CVE-2026-113483",
+  "published": "2026-12-27T06:18:02.777",
+  "modified": "2026-12-27T06:18:02.777",
+  "desc": "The Media Library Assistant WordPress plugin before 3.44 does not prevent attacker-controlled attachment metadata from being unserialized when a saved value is read back, allowing users with the Author role and above to inject PHP objects. If a suitable gadget chain is present in another installed Media Library Assistant WordPress plugin before 3.44 or , this could lead to actions such as arbitrary file operations, SQL injection, or remote code execution.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/b2b8a6c7-9d68-4f37-b97d-0718c96ca84c/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-114413": {
+  "id": "CVE-2026-114413",
+  "published": "2026-12-27T06:18:02.883",
+  "modified": "2026-12-27T06:18:02.883",
+  "desc": "The ShortPixel Image Optimizer  WordPress plugin before 6.6.2 does not perform a per-item ownership check on one of its AJAX actions for AI alt-text generation, allowing users with Contributor-level access and above to run AI alt-text generation against media items they do not own, overwriting the targeted items' alt text, title, caption and description and consuming the site's paid AI credits.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/3e754315-3b85-4b10-b2c3-f8e0ab592096/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-114414": {
+  "id": "CVE-2026-114414",
+  "published": "2026-12-27T06:18:02.990",
+  "modified": "2026-12-27T06:18:02.990",
+  "desc": "The ShortPixel Image Optimizer  WordPress plugin before 6.6.2 does not perform an administrator-level authorization check or a per-item ownership check on one of its AI image-preview AJAX actions, allowing users with Contributor-level access and above to run the AI preview pipeline against media items they do not own, disclosing the generated AI metadata and image URL and consuming the site's paid AI credits.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/5e4619e8-9fac-4970-ac77-b1fc99eb558c/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-115343": {
+  "id": "CVE-2026-115343",
+  "published": "2026-12-27T06:18:03.090",
+  "modified": "2026-12-27T06:18:03.090",
+  "desc": "The JetBackup  WordPress plugin before 3.1.25.1.5 does not prevent serialized input supplied by low-privileged users from being converted into a live PHP object during a cross-domain backup restore, allowing an attacker with an account as low as Subscriber to inject a PHP object that is instantiated in an administrator's session when the site is later restored onto a different domain.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/ad88b01e-4aec-47d2-ba49-fb1856ce2a66/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-116495": {
+  "id": "CVE-2026-116495",
+  "published": "2026-12-27T06:18:03.203",
+  "modified": "2026-12-27T06:18:03.203",
+  "desc": "The Real Cookie Banner: GDPR & ePrivacy Cookie Consent WordPress plugin before 5.4.3 does not correctly process HTML when rewriting page output, which allows unauthenticated attackers to inject arbitrary HTML attributes through crafted comment content and perform Stored Cross-Site Scripting attacks that execute in the browser of any visitor or administrator who views an affected page.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/448075ab-276e-4af1-95a0-29f8a9430560/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-117595": {
+  "id": "CVE-2026-117595",
+  "published": "2026-12-27T06:18:03.307",
+  "modified": "2026-12-27T06:18:03.307",
+  "desc": "The Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not validate the scheme of a link URL set on an Atomic element before outputting it into an anchor href, allowing users with the Contributor role and above to store a link that runs arbitrary JavaScript in the session of any higher-privileged user, such as an administrator, who previews the content and clicks the link.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/f75f6e76-6e74-4563-beb2-9b8150bc3946/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-118406": {
+  "id": "CVE-2026-118406",
+  "published": "2026-12-27T06:18:03.410",
+  "modified": "2026-12-27T06:18:03.410",
+  "desc": "The Premium Packages  WordPress plugin before 7.3.2 does not verify ownership of a guest order before applying a billing-information update sent over an unauthenticated request, identifying the target order only by an encrypted token that can be obtained for an arbitrary order identifier by reusing the token its Download Manager dependency issues in password-reset links, making it possible for an attacker with a self-registered account who knows a victim's guest order identifier to overwrite that order's billing name, address, contact details and email.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/fd7de4c5-17e1-4cc9-b09e-a943c843b636/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-120410": {
+  "id": "CVE-2026-120410",
+  "published": "2026-12-27T06:18:03.517",
+  "modified": "2026-12-27T06:18:03.517",
+  "desc": "The Product Filter for WooCommerce by WBW WordPress plugin before 4.0.2 does not restrict which product meta keys can be used in storefront filtering, allowing unauthenticated users to recover protected product metadata, such as purchase notes and downloadable file locations, through a content-based oracle.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/fdf0ea6f-bd06-4d1f-b74b-14015c011a51/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-120411": {
+  "id": "CVE-2026-120411",
+  "published": "2026-12-27T06:18:03.620",
+  "modified": "2026-12-27T06:18:03.620",
+  "desc": "The Product Filter for WooCommerce by WBW WordPress plugin before 4.0.1 does not restrict which product statuses and query conditions a visitor can request through its frontend filter, allowing unauthenticated users to confirm the existence of private products and extract their content and protected product metadata, such as purchase notes, by observing the result count.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/3ed31f20-3f52-4dfc-961e-c62353b0c3ad/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-121486": {
+  "id": "CVE-2026-121486",
+  "published": "2026-12-27T06:18:03.727",
+  "modified": "2026-12-27T06:18:03.727",
+  "desc": "The Ninja Job Board WordPress plugin before 2.0.0 does not sanitise and escape some of its job metadata before outputting it on job pages, which could allow users with a role as low as Contributor to perform Stored Cross-Site Scripting attacks against other users, including administrators, even when the unfiltered_html capability is disallowed.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/b77bd3a0-7d12-40b7-8a46-ebb75b5dde3d/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124820": {
+  "id": "CVE-2026-124820",
+  "published": "2026-12-27T06:18:03.847",
+  "modified": "2026-12-27T06:18:03.847",
+  "desc": "The Ultimate Addons for Elementor Forms WordPress plugin through 1.0.9 does not verify that the visitor removing an uploaded form file is the one who uploaded it, allowing unauthenticated users who know a stored file name to delete files other visitors uploaded through its form field, including attachments of already submitted forms.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/18980603-20c2-48f9-ae23-ea1d29beebe9/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124821": {
+  "id": "CVE-2026-124821",
+  "published": "2026-12-27T06:18:03.957",
+  "modified": "2026-12-27T06:18:03.957",
+  "desc": "The Ultimate Addons for Elementor Forms WordPress plugin through 1.0.9 does not ensure an activation key is actually stored before accepting an account activation request, allowing unauthenticated users to re-activate any account an administrator has deactivated through the Ultimate Addons for Elementor Forms WordPress plugin through 1.0.9.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/948f0af2-97d1-4b0b-8a0a-37085ea65c2c/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124824": {
+  "id": "CVE-2026-124824",
+  "published": "2026-12-27T06:18:04.073",
+  "modified": "2026-12-27T06:18:04.073",
+  "desc": "The IndyPress WordPress plugin through 1.1.0 does not properly validate the type and extension of uploaded files in an AJAX action available to unauthenticated users, allowing them to upload arbitrary files such as PHP and achieve remote code execution on sites running PHP versions below 8.0.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/e1e927bb-6aae-4cd5-8c62-1136617971b1/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-125869": {
+  "id": "CVE-2026-125869",
+  "published": "2026-12-27T06:18:04.190",
+  "modified": "2026-12-27T06:18:04.190",
+  "desc": "The Connector for VozCaster WordPress plugin before 1.19.1 does not bind its bot authorization flow to the client that started it, nor ask the logged-in user to confirm it, allowing unauthenticated attackers to obtain a persistent API credential for an administrator who opens a crafted link and use it to take over the site.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/da9b9af6-1c6d-4180-98d7-52594c333ef1/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132068": {
+  "id": "CVE-2026-132068",
+  "published": "2026-12-27T06:18:04.297",
+  "modified": "2026-12-27T06:18:04.297",
+  "desc": "The JetHost Total Care  WordPress plugin before 2.5.2 does not remove, or protect from direct access, the plaintext backup of wp-config.php it creates in the web root whenever an administrator saves one of its settings, allowing unauthenticated visitors to download the site's database credentials and authentication keys and salts.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/6175ad29-4307-4264-956d-662054a9c9e5/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-135182": {
+  "id": "CVE-2026-135182",
+  "published": "2026-12-27T06:18:04.410",
+  "modified": "2026-12-27T06:18:04.410",
+  "desc": "The Strong Testimonials WordPress plugin before 3.3.22 does not check that the user may edit the items whose order it updates, nor limit the update to its own testimonials, allowing users with a role as low as Contributor to change the menu order of any post, page or other content on the site, including content they cannot otherwise edit.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/5206d749-3845-4cee-9507-6f610379951c/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-135422": {
+  "id": "CVE-2026-135422",
+  "published": "2026-12-27T06:18:04.530",
+  "modified": "2026-12-27T06:18:04.530",
+  "desc": "The Kaya QR Code Generator WordPress plugin before 1.8.0 does not properly validate the URL scheme of the QR code image link before outputting it in an href attribute, allowing users with a role as low as Contributor to perform Stored Cross-Site Scripting attacks that execute when the QR code is clicked.\nThis is due to an incomplete fix of CVE-2023-30784.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/e0f0cb3f-589e-40fe-80a5-0dc4079c8575/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-136711": {
+  "id": "CVE-2026-136711",
+  "published": "2026-12-27T06:18:04.630",
+  "modified": "2026-12-27T06:18:04.630",
+  "desc": "The Ajax Load More  WordPress plugin before 8.0.3 does not check that a requested post type is publicly viewable when loading posts, allowing unauthenticated visitors to read the content of password-protected, draft and private posts through their revisions, media attached to unpublished posts, and records of non-public post types registered by other Ajax Load More  WordPress plugin before 8.0.3.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/b1c3e13d-7be9-4c5d-9530-b4141afb52f0/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137634": {
+  "id": "CVE-2026-137634",
+  "published": "2026-12-27T06:18:04.740",
+  "modified": "2026-12-27T06:18:04.740",
+  "desc": "The Captivate Sync WordPress plugin before 3.3.5 does not properly authorise requests to its episode synchronisation endpoint, allowing unauthenticated attackers who know the identifier of a connected show to move any podcast episode on the site to the trash.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/ed323ee7-30fa-4878-b855-61badf6b1746/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137638": {
+  "id": "CVE-2026-137638",
+  "published": "2026-12-27T06:18:04.850",
+  "modified": "2026-12-27T06:18:04.850",
+  "desc": "The Redux Framework WordPress plugin before 4.5.20 does not restrict the file types it adds to the site-wide upload allowlist to privileged users, which could allow users with a role as low as Author to upload SVG files containing JavaScript and perform Stored Cross-Site Scripting attacks against anyone who opens them.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/fae4b09a-9889-451a-a705-77886fdeecfe/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-141405": {
+  "id": "CVE-2026-141405",
+  "published": "2026-12-27T06:18:04.953",
+  "modified": "2026-12-27T06:18:04.953",
+  "desc": "The User Frontend  WordPress plugin before 4.3.16 does not apply a user directory's role and exclusion settings when displaying an individual profile, allowing any authenticated user, such as a subscriber, to view the email address of users the directory is configured to hide, including administrators and, on multisite, users who are not members of the site.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/0c0846bd-8571-4b11-8007-475b3e33a3e2/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-141406": {
+  "id": "CVE-2026-141406",
+  "published": "2026-12-27T06:18:05.057",
+  "modified": "2026-12-27T06:18:05.057",
+  "desc": "The Social Share Block  WordPress plugin before 2.5.1 does not sanitise the style values of its Social Share block before writing them into a page stylesheet, which could allow users with the Author role and above to inject arbitrary CSS into any page displaying the block, for example to extract a visitor's saved comment email address through CSS attribute selectors.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/69dbdb92-953a-4d57-8f69-d040bc1b2791/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-141519": {
+  "id": "CVE-2026-141519",
+  "published": "2026-12-27T06:18:05.160",
+  "modified": "2026-12-27T06:18:05.160",
+  "desc": "The Media Sync WordPress plugin before 1.5.5 does not canonicalise file paths before checking whether a file is already in the media library, allowing users with the Author role and above to take over and delete media files uploaded by other users.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/299a244c-9eaf-4fad-8d7d-d2e2fba7396c/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-146981": {
+  "id": "CVE-2026-146981",
+  "published": "2026-12-27T06:18:05.260",
+  "modified": "2026-12-27T06:18:05.260",
+  "desc": "The Kustom Checkout for WooCommerce WordPress plugin before 2.25.1 does not verify that the requester owns an order before processing an external payment for it, allowing unauthenticated attackers to change the payment method and status of arbitrary orders (including reverting paid orders to on-hold) and to obtain their order keys.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/37cce7c5-956b-4ad7-b79b-81bd08eb6efe/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-146982": {
+  "id": "CVE-2026-146982",
+  "published": "2026-12-27T06:18:05.363",
+  "modified": "2026-12-27T06:18:05.363",
+  "desc": "The MailerLite  WordPress plugin before 1.7.27 does not escape the name of embedded signup forms when outputting it in an attribute on the form edit page, and does not restrict editing those forms to administrators, which could allow users with the contributor role and above (from 1.7.21 only when an administrator has enabled non-admin form management) to perform Stored Cross-Site Scripting attacks against administrators.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/0793808d-dc67-49ee-9ee1-2e0ca8e5ec9e/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-146989": {
+  "id": "CVE-2026-146989",
+  "published": "2026-12-27T06:18:05.460",
+  "modified": "2026-12-27T06:18:05.460",
+  "desc": "The Slider, Gallery, and Carousel by MetaSlider  WordPress plugin before 3.116.0 does not escape the identifier of slideshow elements found on a page before inserting it as HTML into its admin bar menu, which could allow users with a role as low as Contributor to perform Stored Cross-Site Scripting attacks against administrators who view the content.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/11db5791-1605-4030-94fd-7ae4cebdf7bd/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-147174": {
+  "id": "CVE-2026-147174",
+  "published": "2026-12-27T06:18:05.560",
+  "modified": "2026-12-27T06:18:05.560",
+  "desc": "The Ebook Store WordPress plugin before 6.33 does not verify the signature of incoming PayPal webhook notifications when no Webhook ID has been saved, its default state, and trusts refund and reversal events from the request body, allowing unauthenticated attackers who know an order's PayPal capture ID to mark that order as refunded and revoke the buyer's download access.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/9edaeab4-d265-45f3-8b42-e3587311e50c/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-147326": {
+  "id": "CVE-2026-147326",
+  "published": "2026-12-27T06:18:05.660",
+  "modified": "2026-12-27T06:18:05.660",
+  "desc": "The HitPay Payment Gateway for WooCommerce WordPress plugin before 4.2.4 does not ensure its payment-notification signing secret is set before trusting the signature on incoming payment notifications, so on a store where the gateway was never configured an unauthenticated attacker can forge a valid notification and mark any order as paid.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/acb314b5-db9b-4e35-b19c-8d1039fdcc39/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149000": {
+  "id": "CVE-2026-149000",
+  "published": "2026-12-27T06:18:05.763",
+  "modified": "2026-12-27T06:18:05.763",
+  "desc": "The iDonate  WordPress plugin before 2.2.0 does not properly validate a user-supplied value before using it in a file inclusion, allowing unauthenticated users to include arbitrary PHP files that exist on the server.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/548ab9dc-89db-453e-a17d-981e8cb3dc58/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-14186": {
+  "id": "CVE-2026-14186",
+  "published": "2026-12-27T06:18:05.873",
+  "modified": "2026-12-27T06:18:05.873",
+  "desc": "The Track Orders for WooCommerce  WordPress plugin before 1.2.8 does not verify that the requester owns the order whose tracking details are displayed, allowing unauthenticated attackers to read any customer's order billing information by supplying an order identifier.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/ad687ca6-1a46-4192-bdf0-42c4ba1673af/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-14200": {
+  "id": "CVE-2026-14200",
+  "published": "2026-12-27T06:18:05.977",
+  "modified": "2026-12-27T06:18:06.060",
+  "desc": "The WPBot  WordPress plugin before 8.2.0 does not perform authorization checks on two AJAX actions accessible to unauthenticated users, allowing any unauthenticated visitor to trigger the download and extraction of a remote ZIP archive into a directory within the site's wp-content folder.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/656967ea-edd6-4ac0-824e-7ac9eb7e3d2e/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-14217": {
+  "id": "CVE-2026-14217",
+  "published": "2026-12-27T06:18:06.097",
+  "modified": "2026-12-27T06:18:06.097",
+  "desc": "The Booking for Appointments and Events Calendar  WordPress plugin before 2.3 does not check the user's capability before toggling its feature and payment integration settings, allowing a user with a low-privileged Amelia role to change global settings such as disabling the online payment integrations.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/92246f59-275e-4960-b478-2201e2411739/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-14546": {
+  "id": "CVE-2026-14546",
+  "published": "2026-12-27T06:18:06.200",
+  "modified": "2026-12-27T06:18:06.200",
+  "desc": "The Points Management System For Gamification, Ranks, Badges, and Loyalty Rewards Program  WordPress plugin before 3.1.1 does not perform any capability or nonce checks on an AJAX action that is also exposed to unauthenticated users, allowing anyone to delete the stored per-post sell-count data across the whole site with a single request.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/2bfa9410-08ad-4224-b1fd-d9d79be66f65/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152611": {
+  "id": "CVE-2026-152611",
+  "published": "2026-12-27T06:18:06.310",
+  "modified": "2026-12-27T06:18:06.310",
+  "desc": "The CP Blocks WordPress plugin before 1.1.5 does not validate the block name used to build the path of a downloaded archive, allowing users with a role as low as Contributor to create, empty, overwrite or delete any file with a .zip extension that the web server can write to, including files outside the WordPress directory such as site backups.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/b05a205a-0218-4b42-acbb-1031b566f8ad/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155227": {
+  "id": "CVE-2026-155227",
+  "published": "2026-12-27T06:18:06.417",
+  "modified": "2026-12-27T06:18:06.417",
+  "desc": "The WP All Import  WordPress plugin before 4.2.2 does not validate an import template option before using it in a SQL query, allowing administrators importing a crafted import bundle to perform time-based blind SQL injection attacks.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/a85d1ebe-746e-4463-a1b7-3e93a06ae962/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155228": {
+  "id": "CVE-2026-155228",
+  "published": "2026-12-27T06:18:06.523",
+  "modified": "2026-12-27T06:18:06.523",
+  "desc": "The WP All Import  WordPress plugin before 4.2.2 does not validate the path of attachments it looks up in its import files folder, which could allow users with the capability to run imports, such as admins, to copy arbitrary files readable by the web server into the public uploads directory and then retrieve them.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/9b70c5b7-42f7-45eb-bffb-160426b27766/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155229": {
+  "id": "CVE-2026-155229",
+  "published": "2026-12-27T06:18:06.640",
+  "modified": "2026-12-27T06:18:06.640",
+  "desc": "The WindCodex SwitchUser  WordPress plugin before 1.0.1 does not check that the target account belongs to the current site, nor consider its roles on other sites of a multisite network, before letting an allowed switcher log in as it, allowing users with a role such as Contributor or above that has been granted user switching to take over Administrator accounts of other sites in the network.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/5d8c86f8-753e-49ae-8ec6-e6d523345b05/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155234": {
+  "id": "CVE-2026-155234",
+  "published": "2026-12-27T06:18:06.810",
+  "modified": "2026-12-27T06:18:06.810",
+  "desc": "The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in Entra ID user belongs to a domain verified in that user's tenant before matching it to a WordPress account and logging the visitor in. On sites configured with a multi-tenant directory value (common or organizations), this could allow unauthenticated attackers controlling any Entra ID tenant to log in as any user, including administrators, by setting the mail attribute of a user in their own tenant to the victim's email address.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/fb743148-367b-4153-8e1b-13b38c0f0c3a/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155776": {
+  "id": "CVE-2026-155776",
+  "published": "2026-12-27T06:18:06.910",
+  "modified": "2026-12-27T06:18:06.910",
+  "desc": "The Beaver Builder Page Builder  WordPress plugin before 2.12.0.2 does not restrict which classes can be instantiated when deserializing an imported settings file, which could allow high-privilege users such as admin to perform PHP Object Injection attacks, leading to remote code execution when a suitable gadget chain is present via another installed Beaver Builder Page Builder  WordPress plugin before 2.12.0.2 or .",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/47f4d940-223e-4c17-af7a-aed4de136d9e/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160150": {
+  "id": "CVE-2026-160150",
+  "published": "2026-12-27T06:18:07.020",
+  "modified": "2026-12-27T06:18:07.343",
+  "desc": "A vulnerability was determined in benavlabs FastAPI-boilerplate up to 0.17.0. This impacts an unknown function of the file src/app/core/config.py of the component Config Handler. This manipulation of the argument SECRET_KEY causes use of hard-coded cryptographic key\r . The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/benavlabs/FastAPI-boilerplate/",
+   "https://github.com/benavlabs/FastAPI-boilerplate/issues/308",
+   "https://vuldb.com/cve/CVE-2026-160150"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160151": {
+  "id": "CVE-2026-160151",
+  "published": "2026-12-27T06:18:07.380",
+  "modified": "2026-12-27T06:18:07.610",
+  "desc": "A vulnerability was identified in jimmy201602 WebTerminal up to 0.9.6.1. Affected is an unknown function of the file webterminal/settings.py of the component JWT Authentication. Such manipulation leads to use of hard-coded cryptographic key\r . The attack may be launched remotely. The exploit is publicly available and might be used. Repository maintainer jimmy201602 closed the issue stating that a new Go version has been developed and the old Python/Django version will no longer be maintained.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/jimmy201602/webterminal/",
+   "https://github.com/jimmy201602/webterminal/issues/227",
+   "https://vuldb.com/cve/CVE-2026-160151"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-16040": {
+  "id": "CVE-2026-16040",
+  "published": "2026-12-27T06:18:07.647",
+  "modified": "2026-12-27T06:18:07.647",
+  "desc": "The MStore API  WordPress plugin before 4.21.0 does not verify that the order targeted by its order-update endpoint belongs to the caller, allowing any authenticated user, including Subscribers, to modify orders belonging to other customers.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/3cb05b62-763b-429c-8367-68a43de04f92/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55801": {
+  "id": "CVE-2026-55801",
+  "published": "2026-12-27T06:18:07.973",
+  "modified": "2026-12-27T06:18:07.973",
+  "desc": "MinIO AIStor from RELEASE.2023-05-27T05-56-19Z and before RELEASE.2026-05-28T20-50-32Z does not authorize the destination keys of a PutObjectFanOut upload, a MinIO extension to the S3 POST Object API. The server checked the s3:PutObjectFanOut action only against the POST form's key field and, on a fan-out request, did not check s3:PutObject at all, so each destination key listed in the x-minio-fanout-list form field was written without any further authorization check and Deny statements on s3:PutObject did not apply. A caller whose IAM policy permits fan-out uploads only to a narrow prefix, or who holds a signed POST policy issued by an application whose credential is scoped that way, can write or overwrite objects at any key in the same bucket, regardless of prefix-scoped s3:PutObject grants or Deny statements on s3:PutObject.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-002",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55802": {
+  "id": "CVE-2026-55802",
+  "published": "2026-12-27T06:18:08.137",
+  "modified": "2026-12-27T06:18:08.137",
+  "desc": "MinIO AIStor from RELEASE.2022-04-29T01-27-09Z and before RELEASE.2026-05-28T20-50-32Z does not validate the iss (issuer) claim of a JWT presented to the STS AssumeRoleWithWebIdentity and AssumeRoleWithClientGrants actions when more than one OpenID Connect provider is configured. Signing keys from all configured providers are held in a single map indexed only by kid, and the token is checked only for its signature and for an aud or azp claim containing the target provider's Client ID. An attacker who can obtain a JWT from one configured provider whose aud or azp claim contains another provider's Client ID, for example by controlling that provider or by using a provider feature that lets clients choose the audience, can exchange it for STS credentials under the other provider's role policy. Where a configured provider assigns policies from a token claim, an attacker who controls the token's claims can obtain credentials for any policy defined on the cluster, including administrative policies. Deployments with a single OpenID Connect provider are not affected.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-346"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-003",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55813": {
+  "id": "CVE-2026-55813",
+  "published": "2026-12-27T06:18:08.297",
+  "modified": "2026-12-27T06:18:08.297",
+  "desc": "MinIO AIStor from RELEASE.2022-10-02T19-29-29Z and before RELEASE.2026-08-07T18-34-35Z can evaluate the s3:ExistingObjectTag policy condition on object-read operations against the client-supplied X-Amz-Tagging request header instead of the object's stored tags. Before RELEASE.2026-05-28T20-50-32Z, GetObject and HeadObject, and GetObjectTagging from RELEASE.2023-06-16T02-41-06Z, replaced the header with the stored tags only when the object had at least one tag, while GetObjectAttributes, reads through the ZIP-archive read feature, and GetObjectTagging in earlier releases used the client-supplied header for any object. SelectObjectContent, the copy source of CopyObject and UploadPartCopy, GetObjectRetention and GetObjectLegalHold used it for any object before RELEASE.2026-06-06T02-44-06Z. In RELEASE.2026-06-06T02-44-06Z and RELEASE.2026-07-24T16-43-31Z, a header tag with a crafted key could still set the condition on every operation listed above, for any object. A caller whose read access is granted by an IAM policy, or by a bucket policy for anonymous access, conditioned on s3:ExistingObjectTag can forge tag values in the header to read object data, metadata or tags that the policy was intended to deny.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-348"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-004",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55815": {
+  "id": "CVE-2026-55815",
+  "published": "2026-12-27T06:18:08.450",
+  "modified": "2026-12-27T06:18:08.450",
+  "desc": "MinIO AIStor from RELEASE.2023-07-07T07-13-57Z and before RELEASE.2026-05-28T20-50-32Z performs no authentication or authorization check on the site-replication network performance test endpoints POST /minio/admin/v3/site-replication/devnull and POST /minio/admin/v3/site-replication/netperf, which are also served under /minio/admin/v4/ from RELEASE.2025-05-14T05-01-13Z. Because the administrative API is served on the same port as the S3 API, any client that can reach that port can invoke them without credentials. The devnull endpoint reads and discards request bodies of any size the server accepts, and the netperf endpoint generates network traffic toward the configured replication peers for a caller-chosen duration with no upper limit, so an unauthenticated attacker can consume the server's and the network's resources.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-005",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55816": {
+  "id": "CVE-2026-55816",
+  "published": "2026-12-27T06:18:08.597",
+  "modified": "2026-12-27T06:18:08.597",
+  "desc": "MinIO AIStor from RELEASE.2021-06-14T01-29-23Z and before RELEASE.2026-05-28T20-50-32Z does not require the s3:GetObject permission on a ZIP archive object when listing the archive's members through MinIO's ZIP-archive listing extension, a ListObjectsV2 request whose prefix points inside a .zip object and that carries the x-minio-extract header (or, from RELEASE.2025-06-14T21-40-48Z, the x-minio-extract query parameter). The listing path checked only s3:ListBucket on the bucket. A principal granted s3:ListBucket but denied s3:GetObject on a ZIP object, or an unauthenticated caller where a bucket policy grants s3:ListBucket to a wildcard principal, can list the names and uncompressed sizes of the archive's members, which are derived from an object it is not permitted to read. The contents of the archive and of its members remain protected.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-006",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55817": {
+  "id": "CVE-2026-55817",
+  "published": "2026-12-27T06:18:08.740",
+  "modified": "2026-12-27T06:18:08.740",
+  "desc": "MinIO AIStor from RELEASE.2021-06-14T01-29-23Z and before RELEASE.2026-05-28T20-50-32Z, when a server-side-encrypted (SSE-S3 or SSE-KMS) ZIP archive object with no stored index is first listed through MinIO's ZIP-archive listing extension, persists the archive's index, containing its member names and uncompressed sizes, in the object's metadata without encryption; releases before RELEASE.2022-12-12T19-27-27Z also did so when an archive member was read. An actor able to read the backend storage outside MinIO's access controls, for example a node's filesystem, a backup or snapshot, or a discarded drive, can recover this metadata even though the object's contents are encrypted at rest. Upgrading does not re-encrypt an index that an affected release already stored in plaintext.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-312"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-007",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55818": {
+  "id": "CVE-2026-55818",
+  "published": "2026-12-27T06:18:08.890",
+  "modified": "2026-12-27T06:18:08.890",
+  "desc": "MinIO AIStor from RELEASE.2026-02-02T23-40-11Z and before RELEASE.2026-05-28T20-50-32Z does not range-check the pageSize parameter of the S3 Tables (Iceberg REST catalog) operations that list tables and views before using it as the capacity of a single memory allocation. A negative value is interpreted as a very large unsigned size, and positive values up to about two billion are used as given, so a single request can make the server attempt to allocate up to about 224 GiB of memory at once. The resulting out-of-memory condition terminates the server process. A caller authorized to list tables or views in a catalog can stop the server with one request.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-195"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-008",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55819": {
+  "id": "CVE-2026-55819",
+  "published": "2026-12-27T06:18:09.050",
+  "modified": "2026-12-27T06:18:09.050",
+  "desc": "MinIO AIStor from RELEASE.2019-08-29T00-25-01Z and before RELEASE.2026-05-28T20-50-32Z allows SSRF because it does not restrict the destination address of the URL fetched by its administrative server-update operation. An administrator authorized for that operation (admin:ServerUpdate) can make the server send requests to arbitrary network destinations, including hosts the caller cannot otherwise reach. When a destination returned a successful (HTTP 200) response that was not a valid release descriptor, the server included the response body in the error returned to the caller, so the content of those responses could be read. On a cloud instance that exposes an unauthenticated link-local instance-metadata service (IMDSv1), this allowed the instance's role credentials to be retrieved and returned to the caller. The fix in RELEASE.2026-05-28T20-50-32Z refuses only link-local, unspecified and multicast destinations; loopback and private-network destinations remain reachable through the operation, and a response that is not a valid release descriptor is still returned to the caller.",
+  "cvss": 6.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-009",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55820": {
+  "id": "CVE-2026-55820",
+  "published": "2026-12-27T06:18:09.227",
+  "modified": "2026-12-27T06:18:09.227",
+  "desc": "MinIO AIStor from RELEASE.2017-09-29T19-16-56Z and before RELEASE.2026-06-06T02-44-06Z evaluates the aws:SourceIp policy condition against a client address taken from the X-Forwarded-For, X-Real-IP and RFC 7239 Forwarded request headers without verifying that those headers were set by a trusted upstream proxy; releases before RELEASE.2018-03-12T21-25-28Z read only X-Real-IP. A caller who can reach the S3 or administrative API can put an arbitrary address in one of these headers so that aws:SourceIp conditions in IAM policies, which authorize authenticated requests, or in bucket policies, which authorize anonymous requests, are evaluated against the forged address, satisfying IP-based allow conditions and evading IP-based deny conditions. The caller's identity and permissions are otherwise unchanged, so the issue lets a caller exercise existing permissions from a network location the policy was written to exclude. Upgrading to RELEASE.2026-06-06T02-44-06Z does not by itself change this behavior: that release adds a trusted_upstream_proxies setting (MINIO_API_TRUSTED_UPSTREAM_PROXIES), and until it is configured, forwarded headers are still trusted as in earlier releases.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-807"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-011",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55821": {
+  "id": "CVE-2026-55821",
+  "published": "2026-12-27T06:18:09.433",
+  "modified": "2026-12-27T06:18:09.433",
+  "desc": "MinIO AIStor from RELEASE.2022-10-02T19-29-29Z and before RELEASE.2026-08-07T18-34-35Z evaluates the s3:ExistingObjectTag policy condition for the PutObjectTagging operation against the tag payload supplied by the caller, the new tags being applied, instead of the tags stored on the object. A caller permitted to call PutObjectTagging under an IAM policy, or anonymously where a bucket policy grants it, can include tag entries in the request to satisfy an allow condition or avoid a deny condition based on s3:ExistingObjectTag, regardless of the tags actually stored on the object. RELEASE.2026-06-06T02-44-06Z was an incomplete fix: a payload tag with a crafted key could still set s3:ExistingObjectTag. This is the write-path counterpart of CVE-2026-55813.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-348"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-012",
+   "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159403": {
+  "id": "CVE-2026-159403",
+  "published": "2026-12-27T07:17:20.347",
+  "modified": "2026-12-27T07:17:21.727",
+  "desc": "Missing Authorization vulnerability in wappointment Wappointment wappointment allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Wappointment: from n/a before 2.7.10.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/wappointment/vulnerability/wordpress-wappointment-plugin-2-7-10-broken-access-control-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159407": {
+  "id": "CVE-2026-159407",
+  "published": "2026-12-27T07:17:21.773",
+  "modified": "2026-12-27T07:17:22.010",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Kings Plugins B2BKing b2bking-wholesale-for-woocommerce allows Reflected XSS.This issue affects B2BKing: from n/a before 5.2.90.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/b2bking-wholesale-for-woocommerce/vulnerability/wordpress-b2bking-plugin-5-2-90-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159412": {
+  "id": "CVE-2026-159412",
+  "published": "2026-12-27T07:17:22.053",
+  "modified": "2026-12-27T07:17:22.270",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CodePeople2 Sell Downloads sell-downloads allows Reflected XSS.This issue affects Sell Downloads: from n/a before 1.2.9.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/sell-downloads/vulnerability/wordpress-sell-downloads-plugin-1-2-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160152": {
+  "id": "CVE-2026-160152",
+  "published": "2026-12-27T07:17:22.323",
+  "modified": "2026-12-27T07:17:22.757",
+  "desc": "A security flaw has been discovered in lsgwr spring-boot-online-exam up to 0.9. Affected by this vulnerability is an unknown functionality of the file backend/src/main/java/lsgwr/exam/utils/JwtUtils.java of the component Backend JWT Authentication Module. Performing a manipulation results in use of hard-coded cryptographic key\r . Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/lsgwr/spring-boot-online-exam/",
+   "https://github.com/lsgwr/spring-boot-online-exam/issues/66",
+   "https://vuldb.com/cve/CVE-2026-160152"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160153": {
+  "id": "CVE-2026-160153",
+  "published": "2026-12-27T07:17:22.803",
+  "modified": "2026-12-27T07:17:23.117",
+  "desc": "A weakness has been identified in gothinkster spring-boot-realworld-example-app up to ee17e31aafe733d98c4853c8b9a74d7f2f6c924a. Affected by this issue is some unknown functionality of the file src/main/resources/application.properties. Executing a manipulation can lead to use of hard-coded cryptographic key\r . The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks. This product implements a rolling release for ongoing delivery, which means version information for affected or updated releases is unavailable. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/gothinkster/spring-boot-realworld-example-app/",
+   "https://github.com/gothinkster/spring-boot-realworld-example-app/issues/85",
+   "https://vuldb.com/cve/CVE-2026-160153"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160154": {
+  "id": "CVE-2026-160154",
+  "published": "2026-12-27T07:17:23.167",
+  "modified": "2026-12-27T07:17:23.490",
+  "desc": "A security vulnerability has been detected in stick-i scblogs 0.3.0-beta/0.4.0-beta-last-jdk8. This affects an unknown part of the file document/nacos_config/DEFAULT_GROUP/public-security.yaml of the component JWT Authentication. The manipulation of the argument key leads to use of hard-coded cryptographic key\r . The attack is possible to be carried out remotely. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/stick-i/scblogs/",
+   "https://github.com/stick-i/scblogs/issues/213",
+   "https://vuldb.com/cve/CVE-2026-160154"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-150896": {
+  "id": "CVE-2026-150896",
+  "published": "2026-12-27T08:18:30.780",
+  "modified": "2026-12-27T08:18:30.993",
+  "desc": "Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Aculect AI Companion: from n/a before 0.8.4.",
+  "cvss": 4.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/aculect-ai-companion/vulnerability/wordpress-aculect-ai-companion-plugin-0-8-4-broken-access-control-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152549": {
+  "id": "CVE-2026-152549",
+  "published": "2026-12-27T08:18:31.050",
+  "modified": "2026-12-27T08:18:31.273",
+  "desc": "Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order Delivery Date for WooCommerce order-delivery-date-for-woocommerce allows Cross Site Request Forgery.This issue affects Order Delivery Date for WooCommerce: from n/a before 5.0.1.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/order-delivery-date-for-woocommerce/vulnerability/wordpress-order-delivery-date-for-woocommerce-plugin-5-0-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159667": {
+  "id": "CVE-2026-159667",
+  "published": "2026-12-27T08:18:31.610",
+  "modified": "2026-12-27T08:18:31.770",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themify Themify Event Post themify-event-post allows Stored XSS.This issue affects Themify Event Post: from n/a before 1.3.9.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/themify-event-post/vulnerability/wordpress-themify-event-post-plugin-1-3-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159753": {
+  "id": "CVE-2026-159753",
+  "published": "2026-12-27T08:18:31.810",
+  "modified": "2026-12-27T08:18:31.973",
+  "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid ShopBuilder – Elementor WooCommerce Builder Addons shopbuilder allows Code Injection.This issue affects ShopBuilder – Elementor WooCommerce Builder Addons: from n/a before 3.5.1.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-80"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/shopbuilder/vulnerability/wordpress-shopbuilder-elementor-woocommerce-builder-addons-plugin-3-5-1-content-injection-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159754": {
+  "id": "CVE-2026-159754",
+  "published": "2026-12-27T08:18:32.010",
+  "modified": "2026-12-27T08:18:32.180",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid ShopBuilder – Elementor WooCommerce Builder Addons shopbuilder allows Stored XSS.This issue affects ShopBuilder – Elementor WooCommerce Builder Addons: from n/a before 3.5.1.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/shopbuilder/vulnerability/wordpress-shopbuilder-elementor-woocommerce-builder-addons-plugin-3-5-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160155": {
+  "id": "CVE-2026-160155",
+  "published": "2026-12-27T08:18:32.217",
+  "modified": "2026-12-27T08:18:32.463",
+  "desc": "A vulnerability was detected in GACWR OpenUBA 0.0.2-r1. This vulnerability affects unknown code of the file core/auth.py. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit is now public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/GACWR/OpenUBA/",
+   "https://github.com/GACWR/OpenUBA/issues/153",
+   "https://vuldb.com/cve/CVE-2026-160155"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160156": {
+  "id": "CVE-2026-160156",
+  "published": "2026-12-27T08:18:32.500",
+  "modified": "2026-12-27T08:18:32.737",
+  "desc": "A flaw has been found in daydreamdev MeetingFilm up to 0bd94431756726c5b01cd252cdb33165b24ab276. This issue affects some unknown processing of the file code/guns-gateway/src/main/resources/application.yml of the component JWT Authentication. This manipulation of the argument secret causes use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. This product is using a rolling release to provide continious delivery. Therefore, no version details for affected nor updated releases are available. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/daydreamdev/MeetingFilm/",
+   "https://github.com/daydreamdev/MeetingFilm/issues/25",
+   "https://vuldb.com/cve/CVE-2026-160156"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160157": {
+  "id": "CVE-2026-160157",
+  "published": "2026-12-27T08:18:32.777",
+  "modified": "2026-12-27T08:18:33.013",
+  "desc": "A vulnerability has been found in C-176 LeoBlog up to ba880b63b3b58c841a5da804be7c716cab1e2960. Impacted is an unknown function of the file src/main/java/com/chen/LeoBlog/utils/JWTUtil.java of the component JWTUtil. Such manipulation leads to use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/C-176/LeoBlog-back/issues/24",
+   "https://vuldb.com/cve/CVE-2026-160157",
+   "https://vuldb.com/submit/1161859"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160158": {
+  "id": "CVE-2026-160158",
+  "published": "2026-12-27T08:18:33.050",
+  "modified": "2026-12-27T08:18:33.290",
+  "desc": "A vulnerability was found in Caoyongqi912 case_auto_hub up to 561ea0f9fbed47108ba7191e799085cd81ed495f. The affected element is an unknown function of the file config.py of the component JWT Authentication. Performing a manipulation results in use of hard-coded cryptographic key\r . The attack can be initiated remotely. The exploit has been made public and could be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Caoyongqi912/case_auto_hub/",
+   "https://github.com/Caoyongqi912/case_auto_hub/issues/11",
+   "https://vuldb.com/cve/CVE-2026-160158"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159405": {
+  "id": "CVE-2026-159405",
+  "published": "2026-12-27T09:18:05.693",
+  "modified": "2026-12-27T09:18:05.883",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Supsystic Contact Form by Supsystic contact-form-by-supsystic allows Reflected XSS.This issue affects Contact Form by Supsystic: from n/a before 1.13.5.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/contact-form-by-supsystic/vulnerability/wordpress-contact-form-by-supsystic-plugin-1-13-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160159": {
+  "id": "CVE-2026-160159",
+  "published": "2026-12-27T09:18:05.927",
+  "modified": "2026-12-27T09:18:06.160",
+  "desc": "A vulnerability was determined in BrodyGaudel bank up to 7998b9b18c4be74fb1058eb545cbbec4893158a1. The impacted element is an unknown function of the file customer-service/src/main/resources/application.properties of the component customer-service/authentication-service/account-service. Executing a manipulation can lead to use of hard-coded cryptographic key\r . The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. This product does not use versioning. This is why information about affected and unaffected releases are unavailable. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/BrodyGaudel/bank/",
+   "https://github.com/BrodyGaudel/bank/issues/3",
+   "https://vuldb.com/cve/CVE-2026-160159"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160160": {
+  "id": "CVE-2026-160160",
+  "published": "2026-12-27T09:18:06.197",
+  "modified": "2026-12-27T09:18:06.423",
+  "desc": "A vulnerability was identified in geekape geek-navigation up to f5b0bcbe1d8f3ff12e454f7e5858554999a203c7. This affects an unknown function of the file geekape-nav-server/config/config.default.ts of the component JWT Authentication Middleware. The manipulation leads to use of hard-coded cryptographic key\r . The attack may be initiated remotely. The exploit is publicly available and might be used. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/geekape/geek-navigation/",
+   "https://github.com/geekape/geek-navigation/issues/143",
+   "https://vuldb.com/cve/CVE-2026-160160"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160161": {
+  "id": "CVE-2026-160161",
+  "published": "2026-12-27T09:18:06.463",
+  "modified": "2026-12-27T09:18:06.690",
+  "desc": "A security flaw has been discovered in DJWOMS blog_FastAPI up to f584634a2cd410904df6a7d9478044d269737a91. This impacts an unknown function of the file core/config.py of the component Configuration Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DJWOMS/blog_FastAPI/",
+   "https://github.com/DJWOMS/blog_FastAPI/issues/1",
+   "https://vuldb.com/cve/CVE-2026-160161"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160162": {
+  "id": "CVE-2026-160162",
+  "published": "2026-12-27T09:18:06.727",
+  "modified": "2026-12-27T09:18:06.957",
+  "desc": "A weakness has been identified in DJWOMS useful up to 051e1c0b676e241d143d1b17ab119b916ca00384. Affected is an unknown function of the file src/config/settings.py of the component auth. This manipulation causes use of hard-coded cryptographic key\r . Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DJWOMS/useful/",
+   "https://github.com/DJWOMS/useful/issues/5",
+   "https://vuldb.com/cve/CVE-2026-160162"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159316": {
+  "id": "CVE-2026-159316",
+  "published": "2026-12-27T10:18:01.427",
+  "modified": "2026-12-27T10:18:01.600",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Patrick Posner Simply Static simply-static allows Stored XSS.This issue affects Simply Static: from n/a before 3.9.8.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/simply-static/vulnerability/wordpress-simply-static-plugin-3-9-8-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160163": {
+  "id": "CVE-2026-160163",
+  "published": "2026-12-27T10:18:01.637",
+  "modified": "2026-12-27T10:18:01.867",
+  "desc": "A security vulnerability has been detected in DEENUU1 property-aggregator up to 87f67c9ed9572bad3a58fb6153fa890b25856416. Affected by this vulnerability is an unknown functionality of the file .env_example of the component auth. Such manipulation leads to use of hard-coded cryptographic key\r . The attack can be executed remotely. The exploit has been disclosed publicly and may be used. This product implements a rolling release for ongoing delivery, which means version information for affected or updated releases is unavailable. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DEENUU1/property-aggregator/",
+   "https://github.com/DEENUU1/property-aggregator/issues/3",
+   "https://vuldb.com/cve/CVE-2026-160163"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160164": {
+  "id": "CVE-2026-160164",
+  "published": "2026-12-27T10:18:01.907",
+  "modified": "2026-12-27T10:18:02.153",
+  "desc": "A vulnerability was detected in go-eagle eagle up to b1301b093ebe53e2e12040e1c83f3a65e5b1ab4a. Affected by this issue is the function ParseRequest of the file config/local/app.yaml of the component Jwt Authentication. Performing a manipulation of the argument JwtSecret results in use of hard-coded cryptographic key\r . The attack is possible to be carried out remotely. The exploit is now public and may be used. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The pull request to fix this issue awaits acceptance.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/go-eagle/eagle/",
+   "https://github.com/go-eagle/eagle/issues/215",
+   "https://github.com/go-eagle/eagle/pull/216"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160165": {
+  "id": "CVE-2026-160165",
+  "published": "2026-12-27T10:18:02.193",
+  "modified": "2026-12-27T10:18:02.420",
+  "desc": "A flaw has been found in fantasticit think up to d620a02623d6d3ae39ee9ee7295f8c10dad9a3e2. This affects an unknown part of the file config/dev.yaml of the component JWT Authentication. Executing a manipulation can lead to use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been published and may be used. This product utilizes a rolling release system for continuous delivery, and as such, version information for affected or updated releases is not disclosed. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/fantasticit/think/",
+   "https://github.com/fantasticit/think/issues/297",
+   "https://vuldb.com/cve/CVE-2026-160165"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160166": {
+  "id": "CVE-2026-160166",
+  "published": "2026-12-27T10:18:02.460",
+  "modified": "2026-12-27T10:18:02.683",
+  "desc": "A vulnerability has been found in blackholll loonflow up to 3.2.3. This vulnerability affects unknown code of the file backend/settings/config.py.sample of the component Jwt Authentication Middleware. The manipulation leads to use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/blackholll/loonflow/",
+   "https://github.com/blackholll/loonflow/issues/595",
+   "https://vuldb.com/cve/CVE-2026-160166"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160167": {
+  "id": "CVE-2026-160167",
+  "published": "2026-12-27T11:17:58.737",
+  "modified": "2026-12-27T11:18:02.517",
+  "desc": "A vulnerability was found in TastSong CrazyCar up to 9.6.0. This issue affects some unknown processing of the file CrazyCarServer/src/main/java/com/tastsong/crazycar/utils/Util.java of the component Server. The manipulation results in use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. The exploit has been made public and could be used. The reported GitHub issue was closed with the reason \"completed\". However, it was not possible to determine the PR or commit which could have fixed this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/TastSong/CrazyCar/",
+   "https://github.com/TastSong/CrazyCar/issues/71",
+   "https://vuldb.com/cve/CVE-2026-160167"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160168": {
+  "id": "CVE-2026-160168",
+  "published": "2026-12-27T11:18:02.610",
+  "modified": "2026-12-27T11:18:02.957",
+  "desc": "A vulnerability was determined in lfb nodejs-koa-blog up to da843d1e6a8fbb741f559884dc19d6b293d3fc64. Impacted is an unknown function of the file .env.production of the component JWT Authentication. This manipulation causes use of hard-coded cryptographic key\r . The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/lfb/nodejs-koa-blog/",
+   "https://github.com/lfb/nodejs-koa-blog/issues/230",
+   "https://vuldb.com/cve/CVE-2026-160168"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160169": {
+  "id": "CVE-2026-160169",
+  "published": "2026-12-27T11:18:03.000",
+  "modified": "2026-12-27T11:18:03.333",
+  "desc": "A vulnerability was identified in itsourcecode Online Accreditation Management System 1.0. The affected element is an unknown function of the file agency/approval/index.php. Such manipulation of the argument Request leads to sql injection. The attack can be launched remotely. The exploit is publicly available and might be used.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/dc-sec-2026/submit/issues/1",
+   "https://itsourcecode.com/",
+   "https://vuldb.com/cve/CVE-2026-160169"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160170": {
+  "id": "CVE-2026-160170",
+  "published": "2026-12-27T11:18:03.387",
+  "modified": "2026-12-27T11:18:03.740",
+  "desc": "A security flaw has been discovered in JeecgBoot up to 3.9.6. The impacted element is the function setImportSysUserMap/removeImportLowAppMap of the file jeecg-boot/jeecg-module-system/jeecg-system-biz/src/main/java/org/jeecg/modules/system/util/ImportSysUserCache.java of the component Excel User Import. Performing a manipulation of the argument fileKey results in memory leak. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-401",
+   "CWE-404"
+  ],
+  "products": [],
+  "refs": [
+   "https://hackmd.io/QqDNjVcBSSO-IecDXbOTDQ",
+   "https://vuldb.com/cve/CVE-2026-160170",
+   "https://vuldb.com/submit/1161982"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160171": {
+  "id": "CVE-2026-160171",
+  "published": "2026-12-27T12:19:13.163",
+  "modified": "2026-12-27T12:19:13.523",
+  "desc": "A weakness has been identified in Open5GS 2.7.7/2.8.0. This affects the function ogs_sbi_bitrate_from_string of the file lib/sbi/conv.c of the component SMF/AMF. Executing a manipulation can lead to reachable assertion. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. This patch is called 8eb1ac571ff6f5d29822b3af97ab32ad55d6574f. It is advisable to implement a patch to correct this issue.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-617"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/open5gs/open5gs/",
+   "https://github.com/open5gs/open5gs/commit/8eb1ac571ff6f5d29822b3af97ab32ad55d6574f",
+   "https://github.com/open5gs/open5gs/issues/5327"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160172": {
+  "id": "CVE-2026-160172",
+  "published": "2026-12-27T12:19:13.563",
+  "modified": "2026-12-27T12:19:13.777",
+  "desc": "A security vulnerability has been detected in koala-framework up to 5.4. This impacts the function getFileContents of the file Kwf/Assets/Loader.php of the component Assets Loader. The manipulation of the argument File leads to path traversal. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. The identifier of the patch is a367bb369c3e7b728795ede9a1d7e3b22fe973b9. Applying a patch is the recommended action to fix this issue.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/koala-framework/koala-framework/",
+   "https://github.com/koala-framework/koala-framework/commit/a367bb369c3e7b728795ede9a1d7e3b22fe973b9",
+   "https://github.com/koala-framework/koala-framework/issues/1211"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160173": {
+  "id": "CVE-2026-160173",
+  "published": "2026-12-27T12:19:13.813",
+  "modified": "2026-12-27T12:19:14.030",
+  "desc": "A vulnerability was detected in koala-framework up to 5.4. Affected is the function __get of the file Kwf/Model/Db/Row.php of the component Kwf_Model_Db_Row/Kwf_Uploads_Row. The manipulation results in deserialization. The attack can be executed remotely. The exploit is now public and may be used. The patch is identified as c167fcc9f351916fbaa107b8759c66cf4cdc2e96. It is best practice to apply a patch to resolve this issue.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-20",
+   "CWE-502"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/koala-framework/koala-framework/",
+   "https://github.com/koala-framework/koala-framework/commit/c167fcc9f351916fbaa107b8759c66cf4cdc2e96",
+   "https://github.com/koala-framework/koala-framework/issues/1212"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160174": {
+  "id": "CVE-2026-160174",
+  "published": "2026-12-27T12:19:14.067",
+  "modified": "2026-12-27T12:19:14.287",
+  "desc": "A flaw has been found in D-Link DCS-1100 and DCS-1130L 1.08.8707. Affected by this vulnerability is an unknown functionality of the file /opt/signalc of the component mydlink Cloud Agent. This manipulation causes improper certificate validation. The attack is possible to be carried out remotely. The complexity of an attack is rather high. The exploitation appears to be difficult. The exploit has been published and may be used.",
+  "cvss": 2.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287",
+   "CWE-295"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/dujiaode/D-Link/tree/main/dcs-1130l/v1.08.8707/DCS1130L-F4",
+   "https://vuldb.com/cve/CVE-2026-160174",
+   "https://vuldb.com/submit/1162482"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160175": {
+  "id": "CVE-2026-160175",
+  "published": "2026-12-27T13:18:01.463",
+  "modified": "2026-12-27T13:18:01.703",
+  "desc": "A vulnerability has been found in D-Link DCS-6501LH 3.03.02. Affected by this issue is some unknown functionality of the file /mydlink/rec of the component mydlink Local-View Server. Such manipulation leads to missing authentication. The attack may be performed from remote. The exploit has been disclosed to the public and may be used.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287",
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/dujiaode/D-Link/tree/main/dcs-6501lh/v3.03.02/DCS6501LH-F8",
+   "https://vuldb.com/cve/CVE-2026-160175",
+   "https://vuldb.com/submit/1162484"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160176": {
+  "id": "CVE-2026-160176",
+  "published": "2026-12-27T13:18:01.753",
+  "modified": "2026-12-27T13:18:01.973",
+  "desc": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/dujiaode/D-Link/tree/main/dcs-6501lh/v3.03.02/DCS6501LH-F9",
+   "https://vuldb.com/cve/CVE-2026-160176",
+   "https://vuldb.com/submit/1162485"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160177": {
+  "id": "CVE-2026-160177",
+  "published": "2026-12-27T13:18:02.013",
+  "modified": "2026-12-27T13:18:02.233",
+  "desc": "A vulnerability was determined in NASA Trick 25.1.1/25.2.0. This vulnerability affects the function execute_as_slave of the file MonteCarlo_slave.cpp of the component Monte Carlo Slave TCP Dispatch Listener. Executing a manipulation can lead to missing authentication. It is possible to launch the attack remotely. This patch is called 67b1f06ccd80829e08bb9c137cc785ec55818574. A patch should be applied to remediate this issue.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287",
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/nasa/trick/",
+   "https://github.com/nasa/trick/commit/67b1f06ccd80829e08bb9c137cc785ec55818574",
+   "https://github.com/nasa/trick/issues/2313"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160178": {
+  "id": "CVE-2026-160178",
+  "published": "2026-12-27T13:18:02.277",
+  "modified": "2026-12-27T13:18:02.537",
+  "desc": "A vulnerability was identified in oumi-ai oumi up to 0.10.1. This issue affects the function FSDPModelMerger._load_rank_zero_state_dict/FSDPModelMerger._load_and_merge_state_dicts/MegatronModelMerger._load_state_dicts of the file src/oumi/utils/verl_utils/model_merger.py of the component Model Merger. The manipulation leads to deserialization. The attack can be initiated remotely. The exploit is publicly available and might be used. The identifier of the patch is 1a216933404a608e445ec9c3638fb4dc38026f2b. To fix this issue, it is recommended to deploy a patch.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-20",
+   "CWE-502"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/oumi-ai/oumi/",
+   "https://github.com/oumi-ai/oumi/commit/1a216933404a608e445ec9c3638fb4dc38026f2b",
+   "https://github.com/oumi-ai/oumi/issues/2779"
   ],
   "kev": false,
   "epss": null
