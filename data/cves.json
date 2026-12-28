@@ -707442,7 +707442,7 @@
  "CVE-2026-79062": {
   "id": "CVE-2026-79062",
   "published": "2026-12-14T20:18:48.747",
-  "modified": "2026-12-18T22:59:56.377",
+  "modified": "2026-12-27T21:18:02.857",
   "desc": "In wlan, there is a possible out of bounds write due to a missing bounds check. This could lead to remote (proximal/adjacent) code execution with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00549997; Issue ID: MSV-12098.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -867648,6 +867648,1540 @@
    "https://git.w1.fi/cgit/hostap/commit/?id=7edd350d3d9e2000945053232825e2c15800c065",
    "https://git.w1.fi/cgit/hostap/commit/?id=e211c783d2ea3fe06af1afc978db088da8d6f136",
    "https://git.w1.fi/cgit/hostap/log/src/eap_peer/eap_teap.c"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-113878": {
+  "id": "CVE-2026-113878",
+  "published": "2026-12-27T20:19:35.100",
+  "modified": "2026-12-27T20:19:35.100",
+  "desc": "Missing critical step in gssapi-with-mic SSH authentication in sshd-core in Apache MINA SSHD, versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. In the server-side implementation of gssapi-with-mic authentication, checking the MIC can be bypassed.\n\n\n\n\nUsers are recommended to upgrade to version 2.21.0 or 3.0.0-M8, which fix this issue.",
+  "cvss": 8.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-304"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/0hncjno6gv5j8wh0rjly8o51fk35z9ht",
+   "http://www.openwall.com/lists/oss-security/2026/12/26/7"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-120321": {
+  "id": "CVE-2026-120321",
+  "published": "2026-12-27T20:19:36.297",
+  "modified": "2026-12-27T20:19:36.297",
+  "desc": "File handle leak on an error path in component sshd-sftp in Apache MINA SSHD versions 1.0.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to a OS file handle exhaustion.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. The server-side SFTP support has a file handle leak in an error path that may lead to OS file handle exhaustion for the Java process of the server.\n\n\n\n\nUsers are recommended to upgrade to versions 2.21.0 or 3.0.0-M8, which fix this issue.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-775"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/svgor2g2kv2crcbb2v6k7y7x1otym9so",
+   "http://www.openwall.com/lists/oss-security/2026/12/26/8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124322": {
+  "id": "CVE-2026-124322",
+  "published": "2026-12-27T20:19:36.490",
+  "modified": "2026-12-27T20:19:36.490",
+  "desc": "Possible memory exhaustion in sshd-scp in Apache MINA SSHD, versions 2.5.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7 with WinSCP clients.\n\n\n\n\nApache MINA SSHD is a library for client- and server-side SSH. When its SCP implementation detects a WinSCP client, it provides a limited shell to support some commands commonly sent by WinSCP. When reading commands, this shell would read and buffer characters until a newline was encountered without limit. A malicious client never sending a newline could exhaust server-side memory of the Java process.\n\n\n\n\nUsers are recommended to upgrade to version 2.21.0 or 3.0.0-M8, which fix this issue. There is a new maximum command length setting that server implementors can set; by default command lines are now capped at 32k characters.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/cddjp7jd4fnhf5o7167lrgs8rt6d7gjy",
+   "http://www.openwall.com/lists/oss-security/2026/12/26/9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-133125": {
+  "id": "CVE-2026-133125",
+  "published": "2026-12-27T20:19:36.667",
+  "modified": "2026-12-27T20:19:36.667",
+  "desc": "An out-of-memory condition in component sshd-core of Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, may lead to pre-auth DoS in SSH servers implemented using the library.\n\n\n\n\nApache MINA SSHD is a library for client- and server-side SSH. A bug in component sshd-core can be triggered by a malicious client and may lead to pre-auth DoS via OOM.\n\n\n\n\nUsers are recommended to upgrade to versions 2.21.0 or 3.0.0-M8, which fix this issue.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/8c6cqfktgpsxko4v5t1d9wdtx2cqvf8x",
+   "http://www.openwall.com/lists/oss-security/2026/12/26/10"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-142467": {
+  "id": "CVE-2026-142467",
+  "published": "2026-12-27T20:19:36.850",
+  "modified": "2026-12-27T20:19:36.947",
+  "desc": "Improper validation of durable subscription identifiers in the KahaDB persistence store in Apache ActiveMQ Classic allows a remote client with permission to create durable topic subscriptions to cause a broker-wide denial of service. The broker checks the combined client ID and subscription name by Java string length rather than modified UTF-8 encoded byte length. Multibyte identifiers can therefore pass validation while exceeding the persistence format’s 65,535-byte limit. Attempting to persist such a subscription triggers an I/O exception that, under the default I/O error-handling configuration, shuts down the broker.\n\n\n\nThis issue affects Apache ActiveMQ KahaDB: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-20"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/jslljsxfov024jfvyow1oy4tdmlgyksk",
+   "https://www.cve.org/CVERecord?id=CVE-2026-111821"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145781": {
+  "id": "CVE-2026-145781",
+  "published": "2026-12-27T20:19:36.987",
+  "modified": "2026-12-27T20:19:36.987",
+  "desc": "Improper workflow enforcement in component sshd-core in Apache MINA SSHD, versions <= 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to an SSH server accepting multiple SSH_MSG_SERVICE_REQUESTs for the same SSH service.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. The server may accept multiple SSH_MSG_SERVICE_REQUESTs for an already running service. If that service is the authentication service \"ssh_userauth\" and authentication has not yet completed, counters for the number of failed log-in attempts and the like are reset. The client can in this way bypass restrictions on the number of failed log-in attempts. If the server additionally uses a org.apache.sshd.server.auth.pubkey.CachingPublicKeyAuthenticator, it is possible for a client to force a sequence of events that in the end allow it to successfully authenticate with its key but with the name of another user.\n\n\n\n\nUsers are recommended to upgrade to versions 2.21.0 or 3.0.0-M8, which fix this issue.",
+  "cvss": 8.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-305",
+   "CWE-841"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/ccszbrcwxtlfpokbzv7z5x9rz78b39bg",
+   "http://www.openwall.com/lists/oss-security/2026/12/26/11"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-147401": {
+  "id": "CVE-2026-147401",
+  "published": "2026-12-27T20:19:37.177",
+  "modified": "2026-12-27T20:19:37.283",
+  "desc": "Apache ActiveMQ's OpenWire decoder does not limit recursion when decoding nested exception causes (CWE-674). A remote peer that can connect to an OpenWire endpoint can trigger a StackOverflowError before broker authentication, causing the broker to close the offending connection. \n\n\n\nThis issue affects Apache ActiveMQ Client: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ OpenWire Legacy: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-674"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/jd7czd7ttnm2r5c8sd02nddps94v8ylh"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-147699": {
+  "id": "CVE-2026-147699",
+  "published": "2026-12-27T20:19:37.327",
+  "modified": "2026-12-27T20:19:37.327",
+  "desc": "A bug in the client-side implementation in sshd-core in Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, can enable a man-in-the-middle attacker to trick the client into accepting data from the attacker before the initial key exchange is done.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH.\n\n\n\n\nThis vulnerability affects only the client side of Apache MINA SSHD. The client session will not be able to write any data (and the attacker thus not be able to see any data from the client) because the initial key exchange is stalled. But in some circumstances an attacker would be able to send channel data to the client, which the client would process not as part of the key exchange but as channel data.\n\n\n\n\nUsers are recommended to upgrade to versions 2.21.0 or 3.0.0-M8, which fix this issue.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-841"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/cr74q5ymsylkcn5nk9rdgldr7nwglksx",
+   "http://www.openwall.com/lists/oss-security/2026/12/26/12"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-148904": {
+  "id": "CVE-2026-148904",
+  "published": "2026-12-27T20:19:37.500",
+  "modified": "2026-12-27T20:19:37.603",
+  "desc": "Apache ActiveMQ’s KahaDB persistence store uses an ambiguous encoding for durable subscription identities. An authenticated client authorized to create a durable subscription can cause KahaDB to treat two distinct subscription identities as the same. When unsubscribing, the client can delete another client’s durable subscription on a topic for which it has no permissions, permanently preventing delivery of messages pending for that subscription. When attaching to a durable subscription on a topic it is authorized to read, the client can receive messages pending for another client’s durable subscription, even if it is not authorized to use that subscription’s client ID.\n\n\n\nThis issue affects Apache ActiveMQ KahaDB: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-694"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/yoo360qd4jgxvwwpf1k59qlmftmmvqtd"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-148953": {
+  "id": "CVE-2026-148953",
+  "published": "2026-12-27T20:19:37.643",
+  "modified": "2026-12-27T20:19:37.737",
+  "desc": "A deserialization allowlist bypass in the activemq-client component of Apache ActiveMQ Classic allows an attacker able to supply a crafted serialized messageto bypass trusted-package restrictions on dynamic proxy interfaces. ClassLoadingAwareObjectInputStream.resolveProxyClass() validates only the generated proxy class, without validating each declared interface. By combining a non-public interface from a trusted package with an otherwise disallowed public interface, an attacker can cause the generated proxy to pass the trusted-package check. When an application deserializes the payload through ObjectMessage or ObjectStreamWireFormat, this can introduce proxies implementing disallowed interfaces and trigger interface initialization. Impact depends on the interfaces and initialization code present on the receiving application's classpath.\n\n\n\nThis issue affects Apache ActiveMQ Client: before 5.19.13, from 6..0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-502"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/8bj9z61frp06go9zlfpr5czo004z310j"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-148989": {
+  "id": "CVE-2026-148989",
+  "published": "2026-12-27T20:19:37.790",
+  "modified": "2026-12-27T20:19:37.897",
+  "desc": "Apache ActiveMQ contains a startup-ordering and error-handling flaw in its blocking SSL transport. The transport can start processing protocol commands before the initial TLS handshake completes. If the handshake subsequently fails with a Java Error, such as an OutOfMemoryError, cleanup may not stop command processing. A remote attacker able to trigger this condition could bypass TLS client-certificate authentication on connectors configured with needClientAuth=true, potentially accessing or consuming messages subject to the broker’s additional authentication and authorization controls.\n\n\n\nThis issue affects Apache ActiveMQ Client: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ Broker: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.3, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.3, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-455"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/18d5jmwo6ghh68pwclvxvdh7hn3ts6mp"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149112": {
+  "id": "CVE-2026-149112",
+  "published": "2026-12-27T20:19:37.950",
+  "modified": "2026-12-27T20:19:38.063",
+  "desc": "Apache ActiveMQ  may accept unauthenticated clients when a broker uses LDAPLoginModule or EncryptableLDAPLoginModule with a missing or empty userSearchMatching setting. The login module ignores a failed authentication result and accepts the client-supplied username without verifying the client’s LDAP credentials. This can grant access to operations that require only an authenticated connection. The bypass does not grant LDAP groups or, by itself, bypass destination ACLs that require group membership.\n\n\n\nThis issue affects Apache ActiveMQ JAAS: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-252"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/3dlfkvbkwwzq0c0q7lg5q0dhkp1cw38c"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149118": {
+  "id": "CVE-2026-149118",
+  "published": "2026-12-27T20:19:38.097",
+  "modified": "2026-12-27T20:19:38.197",
+  "desc": "Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended transport factories and load attacker-controlled broker configuration. This may lead to arbitrary code execution with the privileges of the broker process. The vulnerable processing occurs before broker authentication and authorization, so those controls do not prevent exploitation. A WS or WSS connector must be enabled and reachable to be exploitable; WebSocket transport is disabled by default in the standard broker configuration.\n\n\n\nThis issue affects Apache ActiveMQ HTTP: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ Broker: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: from 5.14.0 before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-470"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149146": {
+  "id": "CVE-2026-149146",
+  "published": "2026-12-27T20:19:38.240",
+  "modified": "2026-12-27T20:19:38.333",
+  "desc": "Apache ActiveMQ Classic can fail to enforce a topic’s read permissions when attaching a newly created topic to a wildcard durable subscription or when reactivating an existing wildcard durable subscription. As a result, an authenticated subscriber can receive messages from topics it is not authorized to read.\n\n\n\n\nThis issue affects Apache ActiveMQ Broker: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nFix and mitigation: Users are recommended to upgrade to version 5.19.13 or 6.4.1. These releases check the active subscriber’s read permissions before attaching its subscription to a newly created topic. To mitigate the reactivation case, enable and configure the opt-in WildcardAuthorizationPlugin. Deny wildcard topic subscriptions where they are not needed. Where they are required, allow only patterns for which the subscriber’s role is authorized to read every matching topic, including topics created later. The plugin is not enabled automatically on upgrade.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/tk177lc5cwg8cd8551fgrcsw9yngwq6l"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-151796": {
+  "id": "CVE-2026-151796",
+  "published": "2026-12-27T20:19:38.373",
+  "modified": "2026-12-27T20:19:38.473",
+  "desc": "Memory exhaustion in activemq-broker in Apache ActiveMQ in versions before 6.4.1 and 5.19.13 on all platforms allows authenticated application to exhaust memory resources by opening transactions.\n\n\n\n\nThis issue affects Apache ActiveMQ Broker: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.4.0 before 6.4.1.\n\n\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1 or 5.19.13, which fixes this issue by allowing for the configuration of broker-wide limits and per-connection limits.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/0m4tx9bskdm134pxcq5my4wvgsm28g52"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-151800": {
+  "id": "CVE-2026-151800",
+  "published": "2026-12-27T20:19:38.517",
+  "modified": "2026-12-27T20:19:38.610",
+  "desc": "Insufficient securing of transient resources in activemq-broker in Apache ActiveMQ on all platforms allows authenticated user access other user's prepared transactions when the attacker is also able to obtain the inflight transaction ids.\n\n\n\n\n\n\nThis issue affects Apache ActiveMQ: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ Broker: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.4.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-1220"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/63z262hj09pqshlqchrhgrm0vmkjfpor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-151882": {
+  "id": "CVE-2026-151882",
+  "published": "2026-12-27T20:19:38.643",
+  "modified": "2026-12-27T20:19:38.737",
+  "desc": "Insufficient prevention of cross-user access to resources in activemq-broker in Apache ActiveMQ before 6.4.1 or 5.19.13 on all platforms allows authenticated client to access another user's local transactions when the ephemeral local transaction ids are obtained.\n\n\n\n\n\n\nThis issue affects Apache ActiveMQ Broker: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.4.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 6.4.1 or 5.19.13, which fixes this issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-280"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/0p3d7h6vowjo6wlzt10wro2br63nr164"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-153094": {
+  "id": "CVE-2026-153094",
+  "published": "2026-12-27T20:19:38.773",
+  "modified": "2026-12-27T20:19:38.870",
+  "desc": "Incorrect authorization in Apache ActiveMQ Classic allows an authenticated client with limited write permissions to publish messages outside its authorized destination scope. When a client publishes to a wildcard destination, the broker’s built-in authorization maps accept a write grant that overlaps the requested pattern without requiring the grant to cover the entire pattern. The broker then routes the message using the full pattern, potentially delivering it to consumers on queues or topics the client is not authorized to write to.\n\n\n\n\nThis issue affects Apache ActiveMQ Broker: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/8c908lv3oynlp3ro2xvqm896t31p73qy"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-154290": {
+  "id": "CVE-2026-154290",
+  "published": "2026-12-27T20:19:38.903",
+  "modified": "2026-12-27T20:19:39.003",
+  "desc": "A stronger security context may be inadvertently lost in Apache ActiveMQ server in Apache ActiveMQ 6.4.0 on all platforms may lead to unintentional dropping of stricter TLS client requirements when a connector is stopped and started using an administrative operation via JMX or Jolokia, such as mandatory two-way mtls required and allow lower security connections to establish.\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1 which fixes this issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-358"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/p47boj3213nhfjp819ld8q1nbkbzfmkt"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-154292": {
+  "id": "CVE-2026-154292",
+  "published": "2026-12-27T20:19:39.030",
+  "modified": "2026-12-27T20:19:39.133",
+  "desc": "Incorrect configuration of blocking transports (ie configured via ssl://, mqtt+ssl://, etc) in ActiveMQ server transports in Apache ActiveMQ 6.4.0 and 5.19.12 on all platforms allows connections without client certificate to establish connection.\n\nNon-blocking transports (aka \"nio\" are not impacted)\n\n\n\n\nThis issue affects Apache ActiveMQ Broker: from 6.4.0 before 6.4.1, before 5.19.13; Apache ActiveMQ All: from 6.4.0 before 6.4.1, before 5.19.13; Apache ActiveMQ: from 6.4.0 before 6.4.1, before 5.19.13.\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1, or 5.19.13, which fixes this issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-358"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/3vqfkrjwhfzcnvz6jwd27cjlqm0xk086"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-154346": {
+  "id": "CVE-2026-154346",
+  "published": "2026-12-27T20:19:39.170",
+  "modified": "2026-12-27T20:19:39.267",
+  "desc": "Incorrect Authorization (CWE-863) in Apache ActiveMQ Classic allows an authenticated user to publish messages to destinations they do not have write permission for. This issue affects brokers configured with `SimpleAuthorizationMap` backed by a plain `DestinationMap`. When authorizing a publish to a composite destination, the broker can accept a write grant for one component without verifying write permission for every component. The standard `DefaultAuthorizationMap` is not affected by this issue.\n\n\n\nThis issue affects Apache ActiveMQ Broker: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 6.4.1, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/8ghovvzq6mc8vzgn6npm23cbr6h8p6g6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155805": {
+  "id": "CVE-2026-155805",
+  "published": "2026-12-27T20:19:39.303",
+  "modified": "2026-12-27T20:19:39.400",
+  "desc": "Incorrect Authorization vulnerability in Apache ActiveMQ Broker.\n\n\n\nFor a producer that is registered with a destination, the broker keeps the destination of its first message and delivers the following messages there, without comparing it with the destination that each message names. The write permission is checked for the destination named in the message. A message can therefore be stored in a destination other than the one that was authorized.\n\n\n\nAn authenticated user with a client that builds the OpenWire commands itself can use this to keep writing to a destination after the write permission for it has been withdrawn. This works as long as the connection stays open and the user may still write to some other destination. The JMS client does not send such messages. The user cannot write to a destination for which it never had write permission, and read permissions are not affected.\n\n\n\nThis issue affects Apache ActiveMQ Broker: from 5.0.0 before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13, or 6.4.1, which fixes the issue. The broker now delivers each message to the destination that it names.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-358"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/3crhcrlb6xdl951kf31v5o2qvf09ksnw"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-158212": {
+  "id": "CVE-2026-158212",
+  "published": "2026-12-27T20:19:39.447",
+  "modified": "2026-12-27T20:19:39.540",
+  "desc": "Connection take over by connectionId in ActiveMQ Broker in Apache ActiveMQ versions before 6.4.1 and 5.19.13 on all allows an to close other client connections values via spoofing connectionIds in connection attempts. Active connectionIds must be known to the attacker.\n\n\n\n\nThis issue affects Apache ActiveMQ: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ Broker: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.4.0 before 6.4.1.\n\n\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1 or 5.19.13, which fixes this issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-20"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/oj2mjh3ldz91xpys7dph0rc2mt33gobk"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160248": {
+  "id": "CVE-2026-160248",
+  "published": "2026-12-27T20:19:39.583",
+  "modified": "2026-12-27T20:19:39.797",
+  "desc": "A security vulnerability has been detected in WPEverest User Registration & Membership Plugin 3764980/3765481 on WordPress. This affects an unknown function of the file user-registration/trunk/user-registration.php of the component User Registration Handler. The manipulation leads to embedded malicious code. It is possible to initiate the attack remotely. The attack is considered to have high complexity. The exploitability is reported as difficult. The exploit has been disclosed publicly and may be used. Upgrading to version 3765432 and 3765503 mitigates this issue. It is suggested to upgrade the affected component.",
+  "cvss": 2.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-506"
+  ],
+  "products": [],
+  "refs": [
+   "https://plugins.trac.wordpress.org/changeset/3764980",
+   "https://plugins.trac.wordpress.org/changeset/3765432",
+   "https://vuldb.com/cve/CVE-2026-160248"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160249": {
+  "id": "CVE-2026-160249",
+  "published": "2026-12-27T20:19:39.830",
+  "modified": "2026-12-27T20:19:40.043",
+  "desc": "A vulnerability was detected in Bellard QuickJS up to 1febd3c32a91a246a452428b33020a4a5ebc2c21. This impacts the function js_iterator_zip of the file quickjs.c. The manipulation results in double free. It is possible to launch the attack remotely. The exploit is now public and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The patch is identified as 5e3c8673324f77e906b2a09daad2f2a0c483eec5. It is advisable to implement a patch to correct this issue.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-415"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/bellard/quickjs/",
+   "https://github.com/bellard/quickjs/commit/5e3c8673324f77e906b2a09daad2f2a0c483eec5",
+   "https://github.com/bellard/quickjs/issues/644"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160307": {
+  "id": "CVE-2026-160307",
+  "published": "2026-12-27T20:19:40.080",
+  "modified": "2026-12-27T20:19:40.297",
+  "desc": "A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be carried out remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_containershell_rce/Easypanel%20Containershell%20Broke%20Auth%20RCE.pdf",
+   "https://vuldb.com/cve/CVE-2026-160307",
+   "https://vuldb.com/submit/881294"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160308": {
+  "id": "CVE-2026-160308",
+  "published": "2026-12-27T20:19:40.333",
+  "modified": "2026-12-27T20:19:40.550",
+  "desc": "A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_containershell_rce/Easypanel%20Containershell%20Broke%20Auth%20RCE.pdf",
+   "https://vuldb.com/cve/CVE-2026-160308",
+   "https://vuldb.com/submit/881295"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160591": {
+  "id": "CVE-2026-160591",
+  "published": "2026-12-27T20:19:40.590",
+  "modified": "2026-12-27T20:19:40.590",
+  "desc": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/vim/vim/commit/d94aed75ce6b32b93d5f76e8a748ae1fd93ef268",
+   "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-157016": {
+  "id": "CVE-2026-157016",
+  "published": "2026-12-27T21:18:00.677",
+  "modified": "2026-12-27T21:18:00.677",
+  "desc": "Improper Removal of Sensitive Information Before Storage or Transfer vulnerability in Apache SkyWalking Python Agent.\n\n\n\nThe agent reports credentials that are part of a URL (user:password@host) to the SkyWalking OAP server, where anyone who can read the trace data can see them. This affects the broker URL of Celery, URLs requested with urllib.request, URLs requested with httpx when the credentials contain percent-encoded characters, and malformed URLs requested with requests or urllib3. When the log reporter safe mode is enabled, part of a password that contains an unescaped \"@\" may also remain in logs.\n\n\n\nThis issue affects Apache SkyWalking Python Agent: through 1.3.0.\n\n\n\nUsers are recommended to upgrade to version 1.4.0, which fixes the issue. Credentials that were already reported remain in storage until the trace data expires, so consider rotating them.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-212"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread/dtlx2q3mhkrlqgrnt0yy733zkxx87l7m"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159765": {
+  "id": "CVE-2026-159765",
+  "published": "2026-12-27T21:18:00.797",
+  "modified": "2026-12-27T21:18:00.943",
+  "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Very Good Plugins WP Fusion Lite wp-fusion-lite allows Code Injection.This issue affects WP Fusion Lite: from n/a before 3.48.4.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-80"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/wp-fusion-lite/vulnerability/wordpress-wp-fusion-lite-plugin-3-48-4-content-injection-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159767": {
+  "id": "CVE-2026-159767",
+  "published": "2026-12-27T21:18:00.977",
+  "modified": "2026-12-27T21:18:01.120",
+  "desc": "Missing Authorization vulnerability in Very Good Plugins WP Fusion Lite wp-fusion-lite allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WP Fusion Lite: from n/a before 3.48.4.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/wp-fusion-lite/vulnerability/wordpress-wp-fusion-lite-plugin-3-48-4-broken-access-control-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159768": {
+  "id": "CVE-2026-159768",
+  "published": "2026-12-27T21:18:01.150",
+  "modified": "2026-12-27T21:18:01.300",
+  "desc": "Missing Authorization vulnerability in Very Good Plugins WP Fusion Lite wp-fusion-lite allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WP Fusion Lite: from n/a before 3.48.4.",
+  "cvss": 5.4,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/wp-fusion-lite/vulnerability/wordpress-wp-fusion-lite-plugin-3-48-4-broken-access-control-vulnerability-2?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159769": {
+  "id": "CVE-2026-159769",
+  "published": "2026-12-27T21:18:01.333",
+  "modified": "2026-12-27T21:18:01.473",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Very Good Plugins WP Fusion Lite wp-fusion-lite allows Stored XSS.This issue affects WP Fusion Lite: from n/a before 3.48.4.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/wp-fusion-lite/vulnerability/wordpress-wp-fusion-lite-plugin-3-48-4-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160309": {
+  "id": "CVE-2026-160309",
+  "published": "2026-12-27T21:18:01.523",
+  "modified": "2026-12-27T21:18:01.740",
+  "desc": "A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument composeInternalService results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_servicelogs_rce/Easypanel%20Servicelogs%20Command%20Injection%20RCE.pdf",
+   "https://vuldb.com/cve/CVE-2026-160309",
+   "https://vuldb.com/submit/881296"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160310": {
+  "id": "CVE-2026-160310",
+  "published": "2026-12-27T21:18:01.777",
+  "modified": "2026-12-27T21:18:01.990",
+  "desc": "A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceName can lead to path traversal. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_servicelogs_rce/Easypanel%20Servicelogs%20Command%20Injection%20RCE.pdf",
+   "https://vuldb.com/cve/CVE-2026-160310",
+   "https://vuldb.com/submit/881297"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160313": {
+  "id": "CVE-2026-160313",
+  "published": "2026-12-27T21:18:02.030",
+  "modified": "2026-12-27T21:18:02.240",
+  "desc": "A vulnerability was identified in SourceCodester Internet Cafe Management System 1.0. The affected element is an unknown function of the file /data/cafe.sqlite. The manipulation leads to file and directory information exposure. The attack can be initiated remotely. The exploit is publicly available and might be used.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-200",
+   "CWE-538"
+  ],
+  "products": [],
+  "refs": [
+   "https://vuldb.com/cve/CVE-2026-160313",
+   "https://vuldb.com/submit/1166080",
+   "https://vuldb.com/vuln/465582"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160314": {
+  "id": "CVE-2026-160314",
+  "published": "2026-12-27T21:18:02.280",
+  "modified": "2026-12-27T21:18:02.490",
+  "desc": "A security flaw has been discovered in SourceCodester Internet Cafe Management System 1.0. The impacted element is the function require_admin of the file app/login.php of the component Login Page. The manipulation of the argument username/password results in use of default credentials. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1392"
+  ],
+  "products": [],
+  "refs": [
+   "https://vuldb.com/cve/CVE-2026-160314",
+   "https://vuldb.com/submit/1166081",
+   "https://vuldb.com/vuln/465583"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160592": {
+  "id": "CVE-2026-160592",
+  "published": "2026-12-27T21:18:02.530",
+  "modified": "2026-12-27T21:18:02.530",
+  "desc": "Vim is an open source, command line text editor. Prior to 9.2.1609, vim_findfile() passes directory names to the shell on Unix-like systems, so opening or navigating to a file below a directory whose name contains backticks executes the command between the backticks with the privileges of the user.",
+  "cvss": 5.7,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:A/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/vim/vim/commit/9d295590fa0677c5c3956c04d15c7033dd470079",
+   "https://github.com/vim/vim/security/advisories/GHSA-jjw7-3x6c-rj82"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-35678": {
+  "id": "CVE-2026-35678",
+  "published": "2026-12-27T21:18:02.700",
+  "modified": "2026-12-27T21:18:02.700",
+  "desc": "EduplusCampus EduplusCollege through 2026-04-06 allows Insecure Direct Object Reference (IDOR) via the ExamForm/viewSubmitExamForm formid parameter, for reading the email addresses of students and the names of their exam forms (e.g., B.Tech).",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-425"
+  ],
+  "products": [],
+  "refs": [
+   "https://drive.google.com/file/d/1ytdjKnr6PT3pfUFt4hlU-p-FQayIYpSl/view?usp=sharing",
+   "https://github.com/sharma19d/CVE-2026-35678"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-90644": {
+  "id": "CVE-2026-90644",
+  "published": "2026-12-27T21:18:03.050",
+  "modified": "2026-12-27T21:18:03.050",
+  "desc": "In PowerSyncPro before 3.3.26251.1, the admin portal is allowing access to a subset of URLs without proper authentication/authorization. If the recommended configuration is followed (\"the PowerSyncPro admin site is locked down by default; only the agent endpoints are published through the reverse proxy\") then the vulnerability is only accessible on the server itself.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://kb.powersyncpro.com/powersyncpro-automated-installation-script",
+   "https://powersyncpro.com/trust-centre"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160315": {
+  "id": "CVE-2026-160315",
+  "published": "2026-12-27T22:18:58.730",
+  "modified": "2026-12-27T22:19:00.390",
+  "desc": "A weakness has been identified in SourceCodester Internet Cafe Management System 1.0. This affects the function post_float of the file config.php. This manipulation causes improper input validation. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-20"
+  ],
+  "products": [],
+  "refs": [
+   "https://vuldb.com/cve/CVE-2026-160315",
+   "https://vuldb.com/submit/1166082",
+   "https://vuldb.com/vuln/465584"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160316": {
+  "id": "CVE-2026-160316",
+  "published": "2026-12-27T22:19:00.430",
+  "modified": "2026-12-27T22:19:00.657",
+  "desc": "A security vulnerability has been detected in seerr-team seerr up to 3.5.2. This impacts an unknown function of the file server/routes/user/usersettings.ts of the component User Settings Notifications API. Such manipulation of the argument ID leads to incorrect authorization. The attack may be launched remotely. The exploit has been disclosed publicly and may be used. The name of the patch is c8d804c183542df4b8f274ac4970fd866d94819a. Applying a patch is advised to resolve this issue.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-285",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://gist.github.com/Hebing123/7665953951820f095bd011a1cbefac59",
+   "https://github.com/seerr-team/seerr/",
+   "https://github.com/seerr-team/seerr/commit/c8d804c183542df4b8f274ac4970fd866d94819a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160317": {
+  "id": "CVE-2026-160317",
+  "published": "2026-12-27T22:19:00.697",
+  "modified": "2026-12-27T22:19:00.920",
+  "desc": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component.",
+  "cvss": 10.0,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://download.tek.com/document/TEK-PSA-004-122026.pdf?_gl=1*317v9o*_gcl_au*MTQxNDA3NTU4NC4xNzkwMDg3NzM5LjI4OTc2NzkwNi4xNzk3Mjc1MzA1LjE3OTcyNzUzMDQ.*_ga*OTIyNTU2NDY5LjE3NTAyODI4ODg.*_ga_1HMYS1JH9M*czE3OTczNzc1ODEkbzM2MyRnMSR0MTc5NzM3ODUzNyRqMjAkbDAkaDAk",
+   "https://vuldb.com/cve/CVE-2026-160317",
+   "https://vuldb.com/submit/1167428"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160320": {
+  "id": "CVE-2026-160320",
+  "published": "2026-12-27T22:19:00.970",
+  "modified": "2026-12-27T22:19:01.180",
+  "desc": "A flaw has been found in QiYou iYouInstaller 7.2.0.187. Affected by this vulnerability is the function sub_140001754 in the library JYWinRing0.sys of the component Kernel-Mode Driver. Executing a manipulation of the argument PhysicalAddress/AlignNumer/AlignSize can lead to improper access controls. It is possible to launch the attack on the local host. The vendor announced early, that they \"aim to complete remediation and publish the fixed version by November 18, 2026.\"",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-266",
+   "CWE-284"
+  ],
+  "products": [],
+  "refs": [
+   "https://vuldb.com/cve/CVE-2026-160320",
+   "https://vuldb.com/submit/1000611",
+   "https://vuldb.com/vuln/465587"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160593": {
+  "id": "CVE-2026-160593",
+  "published": "2026-12-27T22:19:01.217",
+  "modified": "2026-12-27T22:19:01.217",
+  "desc": "Vim is an open source, command line text editor. Prior to 9.2.1610, the netrw plugin builds ftp/sftp/dav client scripts and ssh, mx/mX and :Rexplore commands from remote and marked file names without escaping them, so a file or directory whose name is controlled by an attacker runs a shell command when the user opens, copies, runs a command on, or returns to that file.",
+  "cvss": 5.7,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:A/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/vim/vim/commit/0f1ea0ebb826e2587d3d47818976bab9db58e6b8",
+   "https://github.com/vim/vim/security/advisories/GHSA-fp5m-83jm-j4j8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-144710": {
+  "id": "CVE-2026-144710",
+  "published": "2026-12-27T23:18:01.403",
+  "modified": "2026-12-27T23:18:01.403",
+  "desc": "In OpenStack Glance before 5.8.1, glance_store's single-tenant Swift store driver mishandles the determination of endpoint URLs. When an image location is added whose Swift URI points at a host controlled by the requester, glance_store derives the authentication endpoint for image retrieval from that attacker-supplied URI while authenticating with the application credential configured for Glance, sending the credential to the attacker's endpoint. By adding such a location, an authenticated user may exfiltrate the Glance service account's Swift application credential and reuse it to access Swift and any other APIs the credential authorizes, until the credential is rotated. Only deployments using the single-tenant Swift store (swift_store_multi_tenant = False) with application credentials configured, and where untrusted users can add image locations, are affected.",
+  "cvss": 6.0,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-923"
+  ],
+  "products": [],
+  "refs": [
+   "https://launchpad.net/bugs/2168954",
+   "https://lists.openstack.org/archives/list/openstack-announce@lists.openstack.org/thread/RBWDML3XQ5QTBM7FPRPUDCJAD22LS657/",
+   "https://security.openstack.org/ossa/OSSA-2026-060.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145734": {
+  "id": "CVE-2026-145734",
+  "published": "2026-12-27T23:18:01.610",
+  "modified": "2026-12-27T23:18:01.610",
+  "desc": "In HAProxy before 3.4.9, a reachable assertion in the HTTP/3 implementation of allows a remote, unauthenticated attacker to crash the entire HAProxy process by sending a crafted HTTP/3 stream ending in an incomplete DATA frame, resulting in a denial of service. Only deployments with a QUIC/HTTP/3 listener are affected. The issue affects HAProxy Community Edition 2.8.x through 3.4.x, as well as HAProxy Enterprise, HAProxy ALOHA, the HAProxy Kubernetes Ingress Controller, and HAProxy Unified Gateway.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-617"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/haproxy/haproxy/commit/6c706c1a758b1e8bcdfe0816535edbd5c624db80",
+   "https://github.com/haproxy/haproxy/commit/d8866fc53533d604c8e1f246191914fc3a48f795"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145740": {
+  "id": "CVE-2026-145740",
+  "published": "2026-12-27T23:18:01.817",
+  "modified": "2026-12-27T23:18:01.817",
+  "desc": "In OpenStack Glance before 33.0.1, the image update API mishandles transfers. The JSON-PATCH \"add\" operation does not enforce the administrator-only restriction on changing an image's owner that the \"replace\" operation enforces. A project member may therefore transfer an image they own to another project, counting it against that project's quota, or drop the owner entirely, leaving the image outside all quotas and, with the default secure-RBAC policies, invisible to non-administrative users. Only deployments using the Glance v2 API are affected.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://bugs.launchpad.net/glance/+bug/2173517",
+   "https://lists.openstack.org/archives/list/openstack-announce@lists.openstack.org/thread/RBWDML3XQ5QTBM7FPRPUDCJAD22LS657/",
+   "https://security.openstack.org/ossa/OSSA-2026-061.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145756": {
+  "id": "CVE-2026-145756",
+  "published": "2026-12-27T23:18:01.947",
+  "modified": "2026-12-27T23:18:01.947",
+  "desc": "HAProxy before 3.4.8, when a QUIC listener is configured, allows a remote unauthenticated attacker to cause a denial of service (process crash) by sending an HTTP/3 request whose trailers cannot be moved into the channel buffer because of the buffer reserve.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-617"
+  ],
+  "products": [],
+  "refs": [
+   "https://git.haproxy.org/?p=haproxy.git;a=commit;h=943b9ce4af536a55b5ee7654ecea83d3a232cb28",
+   "https://www.haproxy.com/blog/november-2026-cve-security-bulletin"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145758": {
+  "id": "CVE-2026-145758",
+  "published": "2026-12-27T23:18:02.137",
+  "modified": "2026-12-27T23:18:02.137",
+  "desc": "HAProxy before 3.4.8 allows a remote unauthenticated attacker to cause a denial of service (process crash) by sending an HTTP/2 request whose trailers fill the receive buffer. The stream cannot recover from this state, and an internal consistency check aborts the process, dropping every connection it was handling.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-617"
+  ],
+  "products": [],
+  "refs": [
+   "https://git.haproxy.org/?p=haproxy.git;a=commit;h=3db16867932cc06fb62de2fca724959ee36ecc2f",
+   "https://www.haproxy.com/blog/november-2026-cve-security-bulletin"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145759": {
+  "id": "CVE-2026-145759",
+  "published": "2026-12-27T23:18:02.330",
+  "modified": "2026-12-27T23:18:02.330",
+  "desc": "HAProxy before 3.4.8 allows a remote unauthenticated attacker to cause a denial of service (process crash) by sending crafted HTTP/2 CONTINUATION frames. While handling them, HAProxy calls b_move() but an overly strict BUG_ON() check on the shift distance treats the move as impossible and aborts the process, dropping every connection it was handling.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-617"
+  ],
+  "products": [],
+  "refs": [
+   "https://git.haproxy.org/?p=haproxy.git;a=commit;h=91f333d5807e4f92e6dd05de4e2738592d28307f",
+   "https://https://www.haproxy.com/blog/november-2026-cve-security-bulletin"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160321": {
+  "id": "CVE-2026-160321",
+  "published": "2026-12-27T23:18:02.513",
+  "modified": "2026-12-27T23:18:02.730",
+  "desc": "A vulnerability has been found in Easypanel up to 2.32.1. Affected by this issue is some unknown functionality of the file backend.js of the component HTTP API Endpoint. The manipulation of the argument projectName leads to missing authorization. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 2.32.2 can resolve this issue. The affected component should be upgraded.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://easypanel.io/changelog/2-32-2",
+   "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_upload_code_missing_auth/Easypanel%20upload-code%20Missing%20authorization.pdf",
+   "https://vuldb.com/cve/CVE-2026-160321"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160323": {
+  "id": "CVE-2026-160323",
+  "published": "2026-12-27T23:18:02.770",
+  "modified": "2026-12-27T23:18:02.990",
+  "desc": "A vulnerability was found in Easypanel up to 2.32.1. This affects an unknown part of the file backend.js of the component HTTP API Endpoint. The manipulation of the argument projectName results in missing authorization. The attack may be performed from remote. The exploit has been made public and could be used. Upgrading to version 2.32.2 is able to mitigate this issue. It is suggested to upgrade the affected component.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_wordpress_files_idor/Easypanel%20Wordpress%20Files%20Broken%20Auth%20IDOR.pdf",
+   "https://my.easypanel.io/changelog/2-32-2",
+   "https://vuldb.com/cve/CVE-2026-160323"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160324": {
+  "id": "CVE-2026-160324",
+  "published": "2026-12-27T23:18:03.030",
+  "modified": "2026-12-27T23:18:03.243",
+  "desc": "A vulnerability was determined in Easypanel up to 2.32.1. This vulnerability affects unknown code of the file backend.js of the component Management API. This manipulation causes missing authorization. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 2.32.2 is able to resolve this issue. Upgrading the affected component is recommended.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_wordpress_db_idor/Easypanel%20Wordpress%20db%20Broken%20Auth%20IDOR.pdf",
+   "https://my.easypanel.io/changelog/2-32-2",
+   "https://vuldb.com/cve/CVE-2026-160324"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160325": {
+  "id": "CVE-2026-160325",
+  "published": "2026-12-27T23:18:03.283",
+  "modified": "2026-12-27T23:18:03.513",
+  "desc": "A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function services.wordpress.activatePlugin/services.wordpress.createUser/services.wordpress.optionAdd/services.wordpress.installPlugin of the component tRPC Procedures. Such manipulation of the argument name/roles/display_name/value leads to os command injection. It is possible to launch the attack remotely. The exploit is publicly available and might be used. Upgrading to version 2.32.2 is capable of addressing this issue. It is recommended to upgrade the affected component.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_wpcli_command_injection/Easypanel%20wpcli%20Command%20Injection.pdf",
+   "https://my.easypanel.io/changelog/2-32-2",
+   "https://vuldb.com/cve/CVE-2026-160325"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160641": {
+  "id": "CVE-2026-160641",
+  "published": "2026-12-27T23:18:03.560",
+  "modified": "2026-12-27T23:18:03.560",
+  "desc": "Vim is an open source, command line text editor. Prior to 9.2.1611, the vimgoto plugin passes the import path from an :import or py3 import line to globpath() without escaping it, so a backtick in the path runs as a shell command when the user presses gf, CTRL-W_f or CTRL-W_gf on a crafted filetype=vim file on a Unix-like system.",
+  "cvss": 5.7,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:A/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/vim/vim/commit/e1995bc9a77f25873afb48c9ae72c4540f7d1efd",
+   "https://github.com/vim/vim/security/advisories/GHSA-5q3g-mrj2-w34q"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160326": {
+  "id": "CVE-2026-160326",
+  "published": "2026-12-28T00:19:07.673",
+  "modified": "2026-12-28T00:19:07.930",
+  "desc": "A security flaw has been discovered in Easypanel up to 2.32.2. Impacted is the function users.createUser/users.destroyUser/users.updateUser of the file backend.js of the component License Seat Enforcement. Performing a manipulation results in business logic errors. The attack is only possible with local access. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 1.8,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-840"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel-license-reconcil/Easypanel%20License%20Runtime%20Reconciliation.pdf",
+   "https://vuldb.com/cve/CVE-2026-160326",
+   "https://vuldb.com/submit/881330"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160463": {
+  "id": "CVE-2026-160463",
+  "published": "2026-12-28T00:19:07.973",
+  "modified": "2026-12-28T00:19:08.210",
+  "desc": "A vulnerability was identified in smithyhq sqladmin up to 0.34.0. This issue affects the function _edit/_delete/_file_access of the file application.py of the component ModelView. Such manipulation leads to incorrect authorization. The attack may be performed from remote. The exploit is publicly available and might be used.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-285",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://drive.google.com/file/d/1x2K4XvApqbTP5EIlQ3nhObqkBIsL9PA9/view?usp=sharing",
+   "https://github.com/smithyhq/sqladmin/",
+   "https://github.com/smithyhq/sqladmin/issues/1192"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160464": {
+  "id": "CVE-2026-160464",
+  "published": "2026-12-28T00:19:08.253",
+  "modified": "2026-12-28T00:19:08.503",
+  "desc": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of the argument ping_addr/trace_addr results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/vuln-1/vuln/blob/main/GL.iNet/AR150_V3.216/report-1.md",
+   "https://vuldb.com/cve/CVE-2026-160464",
+   "https://vuldb.com/submit/1113689"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160465": {
+  "id": "CVE-2026-160465",
+  "published": "2026-12-28T00:19:08.547",
+  "modified": "2026-12-28T00:19:08.800",
+  "desc": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulation of the argument nextdns_id can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/vuln-1/vuln/blob/main/GL.iNet/AR150_V3.216/report-2.md",
+   "https://vuldb.com/cve/CVE-2026-160465",
+   "https://vuldb.com/submit/1113690"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160623": {
+  "id": "CVE-2026-160623",
+  "published": "2026-12-28T00:19:08.843",
+  "modified": "2026-12-28T00:19:09.030",
+  "desc": "RabbitMQ Server 3.13.0 before 3.13.23, 4.1.0 before 4.1.19, 4.2.0 before 4.2.14, 4.3.0 before 4.3.9, and 4.4.0 before 4.4.2 contains an incorrect authorization vulnerability because topic permission changes made through set_topic_permissions are not applied to existing MQTT subscriptions. Authenticated MQTT users whose topic read permission is revoked while connected keep receiving messages on previously subscribed topic filters until the connection closes.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/rabbitmq/rabbitmq-server/blob/v4.4.1/deps/rabbit/src/rabbit_auth_backend_internal.erl#L615-L695",
+   "https://github.com/rabbitmq/rabbitmq-server/commit/2ca8a56f11889f407f9aa3e873a3a01c10946734",
+   "https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.3.9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160624": {
+  "id": "CVE-2026-160624",
+  "published": "2026-12-28T00:19:09.063",
+  "modified": "2026-12-28T00:19:09.313",
+  "desc": "RabbitMQ Server 3.13.0 before 3.13.23, 4.1.0 before 4.1.19, 4.2.0 before 4.2.14, 4.3.0 before 4.3.9, and 4.4.0 before 4.4.2 contains a topic permission bypass vulnerability in check_topic_access/4, where expand_topic_permission/2 leaves the * and # wildcards unescaped when substituting the MQTT client ID into {client_id} patterns. Authenticated MQTT users can connect with a client ID of * or # and subscribe with a wildcard binding key to receive messages published to every other client's topics.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-155"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/rabbitmq/rabbitmq-server/blob/v4.4.1/deps/rabbit/src/rabbit_auth_backend_internal.erl#L188-L226",
+   "https://github.com/rabbitmq/rabbitmq-server/commit/158acb26692a50b9b8da932fdbec51b8eb8d8792",
+   "https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.3.9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160625": {
+  "id": "CVE-2026-160625",
+  "published": "2026-12-28T00:19:09.373",
+  "modified": "2026-12-28T00:19:09.373",
+  "desc": "Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command that binds to 0.0.0.0 with AUTH_TYPE=noop by copying .env.example. Attackers on the same network can access the unauthenticated API, /docs, /openapi.json and /mcp to read and modify assistants, threads and runs and start agent runs.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1188"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/aegra/aegra/blob/v0.14.0/.env.example#L49-L52",
+   "https://github.com/aegra/aegra/blob/v0.14.0/libs/aegra-cli/src/aegra_cli/cli.py#L374-L390",
+   "https://github.com/aegra/aegra/commit/3f9128e417bd22ddbd5f19aec1b7f39b741bd586"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160626": {
+  "id": "CVE-2026-160626",
+  "published": "2026-12-28T00:19:09.627",
+  "modified": "2026-12-28T00:19:09.803",
+  "desc": "Nodemailer before 11.4.1 contains a cleartext transmission vulnerability in its well-known service presets, which omit requireTLS on STARTTLS submission ports for providers including Outlook365, SendGrid, iCloud, and Postmark. Network attackers can strip STARTTLS from the EHLO reply so SMTPConnection._actionEHLO() continues in plaintext, capturing AUTH passwords or API keys and reading or modifying messages.",
+  "cvss": 8.3,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-319"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/nodemailer/nodemailer/blob/v11.4.0/src/smtp-connection/index.ts#L2357-L2358",
+   "https://github.com/nodemailer/nodemailer/blob/v11.4.0/src/well-known/services.json#L360-L365",
+   "https://github.com/nodemailer/nodemailer/commit/12b3c0978178436cd8ca648b4fb2adecfe636a8e"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160627": {
+  "id": "CVE-2026-160627",
+  "published": "2026-12-28T00:19:09.843",
+  "modified": "2026-12-28T00:19:09.843",
+  "desc": "GLAuth 2.0.0 before 2.5.6 contains a race condition in the failed-bind limiter that allows remote unauthenticated attackers to crash the service via concurrent access to the unsynchronized sources map. When LimitFailedBinds is enabled, attackers can send simultaneous anonymous bind requests from many source addresses to trigger a fatal concurrent map write that terminates GLAuth.",
+  "cvss": 8.2,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-820"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/glauth/glauth/blob/GLAuth-v2.5.5/v2/pkg/handler/ldapopshelper.go#L1035-L1052",
+   "https://github.com/glauth/glauth/blob/GLAuth-v2.5.5/v2/pkg/handler/ldapopshelper.go#L317-L320",
+   "https://github.com/glauth/glauth/commit/c5249d4bc5861c6651c8ba168ae38b2fd4f8b091"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160628": {
+  "id": "CVE-2026-160628",
+  "published": "2026-12-28T00:19:10.070",
+  "modified": "2026-12-28T00:19:10.273",
+  "desc": "pH7Builder 1.4.0 before 18.5.0 contains an authentication bypass vulnerability in VerificationCodeFormProcess that trusts the account type from the URL during two-factor verification. Self-registered affiliates with two-factor enabled can complete their password step, then submit an empty-key TOTP code to log in as members or administrators sharing their numeric ID.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/affiliate/forms/processing/LoginFormProcess.php#L109",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/two-factor-auth/forms/processing/VerificationCodeFormProcess.php#L34-L66",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/61b3ff7cb623e7072d45de2103c54ea9811cd902"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160629": {
+  "id": "CVE-2026-160629",
+  "published": "2026-12-28T00:19:10.313",
+  "modified": "2026-12-28T00:19:10.497",
+  "desc": "pH7Builder before 19.4.0 contains a missing authorization vulnerability in MailModel::search() that allows authenticated members to read other members' private messages via the where parameter. Attackers can request /mail/main/result/ with a search term and a where value such as 0 to list messages between other members and recover full bodies character by character.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v19.3.3/_protected/app/system/modules/mail/controllers/MainController.php#L279-L295",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v19.3.3/_protected/app/system/modules/mail/models/MailModel.php#L244-L276",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/9ec79d60c2d1d16d8652b9b15c0bf6b8a8e31edf"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160630": {
+  "id": "CVE-2026-160630",
+  "published": "2026-12-28T00:19:10.533",
+  "modified": "2026-12-28T00:19:10.723",
+  "desc": "pH7Builder 14.3.6 before 18.6.0 contains a web cache poisoning vulnerability that allows unauthenticated attackers to store attacker-controlled URLs by forging the HTTP Host header. Attackers can send one request to pages such as /forgot/user, poisoning Uri::get() cached URLs so later visitors' login forms post credentials to the attacker's host.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-349"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.5.1/_install/data/configs/constants.php#L28-L85",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.5.1/_protected/framework/Mvc/Router/Uri.class.php#L79-L124",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/8542596e47e83a33e640d621f5d2bfb197eb9ea3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160631": {
+  "id": "CVE-2026-160631",
+  "published": "2026-12-28T00:19:10.763",
+  "modified": "2026-12-28T00:19:11.003",
+  "desc": "pH7Builder before 18.5.0 contains a stored cross-site scripting vulnerability in the instant messenger because MessengerAjax::setJsonContent() builds JSON from sanitized messages without JSON encoding. Authenticated members with messaging permission can send JSON unicode escapes that bypass the tag filter and execute JavaScript in online recipients' browsers without interaction.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/im/assets/ajax/MessengerAjax.php#L230-L279",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/templates/system/modules/im/themes/base/js/Messenger.js#L244",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/276af56355b41ac77b734a8b9127d030166c209b"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160632": {
+  "id": "CVE-2026-160632",
+  "published": "2026-12-28T00:19:11.040",
+  "modified": "2026-12-28T00:19:11.270",
+  "desc": "pH7Builder before 18.5.0 contains a stored cross-site scripting vulnerability that allows authenticated members to inject script by submitting abuse reports with crafted url values. Attackers can close the href attribute in the admin report.tpl template with an onfocus handler and autofocus to execute JavaScript in administrator sessions.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/report/forms/ReportForm.php#L60-L65",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/report/views/base/tpl/admin/report.tpl#L15-L16",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/6273403d5de38bed699e7a3464815485107b80c4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160633": {
+  "id": "CVE-2026-160633",
+  "published": "2026-12-28T00:19:11.310",
+  "modified": "2026-12-28T00:19:11.507",
+  "desc": "pH7Builder before 20.0.0 contains a reflected cross-site scripting vulnerability in Design::message() and Design::error() that allows unauthenticated attackers to inject script via the msg and err parameters. Attackers can craft links using backslash escapes like \\x3c that bypass HTML encoding and decode into markup in Apprise() dialogs, executing JavaScript in victims' browsers.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v19.4.0/_protected/framework/Layout/Html/Design.class.php#L169-L225",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/f8a0e0c43efa738ee298ead31fb84d982ceba47b",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v20.0.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160634": {
+  "id": "CVE-2026-160634",
+  "published": "2026-12-28T00:19:11.550",
+  "modified": "2026-12-28T00:19:11.740",
+  "desc": "pH7Builder before 18.2.0 contains an improper signature verification vulnerability in TwoCheckOut::valid() that accepts payment callbacks whose computed MD5 signature does not match the key parameter. Authenticated members can POST to /payment/main/process/2co with any incorrect key and chosen cart_order_id, even when 2Checkout is disabled, to obtain paid membership without payment.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-347"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.1.0/_protected/app/system/modules/payment/controllers/MainController.php#L137-L139",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.1.0/_protected/framework/Payment/Gateway/Api/TwoCheckOut.class.php#L94-L102",
+   "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/dc2f4e8127414e745c92c1da226862746a1db29e"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160635": {
+  "id": "CVE-2026-160635",
+  "published": "2026-12-28T00:19:11.780",
+  "modified": "2026-12-28T00:19:11.780",
+  "desc": "facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_users::editUser() that allows authenticated non-admin users to modify authorization columns like user_group and account_id on their own account. Attackers can add a privileged group id as user_group in a type=users&action=edit profile update request to processPost.php to inherit capabilities such as manage_users or do_everything.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-915"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/classes/class_users.php#L362-L369",
+   "https://github.com/facileManager/facileManager/commit/a60b9a7c381f928c02c4f9641f599a4a470ad7f5",
+   "https://github.com/facileManager/facileManager/releases/tag/v6.0.11-complete"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160636": {
+  "id": "CVE-2026-160636",
+  "published": "2026-12-28T00:19:12.070",
+  "modified": "2026-12-28T00:19:12.070",
+  "desc": "BorgBackup Server before 2.102.5 contains a protection mechanism failure that allows a compromised backup client to permanently delete its backups because borg serve --append-only in bin/bbs-ssh-gate still accepts deletions. Attackers with root on a client can use the agent SSH key to delete archives, which the weekly auto-compact job in scheduler.php then purges permanently while the web interface still lists them as restore points.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://cwasecurity.com/research/borgbackupserver-ghsa-j3qv-q6xh-wf9w/",
+   "https://github.com/marcpope/borgbackupserver/blob/v2.102.4/bin/bbs-ssh-gate#L25-L36",
+   "https://github.com/marcpope/borgbackupserver/blob/v2.102.4/scheduler.php#L1931-L1935"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160637": {
+  "id": "CVE-2026-160637",
+  "published": "2026-12-28T00:19:12.307",
+  "modified": "2026-12-28T00:19:12.307",
+  "desc": "Movary 0.63.0 before 0.84.2 contains an authorization bypass vulnerability in HistoryController::createHistoryEntry() and logMovie() that allows authenticated users to attach other users' locations by supplying arbitrary locationId values. Attackers can assign sequential location IDs to their own plays and read other users' private location names through CSV history export or the movies page location filter.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://cwasecurity.com/research/movary-ghsa-2fvh-962j-79qf/",
+   "https://github.com/leepeuker/movary/blob/0.84.1/src/Domain/Movie/MovieRepository.php#L1206-L1215",
+   "https://github.com/leepeuker/movary/blob/0.84.1/src/HttpController/Web/HistoryController.php#L111-L157"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160638": {
+  "id": "CVE-2026-160638",
+  "published": "2026-12-28T00:19:12.520",
+  "modified": "2026-12-28T00:19:12.520",
+  "desc": "oc through 0.5.10 contains a cookie disclosure vulnerability that allows subdomain-controlling attackers to receive session cookies because its cookie jar does not mark Domain-less cookies as host-only. Because parseSetCookie() and domainMatches() in src/cookies.js suffix-match subdomains, cookieHeaderFor() sends the session cookie to an attacker-controlled subdomain that oc fetches during the same session.",
+  "cvss": 2.3,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-201"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/only-cli/oc/blob/v0.5.10/src/cookies.js#L323-L326",
+   "https://github.com/only-cli/oc/blob/v0.5.10/src/cookies.js#L452-L472",
+   "https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160639": {
+  "id": "CVE-2026-160639",
+  "published": "2026-12-28T00:19:12.723",
+  "modified": "2026-12-28T00:19:12.910",
+  "desc": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious <cluster>-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.",
+  "cvss": 9.4,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-829"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/skyhook-io/radar/blob/v1.21.4/internal/server/server.go#L5473-L5571",
+   "https://github.com/skyhook-io/radar/commit/a45e34f8fcf4d3ab724ea99d5f70a59d88cb4ca8",
+   "https://github.com/skyhook-io/radar/releases/tag/v1.21.5"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-48841": {
+  "id": "CVE-2026-48841",
+  "published": "2026-12-28T00:19:13.170",
+  "modified": "2026-12-28T00:19:13.170",
+  "desc": "uriparser before 1.0.3 does not protect ComposeQueryEngine from integer overflow. It contains a signed integer overflow in the query composition required-size calculation path. The public API uriComposeQueryCharsRequiredExA() calls the internal query composition engine, which accumulates the required output character count in a signed int. With sufficiently large query item ranges, the aggregate count can overflow. In the validated case, the API returned success while writing a negative required-size value. A downstream consumer that trusts this value for allocation, bounds checking, casting, or output preparation may make unsafe decisions. The demonstrated impact is API contract corruption; direct code execution in uriparser itself has not been claimed.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L",
+  "cwe": [
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/uriparser/uriparser/pull/313"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-55800": {
+  "id": "CVE-2026-55800",
+  "published": "2026-12-28T00:19:13.373",
+  "modified": "2026-12-28T00:19:13.373",
+  "desc": "MinIO AIStor before RELEASE.2026-05-28T20-50-32Z does not consistently require the s3:ReplicateObject permission for writes that carry the X-Amz-Replication-Status request header. PutObject checked the permission only for the value REPLICA, and multipart-upload initiation (CreateMultipartUpload) and CopyObject did not check it at all. An authenticated user holding only s3:PutObject, plus s3:GetObject on the source object for CopyObject, can set the header to REPLICA or REPLICA-EDGE so that the server treats the written object as a replica: depending on the value and operation, the object is recorded as a replica, is excluded from the bucket's outbound replication, or is not held under the bucket's default Object Lock retention.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://dl.min.io/security/advisories/MSA-2026-001",
+   "https://www.min.io/product/aistor"
   ],
   "kev": false,
   "epss": null
