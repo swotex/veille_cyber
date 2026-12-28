@@ -18014,5 +18014,85 @@
   "lang": "en",
   "date": "2026-12-27T15:37:46+00:00",
   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+ },
+ "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html": {
+  "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+  "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-28T05:46:55+00:00",
+  "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file…"
+ },
+ "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html": {
+  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+  "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-28T04:34:56+00:00",
+  "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office…"
+ },
+ "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html": {
+  "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+  "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-28T04:16:20+00:00",
+  "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache…"
+ },
+ "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": {
+  "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+  "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-28T03:49:24+00:00",
+  "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is…"
+ },
+ "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": {
+  "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+  "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-28T03:04:29+00:00",
+  "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file…"
+ },
+ "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/": {
+  "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+  "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-28T09:57:23+00:00",
+  "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
+  "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+  "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-28T09:04:53+00:00",
+  "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/": {
+  "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+  "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-28T07:50:08+00:00",
+  "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/": {
+  "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+  "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-28T07:27:09+00:00",
+  "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek ."
+ },
+ "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/": {
+  "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+  "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-28T05:41:08+00:00",
+  "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek ."
  }
 }

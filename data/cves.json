@@ -726605,7 +726605,7 @@
  "CVE-2026-152760": {
   "id": "CVE-2026-152760",
   "published": "2026-12-15T19:19:36.547",
-  "modified": "2026-12-27T13:18:00.663",
+  "modified": "2026-12-28T11:18:19.647",
   "desc": "A flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a shared Cipher instance without synchronization, which can produce incorrect decryption results when multiple members join concurrently. Join tokens are not bound to a nonce, timestamp, or sender address, so a captured AUTH message can be replayed to impersonate a cluster member, and decrypted secrets are compared case-insensitively while RSA (PKCS#1 v1.5) is used by default. Exploitation requires AUTH to be explicitly configured with X509Token without transport-layer encryption.",
   "cvss": 7.7,
   "sev": "HIGH",
@@ -826123,7 +826123,7 @@
  "CVE-2026-1957": {
   "id": "CVE-2026-1957",
   "published": "2026-12-22T16:24:24.230",
-  "modified": "2026-12-22T17:19:14.730",
+  "modified": "2026-12-28T02:19:26.467",
   "desc": "Novalys Visual Guard before 2024.8 stores user passwords in the Visual Guard repository as salted SHA-256 hashes. SHA-256 is a fast, general-purpose cryptographic hash function that is not suitable for password storage. An attacker who obtains the password hashes, which Visual Guard's architecture exposes to users through database access or remote API calls, can recover user passwords through offline brute-force and dictionary attacks.",
   "cvss": 8.7,
   "sev": "HIGH",
@@ -831639,17 +831639,18 @@
  "CVE-2026-146670": {
   "id": "CVE-2026-146670",
   "published": "2026-12-22T22:19:49.590",
-  "modified": "2026-12-23T15:21:03.503",
-  "desc": "Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise and SaaS deployments. A remote attacker could register an attacker-controlled FIDO2 authenticator on an arbitrary existing account and then successfully authenticate as that user, leading to account takeover.",
+  "modified": "2026-12-28T11:18:07.880",
+  "desc": "Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise and SaaS deployments. A remote attacker could register an attacker-controlled FIDO2 authenticator on an arbitrary existing account and then successfully authenticate as that user, leading to account takeover. This vulnerability has been exploited in the wild.",
   "cvss": 9.3,
   "sev": "CRITICAL",
-  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
   "cwe": [
    "CWE-306",
    "CWE-639"
   ],
   "products": [],
   "refs": [
+   "https://advisories.orangecyberdefense.com/advisories/170",
    "https://customercare.evidian.com/page/q009697"
   ],
   "kev": false,
@@ -851496,8 +851497,8 @@
  "CVE-2026-155451": {
   "id": "CVE-2026-155451",
   "published": "2026-12-24T15:18:06.080",
-  "modified": "2026-12-24T15:18:06.080",
-  "desc": "Netskope is notified about the Broken Object Level Authorization (BOLA) issue on Netskope Private Access (NPA) enrollment endpoint in which JWT claims are not validated properly for the requested user. A successful exploit can potentially result in providing access to the NPA user certificates for a user in the tenant and may result in the establishment of new NPA tunnels. The issue impact NPA version before R143",
+  "modified": "2026-12-28T10:18:02.133",
+  "desc": "Netskope is notified about the Broken Object Level Authorization (BOLA) issue on Netskope Private Access (NPA) enrollment endpoint in which JWT claims are not validated properly for the requested user. A successful exploit can potentially result in providing access to the NPA user certificates for a user in any tenant and may result in the establishment of new NPA tunnels. The issue impact NPA version before R144",
   "cvss": 8.3,
   "sev": "HIGH",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:L/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -855394,7 +855395,7 @@
  "CVE-2026-159666": {
   "id": "CVE-2026-159666",
   "published": "2026-12-25T07:18:34.800",
-  "modified": "2026-12-25T07:18:35.090",
+  "modified": "2026-12-28T11:18:32.827",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in Getsitecontrol Getsitecontrol — Email Marketing Plugin | Popup Maker, Automations &amp; Newsletters getsitecontrol allows Cross Site Request Forgery.This issue affects Getsitecontrol — Email Marketing Plugin | Popup Maker, Automations &amp; Newsletters: from n/a before 4.0.0.",
   "cvss": 4.3,
   "sev": "MEDIUM",
@@ -855466,7 +855467,7 @@
  "CVE-2026-158846": {
   "id": "CVE-2026-158846",
   "published": "2026-12-25T08:19:04.010",
-  "modified": "2026-12-25T08:19:04.010",
+  "modified": "2026-12-28T05:19:38.783",
   "desc": "Sleipnir Mobile for iPhone / iPad and Sleipnir Mobile for iPhone / iPad Black Edition are affected by a vulnerability involving UI misrepresentation of critical information, which may allow a phishing attack against a user who opens a specially crafted webpage.",
   "cvss": 5.1,
   "sev": "MEDIUM",
@@ -856412,7 +856413,7 @@
  "CVE-2026-150905": {
   "id": "CVE-2026-150905",
   "published": "2026-12-25T13:18:10.443",
-  "modified": "2026-12-25T13:18:10.603",
+  "modified": "2026-12-28T11:18:11.883",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit thim-elementor-kit allows Cross Site Request Forgery.This issue affects Thim Elementor Kit: from n/a before 1.5.2.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -856574,7 +856575,7 @@
  "CVE-2026-152469": {
   "id": "CVE-2026-152469",
   "published": "2026-12-25T14:19:00.480",
-  "modified": "2026-12-25T14:19:00.640",
+  "modified": "2026-12-28T11:18:14.083",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart Lite for WooCommerce woocommerce-abandoned-cart allows Cross Site Request Forgery.This issue affects Abandoned Cart Lite for WooCommerce: from n/a before 7.0.1.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -856628,7 +856629,7 @@
  "CVE-2026-152531": {
   "id": "CVE-2026-152531",
   "published": "2026-12-25T14:19:01.047",
-  "modified": "2026-12-25T14:19:01.197",
+  "modified": "2026-12-28T11:18:16.223",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team Noptin newsletter-optin-box allows Cross Site Request Forgery.This issue affects Noptin: from n/a before 4.5.2.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -856844,7 +856845,7 @@
  "CVE-2026-157153": {
   "id": "CVE-2026-157153",
   "published": "2026-12-25T14:19:03.340",
-  "modified": "2026-12-25T14:19:03.497",
+  "modified": "2026-12-28T11:18:25.143",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in LeadConnector LeadConnector leadconnector allows Cross Site Request Forgery.This issue affects LeadConnector: from n/a before 4.0.10.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -859508,7 +859509,7 @@
  "CVE-2026-158759": {
   "id": "CVE-2026-158759",
   "published": "2026-12-26T08:17:21.750",
-  "modified": "2026-12-26T08:17:21.903",
+  "modified": "2026-12-28T11:18:29.560",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Cross Site Request Forgery.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.25.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -859742,7 +859743,7 @@
  "CVE-2026-159023": {
   "id": "CVE-2026-159023",
   "published": "2026-12-26T09:17:19.173",
-  "modified": "2026-12-26T09:17:20.250",
+  "modified": "2026-12-28T11:18:30.663",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in Xfinitysoft Order Limit for WooCommerce wc-order-limit-lite allows Cross Site Request Forgery.This issue affects Order Limit for WooCommerce: from n/a before 4.0.2.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -859760,7 +859761,7 @@
  "CVE-2026-152341": {
   "id": "CVE-2026-152341",
   "published": "2026-12-26T10:17:50.473",
-  "modified": "2026-12-26T10:17:51.653",
+  "modified": "2026-12-28T11:18:12.983",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in ThemeGrill Masteriyo - LMS learning-management-system allows Cross Site Request Forgery.This issue affects Masteriyo - LMS: from n/a before 3.5.3.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -860035,7 +860036,7 @@
  "CVE-2026-159325": {
   "id": "CVE-2026-159325",
   "published": "2026-12-26T13:18:00.900",
-  "modified": "2026-12-26T13:18:01.533",
+  "modified": "2026-12-28T11:18:31.733",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in BdThemes Smart Admin Assistant smart-admin-assistant allows Cross Site Request Forgery.This issue affects Smart Admin Assistant: from n/a before 2.4.6.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -864513,7 +864514,7 @@
  "CVE-2026-152549": {
   "id": "CVE-2026-152549",
   "published": "2026-12-27T08:18:31.050",
-  "modified": "2026-12-27T08:18:31.273",
+  "modified": "2026-12-28T11:18:17.383",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order Delivery Date for WooCommerce order-delivery-date-for-woocommerce allows Cross Site Request Forgery.This issue affects Order Delivery Date for WooCommerce: from n/a before 5.0.1.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -866172,7 +866173,7 @@
  "CVE-2026-109881": {
   "id": "CVE-2026-109881",
   "published": "2026-12-27T18:19:10.820",
-  "modified": "2026-12-27T18:19:12.163",
+  "modified": "2026-12-28T11:18:04.567",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Elementor Elementor Website Builder elementor allows Stored XSS.This issue affects Elementor Website Builder: from n/a before 4.4.4.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -866190,7 +866191,7 @@
  "CVE-2026-148759": {
   "id": "CVE-2026-148759",
   "published": "2026-12-27T18:19:12.213",
-  "modified": "2026-12-27T18:19:12.363",
+  "modified": "2026-12-28T11:18:09.367",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qi Blocks qi-blocks allows Stored XSS.This issue affects Qi Blocks: from n/a before 1.5.8.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -866262,7 +866263,7 @@
  "CVE-2026-150844": {
   "id": "CVE-2026-150844",
   "published": "2026-12-27T18:19:12.970",
-  "modified": "2026-12-27T18:19:13.117",
+  "modified": "2026-12-28T11:18:10.777",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ThimPress LearnPress learnpress allows Stored XSS.This issue affects LearnPress: from n/a before 4.5.2.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -866442,7 +866443,7 @@
  "CVE-2026-152485": {
   "id": "CVE-2026-152485",
   "published": "2026-12-27T18:19:14.937",
-  "modified": "2026-12-27T18:19:15.090",
+  "modified": "2026-12-28T11:18:15.157",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qi Blocks qi-blocks allows Stored XSS.This issue affects Qi Blocks: from n/a before 1.5.8.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -866568,7 +866569,7 @@
  "CVE-2026-152575": {
   "id": "CVE-2026-152575",
   "published": "2026-12-27T18:19:16.277",
-  "modified": "2026-12-27T18:19:16.450",
+  "modified": "2026-12-28T11:18:18.537",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in Liquid Web / StellarWP GiveWP give allows Cross Site Request Forgery.This issue affects GiveWP: from n/a before 4.21.1.1.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -866640,7 +866641,7 @@
  "CVE-2026-157004": {
   "id": "CVE-2026-157004",
   "published": "2026-12-27T18:19:17.043",
-  "modified": "2026-12-27T18:19:17.200",
+  "modified": "2026-12-28T11:18:20.887",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in David Lingren Media LIbrary Assistant media-library-assistant allows Stored XSS.This issue affects Media LIbrary Assistant: from n/a before 3.46.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -866658,7 +866659,7 @@
  "CVE-2026-157005": {
   "id": "CVE-2026-157005",
   "published": "2026-12-27T18:19:17.230",
-  "modified": "2026-12-27T18:19:17.380",
+  "modified": "2026-12-28T11:18:21.950",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in David Lingren Media LIbrary Assistant media-library-assistant allows Stored XSS.This issue affects Media LIbrary Assistant: from n/a before 3.46.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -866712,7 +866713,7 @@
  "CVE-2026-157125": {
   "id": "CVE-2026-157125",
   "published": "2026-12-27T18:19:17.783",
-  "modified": "2026-12-27T18:19:17.940",
+  "modified": "2026-12-28T11:18:23.007",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Chill Modula Image Gallery modula-best-grid-gallery allows Stored XSS.This issue affects Modula Image Gallery: from n/a before 3.0.23.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -866730,7 +866731,7 @@
  "CVE-2026-157135": {
   "id": "CVE-2026-157135",
   "published": "2026-12-27T18:19:17.977",
-  "modified": "2026-12-27T18:19:18.120",
+  "modified": "2026-12-28T11:18:24.077",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Elementor Elementor Website Builder elementor allows Stored XSS.This issue affects Elementor Website Builder: from n/a before 4.4.4.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -866856,7 +866857,7 @@
  "CVE-2026-158525": {
   "id": "CVE-2026-158525",
   "published": "2026-12-27T18:19:19.440",
-  "modified": "2026-12-27T18:19:19.583",
+  "modified": "2026-12-28T11:18:27.317",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in Cozmoslabs TranslatePress translatepress-multilingual allows Cross Site Request Forgery.This issue affects TranslatePress: from n/a before 3.4.4.",
   "cvss": 4.3,
   "sev": "MEDIUM",
@@ -866910,7 +866911,7 @@
  "CVE-2026-158664": {
   "id": "CVE-2026-158664",
   "published": "2026-12-27T18:19:20.060",
-  "modified": "2026-12-27T18:19:20.217",
+  "modified": "2026-12-28T11:18:28.400",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Unlimited Elements Unlimited Elements For Elementor (Free Widgets, Addons, Templates) unlimited-elements-for-elementor allows Stored XSS.This issue affects Unlimited Elements For Elementor (Free Widgets, Addons, Templates): from n/a before 2.0.32.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -867198,7 +867199,7 @@
  "CVE-2026-159679": {
   "id": "CVE-2026-159679",
   "published": "2026-12-27T18:19:23.077",
-  "modified": "2026-12-27T18:19:23.230",
+  "modified": "2026-12-28T11:18:33.917",
   "desc": "Cross-Site Request Forgery (CSRF) vulnerability in Asgaros Asgaros Forum asgaros-forum allows Cross Site Request Forgery.This issue affects Asgaros Forum: from n/a before 3.6.3.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -868251,7 +868252,7 @@
  "CVE-2026-159769": {
   "id": "CVE-2026-159769",
   "published": "2026-12-27T21:18:01.333",
-  "modified": "2026-12-27T21:18:01.473",
+  "modified": "2026-12-28T11:18:37.160",
   "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Very Good Plugins WP Fusion Lite wp-fusion-lite allows Stored XSS.This issue affects WP Fusion Lite: from n/a before 3.48.4.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -868549,7 +868550,7 @@
  "CVE-2026-145740": {
   "id": "CVE-2026-145740",
   "published": "2026-12-27T23:18:01.817",
-  "modified": "2026-12-27T23:18:01.817",
+  "modified": "2026-12-28T01:18:32.947",
   "desc": "In OpenStack Glance before 33.0.1, the image update API mishandles transfers. The JSON-PATCH \"add\" operation does not enforce the administrator-only restriction on changing an image's owner that the \"replace\" operation enforces. A project member may therefore transfer an image they own to another project, counting it against that project's quota, or drop the owner entirely, leaving the image outside all quotas and, with the default secure-RBAC policies, invisible to non-administrative users. Only deployments using the Glance v2 API are affected.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -869182,6 +869183,3536 @@
   "refs": [
    "https://dl.min.io/security/advisories/MSA-2026-001",
    "https://www.min.io/product/aistor"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159183": {
+  "id": "CVE-2026-159183",
+  "published": "2026-12-28T01:18:34.147",
+  "modified": "2026-12-28T01:18:34.147",
+  "desc": "SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update.\n\nA hashref column value is expanded as an SQL expression instead of being bound. Its keys are read as operators, and both the keys and their arguments can end up in the SQL text. A decoded JSON object such as `{\"-literal\":[\"(SELECT ...)\"]}` or `{\"-and\":[\"is_admin = 1\",2]}` is such a value.\n\nHashref and arrayref column values in the rowvalues rows of SQL::Abstract::Plugin::ExtraClauses, and in the -values rows of insert, are expanded the same way, as are a rowvalues row that is itself a hashref and a -op key in the hash passed to update().\n\nupdate() with a hashref column value is affected from version 1.69. insert(), the rowvalues rows and the -op key are affected from version 1.90_01.\n\nAn attacker who controls a column value, for example in a JSON request body, can copy data from other tables into the row, or set other columns in an update.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/dbsrgits/sql-abstract/commit/538f23c6ea8d60e9799b9526c59257f344fa12f2.patch",
+   "https://metacpan.org/release/GETTY/SQL-Abstract-2.000004/changes",
+   "https://www.cve.org/CVERecord?id=CVE-2026-121265"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160466": {
+  "id": "CVE-2026-160466",
+  "published": "2026-12-28T01:18:34.293",
+  "modified": "2026-12-28T01:18:34.557",
+  "desc": "A security vulnerability has been detected in go-gitea Gitea up to 28.5.0. The impacted element is the function ServeAttachment of the file routers/web/repo/attachment.go of the component Attachment Endpoint. The manipulation leads to incorrect authorization. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used. The identifier of the patch is 77b706ec51c18a0e6f1d3f7bc7608e9e9933809f. It is recommended to apply a patch to fix this issue.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-285",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ZSH402/FINDING-Gitea-read-repository-token-web-draft-release-",
+   "https://github.com/go-gitea/gitea/",
+   "https://github.com/go-gitea/gitea/commit/77b706ec51c18a0e6f1d3f7bc7608e9e9933809f"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160467": {
+  "id": "CVE-2026-160467",
+  "published": "2026-12-28T01:18:34.587",
+  "modified": "2026-12-28T01:18:34.803",
+  "desc": "A vulnerability was detected in postalsys imapflow up to 2.12.3. This affects the function download/downloadMany of the file src/download.ts. The manipulation results in inefficient regular expression complexity. The attack can be launched remotely. Upgrading to version 2.12.4 mitigates this issue. The patch is identified as e8a587af573e12cdb7e3d7be8d6b33fdcf0acbb3. Upgrading the affected component is recommended. The vendor explains: \"The backtracking is quadratic, not exponential: a header of about 200 KB blocks the process for around 15 seconds. And the input is a MIME part header chosen by any message sender, so it takes no privileges, but it fires only when the application downloads that part with download() or downloadMany().\"",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1333",
+   "CWE-400"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/postalsys/imapflow/",
+   "https://github.com/postalsys/imapflow/commit/e8a587af573e12cdb7e3d7be8d6b33fdcf0acbb3",
+   "https://github.com/postalsys/imapflow/releases/tag/v2.12.4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160468": {
+  "id": "CVE-2026-160468",
+  "published": "2026-12-28T01:18:34.857",
+  "modified": "2026-12-28T01:18:35.137",
+  "desc": "A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression complexity. The attack may be initiated remotely. Upgrading to version 0.71.4 will fix this issue. Patch name: cfc4dbb4cec6903f869b423ac7bcefdd4d4c1b03. It is recommended to upgrade the affected component.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1333",
+   "CWE-400"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/dgtlmoon/changedetection.io",
+   "https://github.com/dgtlmoon/changedetection.io/",
+   "https://github.com/dgtlmoon/changedetection.io/commit/cfc4dbb4cec6903f869b423ac7bcefdd4d4c1b03"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160469": {
+  "id": "CVE-2026-160469",
+  "published": "2026-12-28T01:18:35.173",
+  "modified": "2026-12-28T01:18:35.400",
+  "desc": "A vulnerability has been found in doramart DoraCMS up to 1.1.1. Affected is the function fileDel of the file routes/admin.js of the component Admin File Manager. Such manipulation of the argument filePath leads to path traversal. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/file_del.md",
+   "https://vuldb.com/cve/CVE-2026-160469",
+   "https://vuldb.com/submit/1124416"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-93906": {
+  "id": "CVE-2026-93906",
+  "published": "2026-12-28T01:18:35.470",
+  "modified": "2026-12-28T01:18:35.470",
+  "desc": "An unbound SQL query in XWiki Task Manager Application before 3.11.0 allows remote attackers to slow down the instance by requesting many tasks.",
+  "cvss": 8.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+  "cwe": [
+   "CWE-1049"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/xwikisas/application-task/security/advisories/GHSA-w9jq-cr68-gj7f"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-93910": {
+  "id": "CVE-2026-93910",
+  "published": "2026-12-28T01:18:35.647",
+  "modified": "2026-12-28T01:18:35.647",
+  "desc": "In XWiki Task Manager Application before 3.11.0, lack of CSRF checking may allow a third-party website to trick a connected user into creating arbitrary tasks or deleting arbitrary pages as long as the tricked user has the corresponding create / edit rights on these locations. (These pages should only respond to POST requests, and check CSRF tokens.)",
+  "cvss": 5.4,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/xwikisas/application-task/security/advisories/GHSA-6w2v-3qr3-5r7g"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-105053": {
+  "id": "CVE-2026-105053",
+  "published": "2026-12-28T02:19:16.187",
+  "modified": "2026-12-28T02:19:16.187",
+  "desc": "browser-use (aka Browser Use) 0.6.0 through 0.13.14 before 1.0.0 contains a partial string comparison vulnerability in the URL allowlist matching performed by SecurityWatchdog. When BrowserProfile.allowed_domains contains a scheme-prefixed entry - such as https://example.com for example - the implementation uses a raw string-prefix comparison to authorize candidate URLs. Consequently, https://example.com.attacker.test is incorrectly allowed. The 0.x versions have a browser_use/browser/watchdogs/security_watchdog.py file that was removed in 1.0.0 in favor of code in browser_use/domains.py (which resolves the partial string comparison issue).",
+  "cvss": 4.0,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-187"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/browser-use/browser-use/blob/0.13.14/browser_use/browser/watchdogs/security_watchdog.py#L284-L287",
+   "https://github.com/browser-use/browser-use/blob/070be98109c03f04a95f704533e8f6e9868d0525/browser_use/domains.py#L141-L143"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138593": {
+  "id": "CVE-2026-138593",
+  "published": "2026-12-28T02:19:17.327",
+  "modified": "2026-12-28T02:19:17.327",
+  "desc": "H323 in Pexip Infinity before 42.1 is affected by improper input validation in the signaling implementation that allows a remote attacker to trigger a software abort resulting in a denial of service.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-229"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138594": {
+  "id": "CVE-2026-138594",
+  "published": "2026-12-28T02:19:17.513",
+  "modified": "2026-12-28T02:19:17.513",
+  "desc": "Pexip Infinity 41.x through 42.x before 42.1 are affected by improper input validation in the media implementation that allows a remote attacker to trigger a software abort resulting in a denial of service.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-229"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138595": {
+  "id": "CVE-2026-138595",
+  "published": "2026-12-28T02:19:17.680",
+  "modified": "2026-12-28T02:19:17.680",
+  "desc": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation in the media implementation that allows a remote attacker to trigger out-of-bounds read, potentially leading to information disclosure.",
+  "cvss": 8.2,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138596": {
+  "id": "CVE-2026-138596",
+  "published": "2026-12-28T02:19:17.840",
+  "modified": "2026-12-28T02:19:17.840",
+  "desc": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation in the media implementation that allows a remote attacker to trigger a software abort resulting in a denial of service.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138597": {
+  "id": "CVE-2026-138597",
+  "published": "2026-12-28T02:19:17.997",
+  "modified": "2026-12-28T02:19:17.997",
+  "desc": "Pexip Infinity before 41.2, plus 42.0, is affected by improper access control that allows an administrative user with insufficient privileges to restore a backup file on a Pexip Infinity Management Node.",
+  "cvss": 8.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138598": {
+  "id": "CVE-2026-138598",
+  "published": "2026-12-28T02:19:18.157",
+  "modified": "2026-12-28T02:19:18.157",
+  "desc": "Pexip Infinity 36.x through 41.x before 41.2, plus 42.0, is affected by improper access control that allows a remote attacker to access a diagnostic snapshot on a Pexip Infinity Management Node.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138599": {
+  "id": "CVE-2026-138599",
+  "published": "2026-12-28T02:19:18.320",
+  "modified": "2026-12-28T02:19:18.320",
+  "desc": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
+  "cvss": 9.8,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-145753": {
+  "id": "CVE-2026-145753",
+  "published": "2026-12-28T02:19:18.483",
+  "modified": "2026-12-28T02:19:18.483",
+  "desc": "Pexip Infinity before 42.1 is affected by improper neutralization of input when rendering chat messages in the legacy webapp2 client, allowing another meeting participant to execute code within another participant’s browser.",
+  "cvss": 8.3,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:H",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160470": {
+  "id": "CVE-2026-160470",
+  "published": "2026-12-28T02:19:18.660",
+  "modified": "2026-12-28T02:19:18.877",
+  "desc": "A vulnerability was found in doramart DoraCMS up to 1.1.1. Affected by this vulnerability is the function fileReName of the file routes/admin.js of the component Admin File Manager. Performing a manipulation of the argument path/newPath results in path traversal. Remote exploitation of the attack is possible. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/file_move.md",
+   "https://vuldb.com/cve/CVE-2026-160470",
+   "https://vuldb.com/submit/1124417"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160471": {
+  "id": "CVE-2026-160471",
+  "published": "2026-12-28T02:19:18.910",
+  "modified": "2026-12-28T02:19:19.130",
+  "desc": "A vulnerability was determined in doramart DoraCMS up to 1.1.1. Affected by this issue is the function updateFileInfo of the file routes/admin.js of the component Admin File Manager. Executing a manipulation of the argument path can lead to path traversal. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/file_overwrite.md",
+   "https://vuldb.com/cve/CVE-2026-160471",
+   "https://vuldb.com/submit/1124421"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160472": {
+  "id": "CVE-2026-160472",
+  "published": "2026-12-28T02:19:19.163",
+  "modified": "2026-12-28T02:19:19.373",
+  "desc": "A vulnerability was identified in doramart DoraCMS 1.1.1. This affects the function updateCMSTemplate of the file routes/admin.js of the component Admin Template Upload Module. The manipulation of the argument adminId leads to path traversal. The attack is possible to be carried out remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/file_write.md",
+   "https://vuldb.com/cve/CVE-2026-160472",
+   "https://vuldb.com/submit/1124422"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160473": {
+  "id": "CVE-2026-160473",
+  "published": "2026-12-28T02:19:19.410",
+  "modified": "2026-12-28T02:19:19.620",
+  "desc": "A security flaw has been discovered in doramart DoraCMS up to 1.1.1. This vulnerability affects unknown code of the file models/db/settings.js of the component Password Reset. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-320",
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/hardcoded_key.md",
+   "https://vuldb.com/cve/CVE-2026-160473",
+   "https://vuldb.com/submit/1124423"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160650": {
+  "id": "CVE-2026-160650",
+  "published": "2026-12-28T02:19:19.657",
+  "modified": "2026-12-28T02:19:19.657",
+  "desc": "jupyter-mcp-server 0.22.1 before 2.2.6 contains a missing authorization vulnerability in the connect_to_jupyter MCP tool that lets callers repoint backend Jupyter configuration. Attackers able to invoke MCP tools can supply an attacker-controlled jupyter_url and jupyter_token to redirect notebook and code execution traffic and issue server-side requests.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/datalayer/jupyter-mcp-server/blob/v2.2.5/jupyter_mcp_server/server.py#L1706-L1745",
+   "https://github.com/datalayer/jupyter-mcp-server/blob/v2.2.5/jupyter_mcp_server/tools/connect_jupyter_tool.py#L54-L107",
+   "https://github.com/datalayer/jupyter-mcp-server/commit/1622539cbf6753d5bba2a0240b381ebb7c779838"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160651": {
+  "id": "CVE-2026-160651",
+  "published": "2026-12-28T02:19:19.840",
+  "modified": "2026-12-28T02:19:19.840",
+  "desc": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.",
+  "cvss": 10.0,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/tg123/sshpiper/blob/v1.6.3/plugin/kubernetes/skel.go#L156-L177",
+   "https://github.com/tg123/sshpiper/blob/v1.6.3/plugin/yaml/skel.go#L169-L171",
+   "https://github.com/tg123/sshpiper/blob/v1.6.3/plugin/yaml/skel.go#L50-L71"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160652": {
+  "id": "CVE-2026-160652",
+  "published": "2026-12-28T02:19:20.013",
+  "modified": "2026-12-28T02:19:20.013",
+  "desc": "drawio-mcp-server before 2.6.0 contains a cross-site WebSocket hijacking vulnerability because startWebSocketServer() omits Host and Origin header validation on port 3333. Malicious or DNS-rebound web pages can impersonate the draw.io extension to read document metadata, intercept MCP tool requests, and return forged tool replies.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1385"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/lgazo/drawio-mcp-server/blob/v2.5.0/packages/drawio-mcp-server/src/index.ts#L979-L1095",
+   "https://github.com/lgazo/drawio-mcp-server/commit/196f288f74237b82a63aace25f719c614f53b390",
+   "https://github.com/lgazo/drawio-mcp-server/releases/tag/v2.6.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160653": {
+  "id": "CVE-2026-160653",
+  "published": "2026-12-28T02:19:20.207",
+  "modified": "2026-12-28T02:19:20.207",
+  "desc": "go-libp2p 0.42.0 before 0.54.0 contains a resource limit bypass in the WebTransport listener httpHandler that releases connection scopes on failed requests without verifying ownership. Unauthenticated remote attackers can send failing requests to /.well-known/libp2p-webtransport on open QUIC connections, resetting connection limits to hold unbounded connections and exhaust node resources.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/libp2p/go-libp2p/blob/v0.53.0/p2p/transport/webtransport/listener.go#L161-L198",
+   "https://github.com/libp2p/go-libp2p/commit/46169900a6e1e91e9f16c60a7b9b016632ba2ab8",
+   "https://github.com/libp2p/go-libp2p/commit/6da202c3111986cc279ca95312ac9abe38c68254"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160654": {
+  "id": "CVE-2026-160654",
+  "published": "2026-12-28T02:19:20.380",
+  "modified": "2026-12-28T02:19:20.380",
+  "desc": "Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through the bases tool.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-94"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/aaronsb/obsidian-mcp-plugin/blob/0.13.3/src/utils/expression-evaluator.ts#L31-L58",
+   "https://github.com/aaronsb/obsidian-mcp-plugin/blob/0.13.3/src/utils/expression-evaluator.ts#L98-L104",
+   "https://github.com/aaronsb/obsidian-mcp-plugin/commit/f0eefd87d7480e0410bd28f0b2e57b6cc3cdc81d"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160655": {
+  "id": "CVE-2026-160655",
+  "published": "2026-12-28T02:19:20.563",
+  "modified": "2026-12-28T02:19:20.563",
+  "desc": "justhtml 0.20.0 before 3.24.0 contains a cross-site scripting vulnerability in to_markdown() that writes code text outside Markdown code spans or blocks without escaping. Attackers can supply crafted HTML using carriage returns in nested pre elements, block content in bold tags, or line-break-only code elements to execute script when output renders with raw HTML allowed.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EmilStenstrom/justhtml/blob/v3.23.0/src/justhtml/serializer/markdown.py#L46-L55",
+   "https://github.com/EmilStenstrom/justhtml/blob/v3.23.0/src/justhtml/serializer/markdown.py#L610-L622",
+   "https://github.com/EmilStenstrom/justhtml/commit/31d2904d900e5fa5b42673aad9ce73650f272800"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160656": {
+  "id": "CVE-2026-160656",
+  "published": "2026-12-28T02:19:20.743",
+  "modified": "2026-12-28T02:19:20.743",
+  "desc": "Dromara Warm-Flow 1.8.6 before 2.1.2 contains an expression language injection vulnerability in SpelHelper.parseExpression() that allows attackers to bypass the SpEL sandbox through a BeanFactoryResolver. Attackers who can save flow definitions via the save-json endpoint can inject SpEL into listenerPath, skipCondition or permissionFlag to invoke beans like JdbcTemplate, executing SQL or code.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-917"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitee.com/dromara/RuoYi-Vue-Plus/issues/IL31KL",
+   "https://gitee.com/sgs98/warm-flow/blob/2.1.1/warm-flow-plugin/warm-flow-plugin-modes/warm-flow-plugin-modes-sb/src/main/java/org/dromara/warm/plugin/modes/sb/helper/SpelHelper.java#L64-L86",
+   "https://gitee.com/sgs98/warm-flow/commit/0b2decee68e7753d38b101a39fb69d7d45909f9b"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160657": {
+  "id": "CVE-2026-160657",
+  "published": "2026-12-28T02:19:20.943",
+  "modified": "2026-12-28T02:19:20.943",
+  "desc": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and ProcessCommandLine values, then send one SMTP message to execute an arbitrary program as the service user.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ChangemakerStudios/Papercut-SMTP/blob/8.1.0/src/Papercut.Rules/App/Invoking/InvokeProcessRuleDispatch.cs#L51-L66",
+   "https://github.com/ChangemakerStudios/Papercut-SMTP/blob/8.1.0/src/Papercut.Service/Application/Rules/RulesController.cs#L175-L179",
+   "https://github.com/ChangemakerStudios/Papercut-SMTP/blob/8.1.0/src/Papercut.Service/Application/Rules/RulesController.cs#L34-L48"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160658": {
+  "id": "CVE-2026-160658",
+  "published": "2026-12-28T02:19:21.123",
+  "modified": "2026-12-28T02:19:21.123",
+  "desc": "PegaProx before 1.6.0 contains an authorization bypass vulnerability in update_vm_config_api() and the cdrom route that allows authenticated users to access foreign guest disks by naming other guests' volumes in drive values. Attackers with vm.config on one guest can attach, import-from, mount, or load as CD-ROM another tenant's disk volume to read and modify that guest's disk.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/PegaProx/project-pegaprox/blob/v1.5.1/pegaprox/api/vms.py#L6546-L6612",
+   "https://github.com/PegaProx/project-pegaprox/commit/6c37b0cfc320c1d6ef52eb5ee6c5bb8f2abc4a3d",
+   "https://github.com/PegaProx/project-pegaprox/releases/tag/v1.6.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160659": {
+  "id": "CVE-2026-160659",
+  "published": "2026-12-28T02:19:21.300",
+  "modified": "2026-12-28T02:19:21.467",
+  "desc": "RustFS 1.0.5 before 1.1.0-preview.1 contains a stored cross-site scripting vulnerability in the Console PDF preview caused by a time-of-check time-of-use race between the ContentType check and the unsandboxed iframe load. Authenticated attackers with object write access can replace a previewed PDF object with active HTML after the type check, executing script in the Console session of users opening the preview.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-367"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/rustfs/console/blob/v0.1.47/components/object/pdf-viewer.tsx#L39-L56",
+   "https://github.com/rustfs/console/blob/v0.1.47/components/object/preview-modal.tsx#L116-L127",
+   "https://github.com/rustfs/console/commit/da1f9407496444694bbe527029b1540d955e4ea4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160660": {
+  "id": "CVE-2026-160660",
+  "published": "2026-12-28T02:19:21.507",
+  "modified": "2026-12-28T02:19:21.507",
+  "desc": "Etherpad before 3.3.22 on Windows contains a path traversal vulnerability in sanitizeRoot() that allows unauthenticated attackers to read files by supplying drive-relative pathnames that bypass absolute path and '..' checks. Attackers can send encoded drive-relative paths to the /static/ handler, which minify() resolves outside the install directory, to read arbitrary files including settings.json.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ether/etherpad/blob/v3.3.21/src/node/utils/Minify.ts#L147-L149",
+   "https://github.com/ether/etherpad/blob/v3.3.21/src/node/utils/Minify.ts#L253",
+   "https://github.com/ether/etherpad/blob/v3.3.21/src/node/utils/Minify.ts#L320"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160661": {
+  "id": "CVE-2026-160661",
+  "published": "2026-12-28T02:19:21.767",
+  "modified": "2026-12-28T02:19:21.767",
+  "desc": "TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the email_self_asserted backfill migration skips admin-created accounts, letting the OIDC login guard link SSO identities by email. Authenticated members who changed their email to a colleague's before upgrading can capture the colleague's next SSO login, read their data, and potentially gain admin privileges.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/liketrek/TREK/blob/v5.1.4/server/src/db/migrations/Migration20200101042800_an_email_the_account_typed_in_itself.ts#L51-L78",
+   "https://github.com/liketrek/TREK/commit/8fc9fe7945b7e3b8bf8d991893777d16ee21da60",
+   "https://github.com/liketrek/TREK/releases/tag/v5.2.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160662": {
+  "id": "CVE-2026-160662",
+  "published": "2026-12-28T02:19:22.003",
+  "modified": "2026-12-28T02:19:22.003",
+  "desc": "Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding shell metacharacters in repository names. Attackers who can name a Bitbucket Server project or Azure DevOps repository can run commands via sh -c as the Atlantis process, steal credentials, and forge allowlist output to bypass apply policy.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/runatlantis/atlantis/blob/v0.49.0/server/core/runtime/external_team_allowlist_runner.go#L23-L25",
+   "https://github.com/runatlantis/atlantis/blob/v0.49.0/server/events/external_team_allowlist_checker.go#L49-L60",
+   "https://github.com/runatlantis/atlantis/commit/1a3138a9611718d02a319909dbe0b7515ecc123a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160663": {
+  "id": "CVE-2026-160663",
+  "published": "2026-12-28T02:19:22.190",
+  "modified": "2026-12-28T02:19:22.190",
+  "desc": "Magic before 24.5.19 contains a path traversal vulnerability in the HTTP client slots that allows authenticated users to reach unauthorized upstream API operations by injecting dot segments into path parameters. Attackers can send values like ../admin/customers to imported OpenAPI endpoints, making the server call other upstream operations with the configured API key to read, change, or delete data.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/backend/files/system/openapi/utils/generate-endpoint.hl#L604-L636",
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda.http/magic.lambda.http/services/MagicHttp.cs#L303-L330",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160664": {
+  "id": "CVE-2026-160664",
+  "published": "2026-12-28T02:19:22.380",
+  "modified": "2026-12-28T02:19:22.380",
+  "desc": "Magic before 24.5.19 contains a missing authorization vulnerability in the magic.ai.chat slot that allows unauthenticated attackers to access other users' questionnaire answers by supplying their user_id. Attackers can start a chat through the POST /magic/system/openai/chat endpoint with a known username and ask the chatbot to repeat stored e-mail addresses, names, or telephone numbers.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/backend/files/system/openai/chat.post.hl#L7-L33",
+   "https://github.com/polterguy/magic/blob/v24.5.17/backend/files/system/openai/magic.startup/magic.ai.chat.hl#L90-L118",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160665": {
+  "id": "CVE-2026-160665",
+  "published": "2026-12-28T02:19:22.580",
+  "modified": "2026-12-28T02:19:22.580",
+  "desc": "Magic before 24.5.19 contains an uncontrolled recursion vulnerability in Node.Clone() that allows unauthenticated attackers to crash the backend by cloning a node whose value is itself. Attackers can submit a short Hyperlambda program using [reference] and [set-value] to sandbox endpoints, triggering an uncatchable stack overflow that terminates the Magic process.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-674"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda/magic.lambda/source/Reference.cs#L36-L43",
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.node/magic.node/Node.cs#L330-L337",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160666": {
+  "id": "CVE-2026-160666",
+  "published": "2026-12-28T02:19:22.810",
+  "modified": "2026-12-28T02:19:22.810",
+  "desc": "Magic before 24.5.19 contains an insufficient session expiration vulnerability in the refresh-ticket endpoint that allows users to renew tokens without database validation. Attackers with revoked roles, deleted accounts, or password-reset tokens can repeatedly renew unexpired JWTs to retain privileges, including root, indefinitely.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-613"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/backend/files/system/auth/refresh-ticket.get.hl",
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda.auth/magic.lambda.auth/RefreshTicket.cs#L48-L68",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160667": {
+  "id": "CVE-2026-160667",
+  "published": "2026-12-28T02:19:23.000",
+  "modified": "2026-12-28T02:19:23.000",
+  "desc": "Magic before 24.5.19 contains an insufficiently protected credentials vulnerability in the mail plugin helpers that allows sandboxed users to leak configured mail credentials via empty server override fields. Users permitted mail.smtp.send or mail.pop3.fetch can supply a [server] override with an attacker-controlled host and empty username and password nodes, causing authentication to the attacker's server with configured SMTP or POP3 credentials.",
+  "cvss": 8.3,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-522"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda.mail/magic.lambda.mail/helpers/Utilities.cs#L48-L79",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a",
+   "https://github.com/polterguy/magic/pull/520"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160668": {
+  "id": "CVE-2026-160668",
+  "published": "2026-12-28T02:19:23.173",
+  "modified": "2026-12-28T02:19:23.173",
+  "desc": "Magic before 24.5.19 contains a memory allocation with excessive size value vulnerability in the [format] slot that allows unauthenticated attackers to exhaust memory by supplying unbounded format width or precision. Attackers can submit a short program with patterns like {0:D150000000} to sandbox endpoints, causing gigabyte allocations that crash the Magic backend.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-789"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda/magic.lambda/change/Format.cs#L35-L45",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a",
+   "https://github.com/polterguy/magic/pull/520"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160669": {
+  "id": "CVE-2026-160669",
+  "published": "2026-12-28T02:19:23.353",
+  "modified": "2026-12-28T02:19:23.353",
+  "desc": "Magic before 24.5.19 contains an inefficient algorithmic complexity vulnerability in the [html2lambda] and [html2markdown] slots that allows unauthenticated attackers to exhaust CPU by submitting deeply nested HTML. Attackers can send a short program to sandbox endpoints that builds tens of thousands of nested tags parsed by HtmlDocument.LoadHtml() before HtmlDepth.Ensure() runs, keeping cores busy beyond the endpoint timeout.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-407"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda.html/magic.lambda.html/slots/Html2Lambda.cs#L38-L44",
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda.html/magic.lambda.html/slots/Html2Markdown.cs#L47-L52",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160670": {
+  "id": "CVE-2026-160670",
+  "published": "2026-12-28T02:19:23.533",
+  "modified": "2026-12-28T02:19:23.533",
+  "desc": "Magic before 24.5.19 allows sandboxed Hyperlambda to set a cookie named ticket through the response.cookies.set slot, which the JWT bearer setup uses in place of the Authorization header. Remote attackers can host a page posting a form to a public sandbox endpoint, planting an invalid long-lived ticket cookie that locks administrators out of the dashboard.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-565"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.endpoint/magic.endpoint/magic.endpoint.services/slots/cookies/SetCookie.cs#L34-L45",
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.library/magic.library/Initializer.cs#L370-L379",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160671": {
+  "id": "CVE-2026-160671",
+  "published": "2026-12-28T02:19:23.710",
+  "modified": "2026-12-28T02:19:23.710",
+  "desc": "Magic before 24.5.19 contains an observable timing discrepancy vulnerability that allows unauthenticated attackers to enumerate usernames by measuring authentication and password reset response times. Attackers can time requests to GET /magic/system/auth/authenticate or send-reset-password-link, since bcrypt verification and reset mail only occur for existing users, revealing valid accounts.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-208"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/backend/files/system/auth/magic.startup/magic.auth.authenticate.hl#L21-L37",
+   "https://github.com/polterguy/magic/blob/v24.5.17/backend/files/system/auth/send-reset-password-link.post.hl#L133-L144",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160672": {
+  "id": "CVE-2026-160672",
+  "published": "2026-12-28T02:19:23.897",
+  "modified": "2026-12-28T02:19:23.897",
+  "desc": "Magic before 24.5.19 contains a credential disclosure vulnerability that allows sandboxed Hyperlambda to set arbitrary response headers through the response.headers.set slot in SetHeader.cs. Remote attackers can post a form to a public sandbox endpoint to plant Report-To and NEL policies in an administrator's Chromium-based browser. The browser then reports later request URLs to the attacker, exposing the administrator's username and password from the /magic/system/auth/authenticate query string.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-184"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/frontend/src/shared/api/index.ts#L170-L178",
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.endpoint/magic.endpoint/magic.endpoint.services/slots/headers/SetHeader.cs#L28-L35",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160673": {
+  "id": "CVE-2026-160673",
+  "published": "2026-12-28T02:19:24.080",
+  "modified": "2026-12-28T02:19:24.080",
+  "desc": "Magic through 24.5.19 contains a cross-site scripting vulnerability in the dashboard because oidcAuthorizeUrl() in oidc.ts builds sign-in addresses from OpenID provider URLs without scheme validation. Attackers can lure administrators to a ?backend= link pointing to a malicious backend returning a javascript: provider URL, running script that reads stored backend tokens.",
+  "cvss": 8.4,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/frontend/src/app/lib/oidc.ts#L66-L92",
+   "https://github.com/polterguy/magic/blob/v24.5.17/frontend/src/app/pages/auth/Login.tsx#L204",
+   "https://github.com/polterguy/magic/pull/522"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160674": {
+  "id": "CVE-2026-160674",
+  "published": "2026-12-28T02:19:24.260",
+  "modified": "2026-12-28T02:19:24.260",
+  "desc": "The Magic Cloud OAuth module before 1.0.1 contains a cross-site scripting and open redirect vulnerability in authorize.get.hl that serves the consent page without validating redirect_uri when client_id is absent. Attackers can send a link with a javascript: redirect_uri so a victim clicking Deny runs script in the Magic server origin or is redirected to attacker sites.",
+  "cvss": 8.4,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/oauth/blob/ce1dbeefaead62d4aa5212bad040abfadccc10c6/authorize.get.hl#L189-L191",
+   "https://github.com/polterguy/oauth/blob/ce1dbeefaead62d4aa5212bad040abfadccc10c6/authorize.get.hl#L25-L35",
+   "https://github.com/polterguy/oauth/commit/e5e09bb13a3e9362d606b46868d10538c863e324"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160675": {
+  "id": "CVE-2026-160675",
+  "published": "2026-12-28T02:19:24.430",
+  "modified": "2026-12-28T02:19:24.430",
+  "desc": "Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification. Attackers can register as root through a self-registration flow issuing server-signed tokens, then call PUT /magic/system/auth/change-password to take over the real root account.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-620"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/backend/files/system/auth/magic.startup/magic.auth.change-password.hl#L17-L46",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a",
+   "https://github.com/polterguy/magic/pull/520"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160676": {
+  "id": "CVE-2026-160676",
+  "published": "2026-12-28T02:19:24.613",
+  "modified": "2026-12-28T02:19:24.613",
+  "desc": "The Magic Cloud MCP module before 1.0.1 contains a missing authorization vulnerability in tools.hl that allows authenticated users to bypass interceptor.hl role checks by executing endpoint files directly. Attackers can list and invoke endpoints under magic/modules/ that interceptors restrict to other roles, reading or modifying the protected data.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/mcp/blob/2644779742bac798ec678356a30e9fa85dc3245f/tools.hl#L93-L135",
+   "https://github.com/polterguy/mcp/commit/182566ed38f636f085d61d168771dbc56a3239db",
+   "https://github.com/polterguy/mcp/pull/6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160677": {
+  "id": "CVE-2026-160677",
+  "published": "2026-12-28T02:19:24.810",
+  "modified": "2026-12-28T02:19:24.810",
+  "desc": "Magic before 24.5.19 contains an uncontrolled recursion vulnerability in the [apply] slot, where Transform() in Apply.cs recurses into template children without any depth limit. Unauthenticated attackers can send an [apply] argument containing its own placeholder to public sandbox endpoints, causing endless expansion and a stack overflow that crashes the server.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-674"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda/magic.lambda/misc/Apply.cs#L56-L86",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a",
+   "https://github.com/polterguy/magic/pull/520"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160678": {
+  "id": "CVE-2026-160678",
+  "published": "2026-12-28T02:19:25.217",
+  "modified": "2026-12-28T02:19:25.217",
+  "desc": "Magic before 24.5.19 contains an uncontrolled recursion vulnerability in the [or] and [and] slots that allows unauthenticated attackers to crash the server by bypassing execution depth limits. Attackers can submit a short Hyperlambda program to public sandbox endpoints that copies tens of thousands of nested nodes, causing a stack overflow that terminates the process.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-674"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda/magic.lambda/logical/Common.cs#L23-L35",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a",
+   "https://github.com/polterguy/magic/pull/520"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160679": {
+  "id": "CVE-2026-160679",
+  "published": "2026-12-28T02:19:25.397",
+  "modified": "2026-12-28T02:19:25.397",
+  "desc": "Magic before 24.5.19 contains an uncontrolled recursion vulnerability in lambda expression evaluation that allows unauthenticated attackers to crash the server by chaining unlimited iterators. Attackers can submit a short Hyperlambda program to public sandbox endpoints that builds expressions with hundreds of thousands of iterators, causing a stack overflow that terminates the process.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-674"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.node/magic.node.extensions/Expression.cs#L156-L176",
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.node/magic.node.extensions/Expression.cs#L260-L304",
+   "https://github.com/polterguy/magic/blob/v24.5.19/backend/files/misc/changelog.md"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160680": {
+  "id": "CVE-2026-160680",
+  "published": "2026-12-28T02:19:25.570",
+  "modified": "2026-12-28T02:19:25.570",
+  "desc": "Magic before 24.5.19 contains an infinite loop vulnerability in the [validators.default] slot that allows unauthenticated attackers to exhaust server processors by targeting a ** descendants expression. Attackers can send requests to public dashboard-generated sandbox endpoints so added default nodes are re-enumerated endlessly, consuming all processors until the server restarts.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda.validators/magic.lambda.validators/validators/ValidateDefault.cs#L34-L44",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a",
+   "https://github.com/polterguy/magic/pull/520"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160681": {
+  "id": "CVE-2026-160681",
+  "published": "2026-12-28T02:19:25.753",
+  "modified": "2026-12-28T02:19:25.753",
+  "desc": "Magic before 24.5.19 contains an inefficient algorithmic complexity vulnerability in the ** and ! expression iterators, where AllDescendants() in Iterator.cs returns duplicate descendants. Unauthenticated attackers can submit short Hyperlambda expressions chaining several ** iterators to public sandbox endpoints, causing exponential CPU consumption that makes the server unresponsive.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-407"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.node/magic.node.extensions/Iterator.cs#L340-L368",
+   "https://github.com/polterguy/magic/blob/v24.5.19/backend/files/misc/changelog.md",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160682": {
+  "id": "CVE-2026-160682",
+  "published": "2026-12-28T02:19:25.943",
+  "modified": "2026-12-28T02:19:25.943",
+  "desc": "Magic before 24.5.19 contains an allocation of resources without limits vulnerability in the JSON request handler in RequestHandlers.cs that parses entire request bodies before authentication. Unauthenticated attackers can send POST requests with large JSON arrays of small values to any dynamic endpoint, exhausting memory and making the server unavailable.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.endpoint/magic.endpoint/magic.endpoint.controller/utilities/RequestHandlers.cs#L39-L61",
+   "https://github.com/polterguy/magic/blob/v24.5.19/backend/files/misc/changelog.md",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160683": {
+  "id": "CVE-2026-160683",
+  "published": "2026-12-28T02:19:26.113",
+  "modified": "2026-12-28T02:19:26.113",
+  "desc": "Magic before 24.5.19 contains an information disclosure vulnerability in the [whitelist] slot that allows unauthenticated attackers to escape sandbox restrictions by returning unconverted expression values. Attackers can return an expression from code run in a public sandbox endpoint, which SignalAsync() in Whitelist.cs passes to unsandboxed code, exposing surrounding endpoint lambda nodes.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-200"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda/magic.lambda/eval/Whitelist.cs#L75-L85",
+   "https://github.com/polterguy/magic/blob/v24.5.19/backend/files/misc/changelog.md",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160684": {
+  "id": "CVE-2026-160684",
+  "published": "2026-12-28T02:19:26.290",
+  "modified": "2026-12-28T02:19:26.290",
+  "desc": "Magic before 24.5.19 contains an infinite loop vulnerability in the [yield] slot that allows unauthenticated attackers to exhaust resources by supplying self-referencing expressions. Attackers can return a [yield] node whose expression points at a list containing itself through public sandbox endpoints, causing ReturnNodes.cs to consume CPU and memory endlessly.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda.slots/magic.lambda.slots/ReturnNodes.cs#L49-L76",
+   "https://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.node/magic.node.extensions/Expression.cs#L222-L250",
+   "https://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-118872": {
+  "id": "CVE-2026-118872",
+  "published": "2026-12-28T03:18:02.453",
+  "modified": "2026-12-28T03:18:02.453",
+  "desc": "An improper access control vulnerability exists in the Third-Party Proxy Service Module of the ZTE Z80 Ultra App Center. Successful exploitation may compromise integrity.",
+  "cvss": 2.0,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/1469033113511344507"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138588": {
+  "id": "CVE-2026-138588",
+  "published": "2026-12-28T03:18:02.643",
+  "modified": "2026-12-28T03:18:02.643",
+  "desc": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation (for an internal service) that allows a local attacker to execute code as a privileged user on a Pexip Infinity Conferencing Node.",
+  "cvss": 7.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-77"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138589": {
+  "id": "CVE-2026-138589",
+  "published": "2026-12-28T03:18:02.803",
+  "modified": "2026-12-28T03:18:02.803",
+  "desc": "Pexip Infinity before 42.1 is affected by improper input validation in the signaling implementation that allows a remote attacker to trigger a software abort, resulting in a denial of service.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-1286"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-138592": {
+  "id": "CVE-2026-138592",
+  "published": "2026-12-28T03:18:02.973",
+  "modified": "2026-12-28T03:18:02.973",
+  "desc": "SIP in Pexip Infinity before 42.1 is affected by improper input validation in the signaling implementation that allows a remote attacker to trigger a software abort resulting in a denial of service.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-1287"
+  ],
+  "products": [],
+  "refs": [
+   "https://docs.pexip.com/admin/security_bulletins.htm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160487": {
+  "id": "CVE-2026-160487",
+  "published": "2026-12-28T03:18:03.160",
+  "modified": "2026-12-28T03:18:03.417",
+  "desc": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. TRENDnet confirmed that the TEW-632BRP has been EOL since 2012 and that there is no way for them to check whether the vulnerability exists or any method for them to patch it, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/limou89/vul/blob/main/TRENDnet_TEW-632BRP_HNAP1_Authentication_Bypass.md",
+   "https://vuldb.com/cve/CVE-2026-160487",
+   "https://vuldb.com/submit/1124761"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160488": {
+  "id": "CVE-2026-160488",
+  "published": "2026-12-28T03:18:03.457",
+  "modified": "2026-12-28T03:18:03.727",
+  "desc": "A vulnerability was detected in EasySoft ZenTao PMS up to 22.7. The affected element is the function checkPriv of the file module/file/model.php of the component File Module. Performing a manipulation of the argument fileID results in missing authorization. The attack can be initiated remotely. Upgrading to version 23.0 is sufficient to fix this issue. Upgrading the affected component is advised.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/easysoft/zentaopms/releases/tag/zentaopms_23.0_20261214",
+   "https://github.com/ruchuan-CC/zentao-pms-advisories/blob/main/ZTA-2026-001-file-read-acl-bypass.md",
+   "https://vuldb.com/cve/CVE-2026-160488"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160489": {
+  "id": "CVE-2026-160489",
+  "published": "2026-12-28T03:18:03.757",
+  "modified": "2026-12-28T03:18:03.977",
+  "desc": "A flaw has been found in EasySoft ZenTao PMS up to 22.7. The impacted element is the function unbindWhitelist of the file module/personnel/control.php of the component Personnel Module. Executing a manipulation of the argument ID can lead to missing authorization. The attack can be launched remotely. Upgrading to version 23.0 is sufficient to resolve this issue. This patch is called 03b415f8bb3c58dd65dcf01b0cb439e861eda2a8. It is advisable to upgrade the affected component.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/easysoft/zentaopms/commit/03b415f8bb3c58dd65dcf01b0cb439e861eda2a8",
+   "https://github.com/easysoft/zentaopms/releases/tag/zentaopms_23.0_20261214",
+   "https://github.com/ruchuan-CC/zentao-pms-advisories/blob/main/ZTA-2026-002-unbindwhitelist-idor.md"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160490": {
+  "id": "CVE-2026-160490",
+  "published": "2026-12-28T03:18:04.007",
+  "modified": "2026-12-28T03:18:04.250",
+  "desc": "A vulnerability has been found in EasySoft ZenTao PMS up to 22.7. This affects the function downloadArtifact of the file module/artifact/control.php of the component Artifact Module. The manipulation of the argument assetID leads to missing authorization. The attack may be initiated remotely. Upgrading to version 23.0 mitigates this issue. The identifier of the patch is 07766fb7504cfe54742a600323fdb10b7deb5a92. You should upgrade the affected component.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/easysoft/zentaopms/commit/07766fb7504cfe54742a600323fdb10b7deb5a92",
+   "https://github.com/easysoft/zentaopms/releases/tag/zentaopms_23.0_20261214",
+   "https://github.com/ruchuan-CC/zentao-pms-advisories/blob/main/ZTA-2026-005-artifact-download-idor.md"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-158844": {
+  "id": "CVE-2026-158844",
+  "published": "2026-12-28T04:18:01.063",
+  "modified": "2026-12-28T04:18:01.893",
+  "desc": "A missing authorization vulnerability exists in GROWI. If this vulnerability is exploited, a user with a valid login session on the affected product may be able to remove the restrictions set by an administrator on the user's own account. As a result, the user may view or edit pages restricted by the administrator.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/growilabs/growi/security/advisories/GHSA-fv4h-6phg-fmv2",
+   "https://growi.co.jp/news/54/",
+   "https://jvn.jp/en/vu/JVNVU91629745/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160491": {
+  "id": "CVE-2026-160491",
+  "published": "2026-12-28T04:18:01.933",
+  "modified": "2026-12-28T04:18:02.210",
+  "desc": "A vulnerability was found in eitchtee WYGIWYH up to 0.26.1. This impacts an unknown function of the file app/apps/transactions/views/installment_plans.py. The manipulation results in missing authorization. The attack may be launched remotely. The exploit has been made public and could be used. Upgrading to version 0.27.0 will fix this issue. The patch is identified as bdda13343e29ef4f6882a8ce9568dab7747c51f8. The affected component should be upgraded.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/carfeii/oss/blob/main/WYGIWYH.md",
+   "https://github.com/eitchtee/WYGIWYH/",
+   "https://github.com/eitchtee/WYGIWYH/commit/bdda13343e29ef4f6882a8ce9568dab7747c51f8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160492": {
+  "id": "CVE-2026-160492",
+  "published": "2026-12-28T04:18:02.247",
+  "modified": "2026-12-28T04:18:02.537",
+  "desc": "A vulnerability was determined in ikhsan3adi absensi-karyawan-gps-barcode up to 67c69769bc4f9fc399a3f8ddd09e1edcca1694d0. Affected is the function show of the file app/Livewire/Traits/AttendanceDetailTrait.php of the component Attendance History Handler. This manipulation of the argument attendanceId causes authorization bypass. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. Patch name: ceba746ab55fb45bec001871cda95d41c85d2873. Applying a patch is the recommended action to fix this issue.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-285",
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/carfeii/oss/blob/main/absensi-karyawan-gps-barcode.md",
+   "https://github.com/ikhsan3adi/absensi-karyawan-gps-barcode/",
+   "https://github.com/ikhsan3adi/absensi-karyawan-gps-barcode/commit/ceba746ab55fb45bec001871cda95d41c85d2873"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160493": {
+  "id": "CVE-2026-160493",
+  "published": "2026-12-28T04:18:02.580",
+  "modified": "2026-12-28T04:18:02.823",
+  "desc": "A vulnerability was identified in EricLBuehler mistral.rs up to 0.8.4. Affected by this vulnerability is the function url.scheme of the file mistralrs-server-core/src/util.rs of the component PNG File Handler. Such manipulation leads to resource consumption. The attack can be executed remotely. Upgrading to version 0.8.18 addresses this issue. The name of the patch is 74793379649febc758b6a0d4b71aa6aeabc80f9c. Upgrading the affected component is recommended.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-400",
+   "CWE-404"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EricLBuehler/mistral.rs/",
+   "https://github.com/EricLBuehler/mistral.rs/commit/74793379649febc758b6a0d4b71aa6aeabc80f9c",
+   "https://github.com/EricLBuehler/mistral.rs/pull/2263"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160494": {
+  "id": "CVE-2026-160494",
+  "published": "2026-12-28T04:18:02.870",
+  "modified": "2026-12-28T04:18:03.103",
+  "desc": "A security flaw has been discovered in EricLBuehler mistral.rs up to 0.8.17. Affected by this issue is the function parse_image_url of the file mistralrs-server-core/src/util.rs of the component Media Loader. Performing a manipulation of the argument reaches results in server-side request forgery. The attack is possible to be carried out remotely. Upgrading to version 0.8.18 can resolve this issue. The patch is named 74793379649febc758b6a0d4b71aa6aeabc80f9c. It is recommended to upgrade the affected component.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EricLBuehler/mistral.rs/",
+   "https://github.com/EricLBuehler/mistral.rs/commit/74793379649febc758b6a0d4b71aa6aeabc80f9c",
+   "https://github.com/EricLBuehler/mistral.rs/pull/2263"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160687": {
+  "id": "CVE-2026-160687",
+  "published": "2026-12-28T04:18:03.140",
+  "modified": "2026-12-28T04:18:03.140",
+  "desc": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.4 does not effectively rate-limit the POST /v1/login/github/poll endpoint. The last poll time is recorded inside a database transaction that is rolled back whenever GitHub responds with authorization_pending or slow_down, the interval check and update are not atomic, and slow_down responses are ignored. A remote unauthenticated attacker can poll a login attempt without throttling, causing the server to send unthrottled OAuth token requests to GitHub and exhaust the GitHub rate limit shared by all logins, which blocks authentication for all users for up to an hour and can be repeated.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-799"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/geode-sdk/server/commit/0e8ef6d6589f99a95764d8c270f8f9a5b04fb152",
+   "https://github.com/geode-sdk/server/pull/105",
+   "https://github.com/geode-sdk/server/releases/tag/v0.61.4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160688": {
+  "id": "CVE-2026-160688",
+  "published": "2026-12-28T04:18:03.360",
+  "modified": "2026-12-28T04:18:03.360",
+  "desc": "Geode Server (geode-sdk/server) 0.56.0 before 0.61.4 re-downloads mod files from their original download URLs during the startup S3 migration and uploads them to storage without the hash and archive validation performed on other paths. Any latest approved version without a managed download link, which can be caused by a failed earlier S3 upload, as those failures are silently ignored, is migrated this way. An authenticated mod developer who controls the download URL of such a version, for example through a redirect, can change the file's contents after approval and cause the server to publish an unreviewed, modified file as the official managed download. Combined with a separate vulnerability, this can expose locally available resources.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-354"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/geode-sdk/server/commit/a06a93d8d81aa14aae110ee82e99925c28e1e705",
+   "https://github.com/geode-sdk/server/pull/105",
+   "https://github.com/geode-sdk/server/releases/tag/v0.61.4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160689": {
+  "id": "CVE-2026-160689",
+  "published": "2026-12-28T04:18:03.590",
+  "modified": "2026-12-28T04:18:03.590",
+  "desc": "Geode Server (geode-sdk/server) 0.57.0 before 0.61.4 applies its server-side request forgery (SSRF) destination filter only during DNS resolution, so it is not applied to IP-literal URLs, to redirects to IP-literal targets, or to any request when an outbound proxy is configured. The filter also does not block 6to4, NAT64, IPv4-compatible IPv6, Teredo, or 0.0.0.0/8 addresses. An authenticated attacker who can submit mod download URLs can make the server send GET requests to internal network destinations, and can use differing error responses to determine whether those requests succeeded.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/geode-sdk/server/commit/ece065350aea65589666511b63a62566d984287f",
+   "https://github.com/geode-sdk/server/pull/105",
+   "https://github.com/geode-sdk/server/releases/tag/v0.61.4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160690": {
+  "id": "CVE-2026-160690",
+  "published": "2026-12-28T04:18:03.797",
+  "modified": "2026-12-28T04:18:03.797",
+  "desc": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote attacker who obtains any valid GitHub access token for a victim's account, including a token with no scopes (for example, by getting the victim to authorize an attacker-controlled OAuth application), can exchange it for a Geode authentication token and take over the victim's Geode account, including verified developer, index staff, or administrator accounts that can publish or approve mod and loader updates.",
+  "cvss": 9.4,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-346"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/geode-sdk/server/commit/7aa519a482b10e24edfa527dfe6421fa03f30b56",
+   "https://github.com/geode-sdk/server/releases/tag/v0.61.2",
+   "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/01-github-token-audience.md"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160691": {
+  "id": "CVE-2026-160691",
+  "published": "2026-12-28T04:18:04.037",
+  "modified": "2026-12-28T04:18:04.037",
+  "desc": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint cannot determine a user from the submitted token. A remote attacker who can run a GitHub Actions workflow in any repository owned by the victim (for example, as a collaborator or as a contributor whose pull requests trigger workflows), or who obtains a leaked token for such a repository, can exchange the token for a Geode authentication token and take over the repository owner's Geode account. For repositories owned by an organization, the attacker gains access to the organization's Geode account, which is created if it does not exist.",
+  "cvss": 9.5,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1390"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/geode-sdk/server/commit/7aa519a482b10e24edfa527dfe6421fa03f30b56",
+   "https://github.com/geode-sdk/server/releases/tag/v0.61.2",
+   "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/02-repo-token-owner-fallback.md"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160692": {
+  "id": "CVE-2026-160692",
+  "published": "2026-12-28T04:18:04.263",
+  "modified": "2026-12-28T04:18:04.263",
+  "desc": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with the same IP address. A remote attacker who shares a public IP address with a victim (for example, behind CGNAT, a VPN, or a campus or corporate network), or who spoofs the victim's IP address, can obtain the victim's login attempt identifier and poll POST /v1/login/github/poll to receive the victim's Geode session once the victim completes GitHub authorization, resulting in account takeover.",
+  "cvss": 9.0,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-291"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/geode-sdk/server/commit/6b04c513423715e5c66a3c15ca663435fa923efa",
+   "https://github.com/geode-sdk/server/releases/tag/v0.61.3",
+   "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/03-ip-bound-login-attempts.md"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160693": {
+  "id": "CVE-2026-160693",
+  "published": "2026-12-28T04:18:04.500",
+  "modified": "2026-12-28T04:18:04.500",
+  "desc": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.4 determines the client IP address from the client-controlled Forwarded and X-Forwarded-For request headers, via actix-web's ConnectionInfo::realip_remote_addr, in the mod version download (/v1/mods/{id}/version/{version}/download), GitHub device-flow login (POST /v1/login/github), and login polling (POST /v1/login/github/poll) endpoints. A remote unauthenticated attacker can spoof their IP address to inflate mod download counts, or to bypass the IP binding of GitHub device-flow login attempts and hijack another user's login when combined with a separate vulnerability. Deployments that expose the server directly, or behind a reverse proxy that forwards these headers (including the provided example nginx configuration), are affected.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-348"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/geode-sdk/server/commit/d093442013a91c50767fa3af9290bad6e3259d2d",
+   "https://github.com/geode-sdk/server/pull/106",
+   "https://github.com/geode-sdk/server/releases/tag/v0.61.4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-86559": {
+  "id": "CVE-2026-86559",
+  "published": "2026-12-28T04:18:04.737",
+  "modified": "2026-12-28T04:18:04.737",
+  "desc": "The ZTE ZXSCP 1.0 product contains an unauthenticated interface, enabling attackers to spoof certain camera models to access the system.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/253061713738878987"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-103637": {
+  "id": "CVE-2026-103637",
+  "published": "2026-12-28T05:19:34.067",
+  "modified": "2026-12-28T05:19:34.067",
+  "desc": "Server-Side request forgery (SSRF) vulnerability in JiranSoft CrossEditor4 allows Server Side Request Forgery.\n\nThis issue affects CrossEditor4: from 4.0.0.01 through 4.6.1.06.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.namoeditor.co.kr/crosseditor-summary"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-103638": {
+  "id": "CVE-2026-103638",
+  "published": "2026-12-28T05:19:35.983",
+  "modified": "2026-12-28T05:19:35.983",
+  "desc": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in JiranSoft CrossEditor4 allows Stored XSS.\n\nThis issue affects CrossEditor4: from 4.0.0.01 through 4.6.1.06.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.namoeditor.co.kr/crosseditor-summary"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-109840": {
+  "id": "CVE-2026-109840",
+  "published": "2026-12-28T05:19:36.290",
+  "modified": "2026-12-28T05:19:36.290",
+  "desc": "Improper restriction of XML external entity reference vulnerability in JiranSoft CrossEditor4 allows Serialized Data External Linking.\n\nThis issue affects CrossEditor4: from 4.0.0.01 through 4.6.1.06.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-611"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.namoeditor.co.kr/crosseditor-summary"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-130505": {
+  "id": "CVE-2026-130505",
+  "published": "2026-12-28T05:19:36.427",
+  "modified": "2026-12-28T05:19:36.427",
+  "desc": "Rejected reason: This candidate was withdrawn. Upstream virglrenderer maintainers clarified that the reported out-of-bounds access in the Venus VK_EXT_host_image_copy code path is not considered a vulnerability under Venus security design: the Venus vkr render worker process is unprivileged and isolated from the hypervisor process, and is designed to run unvalidated Vulkan. Production Venus deployments use out-of-process rendering (OOPR) with process isolation. See https://gitlab.freedesktop.org/virgl/virglrenderer/-/work_items/717",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137692": {
+  "id": "CVE-2026-137692",
+  "published": "2026-12-28T05:19:36.640",
+  "modified": "2026-12-28T05:19:36.640",
+  "desc": "TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in an error handler. If a user connects to a malicious server, Tera Term may crash, or arbitrary code may be executed.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-191"
+  ],
+  "products": [],
+  "refs": [
+   "https://jvn.jp/en/jp/JVN95360045/",
+   "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137693": {
+  "id": "CVE-2026-137693",
+  "published": "2026-12-28T05:19:36.907",
+  "modified": "2026-12-28T05:19:36.907",
+  "desc": "Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain an out-of-bounds write vulnerability. If a user connects to a malicious server, the affected product may crash, or arbitrary code may be executed.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://jvn.jp/en/jp/JVN95360045/",
+   "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137694": {
+  "id": "CVE-2026-137694",
+  "published": "2026-12-28T05:19:37.090",
+  "modified": "2026-12-28T05:19:37.090",
+  "desc": "TTProxy provided by TeraTerm Project contains an off-by-one error vulnerability. If a user connects to a malicious server, Tera Term may behave unexpectedly or crash.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-193"
+  ],
+  "products": [],
+  "refs": [
+   "https://jvn.jp/en/jp/JVN95360045/",
+   "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137695": {
+  "id": "CVE-2026-137695",
+  "published": "2026-12-28T05:19:37.280",
+  "modified": "2026-12-28T05:19:37.280",
+  "desc": "TTSSH2 provided by TeraTerm Project contains an integer overflow vulnerability. If a user connects to a malicious server, Tera Term may behave unexpectedly or crash.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://jvn.jp/en/jp/JVN95360045/",
+   "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137696": {
+  "id": "CVE-2026-137696",
+  "published": "2026-12-28T05:19:37.463",
+  "modified": "2026-12-28T05:19:37.463",
+  "desc": "TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in a data length calculation for a received packet. If a user connects to a malicious server, Tera Term may behave unexpectedly or crash.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-191"
+  ],
+  "products": [],
+  "refs": [
+   "https://jvn.jp/en/jp/JVN95360045/",
+   "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137697": {
+  "id": "CVE-2026-137697",
+  "published": "2026-12-28T05:19:37.637",
+  "modified": "2026-12-28T05:19:37.637",
+  "desc": "TTSSH2 provided by TeraTerm Project contains an out-of-bounds read vulnerability. If a user connects to a malicious server, data in Tera Term's memory may be disclosed, or Tera Term may crash.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://jvn.jp/en/jp/JVN95360045/",
+   "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137698": {
+  "id": "CVE-2026-137698",
+  "published": "2026-12-28T05:19:37.817",
+  "modified": "2026-12-28T05:19:37.817",
+  "desc": "Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain a signed-to-unsigned conversion error vulnerability. If a user connects to a malicious server, data in the affected product's memory may be disclosed, or the affected product may crash.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-195"
+  ],
+  "products": [],
+  "refs": [
+   "https://jvn.jp/en/jp/JVN95360045/",
+   "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137699": {
+  "id": "CVE-2026-137699",
+  "published": "2026-12-28T05:19:38.013",
+  "modified": "2026-12-28T05:19:38.013",
+  "desc": "TTProxy provided by TeraTerm Project contains an unchecked return value vulnerability. If a user connects to a malicious server, Tera Term may crash.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-252"
+  ],
+  "products": [],
+  "refs": [
+   "https://jvn.jp/en/jp/JVN95360045/",
+   "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-157204": {
+  "id": "CVE-2026-157204",
+  "published": "2026-12-28T05:19:38.207",
+  "modified": "2026-12-28T05:19:38.207",
+  "desc": "Authentication bypass by Assumed-Immutable data vulnerability in jiransecurity OfficeHARD VEX allows Accessing/Intercepting/Modifying HTTP Cookies.\n\nThis issue affects OfficeHARD VEX: from 3.0.06-18 through 3.0.06-36.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-302"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.jiransecurity.com/products/officehard"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-157205": {
+  "id": "CVE-2026-157205",
+  "published": "2026-12-28T05:19:38.357",
+  "modified": "2026-12-28T05:19:38.357",
+  "desc": "Exposure of information through directory listing vulnerability in thinkm MiAPS Hybrid allows Directory Indexing.\n\nThis issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-548"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.thinkm.co.kr/solutions"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-157206": {
+  "id": "CVE-2026-157206",
+  "published": "2026-12-28T05:19:38.513",
+  "modified": "2026-12-28T05:19:38.513",
+  "desc": "Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL Injection.\n\nThis issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-37",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.thinkm.co.kr/solutions"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-157207": {
+  "id": "CVE-2026-157207",
+  "published": "2026-12-28T05:19:38.643",
+  "modified": "2026-12-28T05:19:38.643",
+  "desc": "Relative path traversal and External control of file name or path vulnerability in bizwell xClick allows Path Traversal and Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects xClick: R2, R3, and R3.1.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-23",
+   "CWE-73"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.bizwell.net/solutions/groupware"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160495": {
+  "id": "CVE-2026-160495",
+  "published": "2026-12-28T05:19:39.010",
+  "modified": "2026-12-28T05:19:39.293",
+  "desc": "A weakness has been identified in djust-org djust up to 1.0.9/1.1.0. This affects the function two of the component Template Auto-Escaping. Executing a manipulation of the argument it can lead to cross site scripting. The attack may be performed from remote. Upgrading to version 1.0.10, 1.1.1 and 1.2.0 is able to mitigate this issue. Upgrading the affected component is advised.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79",
+   "CWE-94"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/djust-org/djust/",
+   "https://github.com/djust-org/djust/releases/tag/v1.0.10",
+   "https://github.com/djust-org/djust/security/advisories/GHSA-9395-2g46-rj3f"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160496": {
+  "id": "CVE-2026-160496",
+  "published": "2026-12-28T05:19:39.363",
+  "modified": "2026-12-28T05:19:39.700",
+  "desc": "A security vulnerability has been detected in ai-action code-ollama up to 0.36.0. This vulnerability affects the function grepSearch in the library /var/lib/apt/lists/* of the file src/utils/tools/filesystem/grep.ts of the component grep_search. The manipulation of the argument Pattern leads to os command injection. An attack has to be approached locally. The exploit has been disclosed publicly and may be used. Upgrading to version 0.36.1 is able to resolve this issue. The identifier of the patch is 35292b8b375a7a3560d90bf31fcf4238dd7ad86f. It is advisable to upgrade the affected component.",
+  "cvss": 1.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ai-action/code-ollama/",
+   "https://github.com/ai-action/code-ollama/commit/35292b8b375a7a3560d90bf31fcf4238dd7ad86f",
+   "https://github.com/ai-action/code-ollama/releases/tag/v0.36.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160497": {
+  "id": "CVE-2026-160497",
+  "published": "2026-12-28T05:19:39.750",
+  "modified": "2026-12-28T05:19:39.997",
+  "desc": "A vulnerability was detected in humanwhocodes humanfs up to 0.16.7. This issue affects the function copy/copyAll of the file packages/node/src/node-hfs.js of the component humanfs-node. The manipulation results in path traversal. Attacking locally is a requirement. Upgrading to version 0.16.8 is capable of addressing this issue. The patch is identified as 22bbaa4487a3e6c1197ca619840de4615d0c3404. You should upgrade the affected component.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/humanwhocodes/humanfs/",
+   "https://github.com/humanwhocodes/humanfs/commit/22bbaa4487a3e6c1197ca619840de4615d0c3404",
+   "https://github.com/humanwhocodes/humanfs/releases/tag/node-v0.16.8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160498": {
+  "id": "CVE-2026-160498",
+  "published": "2026-12-28T05:19:40.040",
+  "modified": "2026-12-28T05:19:40.310",
+  "desc": "A flaw has been found in MasterKale SimpleWebAuthn up to 13.3.1. Impacted is the function validateCertificatePath of the file packages/server/src/helpers/validateCertificatePath.ts of the component Certificate Chain Handler. This manipulation causes improper following of a certificate's chain of trust. The attack can be initiated remotely. Upgrading to version 13.3.2 is recommended to address this issue. Patch name: 67a41fed3dfd96cab1dcf414f6d1792a72e06e35 8a53d70f42bcbb7c744ef1b90e6db35bc4b26d06 dd0d73c716a528e6645efafbd43a972b64df71f9. The affected component should be upgraded.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-295",
+   "CWE-296"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/MasterKale/SimpleWebAuthn/",
+   "https://github.com/MasterKale/SimpleWebAuthn/commit/67a41fed3dfd96cab1dcf414f6d1792a72e06e35",
+   "https://github.com/MasterKale/SimpleWebAuthn/releases/tag/v13.3.2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160694": {
+  "id": "CVE-2026-160694",
+  "published": "2026-12-28T05:19:40.343",
+  "modified": "2026-12-28T05:19:40.343",
+  "desc": "ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the web framework's parsed query collection. A remote attacker who holds any HTTP-Redirect SAMLResponse signed by a trusted identity provider, for example a signed LogoutResponse, can place a forged, unsigned SAMLResponse in front of it with a percent-encoded parameter name or a second '?' in the query string. The signature check passes on the genuine message and the forged one is processed, which allows authentication as any user at a service provider whose assertion consumer service accepts GET requests, as in the project's sample application. The ASP.NET Core (MvcCore) and .NET Framework (Mvc) packages are affected.",
+  "cvss": 9.1,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-347"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ITfoxtec/ITfoxtec.Identity.Saml2",
+   "https://github.com/ITfoxtec/ITfoxtec.Identity.Saml2/releases/tag/4.23.1",
+   "https://www.nuget.org/packages/ITfoxtec.Identity.Saml2/4.23.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160695": {
+  "id": "CVE-2026-160695",
+  "published": "2026-12-28T05:19:40.560",
+  "modified": "2026-12-28T05:19:40.560",
+  "desc": "The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request whose Origin matched its Host header. A remote attacker can use DNS rebinding so that a web page visited by the user sends requests to the local server with both Host and Origin set to the attacker's domain. While Vibe Kanban is running, this lets the page use the local API as that user to read machine and configuration information, list directories, change the app config, add MCP servers with attacker-chosen commands to coding-agent configuration, and run commands on the machine through the terminal WebSocket.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/BloopAI/vibe-kanban/commit/f1e02193d5373244454c73c25e0c72bf2f799ac6",
+   "https://github.com/BloopAI/vibe-kanban/pull/3513",
+   "https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.47.1795936102"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160696": {
+  "id": "CVE-2026-160696",
+  "published": "2026-12-28T05:19:40.770",
+  "modified": "2026-12-28T05:19:40.950",
+  "desc": "In MaxKB before 2.10.11-lts, an incorrect authorization vulnerability in TaskSourceTriggerView.get and TaskSourceTriggerView.Operate.get (apps/trigger/views/trigger.py) allows any authenticated low-privilege workspace member holding the default USER role to read trigger configurations of private applications and tools owned by other users or administrators in the same workspace, because bare RoleConstants.USER.get_workspace_role() was passed directly into the OR-evaluated @has_permissions decorator without an Operate.SELF resource ownership constraint. Successful exploitation discloses cleartext webhook authentication secret tokens (trigger_setting.token, enabling unauthorized webhook invocation of private workflows via /admin/api/trigger/v1/webhook/{trigger_id}) and private application workflow definitions (application_task_list[].work_flow).",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://gist.github.com/chenyuan07gis/549e02be6f073fc8e2a96b527df89438",
+   "https://github.com/1Panel-dev/MaxKB/commit/ec5d7b14f28090f3d9049c83a62e813e4bcb23d4",
+   "https://github.com/1Panel-dev/MaxKB/releases/tag/v2.10.11-lts"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160697": {
+  "id": "CVE-2026-160697",
+  "published": "2026-12-28T05:19:40.997",
+  "modified": "2026-12-28T05:19:40.997",
+  "desc": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in Plugin.class.php with an arbitrary archive URL that is extracted into the plugins/ directory and automatically included via common.php when declared with @type component.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/LeedRSS/Leed/commit/2018afbb629d27d72eb4111da4475414f1806293",
+   "https://github.com/LeedRSS/Leed/commit/d596d5912d0090fcd87d1cf75b54d2311c4302d6",
+   "https://github.com/LeedRSS/Leed/compare/v1.16.0...v1.16.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160698": {
+  "id": "CVE-2026-160698",
+  "published": "2026-12-28T05:19:41.143",
+  "modified": "2026-12-28T05:19:41.143",
+  "desc": "Vstorm full-stack-ai-agent-template (aka fastapi-fullstack) before 0.2.23 has incorrect access control in generated FastAPI RAG applications. Authenticated users can clone third-party sync source credentials across tenants via POST /knowledge-bases/{kb_id}/sync-sources/{source_id}/clone, query unauthorized collections via POST /rag/search, and perform write or delete actions on knowledge bases with only read access. In addition, GET /rag/status/stream lacks authentication and exposes tenant status events.",
+  "cvss": 5.4,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/vstorm-co/full-stack-ai-agent-template/commit/3f66668dc9eea879153cd6da6db8d80007621a5c",
+   "https://github.com/vstorm-co/full-stack-ai-agent-template/releases/tag/0.2.23",
+   "https://github.com/vstorm-co/full-stack-ai-agent-template/security/advisories/GHSA-jrqg-57x3-wh29"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160699": {
+  "id": "CVE-2026-160699",
+  "published": "2026-12-28T05:19:41.347",
+  "modified": "2026-12-28T05:19:41.347",
+  "desc": "In VoiceMode before 9.2.0, the opt-in whisper_install and kokoro_install MCP tools accepted an unvalidated caller-supplied install_dir parameter and executed shutil.rmtree (when force_reinstall was enabled) or git reset --hard and git clean -fd on that path, allowing a caller to delete arbitrary writable directories or discard uncommitted work in an enclosing git repository. This was fixed in 9.2.0 by removing install_dir from the MCP tools, verifying that the target directory is the top of an expected upstream git checkout before deletion or reset, and coercing string boolean parameters.",
+  "cvss": 4.2,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+  "cwe": [
+   "CWE-73"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/mbailey/voicemode/commit/2500448ffeda02767bef3b0b7e0db43584089b0d",
+   "https://github.com/mbailey/voicemode/commit/8488ec426e5824e013727e5e7e15fe4deed3707f",
+   "https://github.com/mbailey/voicemode/commit/c3207f2a0a965cdda9ace9ce30eac09093152d53"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160700": {
+  "id": "CVE-2026-160700",
+  "published": "2026-12-28T05:19:41.543",
+  "modified": "2026-12-28T05:19:41.710",
+  "desc": "David-Crty Databasement 1.0.0 before 1.7.8 passes Redis/Valkey passwords via the redis-cli -a command-line flag and persists the command string in backup job logs, which allows authenticated low-privilege users (such as viewer or demo-mode users) to obtain cleartext production Redis/Valkey credentials.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-532"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/David-Crty/databasement/releases/tag/v1.7.8",
+   "https://github.com/David-Crty/databasement/security/advisories/GHSA-3hxh-4mph-pwcc"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160598": {
+  "id": "CVE-2026-160598",
+  "published": "2026-12-28T06:18:22.257",
+  "modified": "2026-12-28T06:18:22.473",
+  "desc": "A vulnerability was determined in windmill-labs windmill up to 1.884.1. This impacts the function create_schedule of the component Schedule Creation Handler. This manipulation of the argument script_path causes incorrect authorization. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.885.0 will fix this issue. Patch name: 4b715c422a75e93ac9a6aa9b9c74a31ba786734c. You should upgrade the affected component.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-285",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/carfeii/oss/blob/main/windmill.md",
+   "https://github.com/windmill-labs/windmill/",
+   "https://github.com/windmill-labs/windmill/commit/4b715c422a75e93ac9a6aa9b9c74a31ba786734c"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160599": {
+  "id": "CVE-2026-160599",
+  "published": "2026-12-28T06:18:22.510",
+  "modified": "2026-12-28T06:18:22.727",
+  "desc": "A vulnerability was identified in usememos memos up to 26.11.3/26.12.0-rc.2. Affected is the function findMemosByUID of the file server/api/user_service_memo_import.go of the component Memo Import API. Such manipulation leads to authorization bypass. It is possible to launch the attack remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-285",
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://vuldb.com/cve/CVE-2026-160599",
+   "https://vuldb.com/submit/1129812",
+   "https://vuldb.com/vuln/465861"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160600": {
+  "id": "CVE-2026-160600",
+  "published": "2026-12-28T06:18:22.760",
+  "modified": "2026-12-28T06:18:22.987",
+  "desc": "A security flaw has been discovered in OpenBMB ChatDev 0.1.0. Affected by this vulnerability is the function create_local_tool of the file server/routes/tools.py of the component Local Tool Installation Endpoint. Performing a manipulation results in code injection. The attack can be initiated remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-94"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/murongchengshu/zhicheng_tan/blob/main/ChatDev_1.md",
+   "https://vuldb.com/cve/CVE-2026-160600",
+   "https://vuldb.com/submit/1129965"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160601": {
+  "id": "CVE-2026-160601",
+  "published": "2026-12-28T06:18:23.023",
+  "modified": "2026-12-28T06:18:23.240",
+  "desc": "A weakness has been identified in embedchain 0.1.128. Affected by this issue is the function Add of the file embedchain/deployment/modal.com/app.py of the component Deployment Templates. Executing a manipulation of the argument source/data_type can lead to server-side request forgery. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/murongchengshu/zhicheng_tan/blob/main/Embedchain_1.md",
+   "https://vuldb.com/cve/CVE-2026-160601",
+   "https://vuldb.com/submit/1129967"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-17564": {
+  "id": "CVE-2026-17564",
+  "published": "2026-12-28T06:18:23.280",
+  "modified": "2026-12-28T06:18:23.280",
+  "desc": "The User Frontend  WordPress plugin before 4.3.15 does not properly validate its nonce when processing frontend registrations, allowing attackers to make logged-in users create and be silently logged into an attacker-controlled account via a CSRF attack.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/87dcfad4-4051-41a2-b4d2-e9f6deba5d29/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-19647": {
+  "id": "CVE-2026-19647",
+  "published": "2026-12-28T06:18:23.393",
+  "modified": "2026-12-28T06:18:23.393",
+  "desc": "The analyticswp WordPress plugin before 2.3.0 does not restrict access to an AJAX action that returns stored analytics events, allowing unauthenticated users to retrieve visitor IP addresses, visited URLs and the email addresses of visitors who were logged in.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/0fa19b21-b0b2-4667-8602-e9dc14bbc9d9/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-19648": {
+  "id": "CVE-2026-19648",
+  "published": "2026-12-28T06:18:23.500",
+  "modified": "2026-12-28T06:18:23.500",
+  "desc": "The analyticswp WordPress plugin before 2.3.0 does not restrict access to AJAX actions that generate site analytics reports, allowing unauthenticated users to retrieve non-public analytics data or have it emailed to an address of their choosing.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/afbe6226-ebc3-463c-bc97-5a09dfc076e6/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-74924": {
+  "id": "CVE-2026-74924",
+  "published": "2026-12-28T06:18:23.830",
+  "modified": "2026-12-28T06:18:23.917",
+  "desc": "The MultiVendorX  WordPress plugin before 5.0.18 does not correctly authorise requests to its host MultiVendorX  WordPress plugin before 5.0.18's REST API, treating a permission grant intended for reads as covering writes as well, allowing unauthenticated users to disclose store orders, customers and coupons and to create, modify and delete store records.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/1c0df27a-b1ab-49a4-a8e2-43e6e55a930b/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-79628": {
+  "id": "CVE-2026-79628",
+  "published": "2026-12-28T06:18:23.957",
+  "modified": "2026-12-28T06:18:23.957",
+  "desc": "The WPFunnels  WordPress plugin before 3.13.0, wpfunnels-pro WordPress plugin before 2.10.0 do not correctly verify that the caller owns the order named in a request before modifying it, and a second handler returns any order's key to anyone, allowing unauthenticated users to enumerate orders, read their keys, and add products to other customers' orders.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/7cbdf61c-abff-492d-a697-321c5df3a3e6/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-79629": {
+  "id": "CVE-2026-79629",
+  "published": "2026-12-28T06:18:24.060",
+  "modified": "2026-12-28T06:18:24.060",
+  "desc": "The WPFunnels  WordPress plugin before 3.13.0, wpfunnels-pro WordPress plugin before 2.10.0 do not validate that the product being added to the cart is one the offer was configured for, and perform no authorisation check before applying a custom price to it, allowing unauthenticated users to buy arbitrary products at a fraction of their price or, in some configurations, for nothing.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/daffc5a3-6514-47a8-a858-202cb36585b0/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-79711": {
+  "id": "CVE-2026-79711",
+  "published": "2026-12-28T06:18:24.160",
+  "modified": "2026-12-28T06:18:24.160",
+  "desc": "The Breeze Cache WordPress plugin before 2.5.14 does not validate a third-party service identifier it extracts from the rendered page before using it to build a remote request, and caches the fetched response under a fixed name without recording which identifier produced it, allowing unauthenticated users to make the site host and serve attacker-chosen JavaScript from its own origin on all of its front-end pages.\n\nExploitation requires a non-default option to be enabled and the site to be using the third-party service.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/0a599246-012b-407e-8e2f-df22c68707c0/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-81023": {
+  "id": "CVE-2026-81023",
+  "published": "2026-12-28T06:18:24.260",
+  "modified": "2026-12-28T06:18:24.260",
+  "desc": "The SupportCandy  WordPress plugin before 3.5.4 does not properly validate attachment ownership when a ticket is created or replied to, allowing any authenticated customer with Subscriber-level access and above to bind another customer's private ticket attachment to their own ticket and then download it, disclosing other customers' private support attachments.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/121e15b0-d27f-4eb6-bf42-4a26b7077b4a/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-84255": {
+  "id": "CVE-2026-84255",
+  "published": "2026-12-28T06:18:24.373",
+  "modified": "2026-12-28T06:18:24.373",
+  "desc": "The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier taken from the request, allowing unauthenticated attackers to obtain a session as any user, including administrators.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/6d45e49b-6ee0-4371-8de2-aa4c9f127058/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-88786": {
+  "id": "CVE-2026-88786",
+  "published": "2026-12-28T06:18:24.477",
+  "modified": "2026-12-28T06:18:24.477",
+  "desc": "The Simple Membership WordPress plugin before 4.8.3 does not verify that the code submitted to complete a paid registration matches the targeted member record, and it derives the new WordPress user's role from the targeted membership level rather than the one the registrant is entitled to, so on sites where a membership level is mapped to a privileged WordPress role and a member is enrolled at it, unauthenticated attackers can create a WordPress account holding that role.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/03dfb756-b265-4c2e-a9b7-d38e227c17a4/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-88906": {
+  "id": "CVE-2026-88906",
+  "published": "2026-12-28T06:18:24.580",
+  "modified": "2026-12-28T06:18:24.580",
+  "desc": "The File Manager for Google Drive  WordPress plugin before 1.6.8 does not have proper authorisation on one of its file-removal handlers, allowing unauthenticated attackers to delete arbitrary files and folders from the Google Drive account the site is connected to.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/ffca52ab-b7e1-4867-ae29-ea3dc49847e0/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-94237": {
+  "id": "CVE-2026-94237",
+  "published": "2026-12-28T06:18:24.680",
+  "modified": "2026-12-28T06:18:24.680",
+  "desc": "The Square Gateway for GiveWP by WPExperts WordPress plugin before 1.3.3 does not perform any authorisation, nonce or capability check on one of its AJAX actions, allowing unauthenticated users to retrieve the site's stored payment gateway access token, which permits impersonation of the merchant against the payment provider's API.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/2f6c67df-4bc5-480a-b322-bedbeb540eb5/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-96528": {
+  "id": "CVE-2026-96528",
+  "published": "2026-12-28T06:18:24.780",
+  "modified": "2026-12-28T06:18:24.870",
+  "desc": "The Optimole  WordPress plugin before 4.2.16 does not sanitize SVG files on every upload path while allowing SVG uploads, allowing users with the Author role and above to store files containing scripts that execute in the browser of any user, such as an administrator, who opens them.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/7e79e5ab-2b8d-4eb6-b6c8-5561e9ea27d1/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-97214": {
+  "id": "CVE-2026-97214",
+  "published": "2026-12-28T06:18:24.907",
+  "modified": "2026-12-28T06:18:24.907",
+  "desc": "The MStore API  WordPress plugin before 4.22.1 does not restrict access to one of its public review-listing REST routes, nor redact the data it returns, allowing unauthenticated users to retrieve the email address of every commenter and reviewer on the site, along with the content of comments that are still awaiting moderation or were left on private posts.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/6d7f67bd-5687-4026-906a-fe5021f503d4/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-97215": {
+  "id": "CVE-2026-97215",
+  "published": "2026-12-28T06:18:25.013",
+  "modified": "2026-12-28T06:18:25.013",
+  "desc": "The MStore API  WordPress plugin before 4.22.1 does not perform any authorisation check before applying a caller-supplied approval status to submitted comments and reviews, allowing unauthenticated attackers to publish arbitrary comments and reviews and bypass the site's comment moderation entirely.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/7cd8038d-4f82-4258-8c65-2a20ed7cdbfa/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160602": {
+  "id": "CVE-2026-160602",
+  "published": "2026-12-28T07:18:28.623",
+  "modified": "2026-12-28T07:18:29.063",
+  "desc": "A security vulnerability has been detected in synaptikcms synaptik-cms up to 1.4.6. This affects the function handleRename of the file admin/file-manager.php of the component Admin File Manager. The manipulation of the argument item_type leads to unrestricted upload. The attack may be initiated remotely. Upgrading to version 1.4.7 is able to mitigate this issue. The identifier of the patch is 4789473578ea7344c647664b3ede58e9a4f99fd7. It is recommended to upgrade the affected component.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-284",
+   "CWE-434"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/synaptikcms/synaptik-cms/",
+   "https://github.com/synaptikcms/synaptik-cms/commit/4789473578ea7344c647664b3ede58e9a4f99fd7",
+   "https://github.com/synaptikcms/synaptik-cms/releases/tag/v1.4.7"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160603": {
+  "id": "CVE-2026-160603",
+  "published": "2026-12-28T07:18:29.130",
+  "modified": "2026-12-28T09:18:04.510",
+  "desc": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input JSON results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "cvss": 10.0,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/xiaobai718-ab/CVE-2026-160603",
+   "https://vuldb.com/cve/CVE-2026-160603",
+   "https://vuldb.com/submit/1130779"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-108510": {
+  "id": "CVE-2026-108510",
+  "published": "2026-12-28T08:18:00.583",
+  "modified": "2026-12-28T08:18:00.583",
+  "desc": "An improper access control vulnerability exists in the VTS module of the ZTE Z80 Ultra product. Successful exploitation of this vulnerability may compromise integrity.",
+  "cvss": 2.0,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-269"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/2027479967711871008"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-158485": {
+  "id": "CVE-2026-158485",
+  "published": "2026-12-28T08:18:00.910",
+  "modified": "2026-12-28T08:18:01.090",
+  "desc": "Missing Authorization vulnerability in VillaTheme Checkout Upsell Funnel for WooCommerce checkout-upsell-funnel-for-woo allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Checkout Upsell Funnel for WooCommerce: from n/a before 1.0.23.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/checkout-upsell-funnel-for-woo/vulnerability/wordpress-checkout-upsell-funnel-for-woocommerce-plugin-1-0-23-broken-access-control-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-158487": {
+  "id": "CVE-2026-158487",
+  "published": "2026-12-28T08:18:01.130",
+  "modified": "2026-12-28T08:18:01.283",
+  "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VillaTheme Thank You Page Customizer for WooCommerce woo-thank-you-page-customizer allows Code Injection.This issue affects Thank You Page Customizer for WooCommerce: from n/a before 1.2.8.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-80"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/woo-thank-you-page-customizer/vulnerability/wordpress-thank-you-page-customizer-for-woocommerce-plugin-1-2-8-content-injection-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-158490": {
+  "id": "CVE-2026-158490",
+  "published": "2026-12-28T08:18:01.320",
+  "modified": "2026-12-28T08:18:01.470",
+  "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VillaTheme Advanced Product Information for WooCommerce woo-advanced-product-information allows Code Injection.This issue affects Advanced Product Information for WooCommerce: from n/a before 1.1.11.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-80"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/woo-advanced-product-information/vulnerability/wordpress-advanced-product-information-for-woocommerce-plugin-1-1-11-content-injection-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-158491": {
+  "id": "CVE-2026-158491",
+  "published": "2026-12-28T08:18:01.503",
+  "modified": "2026-12-28T11:18:26.213",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in VillaTheme Vargal vargal-additional-variation-gallery-for-woo allows Stored XSS.This issue affects Vargal: from n/a before 1.1.4.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/vargal-additional-variation-gallery-for-woo/vulnerability/wordpress-vargal-plugin-1-1-4-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159310": {
+  "id": "CVE-2026-159310",
+  "published": "2026-12-28T08:18:01.697",
+  "modified": "2026-12-28T08:18:01.853",
+  "desc": "Missing Authorization vulnerability in VillaTheme Checkout Upsell Funnel for WooCommerce checkout-upsell-funnel-for-woo allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Checkout Upsell Funnel for WooCommerce: from n/a before 1.0.23.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/checkout-upsell-funnel-for-woo/vulnerability/wordpress-checkout-upsell-funnel-for-woocommerce-plugin-1-0-23-broken-access-control-vulnerability-2?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159319": {
+  "id": "CVE-2026-159319",
+  "published": "2026-12-28T08:18:01.887",
+  "modified": "2026-12-28T08:18:02.043",
+  "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VillaTheme Photo Reviews for WooCommerce woo-photo-reviews allows Code Injection.This issue affects Photo Reviews for WooCommerce: from n/a before 1.2.35.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-80"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/woo-photo-reviews/vulnerability/wordpress-photo-reviews-for-woocommerce-plugin-1-2-35-content-injection-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152830": {
+  "id": "CVE-2026-152830",
+  "published": "2026-12-28T09:17:59.917",
+  "modified": "2026-12-28T09:17:59.917",
+  "desc": "Multiple protocol dissector crashes in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21854",
+   "https://www.wireshark.org/security/wnpa-sec-2026-160.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152831": {
+  "id": "CVE-2026-152831",
+  "published": "2026-12-28T09:18:00.137",
+  "modified": "2026-12-28T09:18:00.137",
+  "desc": "The Export Objects dialog \"Preview\" feature could execute code in 5.0.0 and 4.6.0 to 4.6.10 allows code execution",
+  "cvss": 7.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-73"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21815",
+   "https://www.wireshark.org/security/wnpa-sec-2026-165.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152832": {
+  "id": "CVE-2026-152832",
+  "published": "2026-12-28T09:18:00.303",
+  "modified": "2026-12-28T09:18:00.303",
+  "desc": "SMPP protocol dissector infinite loop in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21809",
+   "https://www.wireshark.org/security/wnpa-sec-2026-164.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152833": {
+  "id": "CVE-2026-152833",
+  "published": "2026-12-28T09:18:00.467",
+  "modified": "2026-12-28T09:18:00.467",
+  "desc": "SPDY and IMF protocol dissector crashes in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-457"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21858",
+   "https://www.wireshark.org/security/wnpa-sec-2026-163.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152834": {
+  "id": "CVE-2026-152834",
+  "published": "2026-12-28T09:18:00.630",
+  "modified": "2026-12-28T09:18:00.630",
+  "desc": "ESP protocol dissector crash in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21855",
+   "https://www.wireshark.org/security/wnpa-sec-2026-161.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152835": {
+  "id": "CVE-2026-152835",
+  "published": "2026-12-28T09:18:00.787",
+  "modified": "2026-12-28T09:18:00.787",
+  "desc": "Multiple protocol dissector infinite loops in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21857",
+   "https://www.wireshark.org/security/wnpa-sec-2026-162.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152836": {
+  "id": "CVE-2026-152836",
+  "published": "2026-12-28T09:18:00.950",
+  "modified": "2026-12-28T09:18:00.950",
+  "desc": "Multiple protocol dissector memory leaks and exhaustion in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-409"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21851",
+   "https://www.wireshark.org/security/wnpa-sec-2026-158.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152837": {
+  "id": "CVE-2026-152837",
+  "published": "2026-12-28T09:18:01.113",
+  "modified": "2026-12-28T09:18:01.113",
+  "desc": "Multiple protocol dissector crashes in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-674"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21853",
+   "https://www.wireshark.org/security/wnpa-sec-2026-159.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152838": {
+  "id": "CVE-2026-152838",
+  "published": "2026-12-28T09:18:01.270",
+  "modified": "2026-12-28T09:18:01.270",
+  "desc": "Multiple protocol dissector crashes and infinite loops in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21850",
+   "https://www.wireshark.org/security/wnpa-sec-2026-157.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152839": {
+  "id": "CVE-2026-152839",
+  "published": "2026-12-28T09:18:01.430",
+  "modified": "2026-12-28T09:18:01.430",
+  "desc": "Multiple protocol dissector crashes in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21849",
+   "https://www.wireshark.org/security/wnpa-sec-2026-156.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152840": {
+  "id": "CVE-2026-152840",
+  "published": "2026-12-28T09:18:01.593",
+  "modified": "2026-12-28T09:18:01.593",
+  "desc": "Multiple protocol dissector crashes in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-843"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21848",
+   "https://www.wireshark.org/security/wnpa-sec-2026-155.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152841": {
+  "id": "CVE-2026-152841",
+  "published": "2026-12-28T09:18:01.747",
+  "modified": "2026-12-28T09:18:01.747",
+  "desc": "TTL file parser memory exhaustion in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/merge_requests/28544",
+   "https://www.wireshark.org/security/wnpa-sec-2026-154.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152842": {
+  "id": "CVE-2026-152842",
+  "published": "2026-12-28T09:18:01.900",
+  "modified": "2026-12-28T09:18:01.900",
+  "desc": "Multiple protocol dissector hangs and memory leaks in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-407"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21847",
+   "https://www.wireshark.org/security/wnpa-sec-2026-153.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152843": {
+  "id": "CVE-2026-152843",
+  "published": "2026-12-28T09:18:02.097",
+  "modified": "2026-12-28T09:18:02.097",
+  "desc": "Multiple protocol dissector crashes in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-476"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21843",
+   "https://www.wireshark.org/security/wnpa-sec-2026-152.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152844": {
+  "id": "CVE-2026-152844",
+  "published": "2026-12-28T09:18:02.253",
+  "modified": "2026-12-28T09:18:02.253",
+  "desc": "TCPCL protocol dissector crash in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-476"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21782",
+   "https://www.wireshark.org/security/wnpa-sec-2026-151.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-152845": {
+  "id": "CVE-2026-152845",
+  "published": "2026-12-28T09:18:02.410",
+  "modified": "2026-12-28T09:18:02.410",
+  "desc": "XMPP protocol dissector memory leak in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-1325"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21793",
+   "https://www.wireshark.org/security/wnpa-sec-2026-150.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-153957": {
+  "id": "CVE-2026-153957",
+  "published": "2026-12-28T09:18:02.570",
+  "modified": "2026-12-28T09:18:02.570",
+  "desc": "The Capture File Properties dialog in 5.0.0 and 4.6.0 to 4.6.10 could leak NTLM credentials on Windows",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://gitlab.com/wireshark/wireshark/-/work_items/21820",
+   "https://www.wireshark.org/security/wnpa-sec-2026-166.html"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-158492": {
+  "id": "CVE-2026-158492",
+  "published": "2026-12-28T09:18:02.897",
+  "modified": "2026-12-28T09:18:03.043",
+  "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Fetch Designs Sign-up Sheets sign-up-sheets allows Code Injection.This issue affects Sign-up Sheets: from n/a before 2.4.3.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-80"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/sign-up-sheets/vulnerability/wordpress-sign-up-sheets-plugin-2-4-3-content-injection-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159719": {
+  "id": "CVE-2026-159719",
+  "published": "2026-12-28T09:18:03.080",
+  "modified": "2026-12-28T11:18:34.990",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ahmad WP Job Portal wp-job-portal allows Stored XSS.This issue affects WP Job Portal: from n/a before 2.9.6.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/wp-job-portal/vulnerability/wordpress-wp-job-portal-plugin-2-9-6-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159744": {
+  "id": "CVE-2026-159744",
+  "published": "2026-12-28T09:18:03.260",
+  "modified": "2026-12-28T11:18:36.053",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Epiphyt Embed Privacy embed-privacy allows Stored XSS.This issue affects Embed Privacy: from n/a before 1.14.3.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/embed-privacy/vulnerability/wordpress-embed-privacy-plugin-1-14-3-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159789": {
+  "id": "CVE-2026-159789",
+  "published": "2026-12-28T09:18:03.433",
+  "modified": "2026-12-28T11:18:38.300",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StylemixThemes Motors VIN Decoder motors-vin-decoder allows Stored XSS.This issue affects Motors VIN Decoder: from n/a before 1.1.4.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/motors-vin-decoder/vulnerability/wordpress-motors-vin-decoder-plugin-1-1-4-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159790": {
+  "id": "CVE-2026-159790",
+  "published": "2026-12-28T09:18:03.610",
+  "modified": "2026-12-28T09:18:03.753",
+  "desc": "Missing Authorization vulnerability in HashThemes Smart Blocks smart-blocks allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Smart Blocks: from n/a before 3.0.0.",
+  "cvss": 4.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/smart-blocks/vulnerability/wordpress-smart-blocks-plugin-3-0-0-broken-access-control-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159791": {
+  "id": "CVE-2026-159791",
+  "published": "2026-12-28T09:18:03.793",
+  "modified": "2026-12-28T09:18:03.940",
+  "desc": "Missing Authorization vulnerability in Motov.net Ebook Store ebook-store allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Ebook Store: from n/a before 6.35.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/ebook-store/vulnerability/wordpress-ebook-store-plugin-6-35-broken-access-control-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-159792": {
+  "id": "CVE-2026-159792",
+  "published": "2026-12-28T09:18:03.970",
+  "modified": "2026-12-28T09:18:04.113",
+  "desc": "Missing Authorization vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Contest Gallery: from n/a before 35.0.2.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/contest-gallery/vulnerability/wordpress-contest-gallery-plugin-35-0-2-broken-access-control-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160040": {
+  "id": "CVE-2026-160040",
+  "published": "2026-12-28T09:18:04.150",
+  "modified": "2026-12-28T09:18:04.463",
+  "desc": "A vulnerability was detected in jamebal jmal-cloud-server up to 2.16.10. This affects an unknown function of the file /api/upload of the component Multipart Upload. Performing a manipulation of the argument relativePath results in denial of service. It is possible to initiate the attack remotely. The exploit is now public and may be used. Upgrading to version 2.16.11 mitigates this issue. The patch is named b7aa8eb844867d51ccd242aa1cf4fc5c743ac686. It is advisable to upgrade the affected component. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-404"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/jamebal/jmal-cloud-server/",
+   "https://github.com/jamebal/jmal-cloud-server/commit/b7aa8eb844867d51ccd242aa1cf4fc5c743ac686",
+   "https://github.com/jamebal/jmal-cloud-server/pull/388"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-20602": {
+  "id": "CVE-2027-20602",
+  "published": "2026-12-28T09:18:04.757",
+  "modified": "2026-12-28T09:18:04.757",
+  "desc": "In wlan, there is a possible permission bypass due to a logic error. This could lead to remote (proximal/adjacent) escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00561357; Issue ID: MSV-14825.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-288"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.mediatek.com/product-security-bulletin/December-2026"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-20603": {
+  "id": "CVE-2027-20603",
+  "published": "2026-12-28T09:18:04.887",
+  "modified": "2026-12-28T09:18:04.887",
+  "desc": "In wlan, there is a possible system crash due to improper input validation. This could lead to remote (proximal/adjacent) denial of service with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00561358; Issue ID: MSV-14826.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-670"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.mediatek.com/product-security-bulletin/December-2026"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-20604": {
+  "id": "CVE-2027-20604",
+  "published": "2026-12-28T09:18:04.997",
+  "modified": "2026-12-28T09:18:04.997",
+  "desc": "In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/adjacent) denial of service with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00561359; Issue ID: MSV-14827.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.mediatek.com/product-security-bulletin/December-2026"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-157148": {
+  "id": "CVE-2026-157148",
+  "published": "2026-12-28T10:18:02.273",
+  "modified": "2026-12-28T10:18:02.420",
+  "desc": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Brainstorm Force SureForms sureforms allows Code Injection.This issue affects SureForms: from n/a before 2.14.7.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-80"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/sureforms/vulnerability/wordpress-sureforms-plugin-2-14-7-content-injection-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160041": {
+  "id": "CVE-2026-160041",
+  "published": "2026-12-28T10:18:02.460",
+  "modified": "2026-12-28T10:18:02.680",
+  "desc": "A flaw has been found in jamebal jmal-cloud-server up to 2.16.10. This impacts the function MultipartUpload.resumeCache of the file /api/checkExist of the component Chunked Upload. Executing a manipulation of the argument Identifier can lead to denial of service. It is possible to launch the attack remotely. Upgrading to version 2.16.11 will fix this issue. This patch is called 8128156241b4ff90b2d30366a61797a1394fd035/b7aa8eb844867d51ccd242aa1cf4fc5c743ac686. You should upgrade the affected component. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-404"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/jamebal/jmal-cloud-server/",
+   "https://github.com/jamebal/jmal-cloud-server/commit/8128156241b4ff90b2d30366a61797a1394fd035",
+   "https://github.com/jamebal/jmal-cloud-server/pull/388"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-61393": {
+  "id": "CVE-2026-61393",
+  "published": "2026-12-28T10:18:02.740",
+  "modified": "2026-12-28T10:18:02.740",
+  "desc": "An improper privilege management vulnerability was discovered in CMM versions prior to 26.3.0.3 / 25.7.0.14. Successful exploitation may result in local privilege escalation compromising the confidentiality, integrity and availability of the node. Exploitation requires pre-existing authenticated local access and is not possible remotely.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-61393/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-61394": {
+  "id": "CVE-2026-61394",
+  "published": "2026-12-28T10:18:02.867",
+  "modified": "2026-12-28T10:18:02.867",
+  "desc": "An insufficiently protected credential vulnerability was discovered in CMM versions prior to 25.7.0.14 / CMM26.3.0.6. Successful exploitation may result in credential recovery by someone who already has local access to an affected system.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-61394/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-61395": {
+  "id": "CVE-2026-61395",
+  "published": "2026-12-28T10:18:02.963",
+  "modified": "2026-12-28T10:18:02.963",
+  "desc": "A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4. Successful exploitation may result in disclosure or modification of administrative session content.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-61395/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-89170": {
+  "id": "CVE-2026-89170",
+  "published": "2026-12-28T10:18:03.070",
+  "modified": "2026-12-28T10:18:03.070",
+  "desc": "A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user with low privileges could potentially execute attacker-controlled Python code.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-89170/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-107919": {
+  "id": "CVE-2026-107919",
+  "published": "2026-12-28T11:18:02.847",
+  "modified": "2026-12-28T11:18:02.847",
+  "desc": "Authorization bypass through User-Controlled key vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn authenticated user can supply the identifier of a hidden or pending question to bookmark it and disclose its title and associated metadata through the personal collection endpoint without authorization.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread/4xznz0nw97kmbrycb48lswsc52cmkld2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-108040": {
+  "id": "CVE-2026-108040",
+  "published": "2026-12-28T11:18:04.327",
+  "modified": "2026-12-28T11:18:04.327",
+  "desc": "Exposure of sensitive information through metadata vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn unauthenticated attacker can query a user's top-answer profile endpoint to disclose the titles of hidden and deleted questions that the user has answered.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-1230"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread/rryd2wfn09rsfggzwb3oxcqzwv3658ts"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-108513": {
+  "id": "CVE-2026-108513",
+  "published": "2026-12-28T11:18:04.453",
+  "modified": "2026-12-28T11:18:04.453",
+  "desc": "Authorization bypass through User-Controlled key vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn authenticated user can supply the identifier of a hidden, pending, or deleted question to create a follow relationship and modify its follower count without authorization.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread/sb53r61con27r6p906vgcd50snqrhvo1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-113376": {
+  "id": "CVE-2026-113376",
+  "published": "2026-12-28T11:18:05.837",
+  "modified": "2026-12-28T11:18:05.837",
+  "desc": "Exposure of sensitive information through metadata vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: from 2.0.1 through 2.0.3.\n\n\n\nWhen AI chat and a VectorSearch plugin are enabled, semantic search did not enforce content visibility checks, allowing authenticated users to retrieve hidden, pending, or deleted question and answer content.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-1230"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread/99dmxsy6hf5f3gj654h8lc3h78sgtqkm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-113462": {
+  "id": "CVE-2026-113462",
+  "published": "2026-12-28T11:18:05.967",
+  "modified": "2026-12-28T11:18:05.967",
+  "desc": "Exposure of sensitive information through metadata vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nInsufficient visibility checks during notification delivery could allow users who previously followed a question to receive notifications disclosing its metadata after they are no longer authorized to access it.\n\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-1230"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread/hsmfxvsfj7vc0dxtp69l98f5pd2ms42q"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-115681": {
+  "id": "CVE-2026-115681",
+  "published": "2026-12-28T11:18:06.103",
+  "modified": "2026-12-28T11:18:06.103",
+  "desc": "Authorization bypass through User-Controlled key vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nInsufficient validation of user-controlled question list parameters could allow authenticated users to access titles, description excerpts, and author information of hidden questions, and unauthenticated users to access the same information for pending questions on public sites with content moderation enabled.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/wjg9hsd8pwv2l8dc8wnnk387twfwsdg1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-119463": {
+  "id": "CVE-2026-119463",
+  "published": "2026-12-28T11:18:06.337",
+  "modified": "2026-12-28T11:18:06.337",
+  "desc": "Use of GET request method with sensitive query strings vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAuthentication callbacks exposed long-lived session tokens in redirect URL query strings, allowing disclosure through URL logging, browser history, or client-side URL collection.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-598"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/jdm80fy11oswnh76l30h64mnj0h736dx"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-119530": {
+  "id": "CVE-2026-119530",
+  "published": "2026-12-28T11:18:06.453",
+  "modified": "2026-12-28T11:18:06.453",
+  "desc": "Authorization bypass through User-Controlled key vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn authenticated user can access the content of pending or rejected revisions through timeline details without revision-review authorization.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/4t25osxtbgq3gz1tqj7zhbnjmczrmj1v"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-120402": {
+  "id": "CVE-2026-120402",
+  "published": "2026-12-28T11:18:06.560",
+  "modified": "2026-12-28T11:18:06.560",
+  "desc": "Exposure of sensitive information through metadata vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn unauthenticated user can obtain titles and excerpts of hidden questions through search-plugin results that are not revalidated against the current visibility state.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-1230"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/csgzsvzv9316zdll05756v847l16hnrb"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-123643": {
+  "id": "CVE-2026-123643",
+  "published": "2026-12-28T11:18:06.673",
+  "modified": "2026-12-28T11:18:06.673",
+  "desc": "Exposure of sensitive information through metadata vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn unauthenticated user can obtain metadata for pending questions through public answer-profile listings that do not enforce the parent question's visibility state.\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-1230"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/yxrl53tkv7ldqb319b6gl6xkgo36vc34"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-124670": {
+  "id": "CVE-2026-124670",
+  "published": "2026-12-28T11:18:06.790",
+  "modified": "2026-12-28T11:18:06.790",
+  "desc": "An out-of-bounds read vulnerability in the Qt font handling functionality of the Qt GUI module, when using the GDI font engine on Windows",
+  "cvss": 4.0,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:L/U:Green",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://codereview.qt-project.org/c/qt/qtbase/+/782008",
+   "https://www.qt.io/security-advisories?search=CVE-2026-124670"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128823": {
+  "id": "CVE-2026-128823",
+  "published": "2026-12-28T11:18:06.977",
+  "modified": "2026-12-28T11:18:06.977",
+  "desc": "Missing synchronization vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn authenticated user can trigger a service termination by racing notification configuration updates with notification delivery that concurrently accesses an unsynchronized shared map.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-820"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/hwh5bw2q1ddg27yvggysxqktqtr31xlz"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128840": {
+  "id": "CVE-2026-128840",
+  "published": "2026-12-28T11:18:07.097",
+  "modified": "2026-12-28T11:18:07.097",
+  "desc": "Server-Side request forgery (SSRF) vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn authenticated user could configure an official notification integration to send a server-side request to an unintended destination.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/l1ovnt975m3ltkq8d0j7tvgqh0rbh6d4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-134938": {
+  "id": "CVE-2026-134938",
+  "published": "2026-12-28T11:18:07.230",
+  "modified": "2026-12-28T11:18:07.230",
+  "desc": "Authorization bypass through User-Controlled key vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn unauthenticated request for a user's reputation history could expose details of content that was hidden, pending moderation, or deleted.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/fnoy56h2cbynr1pvsbpfn0q2fb0nflbc"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-135274": {
+  "id": "CVE-2026-135274",
+  "published": "2026-12-28T11:18:07.347",
+  "modified": "2026-12-28T11:18:07.443",
+  "desc": "An authorization bypass in the Apache Karaf shell allows an authenticated console user holding only the viewer (and ssh) role to execute arbitrary operating system commands as the Karaf process user, write arbitrary files, and escalate privileges to \"admin\" (for example by modifying etc/users.properties).\n\n\nThis is an incomplete fix for CVE-2018-11786. SecuredSessionFactoryImpl checks the shell:.invoke (reflection) and shell:.redirect (IO redirection) ACL rules, but those entries were omitted from the shipped etc/org.apache.karaf.command.acl.shell.cfg configuration and child instance templates. Because Karaf command ACLs fail open on Specificity.NO_MATCH by default, any authenticated console user could use Gogo reflection and redirection. Additionally, shell:addCommand, shell:removeCommand, and shell:alias -p/--persist lacked ACL restrictions in the shipped shell ACL.\n\nMitigationUpgrade to Apache Karaf 4.4.14 or 4.5.1.\n\n\n\n\nAs a workaround on existing deployments, add the following entries to etc/org.apache.karaf.command.acl.shell.cfg (and any child instances):\n\n\n\n\n    \n\n  addCommand = admin\n  \n\n  removeCommand = admin\n  \n\n  alias[/.*(-p|--persist).*/] = admin\n  \n\n  alias = viewer\n  \n\n  .invoke = admin\n \n\n  .redirect = admin\n\n\n  \n    \n\n\n\n\nand comment out the unused max_colors / right-prompt reflection block in etc/shell.init.script.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/y69cdmo5xb1nbdsbjx22cfhqkx88gyv4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-136737": {
+  "id": "CVE-2026-136737",
+  "published": "2026-12-28T11:18:07.503",
+  "modified": "2026-12-28T11:18:07.503",
+  "desc": "Exposure of sensitive information through metadata vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn unauthenticated user could obtain the titles and associated metadata of restricted questions through badge award history due to insufficient content visibility checks.\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-1230"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/0jd3qphtkc638bsmpm1x18zrgqnkf5rf"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-137361": {
+  "id": "CVE-2026-137361",
+  "published": "2026-12-28T11:18:07.617",
+  "modified": "2026-12-28T11:18:07.617",
+  "desc": "Exposure of sensitive information through data queries vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nInsufficient visibility checks in personal vote history could allow authenticated users to access restricted question or answer content associated with their previous votes.\n\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-202"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/858114m7jkbcfrm8656p0j7kkg5wsgrt"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-139910": {
+  "id": "CVE-2026-139910",
+  "published": "2026-12-28T11:18:07.737",
+  "modified": "2026-12-28T11:18:07.837",
+  "desc": "Apache Karaf registers a number of Gogo shell \"POSIX\" and built-in commands (cat, grep, sort, head, tail, wc, less, ls, tac, source and history) in the shell command scope. These commands have no entry in the shipped command ACL (etc/org.apache.karaf.command.acl.shell.cfg), and Karaf's command RBAC guard grants access to any command for which no ACL rule matches. As a result, any authenticated user who can open the console, including a user holding only the viewer and ssh roles, can perform operations that are meant to be reserved to the admin role:  *  Read any file the Karaf process can read (cat, grep, sort, head, tail, wc, less, ls, history), including etc/users.properties (passwords are stored in clear text by default), etc/host.key (the SSH server private key), and files outside the Karaf installation directory.\n  *  Fetch arbitrary file:, http: and https: URLs through cat, sort and source, returning the full response to the caller (server-side request forgery).\n  *  Write to arbitrary files through tac and history.\n\n\nBy reading the clear-text administrator password from etc/users.properties, a viewer can then authenticate as admin and execute arbitrary code (for example via shell:exec), taking full control of the Karaf instance, writing an arbitrary file (for example dropping a bundle into deploy/ or editing etc/users.properties) achieves the same result directly. This also defeats the restriction introduced in CVE-2026-129959, which prevented non-administrator users from reading these files over SFTP/SCP: the same files remain readable through the console commands above.\n\n\n\nMitigationUpgrade to Apache Karaf 4.4.14 or 4.5.1, which restrict these commands to the admin role.\n\n\n\n\nUsers who cannot upgrade immediately can mitigate by either:\n\n  *  adding admin rules for these commands to etc/org.apache.karaf.command.acl.shell.cfg, e.g. cat = admin, grep = admin, sort = admin, head = admin, tail = admin, wc = admin, less = admin, ls = admin, tac = admin, source = admin, history = admin, or\n  *  setting karaf.secured.command.compulsory.roles in etc/system.properties to fail closed for commands that have no ACL.\n\n\nIn all cases, do not grant console (SSH/JMX) access to users who must not read the server's files, do not expose the SSH or JMX ports to untrusted networks, and consider enabling password encryption (encryption.enabled=true in etc/org.apache.karaf.jaas.cfg). Note that password encryption protects only the stored passwords, not the SSRF, arbitrary-file-read or arbitrary-file-write vectors.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://karaf.apache.org/security/cve-2026-139910.txt"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-146959": {
+  "id": "CVE-2026-146959",
+  "published": "2026-12-28T11:18:09.227",
+  "modified": "2026-12-28T11:18:09.333",
+  "desc": "The shell:alias command has no entry in the default shell command ACL. Its --persist option appends the given text, unchecked, to etc/shell.init.script. Every new console session (SSH, client or local console) runs that script with the roles of the user who opens the session. An authenticated user with only the viewer and ssh roles can therefore add commands to the script, or redefine a default alias, so that they run with the roles of the next administrator who opens a console session. This gives the viewer the effect of commands reserved to the admin role, such as shell:exec, which runs operating system commands.\n\n\nUsers are recommended to upgrade to version 4.5.1 or 4.4.14, which fixes the issue. An upgrade keeps the existing etc files, so administrators of existing installations should also add the following rules to etc/org.apache.karaf.command.acl.shell.cfg:\n\n\n\n\nalias[/.*(-p|--persist).*/] = admin\nalias = viewer\n\n\nAlternatively, they can set karaf.secured.command.compulsory.roles=admin in etc/system.properties.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://karaf.apache.org/security/cve-2026-146959.txt"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149663": {
+  "id": "CVE-2026-149663",
+  "published": "2026-12-28T11:18:10.497",
+  "modified": "2026-12-28T11:18:10.497",
+  "desc": "Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in Lua format and loads them with the loadfile() function without escaping their contents, so any data written into a session file is executed as code. In addition, the session folders can be renamed and replaced by local, unprivileged users. An attacker with a regular (non-admin) service account can replace a session folder and inject a command into a session file. The injected command is executed with root privileges when a logged-in user or an administrator reloads the web panel, which allows the attacker to run arbitrary commands as root on the system.\n\n\nThis issue was fixed in version 8.2.7.",
+  "cvss": 9.4,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-94"
+  ],
+  "products": [],
+  "refs": [
+   "https://cert.pl/posts/2026/12/CVE-2026-149663",
+   "https://www.wftpserver.com/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-149701": {
+  "id": "CVE-2026-149701",
+  "published": "2026-12-28T11:18:10.640",
+  "modified": "2026-12-28T11:18:10.737",
+  "desc": "The default ACL for the feature console commands lets users with the viewer role run feature:repo-add, and doesn't restrict feature:refresh. A features repository can redefine a feature that is already installed, using the same name and version. An authenticated user with only the viewer and ssh roles can add such a repository and run feature:refresh. Karaf then reprovisions the installed features against the redefined feature, and installs and starts bundles chosen by that user. The same happens the next time an administrator installs or uninstalls a feature. The user gets code execution in the Karaf JVM, which the default ACLs reserve to the admin role (feature:install). This is a different issue from CVE-2026-130808 and CVE-2026-124615, which covered feature:requirement-add and feature:requirement-remove.\n\n\nUsers are recommended to upgrade to Karaf version 4.4.14 or 4.5.1, which fixes the issue. The fix changes the default etc/org.apache.karaf.command.acl.feature.cfg, so installations that keep their existing etc folder must also apply the workaround.\n\n\n\n\nThe workaround is to update etc/org.apache.karaf.command.acl.feature.cfg adding:\n\n\n\n\nrefresh = admin\n\nrepo-add = admin\n\n\n\n\nand remove the repo-add[/.*[-][i].*/] = admin and repo-add = viewer lines. Only deployments that give console access to users without the admin role are exposed.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://karaf.apache.org/security/cve-2026-149701.txt"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156475": {
+  "id": "CVE-2026-156475",
+  "published": "2026-12-28T11:18:20.773",
+  "modified": "2026-12-28T11:18:20.773",
+  "desc": "Missing critical step in authentication vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nIn private mode, insufficient account status validation allows users with existing sessions to continue accessing private content after their accounts have been suspended or deleted in the integrated User Center.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [
+   "CWE-304"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.apache.org/thread.html/m9sqodxs0bdbpjbhlnpqj05r3q3ot4zp"
   ],
   "kev": false,
   "epss": null
