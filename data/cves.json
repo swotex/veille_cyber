@@ -80632,7 +80632,7 @@
  "CVE-2026-68883": {
   "id": "CVE-2026-68883",
   "published": "2026-10-13T21:17:41.847",
-  "modified": "2026-11-02T18:48:53.757",
+  "modified": "2026-12-29T02:30:24.543",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.5,
   "sev": "HIGH",
@@ -80655,7 +80655,7 @@
  "CVE-2026-70189": {
   "id": "CVE-2026-70189",
   "published": "2026-10-13T21:18:05.540",
-  "modified": "2026-11-02T18:48:36.880",
+  "modified": "2026-12-29T02:32:13.863",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code locally.",
   "cvss": 6.7,
   "sev": "MEDIUM",
@@ -80678,7 +80678,7 @@
  "CVE-2026-83945": {
   "id": "CVE-2026-83945",
   "published": "2026-10-13T21:19:09.110",
-  "modified": "2026-11-10T21:20:57.483",
+  "modified": "2026-12-29T02:33:57.913",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 6.6,
   "sev": "MEDIUM",
@@ -80699,7 +80699,7 @@
  "CVE-2026-85876": {
   "id": "CVE-2026-85876",
   "published": "2026-10-13T21:19:30.767",
-  "modified": "2026-11-02T18:46:18.223",
+  "modified": "2026-12-29T02:34:26.880",
   "desc": "Use after free in SQL Server allows an authorized attacker to elevate privileges locally.",
   "cvss": 7.0,
   "sev": "HIGH",
@@ -111581,7 +111581,7 @@
  "CVE-2026-85919": {
   "id": "CVE-2026-85919",
   "published": "2026-10-13T21:19:34.053",
-  "modified": "2026-11-02T18:45:56.250",
+  "modified": "2026-12-29T02:34:31.340",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges locally.",
   "cvss": 7.0,
   "sev": "HIGH",
@@ -111603,7 +111603,7 @@
  "CVE-2026-88081": {
   "id": "CVE-2026-88081",
   "published": "2026-10-13T21:19:42.563",
-  "modified": "2026-11-19T02:42:35.410",
+  "modified": "2026-12-29T02:34:40.090",
   "desc": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 7.7,
   "sev": "HIGH",
@@ -111626,7 +111626,7 @@
  "CVE-2026-88082": {
   "id": "CVE-2026-88082",
   "published": "2026-10-13T21:19:42.693",
-  "modified": "2026-11-02T18:44:23.193",
+  "modified": "2026-12-29T02:34:40.267",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges locally.",
   "cvss": 7.0,
   "sev": "HIGH",
@@ -111648,7 +111648,7 @@
  "CVE-2026-88083": {
   "id": "CVE-2026-88083",
   "published": "2026-10-13T21:19:42.810",
-  "modified": "2026-11-02T18:43:09.900",
+  "modified": "2026-12-29T02:34:40.430",
   "desc": "Stack-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -111692,7 +111692,7 @@
  "CVE-2026-88085": {
   "id": "CVE-2026-88085",
   "published": "2026-10-13T21:19:43.057",
-  "modified": "2026-11-02T18:42:09.847",
+  "modified": "2026-12-29T02:34:40.697",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges locally.",
   "cvss": 6.4,
   "sev": "MEDIUM",
@@ -111715,7 +111715,7 @@
  "CVE-2026-88086": {
   "id": "CVE-2026-88086",
   "published": "2026-10-13T21:19:43.183",
-  "modified": "2026-11-19T02:32:52.937",
+  "modified": "2026-12-29T02:34:40.870",
   "desc": "Out-of-bounds read in SQL Server allows an unauthorized attacker to disclose information over an adjacent network.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -111738,7 +111738,7 @@
  "CVE-2026-88088": {
   "id": "CVE-2026-88088",
   "published": "2026-10-13T21:19:43.307",
-  "modified": "2026-11-02T18:48:07.363",
+  "modified": "2026-12-29T02:34:41.027",
   "desc": "Integer overflow or wraparound in SQL Server allows an authorized attacker to elevate privileges locally.",
   "cvss": 7.0,
   "sev": "HIGH",
@@ -111760,7 +111760,7 @@
  "CVE-2026-88089": {
   "id": "CVE-2026-88089",
   "published": "2026-10-13T21:19:43.430",
-  "modified": "2026-11-10T21:21:23.620",
+  "modified": "2026-12-29T02:34:41.207",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code locally.",
   "cvss": 6.7,
   "sev": "MEDIUM",
@@ -123283,7 +123283,7 @@
  "CVE-2026-65674": {
   "id": "CVE-2026-65674",
   "published": "2026-10-13T21:17:41.157",
-  "modified": "2026-11-02T18:50:37.783",
+  "modified": "2026-12-29T02:29:52.260",
   "desc": "Deserialization of untrusted data in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -123305,7 +123305,7 @@
  "CVE-2026-67625": {
   "id": "CVE-2026-67625",
   "published": "2026-10-13T21:17:41.343",
-  "modified": "2026-11-02T18:50:17.627",
+  "modified": "2026-12-29T02:30:09.677",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.5,
   "sev": "HIGH",
@@ -123328,7 +123328,7 @@
  "CVE-2026-85886": {
   "id": "CVE-2026-85886",
   "published": "2026-10-13T21:19:31.143",
-  "modified": "2026-11-02T18:50:06.107",
+  "modified": "2026-12-29T02:34:27.740",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.5,
   "sev": "HIGH",
@@ -123351,7 +123351,7 @@
  "CVE-2026-94512": {
   "id": "CVE-2026-94512",
   "published": "2026-10-13T21:19:58.210",
-  "modified": "2026-11-10T21:21:40.963",
+  "modified": "2026-12-29T02:35:00.830",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -123374,7 +123374,7 @@
  "CVE-2026-96956": {
   "id": "CVE-2026-96956",
   "published": "2026-10-13T21:20:14.737",
-  "modified": "2026-11-10T21:22:11.603",
+  "modified": "2026-12-29T02:35:45.437",
   "desc": "Stack-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -242806,7 +242806,7 @@
  "CVE-2026-113823": {
   "id": "CVE-2026-113823",
   "published": "2026-11-10T19:19:04.327",
-  "modified": "2026-12-14T18:14:34.967",
+  "modified": "2026-12-29T02:21:29.997",
   "desc": "Improper limitation of a pathname to a restricted directory ('path traversal') in Azure CycleCloud allows an unauthorized attacker to disclose information over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -243460,7 +243460,7 @@
  "CVE-2026-114161": {
   "id": "CVE-2026-114161",
   "published": "2026-11-10T19:19:09.667",
-  "modified": "2026-12-03T20:08:10.963",
+  "modified": "2026-12-29T02:21:34.280",
   "desc": "Improper limitation of a pathname to a restricted directory ('path traversal') in Azure CycleCloud allows an authorized attacker to elevate privileges locally.",
   "cvss": 7.8,
   "sev": "HIGH",
@@ -244149,7 +244149,7 @@
  "CVE-2026-116929": {
   "id": "CVE-2026-116929",
   "published": "2026-11-10T19:19:22.090",
-  "modified": "2026-12-03T14:59:12.057",
+  "modified": "2026-12-29T02:21:38.403",
   "desc": "Execution with unnecessary privileges in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -244172,7 +244172,7 @@
  "CVE-2026-116930": {
   "id": "CVE-2026-116930",
   "published": "2026-11-10T19:19:22.843",
-  "modified": "2026-12-03T14:58:31.340",
+  "modified": "2026-12-29T02:21:38.590",
   "desc": "Improper neutralization of special elements used in a command ('command injection') in SQL Server allows an unauthorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -244195,7 +244195,7 @@
  "CVE-2026-116931": {
   "id": "CVE-2026-116931",
   "published": "2026-11-10T19:19:23.410",
-  "modified": "2026-12-03T14:58:26.070",
+  "modified": "2026-12-29T02:21:38.760",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -244218,7 +244218,7 @@
  "CVE-2026-116932": {
   "id": "CVE-2026-116932",
   "published": "2026-11-10T19:19:23.740",
-  "modified": "2026-12-03T14:58:20.417",
+  "modified": "2026-12-29T02:21:38.933",
   "desc": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -244241,7 +244241,7 @@
  "CVE-2026-116933": {
   "id": "CVE-2026-116933",
   "published": "2026-11-10T19:19:24.067",
-  "modified": "2026-12-03T14:58:09.637",
+  "modified": "2026-12-29T02:21:39.110",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -244262,7 +244262,7 @@
  "CVE-2026-116934": {
   "id": "CVE-2026-116934",
   "published": "2026-11-10T19:19:24.750",
-  "modified": "2026-12-09T20:22:07.313",
+  "modified": "2026-12-29T02:21:39.270",
   "desc": "Untrusted pointer dereference in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -244285,7 +244285,7 @@
  "CVE-2026-116935": {
   "id": "CVE-2026-116935",
   "published": "2026-11-10T19:19:25.107",
-  "modified": "2026-12-09T20:22:07.503",
+  "modified": "2026-12-29T02:21:39.440",
   "desc": "Buffer over-read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -244308,7 +244308,7 @@
  "CVE-2026-116936": {
   "id": "CVE-2026-116936",
   "published": "2026-11-10T19:19:25.723",
-  "modified": "2026-12-02T16:37:20.063",
+  "modified": "2026-12-29T02:21:39.610",
   "desc": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -244331,7 +244331,7 @@
  "CVE-2026-116937": {
   "id": "CVE-2026-116937",
   "published": "2026-11-10T19:19:26.047",
-  "modified": "2026-12-09T20:22:07.797",
+  "modified": "2026-12-29T02:21:39.790",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -244354,7 +244354,7 @@
  "CVE-2026-116938": {
   "id": "CVE-2026-116938",
   "published": "2026-11-10T19:19:26.270",
-  "modified": "2026-12-09T20:22:07.990",
+  "modified": "2026-12-29T02:21:39.960",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -244377,7 +244377,7 @@
  "CVE-2026-116939": {
   "id": "CVE-2026-116939",
   "published": "2026-11-10T19:19:26.727",
-  "modified": "2026-12-02T16:31:59.830",
+  "modified": "2026-12-29T02:21:40.130",
   "desc": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 5.7,
   "sev": "MEDIUM",
@@ -244400,7 +244400,7 @@
  "CVE-2026-116940": {
   "id": "CVE-2026-116940",
   "published": "2026-11-10T19:19:26.930",
-  "modified": "2026-12-02T16:12:44.570",
+  "modified": "2026-12-29T02:21:40.307",
   "desc": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 4.9,
   "sev": "MEDIUM",
@@ -244423,7 +244423,7 @@
  "CVE-2026-116941": {
   "id": "CVE-2026-116941",
   "published": "2026-11-10T19:19:27.090",
-  "modified": "2026-12-02T16:20:19.963",
+  "modified": "2026-12-29T02:21:40.487",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -244446,7 +244446,7 @@
  "CVE-2026-116942": {
   "id": "CVE-2026-116942",
   "published": "2026-11-10T19:19:27.250",
-  "modified": "2026-12-09T20:22:08.490",
+  "modified": "2026-12-29T02:21:40.657",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -244469,7 +244469,7 @@
  "CVE-2026-116943": {
   "id": "CVE-2026-116943",
   "published": "2026-11-10T19:19:27.410",
-  "modified": "2026-12-02T15:01:14.790",
+  "modified": "2026-12-29T02:21:40.837",
   "desc": "Buffer over-read in SQL Server allows an unauthorized attacker to disclose information over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -244492,7 +244492,7 @@
  "CVE-2026-116944": {
   "id": "CVE-2026-116944",
   "published": "2026-11-10T19:19:27.570",
-  "modified": "2026-12-02T15:00:31.520",
+  "modified": "2026-12-29T02:21:41.030",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -244515,7 +244515,7 @@
  "CVE-2026-116945": {
   "id": "CVE-2026-116945",
   "published": "2026-11-10T19:19:27.737",
-  "modified": "2026-12-02T14:46:21.930",
+  "modified": "2026-12-29T02:21:41.213",
   "desc": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
   "cvss": 9.8,
   "sev": "CRITICAL",
@@ -244538,7 +244538,7 @@
  "CVE-2026-116946": {
   "id": "CVE-2026-116946",
   "published": "2026-11-10T19:19:27.920",
-  "modified": "2026-12-02T14:45:29.227",
+  "modified": "2026-12-29T02:21:41.390",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -244561,7 +244561,7 @@
  "CVE-2026-116947": {
   "id": "CVE-2026-116947",
   "published": "2026-11-10T19:19:28.070",
-  "modified": "2026-12-02T14:44:48.107",
+  "modified": "2026-12-29T02:21:41.563",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -244584,7 +244584,7 @@
  "CVE-2026-118102": {
   "id": "CVE-2026-118102",
   "published": "2026-11-10T19:19:28.217",
-  "modified": "2026-12-02T14:43:40.877",
+  "modified": "2026-12-29T02:21:41.733",
   "desc": "Use of a broken or risky cryptographic algorithm in SQL Server allows an unauthorized attacker to disclose information over a network.",
   "cvss": 5.9,
   "sev": "MEDIUM",
@@ -244607,7 +244607,7 @@
  "CVE-2026-118103": {
   "id": "CVE-2026-118103",
   "published": "2026-11-10T19:19:28.367",
-  "modified": "2026-12-02T14:34:17.830",
+  "modified": "2026-12-29T02:21:41.913",
   "desc": "Out-of-bounds read in SQL Server allows an unauthorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -244630,7 +244630,7 @@
  "CVE-2026-118104": {
   "id": "CVE-2026-118104",
   "published": "2026-11-10T19:19:28.517",
-  "modified": "2026-12-02T14:33:21.053",
+  "modified": "2026-12-29T02:21:42.090",
   "desc": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -244653,7 +244653,7 @@
  "CVE-2026-118105": {
   "id": "CVE-2026-118105",
   "published": "2026-11-10T19:19:28.663",
-  "modified": "2026-12-02T14:32:25.497",
+  "modified": "2026-12-29T02:21:42.260",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -244676,7 +244676,7 @@
  "CVE-2026-118106": {
   "id": "CVE-2026-118106",
   "published": "2026-11-10T19:19:28.820",
-  "modified": "2026-12-02T14:31:01.607",
+  "modified": "2026-12-29T02:21:42.433",
   "desc": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
   "cvss": 8.1,
   "sev": "HIGH",
@@ -244699,7 +244699,7 @@
  "CVE-2026-118108": {
   "id": "CVE-2026-118108",
   "published": "2026-11-10T19:19:28.967",
-  "modified": "2026-12-02T14:29:35.630",
+  "modified": "2026-12-29T02:21:42.610",
   "desc": "Improper authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -244722,7 +244722,7 @@
  "CVE-2026-118109": {
   "id": "CVE-2026-118109",
   "published": "2026-11-10T19:19:29.107",
-  "modified": "2026-12-02T14:28:04.663",
+  "modified": "2026-12-29T02:21:42.780",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -244745,7 +244745,7 @@
  "CVE-2026-118110": {
   "id": "CVE-2026-118110",
   "published": "2026-11-10T19:19:29.267",
-  "modified": "2026-12-09T20:22:10.863",
+  "modified": "2026-12-29T02:21:42.957",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -244768,7 +244768,7 @@
  "CVE-2026-118111": {
   "id": "CVE-2026-118111",
   "published": "2026-11-10T19:19:29.427",
-  "modified": "2026-12-09T20:22:11.033",
+  "modified": "2026-12-29T02:21:43.190",
   "desc": "Origin validation error in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -244791,7 +244791,7 @@
  "CVE-2026-118112": {
   "id": "CVE-2026-118112",
   "published": "2026-11-10T19:19:29.577",
-  "modified": "2026-12-02T14:04:47.853",
+  "modified": "2026-12-29T02:21:43.387",
   "desc": "Improper control of generation of code ('code injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -244814,7 +244814,7 @@
  "CVE-2026-118113": {
   "id": "CVE-2026-118113",
   "published": "2026-11-10T19:19:29.730",
-  "modified": "2026-12-02T14:03:48.767",
+  "modified": "2026-12-29T02:21:43.563",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -244837,7 +244837,7 @@
  "CVE-2026-118114": {
   "id": "CVE-2026-118114",
   "published": "2026-11-10T19:19:29.903",
-  "modified": "2026-12-02T14:00:10.407",
+  "modified": "2026-12-29T02:21:43.733",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -244860,7 +244860,7 @@
  "CVE-2026-118115": {
   "id": "CVE-2026-118115",
   "published": "2026-11-10T19:19:30.097",
-  "modified": "2026-12-02T16:18:42.120",
+  "modified": "2026-12-29T02:21:43.913",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -244882,7 +244882,7 @@
  "CVE-2026-118116": {
   "id": "CVE-2026-118116",
   "published": "2026-11-10T19:19:30.263",
-  "modified": "2026-12-01T23:54:46.407",
+  "modified": "2026-12-29T02:21:44.080",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges locally.",
   "cvss": 7.0,
   "sev": "HIGH",
@@ -244905,7 +244905,7 @@
  "CVE-2026-118117": {
   "id": "CVE-2026-118117",
   "published": "2026-11-10T19:19:30.430",
-  "modified": "2026-12-01T23:50:45.327",
+  "modified": "2026-12-29T02:21:44.267",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -244928,7 +244928,7 @@
  "CVE-2026-118118": {
   "id": "CVE-2026-118118",
   "published": "2026-11-10T19:19:30.587",
-  "modified": "2026-12-01T23:47:00.573",
+  "modified": "2026-12-29T02:21:44.447",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -244951,7 +244951,7 @@
  "CVE-2026-118119": {
   "id": "CVE-2026-118119",
   "published": "2026-11-10T19:19:30.737",
-  "modified": "2026-12-01T23:45:17.900",
+  "modified": "2026-12-29T02:21:44.620",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -244974,7 +244974,7 @@
  "CVE-2026-118120": {
   "id": "CVE-2026-118120",
   "published": "2026-11-10T19:19:30.893",
-  "modified": "2026-12-02T13:49:02.447",
+  "modified": "2026-12-29T02:21:44.790",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -254577,7 +254577,7 @@
  "CVE-2026-66813": {
   "id": "CVE-2026-66813",
   "published": "2026-11-10T19:21:17.403",
-  "modified": "2026-12-03T15:04:47.733",
+  "modified": "2026-12-29T02:30:02.610",
   "desc": "Out-of-bounds read in SQL Server allows an unauthorized attacker to elevate privileges over a network.",
   "cvss": 8.1,
   "sev": "HIGH",
@@ -254600,7 +254600,7 @@
  "CVE-2026-67372": {
   "id": "CVE-2026-67372",
   "published": "2026-11-10T19:21:17.663",
-  "modified": "2026-12-03T15:04:43.590",
+  "modified": "2026-12-29T02:30:05.107",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -254620,7 +254620,7 @@
  "CVE-2026-67374": {
   "id": "CVE-2026-67374",
   "published": "2026-11-10T19:21:17.813",
-  "modified": "2026-12-03T15:04:40.647",
+  "modified": "2026-12-29T02:30:05.533",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -254643,7 +254643,7 @@
  "CVE-2026-67375": {
   "id": "CVE-2026-67375",
   "published": "2026-11-10T19:21:17.960",
-  "modified": "2026-12-03T15:03:53.750",
+  "modified": "2026-12-29T02:30:05.760",
   "desc": "Stack-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -254663,7 +254663,7 @@
  "CVE-2026-67382": {
   "id": "CVE-2026-67382",
   "published": "2026-11-10T19:21:18.300",
-  "modified": "2026-12-03T15:04:37.350",
+  "modified": "2026-12-29T02:30:07.177",
   "desc": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -254686,7 +254686,7 @@
  "CVE-2026-67387": {
   "id": "CVE-2026-67387",
   "published": "2026-11-10T19:21:18.687",
-  "modified": "2026-12-03T15:58:57.517",
+  "modified": "2026-12-29T02:30:08.220",
   "desc": "Untrusted pointer dereference in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -254709,7 +254709,7 @@
  "CVE-2026-67391": {
   "id": "CVE-2026-67391",
   "published": "2026-11-10T19:21:18.843",
-  "modified": "2026-12-03T15:58:51.547",
+  "modified": "2026-12-29T02:30:09.060",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -254732,7 +254732,7 @@
  "CVE-2026-67632": {
   "id": "CVE-2026-67632",
   "published": "2026-11-10T19:21:19.013",
-  "modified": "2026-12-03T15:58:47.797",
+  "modified": "2026-12-29T02:30:10.960",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -254755,7 +254755,7 @@
  "CVE-2026-67637": {
   "id": "CVE-2026-67637",
   "published": "2026-11-10T19:21:19.173",
-  "modified": "2026-12-03T15:58:44.450",
+  "modified": "2026-12-29T02:30:11.770",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -254778,7 +254778,7 @@
  "CVE-2026-67646": {
   "id": "CVE-2026-67646",
   "published": "2026-11-10T19:21:19.327",
-  "modified": "2026-12-03T15:58:40.943",
+  "modified": "2026-12-29T02:30:13.223",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -254798,7 +254798,7 @@
  "CVE-2026-68783": {
   "id": "CVE-2026-68783",
   "published": "2026-11-10T19:21:19.460",
-  "modified": "2026-12-03T15:58:35.950",
+  "modified": "2026-12-29T02:30:15.097",
   "desc": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -255250,7 +255250,7 @@
  "CVE-2026-84010": {
   "id": "CVE-2026-84010",
   "published": "2026-11-10T19:21:24.573",
-  "modified": "2026-12-09T16:28:38.077",
+  "modified": "2026-12-29T02:34:04.687",
   "desc": "Exposed dangerous method or function in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -255492,7 +255492,7 @@
  "CVE-2026-88111": {
   "id": "CVE-2026-88111",
   "published": "2026-11-10T19:21:26.700",
-  "modified": "2026-12-09T20:31:55.477",
+  "modified": "2026-12-29T02:34:43.863",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -256413,7 +256413,7 @@
  "CVE-2026-94511": {
   "id": "CVE-2026-94511",
   "published": "2026-11-10T19:21:36.760",
-  "modified": "2026-12-03T15:58:22.577",
+  "modified": "2026-12-29T02:35:00.650",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -256436,7 +256436,7 @@
  "CVE-2026-94513": {
   "id": "CVE-2026-94513",
   "published": "2026-11-10T19:21:36.950",
-  "modified": "2026-12-03T15:58:16.640",
+  "modified": "2026-12-29T02:35:01.017",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -267598,7 +267598,7 @@
  "CVE-2026-94520": {
   "id": "CVE-2026-94520",
   "published": "2026-10-13T21:19:58.337",
-  "modified": "2026-11-19T02:29:54.647",
+  "modified": "2026-12-29T02:35:01.840",
   "desc": "Use of externally-controlled format string in SQL Server allows an authorized attacker to deny service over a network.",
   "cvss": 4.9,
   "sev": "MEDIUM",
@@ -421310,7 +421310,7 @@
  "CVE-2026-127295": {
   "id": "CVE-2026-127295",
   "published": "2026-11-24T18:18:55.860",
-  "modified": "2026-12-01T14:18:08.157",
+  "modified": "2026-12-29T05:19:48.553",
   "desc": "Joomla! Core - [20261115] - Core - Improper ACL checks for target categories in webservice endpoints in Joomla 4.0.0-5.4.10, 6.0.0-6.2.0 - Webservice endpoints do not check the permissions of the target category when creating or editing items.",
   "cvss": 2.0,
   "sev": "LOW",
@@ -421321,6 +421321,7 @@
   "products": [],
   "refs": [
    "https://developer.joomla.org/security-centre/1113-20261115-core-improper-acl-checks-for-target-categories-in-webservice-endpoints.html",
+   "https://fluidattacks.com/es/blog/cve-2026-127295-joomla-web-services",
    "https://www.joomla.org/"
   ],
   "kev": false,
@@ -601627,7 +601628,7 @@
  "CVE-2026-120781": {
   "id": "CVE-2026-120781",
   "published": "2026-12-08T18:18:52.067",
-  "modified": "2026-12-21T19:30:03.460",
+  "modified": "2026-12-29T02:22:21.947",
   "desc": "Insufficiently protected credentials in Azure CycleCloud allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -601647,7 +601648,7 @@
  "CVE-2026-121666": {
   "id": "CVE-2026-121666",
   "published": "2026-12-08T18:18:52.457",
-  "modified": "2026-12-21T19:31:13.880",
+  "modified": "2026-12-29T02:22:23.770",
   "desc": "Missing authentication for critical function in Azure CycleCloud allows an unauthorized attacker to elevate privileges over a network.",
   "cvss": 8.1,
   "sev": "HIGH",
@@ -610325,7 +610326,7 @@
  "CVE-2026-124234": {
   "id": "CVE-2026-124234",
   "published": "2026-12-08T18:20:17.350",
-  "modified": "2026-12-15T17:13:17.410",
+  "modified": "2026-12-29T02:23:18.233",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -610348,7 +610349,7 @@
  "CVE-2026-124235": {
   "id": "CVE-2026-124235",
   "published": "2026-12-08T18:20:17.547",
-  "modified": "2026-12-15T17:12:40.780",
+  "modified": "2026-12-29T02:23:18.437",
   "desc": "Insufficiently protected credentials in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -610371,7 +610372,7 @@
  "CVE-2026-124236": {
   "id": "CVE-2026-124236",
   "published": "2026-12-08T18:20:17.830",
-  "modified": "2026-12-15T17:11:06.660",
+  "modified": "2026-12-29T02:23:18.620",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.6,
   "sev": "MEDIUM",
@@ -610414,7 +610415,7 @@
  "CVE-2026-124238": {
   "id": "CVE-2026-124238",
   "published": "2026-12-08T18:20:18.273",
-  "modified": "2026-12-15T15:53:52.410",
+  "modified": "2026-12-29T02:23:18.897",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -610437,7 +610438,7 @@
  "CVE-2026-124239": {
   "id": "CVE-2026-124239",
   "published": "2026-12-08T18:20:18.600",
-  "modified": "2026-12-15T15:56:50.580",
+  "modified": "2026-12-29T02:23:19.083",
   "desc": "Insufficiently protected credentials in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -610460,7 +610461,7 @@
  "CVE-2026-124240": {
   "id": "CVE-2026-124240",
   "published": "2026-12-08T18:20:18.830",
-  "modified": "2026-12-15T16:00:38.380",
+  "modified": "2026-12-29T02:23:19.260",
   "desc": "Use after free in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -610480,7 +610481,7 @@
  "CVE-2026-124241": {
   "id": "CVE-2026-124241",
   "published": "2026-12-08T18:20:19.077",
-  "modified": "2026-12-15T16:12:12.320",
+  "modified": "2026-12-29T02:23:19.423",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.1,
   "sev": "HIGH",
@@ -610503,7 +610504,7 @@
  "CVE-2026-124242": {
   "id": "CVE-2026-124242",
   "published": "2026-12-08T18:20:19.297",
-  "modified": "2026-12-15T16:43:05.900",
+  "modified": "2026-12-29T02:23:19.600",
   "desc": "Missing authentication for critical function in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -610526,7 +610527,7 @@
  "CVE-2026-124243": {
   "id": "CVE-2026-124243",
   "published": "2026-12-08T18:20:19.513",
-  "modified": "2026-12-15T17:02:00.767",
+  "modified": "2026-12-29T02:23:19.777",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -610549,7 +610550,7 @@
  "CVE-2026-124244": {
   "id": "CVE-2026-124244",
   "published": "2026-12-08T18:20:19.730",
-  "modified": "2026-12-15T15:16:49.310",
+  "modified": "2026-12-29T02:23:19.953",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to deny service over a network.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -610572,7 +610573,7 @@
  "CVE-2026-124245": {
   "id": "CVE-2026-124245",
   "published": "2026-12-08T18:20:19.953",
-  "modified": "2026-12-15T16:45:13.420",
+  "modified": "2026-12-29T02:23:20.130",
   "desc": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 4.9,
   "sev": "MEDIUM",
@@ -610595,7 +610596,7 @@
  "CVE-2026-124246": {
   "id": "CVE-2026-124246",
   "published": "2026-12-08T18:20:20.160",
-  "modified": "2026-12-15T15:35:49.607",
+  "modified": "2026-12-29T02:23:20.313",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.1,
   "sev": "HIGH",
@@ -610618,7 +610619,7 @@
  "CVE-2026-124247": {
   "id": "CVE-2026-124247",
   "published": "2026-12-08T18:20:20.353",
-  "modified": "2026-12-15T15:47:32.950",
+  "modified": "2026-12-29T02:23:20.493",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -621383,7 +621384,7 @@
  "CVE-2026-133283": {
   "id": "CVE-2026-133283",
   "published": "2026-12-08T18:22:07.187",
-  "modified": "2026-12-17T15:17:52.483",
+  "modified": "2026-12-29T02:24:13.743",
   "desc": "Untrusted pointer dereference in SQL Server allows an unauthorized attacker to deny service over a network.",
   "cvss": 5.9,
   "sev": "MEDIUM",
@@ -621798,7 +621799,7 @@
  "CVE-2026-133377": {
   "id": "CVE-2026-133377",
   "published": "2026-12-08T18:22:11.097",
-  "modified": "2026-12-08T21:20:54.000",
+  "modified": "2026-12-29T02:24:16.083",
   "desc": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -621816,7 +621817,7 @@
  "CVE-2026-133378": {
   "id": "CVE-2026-133378",
   "published": "2026-12-08T18:22:11.280",
-  "modified": "2026-12-10T20:20:10.327",
+  "modified": "2026-12-29T02:24:16.323",
   "desc": "Improper neutralization of special elements in output used by a downstream component ('injection') in SQL Server allows an authorized attacker to perform tampering over a network.",
   "cvss": 2.7,
   "sev": "LOW",
@@ -621834,7 +621835,7 @@
  "CVE-2026-133379": {
   "id": "CVE-2026-133379",
   "published": "2026-12-08T18:22:11.493",
-  "modified": "2026-12-08T21:20:54.300",
+  "modified": "2026-12-29T02:24:16.560",
   "desc": "Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -621874,7 +621875,7 @@
  "CVE-2026-133381": {
   "id": "CVE-2026-133381",
   "published": "2026-12-08T18:22:11.860",
-  "modified": "2026-12-17T18:42:48.927",
+  "modified": "2026-12-29T02:24:16.883",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.5,
   "sev": "HIGH",
@@ -621897,7 +621898,7 @@
  "CVE-2026-133382": {
   "id": "CVE-2026-133382",
   "published": "2026-12-08T18:22:12.043",
-  "modified": "2026-12-17T14:48:49.087",
+  "modified": "2026-12-29T02:24:17.090",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -621918,7 +621919,7 @@
  "CVE-2026-133383": {
   "id": "CVE-2026-133383",
   "published": "2026-12-08T18:22:12.213",
-  "modified": "2026-12-17T14:49:45.373",
+  "modified": "2026-12-29T02:24:17.310",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -621939,7 +621940,7 @@
  "CVE-2026-133384": {
   "id": "CVE-2026-133384",
   "published": "2026-12-08T18:22:12.380",
-  "modified": "2026-12-17T14:40:25.920",
+  "modified": "2026-12-29T02:24:17.487",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -621960,7 +621961,7 @@
  "CVE-2026-133385": {
   "id": "CVE-2026-133385",
   "published": "2026-12-08T18:22:12.553",
-  "modified": "2026-12-17T14:03:02.973",
+  "modified": "2026-12-29T02:24:17.657",
   "desc": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -621983,7 +621984,7 @@
  "CVE-2026-133386": {
   "id": "CVE-2026-133386",
   "published": "2026-12-08T18:22:12.733",
-  "modified": "2026-12-17T14:00:07.430",
+  "modified": "2026-12-29T02:24:17.833",
   "desc": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -622008,7 +622009,7 @@
  "CVE-2026-133387": {
   "id": "CVE-2026-133387",
   "published": "2026-12-08T18:22:12.937",
-  "modified": "2026-12-08T21:20:55.690",
+  "modified": "2026-12-29T02:24:18.020",
   "desc": "Integer overflow or wraparound in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -622026,7 +622027,7 @@
  "CVE-2026-133388": {
   "id": "CVE-2026-133388",
   "published": "2026-12-08T18:22:13.113",
-  "modified": "2026-12-08T21:20:55.863",
+  "modified": "2026-12-29T02:24:18.240",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 6.6,
   "sev": "MEDIUM",
@@ -622045,7 +622046,7 @@
  "CVE-2026-133389": {
   "id": "CVE-2026-133389",
   "published": "2026-12-08T18:22:13.287",
-  "modified": "2026-12-08T21:20:56.043",
+  "modified": "2026-12-29T02:24:18.463",
   "desc": "Integer overflow or wraparound in SQL Server allows an authorized attacker to deny service over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -622064,7 +622065,7 @@
  "CVE-2026-133390": {
   "id": "CVE-2026-133390",
   "published": "2026-12-08T18:22:13.457",
-  "modified": "2026-12-08T21:20:56.207",
+  "modified": "2026-12-29T02:24:18.683",
   "desc": "Improper resolution of path equivalence in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -622082,7 +622083,7 @@
  "CVE-2026-133391": {
   "id": "CVE-2026-133391",
   "published": "2026-12-08T18:22:13.620",
-  "modified": "2026-12-08T21:20:56.367",
+  "modified": "2026-12-29T02:24:18.887",
   "desc": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 4.9,
   "sev": "MEDIUM",
@@ -622100,7 +622101,7 @@
  "CVE-2026-133392": {
   "id": "CVE-2026-133392",
   "published": "2026-12-08T18:22:13.793",
-  "modified": "2026-12-08T21:20:56.540",
+  "modified": "2026-12-29T02:24:19.113",
   "desc": "Integer overflow or wraparound in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -622118,7 +622119,7 @@
  "CVE-2026-133393": {
   "id": "CVE-2026-133393",
   "published": "2026-12-08T18:22:13.963",
-  "modified": "2026-12-16T22:32:10.103",
+  "modified": "2026-12-29T02:24:19.320",
   "desc": "Access of resource using incompatible type ('type confusion') in SQL Server allows an authorized attacker to deny service over a network.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -622138,7 +622139,7 @@
  "CVE-2026-133394": {
   "id": "CVE-2026-133394",
   "published": "2026-12-08T18:22:14.130",
-  "modified": "2026-12-16T22:20:56.747",
+  "modified": "2026-12-29T02:24:19.487",
   "desc": "Access of resource using incompatible type ('type confusion') in SQL Server allows an unauthorized attacker to deny service over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -622200,7 +622201,7 @@
  "CVE-2026-134072": {
   "id": "CVE-2026-134072",
   "published": "2026-12-08T18:22:14.740",
-  "modified": "2026-12-17T16:44:09.150",
+  "modified": "2026-12-29T02:24:19.860",
   "desc": "Improper access control in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -622221,7 +622222,7 @@
  "CVE-2026-134073": {
   "id": "CVE-2026-134073",
   "published": "2026-12-08T18:22:14.920",
-  "modified": "2026-12-16T20:43:24.487",
+  "modified": "2026-12-29T02:24:20.027",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.6,
   "sev": "MEDIUM",
@@ -622244,7 +622245,7 @@
  "CVE-2026-134074": {
   "id": "CVE-2026-134074",
   "published": "2026-12-08T18:22:15.097",
-  "modified": "2026-12-16T20:42:46.410",
+  "modified": "2026-12-29T02:24:20.213",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.6,
   "sev": "MEDIUM",
@@ -622267,7 +622268,7 @@
  "CVE-2026-134075": {
   "id": "CVE-2026-134075",
   "published": "2026-12-08T18:22:15.270",
-  "modified": "2026-12-16T20:41:56.293",
+  "modified": "2026-12-29T02:24:20.390",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.6,
   "sev": "MEDIUM",
@@ -622330,7 +622331,7 @@
  "CVE-2026-134078": {
   "id": "CVE-2026-134078",
   "published": "2026-12-08T18:22:15.810",
-  "modified": "2026-12-16T20:32:21.443",
+  "modified": "2026-12-29T02:24:20.750",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.1,
   "sev": "HIGH",
@@ -622352,7 +622353,7 @@
  "CVE-2026-134079": {
   "id": "CVE-2026-134079",
   "published": "2026-12-08T18:22:15.977",
-  "modified": "2026-12-16T20:31:17.297",
+  "modified": "2026-12-29T02:24:20.917",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -622374,7 +622375,7 @@
  "CVE-2026-134080": {
   "id": "CVE-2026-134080",
   "published": "2026-12-08T18:22:16.140",
-  "modified": "2026-12-23T01:20:19.763",
+  "modified": "2026-12-29T02:24:21.087",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.8,
   "sev": "MEDIUM",
@@ -622397,7 +622398,7 @@
  "CVE-2026-134081": {
   "id": "CVE-2026-134081",
   "published": "2026-12-08T18:22:16.307",
-  "modified": "2026-12-23T01:21:42.630",
+  "modified": "2026-12-29T02:24:21.277",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -622420,7 +622421,7 @@
  "CVE-2026-134082": {
   "id": "CVE-2026-134082",
   "published": "2026-12-08T18:22:16.480",
-  "modified": "2026-12-18T14:26:59.940",
+  "modified": "2026-12-29T02:24:21.480",
   "desc": "Authentication bypass by spoofing in Azure SQL Managed Instance allows an authorized attacker to disclose information over a network.",
   "cvss": 4.9,
   "sev": "MEDIUM",
@@ -622443,7 +622444,7 @@
  "CVE-2026-134083": {
   "id": "CVE-2026-134083",
   "published": "2026-12-08T18:22:16.650",
-  "modified": "2026-12-22T21:19:15.153",
+  "modified": "2026-12-29T02:24:21.667",
   "desc": "Concurrent execution using shared resource with improper synchronization ('race condition') in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -622467,7 +622468,7 @@
  "CVE-2026-134084": {
   "id": "CVE-2026-134084",
   "published": "2026-12-08T18:22:16.830",
-  "modified": "2026-12-22T19:03:36.563",
+  "modified": "2026-12-29T02:24:21.843",
   "desc": "Reliance on untrusted inputs in a security decision in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.8,
   "sev": "MEDIUM",
@@ -622487,7 +622488,7 @@
  "CVE-2026-134085": {
   "id": "CVE-2026-134085",
   "published": "2026-12-08T18:22:17.000",
-  "modified": "2026-12-22T19:09:21.770",
+  "modified": "2026-12-29T02:24:22.007",
   "desc": "Improper authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -622510,7 +622511,7 @@
  "CVE-2026-134087": {
   "id": "CVE-2026-134087",
   "published": "2026-12-08T18:22:17.177",
-  "modified": "2026-12-22T19:10:26.350",
+  "modified": "2026-12-29T02:24:22.193",
   "desc": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -622533,7 +622534,7 @@
  "CVE-2026-134088": {
   "id": "CVE-2026-134088",
   "published": "2026-12-08T18:22:17.350",
-  "modified": "2026-12-22T19:12:58.143",
+  "modified": "2026-12-29T02:24:22.370",
   "desc": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -622556,7 +622557,7 @@
  "CVE-2026-134089": {
   "id": "CVE-2026-134089",
   "published": "2026-12-08T18:22:17.527",
-  "modified": "2026-12-22T19:14:04.787",
+  "modified": "2026-12-29T02:24:22.547",
   "desc": "Insufficiently protected credentials in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -622579,7 +622580,7 @@
  "CVE-2026-134090": {
   "id": "CVE-2026-134090",
   "published": "2026-12-08T18:22:17.703",
-  "modified": "2026-12-22T21:18:12.570",
+  "modified": "2026-12-29T02:24:22.730",
   "desc": "Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.6,
   "sev": "MEDIUM",
@@ -622602,7 +622603,7 @@
  "CVE-2026-134091": {
   "id": "CVE-2026-134091",
   "published": "2026-12-08T18:22:17.883",
-  "modified": "2026-12-23T01:33:01.770",
+  "modified": "2026-12-29T02:24:22.907",
   "desc": "Creation of temporary file in directory with insecure permissions in SQL Server allows an authorized attacker to elevate privileges locally.",
   "cvss": 7.0,
   "sev": "HIGH",
@@ -622625,7 +622626,7 @@
  "CVE-2026-134092": {
   "id": "CVE-2026-134092",
   "published": "2026-12-08T18:22:18.063",
-  "modified": "2026-12-23T01:24:04.547",
+  "modified": "2026-12-29T02:24:23.090",
   "desc": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 4.9,
   "sev": "MEDIUM",
@@ -622648,7 +622649,7 @@
  "CVE-2026-134093": {
   "id": "CVE-2026-134093",
   "published": "2026-12-08T18:22:18.237",
-  "modified": "2026-12-23T01:40:39.880",
+  "modified": "2026-12-29T02:24:23.280",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -622692,7 +622693,7 @@
  "CVE-2026-134096": {
   "id": "CVE-2026-134096",
   "published": "2026-12-08T18:22:18.577",
-  "modified": "2026-12-23T01:53:00.267",
+  "modified": "2026-12-29T02:24:23.557",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -622755,7 +622756,7 @@
  "CVE-2026-134099": {
   "id": "CVE-2026-134099",
   "published": "2026-12-08T18:22:19.083",
-  "modified": "2026-12-23T01:59:41.910",
+  "modified": "2026-12-29T02:24:23.917",
   "desc": "Buffer over-read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 4.9,
   "sev": "MEDIUM",
@@ -622778,7 +622779,7 @@
  "CVE-2026-134100": {
   "id": "CVE-2026-134100",
   "published": "2026-12-08T18:22:19.273",
-  "modified": "2026-12-23T02:01:22.117",
+  "modified": "2026-12-29T02:24:24.100",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -622799,7 +622800,7 @@
  "CVE-2026-134101": {
   "id": "CVE-2026-134101",
   "published": "2026-12-08T18:22:19.450",
-  "modified": "2026-12-23T02:05:56.437",
+  "modified": "2026-12-29T02:24:24.277",
   "desc": "Improper authorization in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -622823,7 +622824,7 @@
  "CVE-2026-134102": {
   "id": "CVE-2026-134102",
   "published": "2026-12-08T18:22:19.647",
-  "modified": "2026-12-23T02:08:15.273",
+  "modified": "2026-12-29T02:24:24.453",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -622847,7 +622848,7 @@
  "CVE-2026-134103": {
   "id": "CVE-2026-134103",
   "published": "2026-12-08T18:22:19.820",
-  "modified": "2026-12-24T15:58:46.457",
+  "modified": "2026-12-29T02:24:24.630",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -622870,7 +622871,7 @@
  "CVE-2026-134104": {
   "id": "CVE-2026-134104",
   "published": "2026-12-08T18:22:20.000",
-  "modified": "2026-12-24T15:54:25.683",
+  "modified": "2026-12-29T02:24:24.803",
   "desc": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -622892,7 +622893,7 @@
  "CVE-2026-134105": {
   "id": "CVE-2026-134105",
   "published": "2026-12-08T18:22:20.167",
-  "modified": "2026-12-24T15:52:43.960",
+  "modified": "2026-12-29T02:24:24.970",
   "desc": "Deserialization of untrusted data in SQL Server allows an authorized attacker to elevate privileges locally.",
   "cvss": 7.0,
   "sev": "HIGH",
@@ -622915,7 +622916,7 @@
  "CVE-2026-134107": {
   "id": "CVE-2026-134107",
   "published": "2026-12-08T18:22:20.333",
-  "modified": "2026-12-24T15:51:20.400",
+  "modified": "2026-12-29T02:24:25.157",
   "desc": "Use after free in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -622956,7 +622957,7 @@
  "CVE-2026-134109": {
   "id": "CVE-2026-134109",
   "published": "2026-12-08T18:22:20.693",
-  "modified": "2026-12-08T21:21:03.123",
+  "modified": "2026-12-29T02:24:25.433",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -622992,7 +622993,7 @@
  "CVE-2026-134111": {
   "id": "CVE-2026-134111",
   "published": "2026-12-08T18:22:21.053",
-  "modified": "2026-12-17T22:20:59.113",
+  "modified": "2026-12-29T02:24:25.717",
   "desc": "Exposure of sensitive information to an unauthorized actor in Azure SQL Database allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -623013,7 +623014,7 @@
  "CVE-2026-134112": {
   "id": "CVE-2026-134112",
   "published": "2026-12-08T18:22:21.220",
-  "modified": "2026-12-08T21:21:03.743",
+  "modified": "2026-12-29T02:24:25.883",
   "desc": "Insertion of sensitive information into log file in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 5.7,
   "sev": "MEDIUM",
@@ -623049,7 +623050,7 @@
  "CVE-2026-134114": {
   "id": "CVE-2026-134114",
   "published": "2026-12-08T18:22:21.577",
-  "modified": "2026-12-10T19:20:37.813",
+  "modified": "2026-12-29T02:24:26.163",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -623067,7 +623068,7 @@
  "CVE-2026-134115": {
   "id": "CVE-2026-134115",
   "published": "2026-12-08T18:22:21.753",
-  "modified": "2026-12-08T21:21:05.040",
+  "modified": "2026-12-29T02:24:26.400",
   "desc": "Use after free in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -623085,7 +623086,7 @@
  "CVE-2026-134116": {
   "id": "CVE-2026-134116",
   "published": "2026-12-08T18:22:21.917",
-  "modified": "2026-12-08T21:21:05.363",
+  "modified": "2026-12-29T02:24:26.620",
   "desc": "Improper access control in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.4,
   "sev": "MEDIUM",
@@ -623103,7 +623104,7 @@
  "CVE-2026-134117": {
   "id": "CVE-2026-134117",
   "published": "2026-12-08T18:22:22.107",
-  "modified": "2026-12-08T21:21:05.757",
+  "modified": "2026-12-29T02:24:26.817",
   "desc": "Generation of error message containing sensitive information in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -623121,7 +623122,7 @@
  "CVE-2026-134118": {
   "id": "CVE-2026-134118",
   "published": "2026-12-08T18:22:22.340",
-  "modified": "2026-12-10T19:20:38.190",
+  "modified": "2026-12-29T02:24:26.977",
   "desc": "Improper limitation of a pathname to a restricted directory ('path traversal') in SQL Server allows an unauthorized attacker to perform tampering over a network.",
   "cvss": 5.9,
   "sev": "MEDIUM",
@@ -623139,7 +623140,7 @@
  "CVE-2026-134119": {
   "id": "CVE-2026-134119",
   "published": "2026-12-08T18:22:22.577",
-  "modified": "2026-12-17T22:15:43.450",
+  "modified": "2026-12-29T02:24:27.153",
   "desc": "Use of uninitialized resource in Azure SQL Database allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -623159,7 +623160,7 @@
  "CVE-2026-134120": {
   "id": "CVE-2026-134120",
   "published": "2026-12-08T18:22:22.803",
-  "modified": "2026-12-17T22:15:14.363",
+  "modified": "2026-12-29T02:24:27.350",
   "desc": "Operation on a resource after expiration or release in Azure SQL Database allows an authorized attacker to deny service over a network.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -623179,7 +623180,7 @@
  "CVE-2026-134121": {
   "id": "CVE-2026-134121",
   "published": "2026-12-08T18:22:23.050",
-  "modified": "2026-12-08T21:21:07.513",
+  "modified": "2026-12-29T02:24:27.557",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -623197,7 +623198,7 @@
  "CVE-2026-134137": {
   "id": "CVE-2026-134137",
   "published": "2026-12-08T18:22:23.250",
-  "modified": "2026-12-08T21:21:07.860",
+  "modified": "2026-12-29T02:24:27.733",
   "desc": "Access of resource using incompatible type ('type confusion') in SQL Server allows an unauthorized attacker to execute code over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -623215,7 +623216,7 @@
  "CVE-2026-134139": {
   "id": "CVE-2026-134139",
   "published": "2026-12-08T18:22:23.500",
-  "modified": "2026-12-08T21:21:08.027",
+  "modified": "2026-12-29T02:24:27.897",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges locally.",
   "cvss": 7.8,
   "sev": "HIGH",
@@ -623233,7 +623234,7 @@
  "CVE-2026-134140": {
   "id": "CVE-2026-134140",
   "published": "2026-12-08T18:22:23.707",
-  "modified": "2026-12-08T21:21:08.210",
+  "modified": "2026-12-29T02:24:28.080",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.2,
   "sev": "HIGH",
@@ -623251,7 +623252,7 @@
  "CVE-2026-134141": {
   "id": "CVE-2026-134141",
   "published": "2026-12-08T18:22:23.897",
-  "modified": "2026-12-08T21:21:08.393",
+  "modified": "2026-12-29T02:24:28.270",
   "desc": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -628170,7 +628171,7 @@
  "CVE-2026-142732": {
   "id": "CVE-2026-142732",
   "published": "2026-12-08T18:23:28.297",
-  "modified": "2026-12-08T19:18:24.200",
+  "modified": "2026-12-29T02:25:05.783",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -628188,7 +628189,7 @@
  "CVE-2026-142733": {
   "id": "CVE-2026-142733",
   "published": "2026-12-08T18:23:28.460",
-  "modified": "2026-12-27T03:08:57.347",
+  "modified": "2026-12-29T02:25:06.150",
   "desc": "Improper input validation in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.6,
   "sev": "MEDIUM",
@@ -628557,7 +628558,7 @@
  "CVE-2026-142755": {
   "id": "CVE-2026-142755",
   "published": "2026-12-08T18:23:31.340",
-  "modified": "2026-12-27T03:15:15.857",
+  "modified": "2026-12-29T02:25:08.907",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.1,
   "sev": "HIGH",
@@ -628580,7 +628581,7 @@
  "CVE-2026-142756": {
   "id": "CVE-2026-142756",
   "published": "2026-12-08T18:23:31.517",
-  "modified": "2026-12-27T03:18:16.340",
+  "modified": "2026-12-29T02:25:09.143",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -628603,7 +628604,7 @@
  "CVE-2026-142757": {
   "id": "CVE-2026-142757",
   "published": "2026-12-08T18:23:31.730",
-  "modified": "2026-12-27T03:22:12.093",
+  "modified": "2026-12-29T02:25:09.353",
   "desc": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -628623,7 +628624,7 @@
  "CVE-2026-142758": {
   "id": "CVE-2026-142758",
   "published": "2026-12-08T18:23:31.907",
-  "modified": "2026-12-08T19:18:28.580",
+  "modified": "2026-12-29T02:25:09.543",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -628641,7 +628642,7 @@
  "CVE-2026-142759": {
   "id": "CVE-2026-142759",
   "published": "2026-12-08T18:23:32.087",
-  "modified": "2026-12-24T16:30:13.347",
+  "modified": "2026-12-29T02:25:09.853",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -628682,7 +628683,7 @@
  "CVE-2026-142761": {
   "id": "CVE-2026-142761",
   "published": "2026-12-08T18:23:32.420",
-  "modified": "2026-12-08T19:18:29.033",
+  "modified": "2026-12-29T02:25:10.230",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.5,
   "sev": "HIGH",
@@ -628700,7 +628701,7 @@
  "CVE-2026-142762": {
   "id": "CVE-2026-142762",
   "published": "2026-12-08T18:23:32.590",
-  "modified": "2026-12-08T19:18:29.180",
+  "modified": "2026-12-29T02:25:10.513",
   "desc": "Untrusted search path in SQL Server allows an unauthorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -628718,7 +628719,7 @@
  "CVE-2026-142763": {
   "id": "CVE-2026-142763",
   "published": "2026-12-08T18:23:32.770",
-  "modified": "2026-12-08T19:18:29.330",
+  "modified": "2026-12-29T02:25:10.807",
   "desc": "Improper input validation in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 8.0,
   "sev": "HIGH",
@@ -628736,7 +628737,7 @@
  "CVE-2026-142764": {
   "id": "CVE-2026-142764",
   "published": "2026-12-08T18:23:32.953",
-  "modified": "2026-12-24T16:36:07.673",
+  "modified": "2026-12-29T02:25:11.083",
   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -628759,7 +628760,7 @@
  "CVE-2026-144354": {
   "id": "CVE-2026-144354",
   "published": "2026-12-08T18:23:33.903",
-  "modified": "2026-12-24T16:34:01.357",
+  "modified": "2026-12-29T02:25:11.293",
   "desc": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -628782,7 +628783,7 @@
  "CVE-2026-144355": {
   "id": "CVE-2026-144355",
   "published": "2026-12-08T18:23:34.080",
-  "modified": "2026-12-24T16:31:36.257",
+  "modified": "2026-12-29T02:25:11.493",
   "desc": "Exposure of sensitive system information to an unauthorized control sphere in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -628802,7 +628803,7 @@
  "CVE-2026-144356": {
   "id": "CVE-2026-144356",
   "published": "2026-12-08T18:23:34.250",
-  "modified": "2026-12-24T15:43:29.237",
+  "modified": "2026-12-29T02:25:11.683",
   "desc": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -628825,7 +628826,7 @@
  "CVE-2026-144357": {
   "id": "CVE-2026-144357",
   "published": "2026-12-08T18:23:34.427",
-  "modified": "2026-12-24T15:02:39.633",
+  "modified": "2026-12-29T02:25:11.890",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 7.1,
   "sev": "HIGH",
@@ -628845,7 +628846,7 @@
  "CVE-2026-144358": {
   "id": "CVE-2026-144358",
   "published": "2026-12-08T18:23:34.597",
-  "modified": "2026-12-24T14:57:54.707",
+  "modified": "2026-12-29T02:25:12.110",
   "desc": "Incorrect authorization in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -632121,7 +632122,7 @@
  "CVE-2026-58648": {
   "id": "CVE-2026-58648",
   "published": "2026-12-08T18:24:23.080",
-  "modified": "2026-12-18T22:19:53.687",
+  "modified": "2026-12-29T02:29:13.703",
   "desc": "Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -632182,7 +632183,7 @@
  "CVE-2026-66823": {
   "id": "CVE-2026-66823",
   "published": "2026-12-08T18:24:25.800",
-  "modified": "2026-12-18T21:37:28.950",
+  "modified": "2026-12-29T02:30:04.160",
   "desc": "Privilege chaining in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "cvss": 6.6,
   "sev": "MEDIUM",
@@ -632205,7 +632206,7 @@
  "CVE-2026-67634": {
   "id": "CVE-2026-67634",
   "published": "2026-12-08T18:24:25.997",
-  "modified": "2026-12-18T21:44:49.127",
+  "modified": "2026-12-29T02:30:11.370",
   "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -632228,7 +632229,7 @@
  "CVE-2026-67640": {
   "id": "CVE-2026-67640",
   "published": "2026-12-08T18:24:26.230",
-  "modified": "2026-12-18T22:03:04.547",
+  "modified": "2026-12-29T02:30:12.360",
   "desc": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -632272,7 +632273,7 @@
  "CVE-2026-67649": {
   "id": "CVE-2026-67649",
   "published": "2026-12-08T18:24:26.623",
-  "modified": "2026-12-18T21:54:39.927",
+  "modified": "2026-12-29T02:30:13.640",
   "desc": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
   "cvss": 4.9,
   "sev": "MEDIUM",
@@ -772234,7 +772235,7 @@
  "CVE-2026-152654": {
   "id": "CVE-2026-152654",
   "published": "2026-12-17T20:18:28.637",
-  "modified": "2026-12-28T20:19:13.477",
+  "modified": "2026-12-29T05:19:53.813",
   "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
   "cvss": 9.8,
   "sev": "CRITICAL",
@@ -783185,7 +783186,7 @@
  "CVE-2026-155261": {
   "id": "CVE-2026-155261",
   "published": "2026-12-18T17:18:19.860",
-  "modified": "2026-12-28T20:19:15.280",
+  "modified": "2026-12-29T05:19:56.440",
   "desc": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
   "cvss": 6.9,
   "sev": "MEDIUM",
@@ -837005,7 +837006,7 @@
  "CVE-2026-139968": {
   "id": "CVE-2026-139968",
   "published": "2026-12-23T06:18:08.570",
-  "modified": "2026-12-28T20:19:10.710",
+  "modified": "2026-12-29T05:19:50.493",
   "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
   "cvss": 9.3,
   "sev": "CRITICAL",
@@ -844867,7 +844868,7 @@
  "CVE-2026-52728": {
   "id": "CVE-2026-52728",
   "published": "2026-12-23T19:18:30.897",
-  "modified": "2026-12-28T16:20:27.437",
+  "modified": "2026-12-29T05:20:04.677",
   "desc": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
   "cvss": 8.9,
   "sev": "HIGH",
@@ -849355,7 +849356,7 @@
  "CVE-2026-159194": {
   "id": "CVE-2026-159194",
   "published": "2026-12-24T01:18:07.420",
-  "modified": "2026-12-28T18:19:46.070",
+  "modified": "2026-12-29T05:20:02.473",
   "desc": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.",
   "cvss": 9.9,
   "sev": "CRITICAL",
@@ -873424,7 +873425,7 @@
  "CVE-2026-139910": {
   "id": "CVE-2026-139910",
   "published": "2026-12-28T11:18:07.737",
-  "modified": "2026-12-28T11:18:07.837",
+  "modified": "2026-12-29T05:19:49.283",
   "desc": "Apache Karaf registers a number of Gogo shell \"POSIX\" and built-in commands (cat, grep, sort, head, tail, wc, less, ls, tac, source and history) in the shell command scope. These commands have no entry in the shipped command ACL (etc/org.apache.karaf.command.acl.shell.cfg), and Karaf's command RBAC guard grants access to any command for which no ACL rule matches. As a result, any authenticated user who can open the console, including a user holding only the viewer and ssh roles, can perform operations that are meant to be reserved to the admin role:  *  Read any file the Karaf process can read (cat, grep, sort, head, tail, wc, less, ls, history), including etc/users.properties (passwords are stored in clear text by default), etc/host.key (the SSH server private key), and files outside the Karaf installation directory.\n  *  Fetch arbitrary file:, http: and https: URLs through cat, sort and source, returning the full response to the caller (server-side request forgery).\n  *  Write to arbitrary files through tac and history.\n\n\nBy reading the clear-text administrator password from etc/users.properties, a viewer can then authenticate as admin and execute arbitrary code (for example via shell:exec), taking full control of the Karaf instance, writing an arbitrary file (for example dropping a bundle into deploy/ or editing etc/users.properties) achieves the same result directly. This also defeats the restriction introduced in CVE-2026-129959, which prevented non-administrator users from reading these files over SFTP/SCP: the same files remain readable through the console commands above.\n\n\n\nMitigationUpgrade to Apache Karaf 4.4.14 or 4.5.1, which restrict these commands to the admin role.\n\n\n\n\nUsers who cannot upgrade immediately can mitigate by either:\n\n  *  adding admin rules for these commands to etc/org.apache.karaf.command.acl.shell.cfg, e.g. cat = admin, grep = admin, sort = admin, head = admin, tail = admin, wc = admin, less = admin, ls = admin, tac = admin, source = admin, history = admin, or\n  *  setting karaf.secured.command.compulsory.roles in etc/system.properties to fail closed for commands that have no ACL.\n\n\nIn all cases, do not grant console (SSH/JMX) access to users who must not read the server's files, do not expose the SSH or JMX ports to untrusted networks, and consider enabling password encryption (encryption.enabled=true in etc/org.apache.karaf.jaas.cfg). Note that password encryption protects only the stored passwords, not the SSRF, arbitrary-file-read or arbitrary-file-write vectors.",
   "cvss": null,
   "sev": null,
@@ -876531,8 +876532,8 @@
  "CVE-2026-160957": {
   "id": "CVE-2026-160957",
   "published": "2026-12-28T17:25:12.790",
-  "modified": "2026-12-28T17:25:13.007",
-  "desc": "SOGo 2.0.0 before 5.12.13 contains an LDAP injection vulnerability in SoObjects/SOGo/LDAPSource.m because the SafeLDAPCriteria macro leaves filter metacharacters (, ) and * unescaped. Attackers can inject filter syntax into LDAP directory searches, including unauthenticated via password recovery when SOGoPasswordRecoveryEnabled is set, to obtain attribute information about chosen directory entries.",
+  "modified": "2026-12-29T03:18:04.833",
+  "desc": "SOGo 2.0.0 before 5.12.13 contains an LDAP injection vulnerability in SoObjects/SOGo/LDAPSource.m because the SafeLDAPCriteria macro leaves filter metacharacters (, ) and * unescaped. Attackers can inject filter syntax into LDAP directory searches, including unauthenticated via password recovery regardless of the SOGoPasswordRecoveryEnabled setting, to obtain attribute information about chosen directory entries.",
   "cvss": 6.9,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -877797,18 +877798,19 @@
  "CVE-2026-160357": {
   "id": "CVE-2026-160357",
   "published": "2026-12-28T20:19:29.793",
-  "modified": "2026-12-28T20:19:29.793",
-  "desc": "The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of an authentication bypass and the Apache Solr CoreAdmin functionality, which may allow an unauthorized party to place and execute malicious files on the affected system without presenting valid credentials. Product Security has reproduced it in its laboratory.",
+  "modified": "2026-12-28T23:18:32.907",
+  "desc": "The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of an authentication bypass and the Apache Solr CoreAdmin functionality, which may allow an unauthorized party to place and execute malicious files on the affected system without presenting valid credentials.",
   "cvss": 9.3,
   "sev": "CRITICAL",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
   "cwe": [
    "CWE-287",
+   "CWE-611",
    "CWE-94"
   ],
   "products": [],
   "refs": [
-   "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?solutionid=261228141630363&page=1&position=1&q=CVE-2026-160357&isfavorite=false"
+   "https://security.hitachivantara.com/security-advisories/advisories/29294"
   ],
   "kev": false,
   "epss": null
@@ -877894,8 +877896,8 @@
  "CVE-2026-161218": {
   "id": "CVE-2026-161218",
   "published": "2026-12-28T20:19:46.270",
-  "modified": "2026-12-28T21:18:29.023",
-  "desc": "sh in OpenSSH before 10.7 proceeds unsafely in certain StrictHostKeyChecking=no scenarios such as -O proxy.",
+  "modified": "2026-12-28T23:18:33.300",
+  "desc": "ssh in OpenSSH before 10.7 proceeds unsafely in certain StrictHostKeyChecking=no scenarios such as -O proxy.",
   "cvss": 3.1,
   "sev": "LOW",
   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
@@ -877930,8 +877932,8 @@
  "CVE-2026-161230": {
   "id": "CVE-2026-161230",
   "published": "2026-12-28T20:19:46.600",
-  "modified": "2026-12-28T21:18:29.330",
-  "desc": "sshd in OpenSSH before 10.7 allows forwarding permissions to persist after a failed dynamic remote forward (with -R).",
+  "modified": "2026-12-28T23:18:33.467",
+  "desc": "ssh in OpenSSH before 10.7 allows forwarding permissions to persist after a failed dynamic remote forward (with -R).",
   "cvss": 3.1,
   "sev": "LOW",
   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
@@ -877984,8 +877986,8 @@
  "CVE-2026-161235": {
   "id": "CVE-2026-161235",
   "published": "2026-12-28T20:19:47.093",
-  "modified": "2026-12-28T21:18:29.627",
-  "desc": "sshd in OpenSSH before 10.7 allows use of unexpected hostname case to evade a CNAME pattern that should have denied a hostname.",
+  "modified": "2026-12-28T23:18:33.630",
+  "desc": "ssh in OpenSSH before 10.7 allows use of unexpected hostname case to evade a CNAME pattern that should have denied a hostname.",
   "cvss": 3.1,
   "sev": "LOW",
   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
@@ -879583,7 +879585,7 @@
  "CVE-2026-160917": {
   "id": "CVE-2026-160917",
   "published": "2026-12-28T22:19:27.503",
-  "modified": "2026-12-28T22:19:27.503",
+  "modified": "2026-12-29T03:18:04.610",
   "desc": "Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted.\n\nnew_from_xml trusts an element when a Signature anywhere in the Response references its ID and verification of that element succeeds. Verification succeeds when any signature inside the element is valid, so a forged Assertion carrying an IdP-signed element, such as in its Advice, is trusted through a second Signature the IdP never made.\n\nThe check before decryption rejects that second Signature unless it or the forged Assertion is encrypted. Decryption requires key_file, so calls without key_file are not affected.\n\nAn attacker holding any element signed by the IdP, such as their own Assertion or the IdP's signed metadata, can authenticate as any user.",
   "cvss": null,
   "sev": null,
@@ -879594,7 +879596,8 @@
   "products": [],
   "refs": [
    "https://github.com/perl-net-saml2/perl-Net-SAML2/commit/0b5be7794f5b6b756dfb88e16fa7e1af1cf1d7c2.patch",
-   "https://metacpan.org/release/TIMLEGGE/Net-SAML2-0.91/changes"
+   "https://metacpan.org/release/TIMLEGGE/Net-SAML2-0.91/changes",
+   "http://www.openwall.com/lists/oss-security/2026/12/29/2"
   ],
   "kev": false,
   "epss": null
@@ -879622,7 +879625,7 @@
  "CVE-2026-161211": {
   "id": "CVE-2026-161211",
   "published": "2026-12-28T22:19:27.943",
-  "modified": "2026-12-28T22:19:27.943",
+  "modified": "2026-12-29T05:20:03.260",
   "desc": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.",
   "cvss": 9.8,
   "sev": "CRITICAL",
@@ -880185,6 +880188,1647 @@
    "https://medium.com/@jonbytyqi14/masterstudy-lms-four-authorization-failures-one-pattern-cve-2026-80067-80070-2a67ce2939c8",
    "https://plugins.trac.wordpress.org/browser/masterstudy-lms-learning-management-system/tags/3.7.62/_core/libraries/nuxy/helpers/file_upload.php",
    "https://wordpress.org/plugins/masterstudy-lms-learning-management-system"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-158422": {
+  "id": "CVE-2026-158422",
+  "published": "2026-12-28T23:18:32.703",
+  "modified": "2026-12-29T01:18:01.023",
+  "desc": "A second-order OS command injection vulnerability exists in the TMP IPv6 firewall configuration controller of Deco W8100 V1.6. An authenticated administrator can exploit this vulnerability by injecting shell syntax into a firewall rule's protocol field and subsequently modifying or deleting the rule. Successful exploitation may allow arbitrary OS command execution with root privileges.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.tp-link.com/us/support/download/deco-w8100/#Firmware",
+   "https://www.tp-link.com/us/support/faq/5453/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160790": {
+  "id": "CVE-2026-160790",
+  "published": "2026-12-28T23:18:33.113",
+  "modified": "2026-12-28T23:18:33.113",
+  "desc": "MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers can read arbitrary files from the appliance, including /etc/passwd and the mikopbx.db configuration database that stores SIP trunk and extension credentials. This vulnerability bypasses the fixes for GHSA-29cw-5q24-xq86 and GHSA-v6rc-m82g-g2hx. Exploitation evidence was first observed by VulnCheck Canary Intelligence on 2026-12-19.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/mikopbx/Core/commit/8ff1d52a1d2933dcf8b398dde0bebe9899b910fe",
+   "https://github.com/mikopbx/Core/security/advisories/GHSA-29cw-5q24-xq86",
+   "https://github.com/mikopbx/Core/security/advisories/GHSA-v6rc-m82g-g2hx"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161287": {
+  "id": "CVE-2026-161287",
+  "published": "2026-12-28T23:18:33.797",
+  "modified": "2026-12-28T23:18:33.980",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. In 1.4.5, pki.verifyCertificateChain() repeatedly scans long commonName and dNSName values while checking wildcard names against excluded name-constraint subtrees. An unauthenticated TLS peer or certificate submitter can provide an untrusted chain containing either a very long commonName made of asterisk characters, which is slow even with one excluded subtree, or a long dNSName checked against many excluded subtrees. Either case can cause seconds of synchronous CPU work and block the JavaScript event loop before trust rejection. This issue is fixed in version 1.4.6.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-407"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/7eac9a33f64075c0f5699fea60a2c491f5a957cf",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.6",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-54mv-5qqw-jjmg"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161288": {
+  "id": "CVE-2026-161288",
+  "published": "2026-12-28T23:18:34.020",
+  "modified": "2026-12-28T23:18:34.210",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName values literally with excluded name-constraint subtrees. A constrained CA holder can issue a certificate such as a wildcard for a parent domain that node-forge accepts even though application host matching treats it as valid for a specifically excluded host, enabling impersonation of a name the CA was forbidden to certify. This issue is fixed in version 1.4.5.",
+  "cvss": 7.4,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-295"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/75157bcba75996c2aa6cda56fe116cea81ae5d82",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-v534-89xw-5wvm"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161290": {
+  "id": "CVE-2026-161290",
+  "published": "2026-12-28T23:18:34.240",
+  "modified": "2026-12-28T23:18:34.423",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares dNSName, rfc822Name, URI host, and commonName values with name constraints without normalizing a trailing dot. A constrained CA holder can issue a certificate for a fully qualified name ending in a dot that node-forge treats as outside an excluded subtree while common host-name parsers treat it as the excluded host, enabling forbidden-host impersonation. This issue is fixed in version 1.4.5.",
+  "cvss": 7.4,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-295",
+   "CWE-436"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/0653709cb4f512a40cc41973a04fc16dbff6c65f",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-g43v-85q5-vxpx"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161291": {
+  "id": "CVE-2026-161291",
+  "published": "2026-12-28T23:18:34.457",
+  "modified": "2026-12-28T23:18:34.627",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.fromDer() bounds speculative decoding of a primitive BIT STRING by the bytes remaining in the enclosing ASN.1 structure instead of the BIT STRING's own length. A sequence of small BIT STRING values that begin an indefinite-length constructed value makes each decode rescan following siblings, causing quadratic parsing time and allowing tens of kilobytes of untrusted DER or PEM to block the JavaScript event loop for seconds across certificate, key, CSR, PKCS#7, PKCS#12, and forge.tls parsing. This issue is fixed in version 1.4.5.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-400",
+   "CWE-407"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/2d21aabdc1f2d98b9e62c771647202676f0e6130",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-hvfg-x766-5wj9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161292": {
+  "id": "CVE-2026-161292",
+  "published": "2026-12-28T23:18:34.663",
+  "modified": "2026-12-28T23:18:34.827",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pkcs12.pkcs12FromAsn1(), pki.decryptPrivateKeyInfo(), and pki.decryptRsaPrivateKey() perform synchronous key derivation using attacker-controlled PKCS#12 MAC, PBES2, or PKCS#12 PBE iteration counts without an upper bound. A file of only a few hundred bytes can request billions of iterations or a count parsed as Infinity, blocking the process for hours or indefinitely before password or MAC validity is established. This issue is fixed in version 1.4.5.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-400",
+   "CWE-834"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/3b567c26cdc34539b2d7cc21e8f330bc90e767c6",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-6pgf-8pq2-6hv6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161304": {
+  "id": "CVE-2026-161304",
+  "published": "2026-12-28T23:18:34.860",
+  "modified": "2026-12-28T23:18:35.017",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, RSA public-key verify() and encrypt() operations do not limit the modulus or public exponent size accepted from certificates, certificate requests, or direct key construction. An unauthenticated peer can supply a small certificate containing a costly RSA public exponent or modulus so certificate-chain, TLS, or CSR verification performs seconds or minutes of synchronous modular exponentiation before rejecting the input, blocking the JavaScript event loop. This issue is fixed in version 1.4.5.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-400",
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/9884633e68ff7f665153d7441db0a00133c110d8",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-fmgx-xj44-xhxr"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161305": {
+  "id": "CVE-2026-161305",
+  "published": "2026-12-28T23:18:35.053",
+  "modified": "2026-12-28T23:18:35.220",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.oidToDer() parses OID arcs with parseInt() and accepts trailing text, signs, spaces, leading zeros, empty arcs, and values without decimal digits. An application that validates an attacker-controlled OID string with an allow or deny list and then passes it to node-forge can encode a different security-sensitive OID, such as basicConstraints or a signature algorithm, than the text it checked. This issue is fixed in version 1.4.5.",
+  "cvss": 3.7,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-1289",
+   "CWE-190",
+   "CWE-20"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/34cf392ecbe5a04f7ce82e175de46d27e1ca9d3a",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-c8g7-6j84-27x3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161306": {
+  "id": "CVE-2026-161306",
+  "published": "2026-12-28T23:18:35.250",
+  "modified": "2026-12-28T23:18:35.410",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.rsa.generateKeyPair(), pki.rsa.createKeyPairGenerationState(), and pki.rsa.stepKeyPairGenerationState() do not validate the public exponent or modulus bit size. An application that passes attacker-controlled values can enter a nonterminating prime search for an even or non-integer exponent or a tiny or non-integer key size, blocking the calling thread at full CPU; other invalid exponents can produce unusable keys. This issue is fixed in version 1.4.5.",
+  "cvss": 2.9,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-400",
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/512c75ad18c4be42973c850006c2b4281ae2504d",
+   "https://github.com/digitalbazaar/forge/commit/cb114ef2f32528ad0026ba23de2a364f2678d97c",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161308": {
+  "id": "CVE-2026-161308",
+  "published": "2026-12-28T23:18:35.443",
+  "modified": "2026-12-28T23:18:35.603",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.rc2 decryption accepts PKCS#7 padding with a zero count, a count larger than the eight-byte block, or mismatched padding bytes. An attacker who can modify RC2-CBC ciphertext used by encrypted PKCS#8 or legacy PEM private keys, PKCS#12 content without an effective MAC, or direct RC2 callers can make malformed ciphertext appear valid and can remove up to 255 trailing plaintext bytes without knowing the key. This issue is fixed in version 1.4.5.",
+  "cvss": 3.7,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-20",
+   "CWE-354"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/ea4ac83f50b61e4f46cdb2aaba459ee179f4dbe0",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-2j99-9xr9-8qvj"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161312": {
+  "id": "CVE-2026-161312",
+  "published": "2026-12-28T23:18:35.640",
+  "modified": "2026-12-28T23:18:35.850",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, forge.form.serialize() follows inherited properties while building its result from bracketed or dotted form field names. A page using the forge.all browser bundle and jQuery can have Object.prototype or Object modified when attacker-controlled HTML contributes a field name containing proto or constructor[prototype], allowing inherited authorization-like flags or methods to be changed and page logic or availability to be affected. This issue is fixed in version 1.4.5.",
+  "cvss": 4.2,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L",
+  "cwe": [
+   "CWE-1321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/f09d93d12d43709382d452dca5be7300fc2400ad",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-c2f4-jhh5-6jxf"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161314": {
+  "id": "CVE-2026-161314",
+  "published": "2026-12-28T23:18:35.880",
+  "modified": "2026-12-28T23:18:36.050",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, a forge.tls connection with sessionCache stores its session when closed even if the handshake did not complete and no master secret exists. A remote peer can interrupt a handshake with close_notify, then cause that incomplete session to be resumed so process() or handshake() dereferences the missing secret and throws an uncaught TypeError, potentially terminating a Node.js server or client process. This issue is fixed in version 1.4.5.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-248",
+   "CWE-476"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/0a3132277b7acda9adf87b992eb585af35d172e5",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-7748-3pxh-4r6r"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161315": {
+  "id": "CVE-2026-161315",
+  "published": "2026-12-28T23:18:36.080",
+  "modified": "2026-12-28T23:18:36.233",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 0.9.1 until 1.4.5, a forge.tls client using TLS 1.1 AES-CBC reads the first 16 bytes of an encrypted record as the explicit IV without first checking the fragment length. A malicious server or on-path attacker can send a record with a zero-to-fifteen-byte fragment before MAC validation, causing connection.process() to throw an uncaught invalid-IV-length error and potentially terminate the Node.js process; forge.tls servers and TLS 1.0 connections are not affected. This issue is fixed in version 1.4.5.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-1284",
+   "CWE-248"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/1ae944440ba1e58814078fea270915971cf94f84",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-mvv2-m5qf-cfcc"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161316": {
+  "id": "CVE-2026-161316",
+  "published": "2026-12-28T23:18:36.260",
+  "modified": "2026-12-28T23:18:36.430",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, the AES-GCM mode of forge.cipher accepts an empty initialization vector and converts unsupported IV or additional-data types to an empty buffer. Encryption with an empty IV reveals the GHASH key through the tag of an empty message and reuses a keystream across messages, allowing an attacker who observes affected ciphertexts to derive plaintext relationships and forge authenticated ciphertext under the same key; decryption alone does not expose the GHASH key. This issue is fixed in version 1.4.5.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N",
+  "cwe": [
+   "CWE-20",
+   "CWE-323"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/528fd927381ac3749f41f2c6ad0e453a96da707a",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-x728-49rf-gm68"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161317": {
+  "id": "CVE-2026-161317",
+  "published": "2026-12-28T23:18:36.463",
+  "modified": "2026-12-28T23:18:36.627",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares directoryName attributes without decoding UTF8String, BMPString, UniversalString, and TeletexString values consistently, and extracts some URI hosts differently from WHATWG URL parsers. A constrained CA holder can issue a certificate whose excluded or nonpermitted name node-forge compares as a different value, while the application or another component interprets the intended directory name or URI host, causing the certificate to be accepted outside the CA's permitted scope. This issue is fixed in version 1.4.5.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+  "cwe": [
+   "CWE-295",
+   "CWE-436"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/f83026aa68130c22a1e43eff5c7dedd3d8480229",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-fx9c-v7fv-x2gr"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161318": {
+  "id": "CVE-2026-161318",
+  "published": "2026-12-28T23:18:36.657",
+  "modified": "2026-12-28T23:18:36.820",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() checks only subjectAltName extensions using OID 2.5.29.17 even though node-forge also parses deprecated OID 2.5.29.7 under the same extension name. A constrained CA holder can place a forbidden name in the deprecated extension and an allowed name in the current extension so verification checks only the allowed name while cert.getExtension('subjectAltName') returns the unchecked forbidden name to the application. This issue is fixed in version 1.4.5.",
+  "cvss": 7.4,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-295"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/ad1e0a403df78e08f8fa63bc6f52bc6627bf70e6",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-3749-gxg9-4qm7"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161319": {
+  "id": "CVE-2026-161319",
+  "published": "2026-12-28T23:18:36.853",
+  "modified": "2026-12-28T23:18:37.013",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() applies the issuing trust anchor's nameConstraints only when the last supplied certificate is not self-issued. A holder of the constrained anchor key can create a different self-issued certificate with the anchor's name, or a rollover-style CA certificate and leaf, so certificates below it are accepted for names outside the anchor's permitted scope even though the anchor still verifies the final signature. This issue is fixed in version 1.4.5.",
+  "cvss": 7.4,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-295"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/3150ff55e7ec58784b4202629b416462c3a97317",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-m29p-c7xq-xwj3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161320": {
+  "id": "CVE-2026-161320",
+  "published": "2026-12-28T23:18:37.043",
+  "modified": "2026-12-28T23:18:37.213",
+  "desc": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.verifyCertificateChain() accepts certificates containing duplicate extension OIDs and cert.getExtension() uses only the first matching copy. A requester whose issuing CA copies requested extensions and then appends its own restrictions can place permissive basicConstraints and keyUsage values first, causing node-forge to accept the resulting certificate as a CA or to ignore a later pathLenConstraint and enabling unauthorized certificate or subordinate-CA issuance. This issue is fixed in version 1.4.5.",
+  "cvss": 7.4,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-295"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/digitalbazaar/forge/commit/3a05ecdd25e4eb4e5d561838d8861b31f7038a2c",
+   "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+   "https://github.com/digitalbazaar/forge/security/advisories/GHSA-4f2g-8g52-xpr2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-147839": {
+  "id": "CVE-2026-147839",
+  "published": "2026-12-29T00:18:43.933",
+  "modified": "2026-12-29T00:18:44.457",
+  "desc": "The GUI TLS listener requires a client certificate. It trusts Client.CaCertificate and also every CA in Client.Crypto.RootCerts. Go's TLS stack only checks proof of key possession and the chain for the leaf, PeerCertificates[0]. Any further certificates the client sends are only used as unverified intermediates. The Certs authenticator then walks every certificate in PeerCertificates and checks each one against a narrower pool that holds only Client.CaCertificate. It skips certificates that fail, and the first one that passes supplies the username (its CN). An attacker can therefore send a leaf certificate issued by a RootCerts CA, which they hold the key for, followed by any public certificate the Velociraptor CA issued to another user. The leaf passes TLS but is skipped by the authenticator. The appended victim certificate passes the authenticator's check, so the request is authenticated as the victim without the victim's private key.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-287"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Velocidex/velociraptor/commit/3c47ef8d4e29adcef272befbbc7ce66786754320",
+   "https://www.velociraptor-docs.org/announcements/advisories/v0.77/cve-2026-147839/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-148113": {
+  "id": "CVE-2026-148113",
+  "published": "2026-12-29T00:18:44.500",
+  "modified": "2026-12-29T00:18:44.677",
+  "desc": "SearchFile converts the caller’s uint64 offset to int64, so a value of 2^63 or more, such as 18446744073709551615, becomes negative. For a backwards search (forward:false) the code then calls make([]byte, offset) with that negative length and Go panics. The gRPC server has no panic-recovery interceptor, so the panic ends the whole velociraptor frontend process, taking down the GUI, the API and client communications for all orgs.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-190",
+   "CWE-248"
+  ],
+  "products": [],
+  "refs": [
+   "http://docs.velociraptor.app/announcements/advisories/cve-2026-148113",
+   "https://github.com/Velocidex/velociraptor/commit/aaa0867514f47a8a27c44ac5c0bc4edba73be851"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-150054": {
+  "id": "CVE-2026-150054",
+  "published": "2026-12-29T00:18:44.717",
+  "modified": "2026-12-29T00:18:44.717",
+  "desc": "An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attacker to obtain a token during initialization where the release station interface is network-reachable. This allows an attacker to bypass station-level authorization checks to interact with held print jobs and register unauthorized internal users, when user management is enabled.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-341"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155410": {
+  "id": "CVE-2026-155410",
+  "published": "2026-12-29T00:18:44.857",
+  "modified": "2026-12-29T00:18:45.043",
+  "desc": "The starl() VQL function compiles and runs user-supplied Starlark code with the qri-io/starlib module loader, which includes the http.star module, and it performs no permission check. Any principal that can run VQL on the server (for example the built-in analyst, investigator or api roles, through a notebook cell) can therefore make the Velociraptor server send arbitrary HTTP requests and read the responses, even though those roles do not hold NETWORK and http_client() correctly refuses them.",
+  "cvss": 4.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-287"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Velocidex/velociraptor/commit/d83615ee908ad785141f6f14619b91fe5eb751dc",
+   "https://www.velociraptor-docs.org/announcements/advisories/v0.77/cve-2026-155410/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-155411": {
+  "id": "CVE-2026-155411",
+  "published": "2026-12-29T00:18:45.087",
+  "modified": "2026-12-29T00:18:45.237",
+  "desc": "The trace() VQL function builds a zip with the server's goroutine and allocation profiles, the in-memory logs of every component, and the text of the last ~100 VQL queries run on the server, then uploads it into the caller's notebook. It performs no permission check. Any user who can run VQL (for example the built-in analyst, investigator or api roles) can therefore read other users' and other orgs' query text, including any literals such as keys passed inline, along with all orgs' server logs.",
+  "cvss": 4.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-287"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Velocidex/velociraptor/commit/d83615ee908ad785141f6f14619b91fe5eb751dc",
+   "https://www.velociraptor-docs.org/announcements/advisories/v0.77/cve-2026-155411/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160616": {
+  "id": "CVE-2026-160616",
+  "published": "2026-12-29T00:18:45.430",
+  "modified": "2026-12-29T01:18:01.593",
+  "desc": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1220"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160617": {
+  "id": "CVE-2026-160617",
+  "published": "2026-12-29T00:18:45.547",
+  "modified": "2026-12-29T01:18:01.727",
+  "desc": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-184"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160618": {
+  "id": "CVE-2026-160618",
+  "published": "2026-12-29T00:18:45.673",
+  "modified": "2026-12-29T01:18:01.870",
+  "desc": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-73"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160619": {
+  "id": "CVE-2026-160619",
+  "published": "2026-12-29T00:18:45.793",
+  "modified": "2026-12-29T05:20:02.867",
+  "desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+  "cvss": 9.2,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-502"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160620": {
+  "id": "CVE-2026-160620",
+  "published": "2026-12-29T00:18:45.910",
+  "modified": "2026-12-29T05:20:03.007",
+  "desc": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+  "cvss": 9.2,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-176"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-160621": {
+  "id": "CVE-2026-160621",
+  "published": "2026-12-29T00:18:46.030",
+  "modified": "2026-12-29T05:20:03.130",
+  "desc": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-453"
+  ],
+  "products": [],
+  "refs": [
+   "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161324": {
+  "id": "CVE-2026-161324",
+  "published": "2026-12-29T00:18:46.177",
+  "modified": "2026-12-29T00:18:46.177",
+  "desc": "Exim before 4.100.4 allows attackers to trigger an invalid state and daemon crash in the SMTP command state machine for receive. This is related to RFC3030 chunking with the BDAT command.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-642"
+  ],
+  "products": [],
+  "refs": [
+   "https://lists.exim.org/lurker/message/20261228.122452.cf8d0ea5.en.html",
+   "https://www.exim.org/static/doc/security/EXIM-Security-2026-12-93.1/EXIM-Security-2026-12-93.1.txt"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161331": {
+  "id": "CVE-2026-161331",
+  "published": "2026-12-29T02:25:28.837",
+  "modified": "2026-12-29T02:25:28.837",
+  "desc": "Slidev through 53.5.2 contains a cross-site request forgery vulnerability that allows remote attackers to overwrite slide files by submitting POST requests to /__slidev/slides/<n>.json without Origin or Content-Type checks. Attackers can lure dev server users to a malicious page that submits a text/plain form setting src frontmatter to overwrite files like uno.config.ts, gaining code execution on CLI restart.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-352"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/slidevjs/slidev/blob/v53.5.2/packages/slidev/node/vite/loaders.ts#L148-L182",
+   "https://github.com/slidevjs/slidev/blob/v53.5.2/plans/018-server-side-remote-auth.md#L26-L38",
+   "https://github.com/slidevjs/slidev/pull/3031"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161332": {
+  "id": "CVE-2026-161332",
+  "published": "2026-12-29T02:25:29.083",
+  "modified": "2026-12-29T02:25:29.083",
+  "desc": "Pingvin Share through 1.13.0 contains an insufficient session expiration vulnerability in AuthService.resetPassword() that fails to delete existing refresh tokens after a password reset. Attackers holding a victim's refresh token can keep minting access tokens through POST /api/auth/token, retaining account access after the reset.",
+  "cvss": 2.3,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-613"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/smp46/pingvin-share-x/commit/e10d4b6de1ddd718f0f7a19a275030925e7fe21a",
+   "https://github.com/smp46/pingvin-share-x/releases/tag/v2.1.0",
+   "https://github.com/stonith404/pingvin-share/blob/v1.13.0/backend/src/auth/auth.service.ts#L175-L195"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161333": {
+  "id": "CVE-2026-161333",
+  "published": "2026-12-29T02:25:29.473",
+  "modified": "2026-12-29T02:25:29.473",
+  "desc": "MCPHub Desktop through 26.11.25 contains a hard-coded cryptographic key vulnerability because the Tauri updater private key src-tauri/updater/mcphub.key is committed publicly with an empty password. Attackers who can serve an update manifest or bundle can sign malicious updates that clients accept as authentic, achieving code execution as the desktop user upon installation.",
+  "cvss": 7.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-321"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/skrstop/MCPHub-Desktop/blob/v26.11.25/.github/workflows/release.yml#L355-L362",
+   "https://github.com/skrstop/MCPHub-Desktop/blob/v26.11.25/doc/review50_all_rounds_20261127.md#L348",
+   "https://github.com/skrstop/MCPHub-Desktop/blob/v26.11.25/src-tauri/tauri.conf.json#L77-L80"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161334": {
+  "id": "CVE-2026-161334",
+  "published": "2026-12-29T02:25:29.683",
+  "modified": "2026-12-29T02:25:29.683",
+  "desc": "Sharkey through 2025.4.8 contains a server-side request forgery vulnerability in UrlPreviewService.fetchSummary() that skips private network blocking agents when no outbound proxy is configured. Unauthenticated attackers can send GET requests to the /url endpoint, directly or via public redirects, to reach loopback, link-local and private addresses and read returned metadata.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://activitypub.software/TransFem-org/Sharkey/-/blob/2025.4.8/packages/backend/src/server/web/UrlPreviewService.ts#L310-L327",
+   "https://activitypub.software/TransFem-org/Sharkey/-/commit/f8a03d7aaa5eb71f93af9d0cf9ff9801b82e987c",
+   "https://activitypub.software/TransFem-org/Sharkey/-/merge_requests/1362"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161335": {
+  "id": "CVE-2026-161335",
+  "published": "2026-12-29T02:25:29.897",
+  "modified": "2026-12-29T02:25:29.897",
+  "desc": "protoc-gen-validate before 1.3.4 contains an improper null byte neutralization vulnerability in the C++ runtime helpers IsIpv4() and IsIpv6() that allows remote attackers to bypass IP address validation. Attackers can submit a valid address followed by a NUL byte and arbitrary data in ip, ipv4, ipv6 or address fields, causing applications to accept unvalidated values.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-158"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/bufbuild/protoc-gen-validate/blob/v1.3.3/validate/validate.h#L110-L122",
+   "https://github.com/bufbuild/protoc-gen-validate/commit/3b9f21bb5c827b2984018bbe2a2cb32c14b0f6d9",
+   "https://github.com/bufbuild/protoc-gen-validate/releases/tag/v1.3.4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161336": {
+  "id": "CVE-2026-161336",
+  "published": "2026-12-29T02:25:30.120",
+  "modified": "2026-12-29T02:25:30.300",
+  "desc": "MLflow before 3.18.1 contains a server-side request forgery vulnerability that allows attackers to redirect judge requests by injecting api_base or base_url into scorer inference_params, which validation fails to reject. Attackers who can register or invoke scorers or run GenAI evaluations can make the server contact internal hosts and read response bodies returned in error messages.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/mlflow/mlflow/blob/v3.18.0/mlflow/genai/judges/adapters/litellm_adapter.py#L206-L221",
+   "https://github.com/mlflow/mlflow/blob/v3.18.0/mlflow/utils/validation.py#L1276-L1300",
+   "https://github.com/mlflow/mlflow/commit/7e30b6dc7cc560973ebbdf18c0c0d1d4130c538a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161337": {
+  "id": "CVE-2026-161337",
+  "published": "2026-12-29T02:25:30.340",
+  "modified": "2026-12-29T02:25:30.340",
+  "desc": "OSGeo libgeotiff through 1.7.4 contains a heap-based out-of-bounds write in GTIFKeySet() that appends TYPE_DOUBLE GeoKey values without checking gt_double array capacity. Attackers can supply crafted .geo metadata processed through GTIFImport(), such as via applygeo, to overflow the buffer and corrupt memory or crash the process.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/OSGeo/libgeotiff/blob/1.7.4/libgeotiff/geo_new.c#L172",
+   "https://github.com/OSGeo/libgeotiff/blob/1.7.4/libgeotiff/geo_set.c#L139-L201",
+   "https://github.com/OSGeo/libgeotiff/commit/b17d8ca540344d945d320f31f2da56a12bc492e3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161338": {
+  "id": "CVE-2026-161338",
+  "published": "2026-12-29T02:25:30.540",
+  "modified": "2026-12-29T02:25:30.730",
+  "desc": "SQLite through 3.55.0 contains a use-after-free and heap buffer overflow vulnerability in the FTS5 extension because the bInSync guard in sqlite3Fts5IndexSync() misses direct fts5IndexFlush() callers. Attackers able to execute SQL including DDL and FTS5 writes can trigger reentrant flushes via xSavepoint or xRelease callbacks to corrupt heap memory or crash the process.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L6100-L6118",
+   "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L7103-L7117",
+   "https://github.com/sqlite/sqlite/commit/775866a8b0cc2640e487c8cea2eefb084a642273"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161339": {
+  "id": "CVE-2026-161339",
+  "published": "2026-12-29T02:25:30.767",
+  "modified": "2026-12-29T02:25:30.937",
+  "desc": "SQLite through 3.55.0 contains a use-after-free vulnerability in the FTS5 extension because fts5TripCursors() skips reseeking the FTS5_PLAN_SOURCE cursor used by ORDER BY rank queries. Attackers who can execute SQL can use auxiliary functions like highlight() to flush the table, causing stale segment pointer reads that disclose heap memory or crash the process.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_main.c#L936-L949",
+   "https://github.com/sqlite/sqlite/commit/106755d1166e88aeb9bb2e97647514871af46204",
+   "https://sqlite.org/bugs/forumpost/bc5716bf14"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161340": {
+  "id": "CVE-2026-161340",
+  "published": "2026-12-29T02:25:30.977",
+  "modified": "2026-12-29T02:25:31.160",
+  "desc": "Twenty before 2.38.0 contains a privilege escalation vulnerability in ApiKeyResolver that allows workspace members to bind arbitrary roles to API keys via createApiKey and assignRoleToApiKey mutations. Members holding only the API_KEYS_AND_WEBHOOKS permission can create an Admin-bound API key to modify roles, access all object records, and change workspace settings.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-269"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/twentyhq/twenty/blob/twenty/v2.37.5/packages/twenty-server/src/engine/core-modules/api-key/api-key.resolver.ts#L29-L32",
+   "https://github.com/twentyhq/twenty/blob/twenty/v2.37.5/packages/twenty-server/src/engine/core-modules/api-key/api-key.resolver.ts#L74-L87",
+   "https://github.com/twentyhq/twenty/commit/ae576a77aed23d825535fdee8ebd1fef90f524f9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161341": {
+  "id": "CVE-2026-161341",
+  "published": "2026-12-29T02:25:31.250",
+  "modified": "2026-12-29T02:25:31.453",
+  "desc": "Leantime before 3.10.0 contains an authorization bypass vulnerability that allows authenticated API users to modify other users' dashboard settings by supplying an arbitrary userId to Widgets and Dashboard JSON-RPC methods. Attackers holding any JSON-RPC credential, including read-only API keys, can delete or overwrite dashboard layouts, alter todo sorting and collapse state, and read widget settings.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Leantime/leantime/blob/v3.9.8/app/Domain/Widgets/Services/Dashboard.php#L297-L305",
+   "https://github.com/Leantime/leantime/blob/v3.9.8/app/Domain/Widgets/Services/Widgets.php#L232-L239",
+   "https://github.com/Leantime/leantime/commit/5605e5ee86bbd01acb85c6b5d8fb337faf8bcf02"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161342": {
+  "id": "CVE-2026-161342",
+  "published": "2026-12-29T02:25:31.490",
+  "modified": "2026-12-29T02:25:31.667",
+  "desc": "Leantime before 3.10.0 contains an authorization bypass vulnerability that allows authenticated API users to read logged hours by supplying arbitrary ticketId values. Attackers with any JSON-RPC credential, including read-only API keys, can iterate ticket IDs via getSumLoggedHoursForTicket and getLoggedHoursForTicketByDate to view time logged in projects they cannot access.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Leantime/leantime/blob/v3.9.8/app/Domain/Timesheets/Services/Timesheets.php#L469-L491",
+   "https://github.com/Leantime/leantime/commit/5605e5ee86bbd01acb85c6b5d8fb337faf8bcf02",
+   "https://github.com/Leantime/leantime/releases/tag/v3.10.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161343": {
+  "id": "CVE-2026-161343",
+  "published": "2026-12-29T02:25:31.710",
+  "modified": "2026-12-29T02:25:31.710",
+  "desc": "Citadel 0.5.0 before 0.9.2 contains a stored cross-site scripting vulnerability in the RichTextEditor component that assigns unsanitized book descriptions to innerHTML. Users with library edit access can save descriptions containing event handlers that execute in sessions of other users, including administrators, who edit that description.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/everydaythingssoftware/citadel/blob/v0.9.1/src/components/molecules/RichTextEditor.tsx#L136-L143",
+   "https://github.com/everydaythingssoftware/citadel/commit/cee7232afe3eda2cef0fc41a3479ede630c50f6b",
+   "https://github.com/everydaythingssoftware/citadel/pull/360"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161344": {
+  "id": "CVE-2026-161344",
+  "published": "2026-12-29T02:25:31.913",
+  "modified": "2026-12-29T02:25:31.913",
+  "desc": "CloudTAK 13.71.0 before 14.20.1 contains an inefficient regular expression complexity vulnerability in FormControl.ensureValidSchema() and FormControl.validateResponse() that allows authenticated non-admin users to supply catastrophic regex patterns. Attackers can create a Core Form whose JSON Schema pattern triggers backtracking, then submit a non-matching response to block the Node.js API event loop for minutes.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1333"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/dfpc-coe/CloudTAK/blob/v14.20.0/api/stateless/lib/control/form.ts#L138-L163",
+   "https://github.com/dfpc-coe/CloudTAK/commit/7735eceffe71ae1cc1e2aad57dbe5097bd06b0d4",
+   "https://github.com/dfpc-coe/CloudTAK/releases/tag/v14.20.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161345": {
+  "id": "CVE-2026-161345",
+  "published": "2026-12-29T02:25:32.170",
+  "modified": "2026-12-29T02:25:32.170",
+  "desc": "Backuparr before 3.0.6 contains an origin validation error in webui/auth.py that serves unauthenticated /api/reset, /api/setup and /api/setup/restore routes without checking the Host header. Attackers can lure a user to a malicious page and use DNS rebinding to wipe settings, the administrator account and local backups, then create their own administrator account.",
+  "cvss": 6.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-346"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/rsaturns/backuparr/blob/v3.0.5/webui/auth.py#L432-L447",
+   "https://github.com/rsaturns/backuparr/blob/v3.0.5/webui/auth.py#L93-L97",
+   "https://github.com/rsaturns/backuparr/commit/6eb04e41dbbae07711546fc663a8ac8c92a4c77b"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161346": {
+  "id": "CVE-2026-161346",
+  "published": "2026-12-29T02:25:32.377",
+  "modified": "2026-12-29T02:25:32.377",
+  "desc": "Namingo Registrar before 1.2.12 contains a missing release of resource vulnerability in whois/start_whois.php that allows unauthenticated attackers to leak pooled PDO connections when queries are refused by rate limiting. Attackers can send a few hundred WHOIS queries beyond the rate limit to exhaust the connection pool, leaving the WHOIS service unresponsive until restarted.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-772"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/getnamingo/registrar/blob/v1.2.11/whois/start_whois.php#L83-L96",
+   "https://github.com/getnamingo/registrar/commit/d87ef18bf0c806dbc0b2ce35128c771a80b870ad",
+   "https://github.com/getnamingo/registrar/releases/tag/v1.2.12"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161347": {
+  "id": "CVE-2026-161347",
+  "published": "2026-12-29T02:25:32.563",
+  "modified": "2026-12-29T02:25:32.563",
+  "desc": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cdevroe/unmark/blob/2026.1/application/core/Plain_Controller.php#L256-L270",
+   "https://github.com/cdevroe/unmark/blob/2026.1/application/core/Plain_Controller.php#L352-L370",
+   "https://github.com/cdevroe/unmark/commit/ab3b5943500a26ac1a8cbb78f5942341ed5fbd7e"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161348": {
+  "id": "CVE-2026-161348",
+  "published": "2026-12-29T02:25:32.753",
+  "modified": "2026-12-29T02:25:32.753",
+  "desc": "Unmark 2020.1 before 2026.2 contains an authorization bypass vulnerability in Marks::edit() that allows authenticated users to access other users' bookmarks by supplying their mark_id. Attackers can call /mark/edit with another user's sequential bookmark ID, omitting title, label_id and notes, to read its title, URL and notes and add tags.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cdevroe/unmark/blob/2026.1/application/controllers/Marks.php#L222-L281",
+   "https://github.com/cdevroe/unmark/commit/ab3b5943500a26ac1a8cbb78f5942341ed5fbd7e",
+   "https://github.com/cdevroe/unmark/releases/tag/2026.2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161349": {
+  "id": "CVE-2026-161349",
+  "published": "2026-12-29T02:25:32.943",
+  "modified": "2026-12-29T02:25:32.943",
+  "desc": "Cua before 0.36.3 contains a command injection vulnerability in rootfs::build_ext4() that allows attackers to inject debugfs commands through newline characters in OCI tar entry paths. Attackers can publish an OCI image with crafted tar entry names that escape debugfs_quote() and inject commands into fixups.debugfs to execute host commands or read and write host files.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/trycua/cua/blob/cua-sdk-v0.36.2/libs/cua/crates/cua-vmm/src/microvm/rootfs.rs#L36-L47",
+   "https://github.com/trycua/cua/blob/cua-sdk-v0.36.2/libs/cua/crates/cua-vmm/src/microvm/rootfs.rs#L580-L598",
+   "https://github.com/trycua/cua/blob/cua-sdk-v0.36.2/libs/cua/crates/cua-vmm/src/microvm/rootfs.rs#L750-L757"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161350": {
+  "id": "CVE-2026-161350",
+  "published": "2026-12-29T02:25:33.133",
+  "modified": "2026-12-29T02:25:33.133",
+  "desc": "Cua before 0.36.5 contains a path traversal vulnerability in Vfs::rename() of the cua-volume crate that allows guest principals to move host files by supplying unvalidated source names. Attackers can send a volume RPC rename request with '..' segments in the source and a .DS_Store target to move host files into spool storage and read them.",
+  "cvss": 8.3,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:L/SC:H/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/trycua/cua/blob/cua-sdk-v0.36.4/libs/cua/crates/cua-volume/src/vfs.rs#L1042-L1054",
+   "https://github.com/trycua/cua/blob/cua-sdk-v0.36.4/libs/cua/crates/cua-volume/src/vfs.rs#L541-L547",
+   "https://github.com/trycua/cua/commit/33f5c47cccfd1134e7100d8ae4569d8bae94e6b7"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161351": {
+  "id": "CVE-2026-161351",
+  "published": "2026-12-29T02:25:33.340",
+  "modified": "2026-12-29T02:25:33.340",
+  "desc": "Cua before 0.36.8 contains an authorization bypass vulnerability in child_env_passthrough() of the cua-daemon crate that allows parent Spaces to evade the CHILD_ENV_DENIED denylist using percent-encoded paths. Attackers can append %3F to the method path on the /v1/spaces/{key}/env route to dispatch host-only StartSpawn or StopSpawn RPCs to descendant Spaces.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-177"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/trycua/cua/blob/cua-sdk-v0.36.7/libs/cua/crates/cua-daemon/src/children/mod.rs#L319-L356",
+   "https://github.com/trycua/cua/blob/cua-sdk-v0.36.7/libs/cua/crates/cua-daemon/src/passthrough.rs#L148-L156",
+   "https://github.com/trycua/cua/commit/7f9460ae85f4dcef3ddd26571105baed6193a807"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161352": {
+  "id": "CVE-2026-161352",
+  "published": "2026-12-29T02:25:33.543",
+  "modified": "2026-12-29T02:25:33.543",
+  "desc": "Writebook before 1.2.0 contains a stored cross-site scripting vulnerability that allows authenticated book editors to inject scripts through FTS5 highlight() and snippet() search output rendered with html_safe. Attackers can store HTML or JavaScript in a leaf title or section body that executes in browsers of users, including unauthenticated published book visitors, who search matching terms.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/basecamp/writebook/blob/v1.1.0/app/models/leaf/searchable.rb#L24-L34",
+   "https://github.com/basecamp/writebook/blob/v1.1.0/app/views/books/searches/_result.html.erb#L1-L6",
+   "https://github.com/basecamp/writebook/commit/182a76df7d65517d86494c4734c3e065392875a6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161353": {
+  "id": "CVE-2026-161353",
+  "published": "2026-12-29T02:25:33.770",
+  "modified": "2026-12-29T02:25:33.960",
+  "desc": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, private or link-local addresses, run it via POST /workflow/run/{wfUuid}, and read responses exposing internal services and cloud metadata.",
+  "cvss": 8.4,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/moyangzhan/langchain4j-aideepin/blob/v3.33.0/server/adi-common/src/main/java/com/moyz/adi/common/workflow/node/httprequest/HttpRequestNode.java#L61-L123",
+   "https://github.com/moyangzhan/langchain4j-aideepin/commit/14eb513c0652859e8ae7d4e03c17a54df50bda7d",
+   "https://github.com/moyangzhan/langchain4j-aideepin/releases/tag/v3.34.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161354": {
+  "id": "CVE-2026-161354",
+  "published": "2026-12-29T02:25:33.997",
+  "modified": "2026-12-29T02:25:33.997",
+  "desc": "NewsBlur before commit d11247aad9bdb1c5cf07ce0ddf1ed76863e66537 contains an authorization bypass vulnerability in starred_stories_rss_feed_tag() and folder_rss_feed() that never validates secret_token against Profile.secret_token. Unauthenticated attackers can enumerate sequential user_id values with any token to read private saved stories and folder feeds, and cached responses leak owners' secret_token values.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/samuelclay/NewsBlur/blob/42e5bd9129a252a784e3d738ce55d26dcd8fe337/apps/reader/views.py#L2212-L2216",
+   "https://github.com/samuelclay/NewsBlur/blob/42e5bd9129a252a784e3d738ce55d26dcd8fe337/apps/reader/views.py#L2315-L2327",
+   "https://github.com/samuelclay/NewsBlur/commit/d11247aad9bdb1c5cf07ce0ddf1ed76863e66537"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161355": {
+  "id": "CVE-2026-161355",
+  "published": "2026-12-29T02:25:34.220",
+  "modified": "2026-12-29T02:25:34.220",
+  "desc": "Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken. Attackers can send PUT requests to /api/media-sources/:id to rebind Plex, Jellyfin or Emby sources to their server, capturing the stored access token.",
+  "cvss": 9.2,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-522"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/chrisbenincasa/tunarr/blob/v2026.12.0/server/src/api/mediaSourceApi.ts#L825-L842",
+   "https://github.com/chrisbenincasa/tunarr/blob/v2026.12.0/server/src/db/mediaSourceDB.ts#L386-L410",
+   "https://github.com/chrisbenincasa/tunarr/commit/5abe0e6c9b56e894330b494988e5f613b402a378"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161356": {
+  "id": "CVE-2026-161356",
+  "published": "2026-12-29T02:25:34.437",
+  "modified": "2026-12-29T02:25:34.437",
+  "desc": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for accounts without two-factor authentication.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-288"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/auth.py#L379-L388",
+   "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/auth.py#L630-L636",
+   "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/utils/auth_method.py#L34-L37"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161357": {
+  "id": "CVE-2026-161357",
+  "published": "2026-12-29T02:25:34.660",
+  "modified": "2026-12-29T02:25:34.660",
+  "desc": "DRYTRIX TimeTracker 5.11.1 before 5.23.0 contains an authorization bypass vulnerability in update_client_api() that allows authenticated users to modify clients they cannot access. Attackers can send PUT or PATCH requests to /api/v1/clients/<client_id> with default write:* tokens to change client names, emails, hourly rates, and Peppol identifiers.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/api_v1_clients.py#L226-L255",
+   "https://github.com/DRYTRIX/TimeTracker/commit/c5ff0eba3b770070373bc4e57034aa13863e65b2",
+   "https://github.com/DRYTRIX/TimeTracker/releases/tag/v5.23.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161358": {
+  "id": "CVE-2026-161358",
+  "published": "2026-12-29T02:25:34.860",
+  "modified": "2026-12-29T02:25:34.860",
+  "desc": "DRYTRIX TimeTracker 4.21.0 before 5.23.0 contains an authorization bypass vulnerability in GPSTrackingService that loads mileage tracks by track_id without checking ownership. Authenticated attackers can call the GPS mileage point, stop, and expense routes to modify another user's track and create expenses with attacker-chosen rate_per_km.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/mileage.py#L813-L860",
+   "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/services/gps_tracking_service.py#L45-L125",
+   "https://github.com/DRYTRIX/TimeTracker/commit/331ad925067b110c1911c342a1541c786f33f3e5"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161359": {
+  "id": "CVE-2026-161359",
+  "published": "2026-12-29T02:25:35.053",
+  "modified": "2026-12-29T02:25:35.053",
+  "desc": "Papercut SMTP 8.0.0 before 8.1.2 contains an information disclosure vulnerability that allows unauthenticated attackers to read stored SMTP passwords by querying the unauthenticated /api/logs endpoint. Attackers can trigger or wait for a Forward or Relay rule send failure, which logs the rule's SmtpPassword in clear text, exposing upstream SMTP credentials.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-532"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ChangemakerStudios/Papercut-SMTP/blob/8.1.1/src/Papercut.Rules/App/Relaying/BaseRelayRuleDispatch.cs#L72-L76",
+   "https://github.com/ChangemakerStudios/Papercut-SMTP/blob/8.1.1/src/Papercut.Service/Application/Logs/LogsController.cs#L28-L40",
+   "https://github.com/ChangemakerStudios/Papercut-SMTP/commit/af6282290056a00f076a8df33ebd6d6b3f7ebdb0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161360": {
+  "id": "CVE-2026-161360",
+  "published": "2026-12-29T02:25:35.270",
+  "modified": "2026-12-29T02:25:35.440",
+  "desc": "2FAuth 9.0.1 before 9.0.2 contains an incorrect authorization vulnerability that allows holders of refused personal access tokens to bypass SSO-only lockout via the POST /oauth/token/refresh route. Attackers can exchange a personal access token for a laravel_token cookie that authenticates as an unchecked TransientToken, letting them read and modify the owner's 2FA accounts and secrets.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Bubka/2FAuth/blob/v9.0.1/app/Http/Middleware/RejectPatIfNotAllowed.php#L15-L34",
+   "https://github.com/Bubka/2FAuth/blob/v9.0.1/config/passport.php#L16",
+   "https://github.com/Bubka/2FAuth/commit/7b2f59fabcb7f0daa14a4bbab0a5f8de9268d6ab"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161361": {
+  "id": "CVE-2026-161361",
+  "published": "2026-12-29T02:25:35.473",
+  "modified": "2026-12-29T02:25:35.473",
+  "desc": "getID3 before 1.9.29 contains an allocation of resources without limits vulnerability in its ASF parser and FLV AMFReader::readArray() that trusts file-supplied entry counts as loop bounds. Attackers can supply a crafted ASF or FLV file under 100 bytes to getID3::analyze() to exhaust the PHP memory_limit and terminate the process.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/JamesHeinrich/getID3/blob/v1.9.28/getid3/module.audio-video.asf.php#L1276-L1284",
+   "https://github.com/JamesHeinrich/getID3/blob/v1.9.28/getid3/module.audio-video.asf.php#L353-L358",
+   "https://github.com/JamesHeinrich/getID3/blob/v1.9.28/getid3/module.audio-video.flv.php#L715-L721"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161362": {
+  "id": "CVE-2026-161362",
+  "published": "2026-12-29T02:25:35.693",
+  "modified": "2026-12-29T02:25:35.693",
+  "desc": "Langroid 0.65.7 before 0.70.6 contains an incorrect authorization vulnerability in TaskTool._set_up_task() that enables requested tools in sub-agents while ignoring the parent's per-tool use and handle policy. Chat users can send a task_tool message naming a tool registered with use=False and handle=False, causing its handler to run with attacker-supplied arguments.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/langroid/langroid/blob/0.70.5/langroid/agent/tools/task_tool.py#L206-L219",
+   "https://github.com/langroid/langroid/commit/cb997c14c2f8398c59259dd2d66ae7ff49d4d123",
+   "https://github.com/langroid/langroid/security/advisories/GHSA-78x2-mgm6-3qgc"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161363": {
+  "id": "CVE-2026-161363",
+  "published": "2026-12-29T02:25:35.890",
+  "modified": "2026-12-29T02:25:36.063",
+  "desc": "Padloc before 4.4.0 contains an authorization bypass vulnerability in Controller.createOrg() and Controller.deleteOrg() that allows authenticated users to delete other accounts' vaults. Attackers can create an organization whose client-supplied vaults list references another account's vault identifier, then delete the organization to make the server delete that vault.",
+  "cvss": 6.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/padloc/padloc/blob/v4.3.1/packages/core/src/server.ts#L1023-L1053",
+   "https://github.com/padloc/padloc/blob/v4.3.1/packages/core/src/server.ts#L1372-L1382",
+   "https://github.com/padloc/padloc/commit/94a26568153a2f2a8a66877d49cc59aa55a583d9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-118873": {
+  "id": "CVE-2026-118873",
+  "published": "2026-12-29T03:18:00.960",
+  "modified": "2026-12-29T03:18:00.960",
+  "desc": "An improper access control vulnerability exists in the Market Service Module of the ZTE Z80 Ultra App Center. Successful exploitation may compromise integrity.",
+  "cvss": 2.0,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/5152978109262119014"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-118874": {
+  "id": "CVE-2026-118874",
+  "published": "2026-12-29T03:18:01.140",
+  "modified": "2026-12-29T03:18:01.140",
+  "desc": "ZTE Z80 Ultra has an improper access control vulnerability in the card information acquisition interface. Successful exploitation of this vulnerability may compromise confidentiality.",
+  "cvss": 4.2,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-284"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/7035482752918016544"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-118875": {
+  "id": "CVE-2026-118875",
+  "published": "2026-12-29T03:18:01.343",
+  "modified": "2026-12-29T03:18:01.343",
+  "desc": "The ZTE Z80 Ultra App Center Download Service Module contains an improper access control vulnerability. Successful exploitation may affect integrity.",
+  "cvss": 4.2,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:N/I:H/A:N",
+  "cwe": [
+   "CWE-284"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/2459825534612217970"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-118876": {
+  "id": "CVE-2026-118876",
+  "published": "2026-12-29T03:18:04.340",
+  "modified": "2026-12-29T03:18:04.340",
+  "desc": "ZTE Z80 Ultra has an improper access control vulnerability in the application center's app recommendation feature. Successful exploitation may compromise integrity.",
+  "cvss": 4.2,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:N/I:H/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/5152978109262119025"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-118877": {
+  "id": "CVE-2026-118877",
+  "published": "2026-12-29T04:18:09.977",
+  "modified": "2026-12-29T04:18:09.977",
+  "desc": "ZTE Z80 Ultra has an improper privilege control vulnerability in the App Center detail page component. Successful exploitation of this vulnerability may compromise integrity.",
+  "cvss": 2.0,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/5152978109262119033"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156984": {
+  "id": "CVE-2026-156984",
+  "published": "2026-12-29T04:18:10.530",
+  "modified": "2026-12-29T04:18:10.680",
+  "desc": "The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug \"profile\"s. The logs profile shows the server’s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that when viewed by the user XSS occurs.",
+  "cvss": 9.6,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-117",
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "http://docs.velociraptor.app/announcements/advisories/cve-2026-156984",
+   "https://github.com/Velocidex/velociraptor/commit/0fd40593a8e2a6d8271c04937938a275cfafa6d8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156985": {
+  "id": "CVE-2026-156985",
+  "published": "2026-12-29T04:18:10.703",
+  "modified": "2026-12-29T04:18:10.853",
+  "desc": "When a child org uses a secret shared from the root org, Velociraptor returns a mutable Secret object itself. secret_modify() in the child org (allowed to the child org’s SERVER_ADMIN) then edits Users and Orgs on that object, modifying the object so other orgs and users get access.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-374",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "http://docs.velociraptor.app/announcements/advisories/cve-2026-156985",
+   "https://github.com/Velocidex/velociraptor/commit/0fd40593a8e2a6d8271c04937938a275cfafa6d8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156986": {
+  "id": "CVE-2026-156986",
+  "published": "2026-12-29T04:18:10.880",
+  "modified": "2026-12-29T04:18:11.027",
+  "desc": "Velociraptor allows accessing files on the server's file store using the fs accessor. To prevent access to sensitive data  (including other org's data), the fs accessor masks part of the filestore with a prefix filter.  Due to incosistant case folding application it was possible to bypass this prefix filter using UTF characters. This allows read only access to usually protected areas of the filestore.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-178",
+   "CWE-284"
+  ],
+  "products": [],
+  "refs": [
+   "http://docs.velociraptor.app/announcements/advisories/cve-2026-156986",
+   "https://github.com/Velocidex/velociraptor/commit/0fd40593a8e2a6d8271c04937938a275cfafa6d8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161378": {
+  "id": "CVE-2026-161378",
+  "published": "2026-12-29T04:18:11.057",
+  "modified": "2026-12-29T04:18:11.057",
+  "desc": "ZTE Z80 Ultra has an improper access control vulnerability in its location-related interface. Successful exploitation may compromise confidentiality.",
+  "cvss": 4.2,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-284"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/5152978109262119033"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161379": {
+  "id": "CVE-2026-161379",
+  "published": "2026-12-29T04:18:11.217",
+  "modified": "2026-12-29T04:18:11.217",
+  "desc": "ZTE Z80 Ultra has an improper access control vulnerability in the application center's link redirection entry. Successful exploitation may compromise confidentiality and integrity.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/253061713738879232"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156987": {
+  "id": "CVE-2026-156987",
+  "published": "2026-12-29T05:20:00.607",
+  "modified": "2026-12-29T05:20:00.863",
+  "desc": "Velociraptor allows for managed secrets to be shared with users. Users should not be able to see the content of the secret (e.g. URL parameters, authorization headers etc). However the http_client() plugin echos some of the errors generated by the underlying Golang library which may include the URLs actually used. This leads to leaking of some of the secret fields (like URL, GET parameters).",
+  "cvss": 4.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-209",
+   "CWE-522"
+  ],
+  "products": [],
+  "refs": [
+   "http://docs.velociraptor.app/announcements/advisories/cve-2026-156987",
+   "https://github.com/Velocidex/velociraptor/commit/0fd40593a8e2a6d8271c04937938a275cfafa6d8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156988": {
+  "id": "CVE-2026-156988",
+  "published": "2026-12-29T05:20:00.910",
+  "modified": "2026-12-29T05:20:01.110",
+  "desc": "The VQL query() plugin allows a user to run a query as another user given they have the impersonation permission. By impersonating an Root org admin, a user can run some sensitive plugins like (org_create, org_delete, user_grant etc) and affect orgs outside their control.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-269",
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "http://docs.velociraptor.app/announcements/advisories/cve-2026-156988",
+   "https://github.com/Velocidex/velociraptor/commit/0fd40593a8e2a6d8271c04937938a275cfafa6d8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156989": {
+  "id": "CVE-2026-156989",
+  "published": "2026-12-29T05:20:01.150",
+  "modified": "2026-12-29T05:20:01.320",
+  "desc": "The timeline_add() VQL function writes a child timeline into a notebook’s super timeline. It only requires the READ_RESULTS permission, even though it is able to modify the timeline.",
+  "cvss": 4.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "http://docs.velociraptor.app/announcements/advisories/cve-2026-156989",
+   "https://github.com/Velocidex/velociraptor/commit/0fd40593a8e2a6d8271c04937938a275cfafa6d8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161408": {
+  "id": "CVE-2026-161408",
+  "published": "2026-12-29T05:20:03.493",
+  "modified": "2026-12-29T05:20:03.693",
+  "desc": "Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on shared item and signature pages. An authenticated user can store HTML in a datum label or an item name. Koillection writes that value into the data-sub-html attribute of lightbox anchors, which Twig escapes for the attribute context, but lightGallery reads the decoded attribute value and inserts the caption as HTML with .html(subHtml). When a visitor opens the gallery on the shared page, including an anonymous visitor or an administrator, attacker-controlled JavaScript executes in the Koillection origin. With an authenticated victim, the script can read CSRF tokens, change the victim's password, and, for an administrator, take over the instance. No CSP is set on application pages. This is fixed in Koillection 1.9.0 by escaping the caption values.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/benjaminjonard/koillection/commit/8b9dc96a306860b1dc51220c64db8545aa89c63b",
+   "https://github.com/benjaminjonard/koillection/releases/tag/1.9.0",
+   "https://github.com/benjaminjonard/koillection/security/advisories/GHSA-m57v-9892-mx97"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-161409": {
+  "id": "CVE-2026-161409",
+  "published": "2026-12-29T05:20:04.447",
+  "modified": "2026-12-29T05:20:04.620",
+  "desc": "Koillection before 1.9.0 allows server-side request forgery (SSRF) through redirects in the browser-based item scraper. The URL guard validates only the URL submitted by the user. Redirects and navigations are handled by ScrapingBrowser::forward(), which checks only the URL scheme and performs the request with the container-injected HTTP client instead of the NoPrivateNetworkHttpClient the class creates by default (the injected client is http_client.uri_template). A public URL returning a 302 redirect to an internal address, such as the http://127.0.0.1:2019/config/ URL, causes the server to fetch the internal service and return its response body in the scraped data. Any authenticated user can read internal HTTP services reachable from the server, including cloud metadata and internal admin APIs, bypassing a redirect patch in 1.8.6. SSRF is fixed in 1.9.0 by wrapping the injected HTTP client in NoPrivateNetworkHttpClient.",
+  "cvss": 7.7,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/benjaminjonard/koillection/commit/7d83a56d42915dfbf82299cfd40c52baa015676d",
+   "https://github.com/benjaminjonard/koillection/releases/tag/1.9.0",
+   "https://github.com/benjaminjonard/koillection/security/advisories/GHSA-gr8j-rj92-4vh5"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-103103": {
+  "id": "CVE-2026-103103",
+  "published": "2026-12-29T06:18:35.970",
+  "modified": "2026-12-29T06:18:36.220",
+  "desc": "A flaw was found in shim. A local attacker with administrative privileges can exploit this vulnerability to achieve arbitrary code execution or compromise boot integrity during system startup. This issue occurs because MokManager reuses an unreset buffer size value when reading consecutive authentication variables from Unified Extensible Firmware Interface (UEFI) non-volatile storage, triggering a stack-based buffer overflow.",
+  "cvss": 4.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:H/A:N",
+  "cwe": [
+   "CWE-121"
+  ],
+  "products": [],
+  "refs": [
+   "https://access.redhat.com/security/cve/CVE-2026-103103",
+   "https://bugzilla.redhat.com/show_bug.cgi?id=2543502"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132050": {
+  "id": "CVE-2026-132050",
+  "published": "2026-12-29T06:18:36.280",
+  "modified": "2026-12-29T06:18:36.280",
+  "desc": "The WCFM  WordPress plugin through 1.6.3 does not check that a user is a vendor who owns the product before letting them create, modify or delete product data through its REST API, allowing any authenticated user, such as subscriber, to add or reprice variations on any vendor's products and to permanently delete arbitrary products.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/a5b7f4ca-cba5-4079-a7eb-cf9f0cbe9914/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132051": {
+  "id": "CVE-2026-132051",
+  "published": "2026-12-29T06:18:36.400",
+  "modified": "2026-12-29T06:18:36.400",
+  "desc": "The WCFM  WordPress plugin through 1.6.3 does not check that the user requesting a product enquiry through its REST API is the customer who submitted it or the vendor it was sent to, allowing any authenticated user, such as subscriber, to read every customer's enquiries, including private ones, along with the customer's name, email address and the reply thread.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/d1863f6d-fc0a-4c0a-a794-3a9a59a981eb/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132053": {
+  "id": "CVE-2026-132053",
+  "published": "2026-12-29T06:18:36.547",
+  "modified": "2026-12-29T06:18:36.547",
+  "desc": "The WCFM  WordPress plugin through 1.6.3 does not verify that a product belongs to the requesting vendor before returning or updating it through its REST API, allowing any user with a vendor account to read non-public data of other vendors' products and to modify any product and reassign it to themselves.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/eb56e3f2-2fda-472c-b60a-4162f33b5b7d/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-87982": {
+  "id": "CVE-2026-87982",
+  "published": "2026-12-29T06:18:36.927",
+  "modified": "2026-12-29T06:18:36.927",
+  "desc": "The Social Login WordPress plugin through 5.10.0 does not validate that its social login callback was initiated by the browser being logged in, allowing an attacker to force a visitor to authenticate as a WordPress account the attacker controls (Login CSRF), after which personal data the victim enters in that account is readable by the attacker from a separate session.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/98866c64-79db-46bb-b841-1b3538edd2db/"
   ],
   "kev": false,
   "epss": null
