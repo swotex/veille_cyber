@@ -18566,5 +18566,61 @@
   "lang": "en",
   "date": "2026-12-29T12:04:28+00:00",
   "summary": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a…"
+ },
+ "https://www.zataz.com/voided/": {
+  "title": "Voided : un pirate pirate des pirates et vol 14 435 comptes",
+  "url": "https://www.zataz.com/voided/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-29T23:35:51+00:00",
+  "summary": "Voided : un pirate pirate des pirates et revendique la fuite de 14 435 comptes et 14 079 messages privés volé au site... pirate ! Cet article Voided : un pirate pirate des pirates et vol 14 435 comptes est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/": {
+  "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
+  "url": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-29T18:39:22+00:00",
+  "summary": "Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests. Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/": {
+  "title": "France Alumni victime d’un vol de données personnelles",
+  "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-29T18:29:52+00:00",
+  "summary": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": {
+  "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+  "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-29T20:36:45+00:00",
+  "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
+ },
+ "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/": {
+  "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-29T19:17:32+00:00",
+  "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
+ },
+ "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/": {
+  "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+  "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "source": "Krebs on Security",
+  "lang": "en",
+  "date": "2026-12-29T23:17:21+00:00",
+  "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow…"
+ },
+ "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/": {
+  "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+  "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-29T17:58:28+00:00",
+  "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek ."
  }
 }
