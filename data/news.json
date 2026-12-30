@@ -18846,5 +18846,21 @@
   "lang": "en",
   "date": "2026-12-30T14:00:00+00:00",
   "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week."
+ },
+ "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": {
+  "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+  "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "date": "2026-12-30T22:47:28+00:00",
+  "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]"
+ },
+ "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/": {
+  "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+  "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+  "source": "SecurityWeek",
+  "lang": "en",
+  "date": "2026-12-30T17:34:33+00:00",
+  "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek ."
  }
 }
