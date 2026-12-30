@@ -18622,5 +18622,69 @@
   "lang": "en",
   "date": "2026-12-29T17:58:28+00:00",
   "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek ."
+ },
+ "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/": {
+  "title": "Guerre des forums pirates : DarkForums pris pour cible",
+  "url": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-30T01:04:29+00:00",
+  "summary": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/": {
+  "title": "LEAKED.CX ferme après le vol de sa base de données",
+  "url": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-30T00:27:21+00:00",
+  "summary": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/": {
+  "title": "TikTok Hunter, l’étrange chasse aux dollars",
+  "url": "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-30T00:19:01+00:00",
+  "summary": "TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€. Cet article TikTok Hunter, l’étrange chasse aux dollars est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/": {
+  "title": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
+  "url": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-30T00:06:24+00:00",
+  "summary": "Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing. Cet article Crypto.com, 2,9 millions d’adresses électroniques à vendre est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/": {
+  "title": "GTA 6 : un kit d’arnaque informatique vendu 200 dollars",
+  "url": "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/",
+  "source": "ZATAZ",
+  "lang": "fr",
+  "date": "2026-12-29T23:45:18+00:00",
+  "summary": "GTA 6 attire les cybercriminels. Un pirate commercialise un kit de vol de comptes et de cryptos sur le dark web. Cet article GTA 6 : un kit d’arnaque informatique vendu 200 dollars est apparu en premier sur ZATAZ.COM ."
+ },
+ "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html": {
+  "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+  "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-30T05:18:45+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of…"
+ },
+ "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html": {
+  "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+  "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-30T02:38:42+00:00",
+  "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own…"
+ },
+ "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac": {
+  "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+  "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+  "source": "Dark Reading",
+  "lang": "en",
+  "date": "2026-12-30T02:00:00+00:00",
+  "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach."
  }
 }
