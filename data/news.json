@@ -18862,5 +18862,29 @@
   "lang": "en",
   "date": "2026-12-30T17:34:33+00:00",
   "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek ."
+ },
+ "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html": {
+  "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+  "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-31T02:17:50+00:00",
+  "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The…"
+ },
+ "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": {
+  "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+  "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-31T01:18:44+00:00",
+  "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials,…"
+ },
+ "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html": {
+  "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+  "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2026-12-31T01:14:13+00:00",
+  "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a…"
  }
 }
