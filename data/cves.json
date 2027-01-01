@@ -672796,7 +672796,7 @@
  "CVE-2026-149279": {
   "id": "CVE-2026-149279",
   "published": "2026-12-10T10:17:32.490",
-  "modified": "2026-12-11T00:17:10.300",
+  "modified": "2027-01-01T06:17:31.247",
   "desc": "The URI of every registered resource template in the Quarkus MCP server (io.quarkiverse.mcp:quarkus-mcp-server-core) is compiled into a regular expression in which each template variable becomes an unanchored ([^/]+) capture group and the surrounding literals are spliced in verbatim. When a client sends a resources/read request, the requested URI is matched against each template in turn.\n\nFor a template whose variables are separated by a literal other than /, such as file:///{a}-{b}-{c}-{d}-{e}, the resulting pattern allows every variable to end at any occurrence of the separator. A long URI that ultimately does not match forces the regex engine to try all of those splits, which grows polynomially with the length of the URI. A few hundred characters are enough to occupy a thread for seconds, so a single resources/read request can stall the server, and repeated requests can keep event-loop threads blocked indefinitely (denial of service).\n\nThe vulnerable code has been present since resource templates were introduced and ships in every release from 1.0.0.Alpha3 onwards. Exposure requires that the application declare at least one resource template with two or more variables separated by a literal other than / (the separator must also be able to occur inside a variable value), and that the attacker can reach the MCP server over a network transport (streamable HTTP or SSE) without prior authentication. Applications exposing the server only over stdio, or behind authentication, are not directly exposed.",
   "cvss": 5.3,
   "sev": "MEDIUM",
@@ -672807,7 +672807,8 @@
   "products": [],
   "refs": [
    "https://access.redhat.com/security/cve/CVE-2026-149279",
-   "https://bugzilla.redhat.com/show_bug.cgi?id=2596081"
+   "https://access.redhat.com/security/cve/CVE-2026-157949",
+   "https://access.redhat.com/security/cve/CVE-2026-157950"
   ],
   "kev": false,
   "epss": 0.00569
@@ -834861,7 +834862,7 @@
  "CVE-2026-157949": {
   "id": "CVE-2026-157949",
   "published": "2026-12-23T00:19:02.760",
-  "modified": "2026-12-23T14:19:34.717",
+  "modified": "2027-01-01T06:17:31.470",
   "desc": "The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients. A flaw in how the server tracks these requests allows one client to answer a request intended for another client. By sending a specially crafted message with a predicted ID, an attacker can trick the server into using malicious data instead of the real client's response.",
   "cvss": 6.5,
   "sev": "MEDIUM",
@@ -834871,8 +834872,9 @@
   ],
   "products": [],
   "refs": [
+   "https://access.redhat.com/security/cve/CVE-2026-149279",
    "https://access.redhat.com/security/cve/CVE-2026-157949",
-   "https://bugzilla.redhat.com/show_bug.cgi?id=2605085"
+   "https://access.redhat.com/security/cve/CVE-2026-157950"
   ],
   "kev": false,
   "epss": 0.00253
@@ -852766,7 +852768,7 @@
  "CVE-2026-157950": {
   "id": "CVE-2026-157950",
   "published": "2026-12-24T15:18:06.620",
-  "modified": "2026-12-28T17:24:36.777",
+  "modified": "2027-01-01T06:17:31.640",
   "desc": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can exploit this to intercept, modify, or terminate notification streams belonging to other users.",
   "cvss": 8.8,
   "sev": "HIGH",
@@ -852776,8 +852778,9 @@
   ],
   "products": [],
   "refs": [
-   "https://access.redhat.com/security/cve/CVE-2026-157950",
-   "https://bugzilla.redhat.com/show_bug.cgi?id=2605087"
+   "https://access.redhat.com/security/cve/CVE-2026-149279",
+   "https://access.redhat.com/security/cve/CVE-2026-157949",
+   "https://access.redhat.com/security/cve/CVE-2026-157950"
   ],
   "kev": false,
   "epss": 0.00764
@@ -880173,7 +880176,7 @@
  "CVE-2026-160777": {
   "id": "CVE-2026-160777",
   "published": "2026-12-28T22:19:27.153",
-  "modified": "2026-12-31T18:31:45.340",
+  "modified": "2027-01-01T05:19:23.013",
   "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
   "cvss": 9.3,
   "sev": "CRITICAL",
@@ -914848,7 +914851,7 @@
  "CVE-2026-162426": {
   "id": "CVE-2026-162426",
   "published": "2026-12-31T14:19:17.353",
-  "modified": "2026-12-31T14:19:17.353",
+  "modified": "2027-01-01T01:17:24.177",
   "desc": "Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin in dig and dig_m.\n\nData::Dig walks a chain of methods, hash keys and array indexes, stopping at the first undef.\n\nA step taken on an object or a string is called as a method, and nothing refuses a name that contains \"::\". Perl resolves such a name in the named package, so a step such as File::Path::remove_tree or CORE::readpipe calls that function with the walked value as its argument. dig takes every string it reaches as a class name, so no object is needed and the strings in decoded JSON are enough.\n\nAn attacker who chooses the steps, such as through a dotted field selector, can call any function loaded in the process with a value from the data. If a string in the data is also theirs, they can run it as a shell command or as Perl code.",
   "cvss": null,
   "sev": null,
@@ -914868,7 +914871,7 @@
  "CVE-2026-162488": {
   "id": "CVE-2026-162488",
   "published": "2026-12-31T14:19:17.480",
-  "modified": "2026-12-31T14:19:17.480",
+  "modified": "2027-01-01T01:17:24.450",
   "desc": "Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fractional year poisons the day count cache.\n\nTime::Local computes epoch times from local and GMT time.\n\nThe number of days before each month is cached under a key that keeps only 16 bits of the month and year and drops any fraction, and the year is not range checked. A year such as 67560 or 2024.5 shares a key with 2024. If it is seen first, its day count is returned for that month of 2024 for the life of the process.\n\nExample:\n\n  timegm( 0, 0, 0, 1, 0, 67560 );\n  timegm( 0, 0, 0, 1, 0, 2024 );  # 2069820432000, not 1704067200\n\nAn attacker who supplies the year of a date that an application converts can make later conversions of valid dates return a wrong epoch.",
   "cvss": null,
   "sev": null,
@@ -918048,6 +918051,2259 @@
   "refs": [
    "https://github.com/DroneBridge/ESP32/commit/befabc6c88d0c60b1f50a25ad9060133f1f7aacb",
    "https://github.com/DroneBridge/ESP32/releases/tag/v2.4.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128366": {
+  "id": "CVE-2026-128366",
+  "published": "2027-01-01T00:19:39.320",
+  "modified": "2027-01-01T00:19:39.320",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128368": {
+  "id": "CVE-2026-128368",
+  "published": "2027-01-01T00:19:39.427",
+  "modified": "2027-01-01T00:19:39.427",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128374": {
+  "id": "CVE-2026-128374",
+  "published": "2027-01-01T00:19:39.503",
+  "modified": "2027-01-01T00:19:39.503",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128375": {
+  "id": "CVE-2026-128375",
+  "published": "2027-01-01T00:19:39.570",
+  "modified": "2027-01-01T00:19:39.570",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128376": {
+  "id": "CVE-2026-128376",
+  "published": "2027-01-01T00:19:39.637",
+  "modified": "2027-01-01T00:19:39.637",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128377": {
+  "id": "CVE-2026-128377",
+  "published": "2027-01-01T00:19:39.700",
+  "modified": "2027-01-01T00:19:39.700",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128378": {
+  "id": "CVE-2026-128378",
+  "published": "2027-01-01T00:19:39.760",
+  "modified": "2027-01-01T00:19:39.760",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128379": {
+  "id": "CVE-2026-128379",
+  "published": "2027-01-01T00:19:39.827",
+  "modified": "2027-01-01T00:19:39.827",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128380": {
+  "id": "CVE-2026-128380",
+  "published": "2027-01-01T00:19:39.897",
+  "modified": "2027-01-01T00:19:39.897",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128381": {
+  "id": "CVE-2026-128381",
+  "published": "2027-01-01T00:19:39.957",
+  "modified": "2027-01-01T00:19:39.957",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128382": {
+  "id": "CVE-2026-128382",
+  "published": "2027-01-01T00:19:40.043",
+  "modified": "2027-01-01T00:19:40.043",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128383": {
+  "id": "CVE-2026-128383",
+  "published": "2027-01-01T00:19:40.120",
+  "modified": "2027-01-01T00:19:40.120",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128384": {
+  "id": "CVE-2026-128384",
+  "published": "2027-01-01T00:19:40.183",
+  "modified": "2027-01-01T00:19:40.183",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128385": {
+  "id": "CVE-2026-128385",
+  "published": "2027-01-01T00:19:40.243",
+  "modified": "2027-01-01T00:19:40.243",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128386": {
+  "id": "CVE-2026-128386",
+  "published": "2027-01-01T00:19:40.310",
+  "modified": "2027-01-01T00:19:40.310",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128387": {
+  "id": "CVE-2026-128387",
+  "published": "2027-01-01T00:19:40.377",
+  "modified": "2027-01-01T00:19:40.377",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128388": {
+  "id": "CVE-2026-128388",
+  "published": "2027-01-01T00:19:40.447",
+  "modified": "2027-01-01T00:19:40.447",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128389": {
+  "id": "CVE-2026-128389",
+  "published": "2027-01-01T00:19:40.510",
+  "modified": "2027-01-01T00:19:40.510",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128390": {
+  "id": "CVE-2026-128390",
+  "published": "2027-01-01T00:19:40.570",
+  "modified": "2027-01-01T00:19:40.570",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128391": {
+  "id": "CVE-2026-128391",
+  "published": "2027-01-01T00:19:40.640",
+  "modified": "2027-01-01T00:19:40.640",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128392": {
+  "id": "CVE-2026-128392",
+  "published": "2027-01-01T00:19:40.700",
+  "modified": "2027-01-01T00:19:40.700",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128393": {
+  "id": "CVE-2026-128393",
+  "published": "2027-01-01T00:19:40.763",
+  "modified": "2027-01-01T00:19:40.763",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128394": {
+  "id": "CVE-2026-128394",
+  "published": "2027-01-01T00:19:40.830",
+  "modified": "2027-01-01T00:19:40.830",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128395": {
+  "id": "CVE-2026-128395",
+  "published": "2027-01-01T00:19:40.893",
+  "modified": "2027-01-01T00:19:40.893",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128396": {
+  "id": "CVE-2026-128396",
+  "published": "2027-01-01T00:19:40.953",
+  "modified": "2027-01-01T00:19:40.953",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128397": {
+  "id": "CVE-2026-128397",
+  "published": "2027-01-01T00:19:41.013",
+  "modified": "2027-01-01T00:19:41.013",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128398": {
+  "id": "CVE-2026-128398",
+  "published": "2027-01-01T00:19:41.077",
+  "modified": "2027-01-01T00:19:41.077",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128399": {
+  "id": "CVE-2026-128399",
+  "published": "2027-01-01T00:19:41.137",
+  "modified": "2027-01-01T00:19:41.137",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128400": {
+  "id": "CVE-2026-128400",
+  "published": "2027-01-01T00:19:41.200",
+  "modified": "2027-01-01T00:19:41.200",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128401": {
+  "id": "CVE-2026-128401",
+  "published": "2027-01-01T00:19:41.267",
+  "modified": "2027-01-01T00:19:41.267",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128402": {
+  "id": "CVE-2026-128402",
+  "published": "2027-01-01T00:19:41.340",
+  "modified": "2027-01-01T00:19:41.340",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163717": {
+  "id": "CVE-2026-163717",
+  "published": "2027-01-01T00:19:41.440",
+  "modified": "2027-01-01T00:19:41.440",
+  "desc": "parseCommandAuth() in ftpCommandElaborate.c in uFTP before 4.2.0 sometimes transmits cleartext data. It clears only login.userLoggedIn = 0 upon accepting AUTH TLS, without calling cleanLoginData() or resetting workerData, pbszIsSet, or dataChannelIsTls. Pre-TLS login fields (login.name, homePath, absolutePath, password, ownerShip) and pre-TLS data-channel endpoints established via PORT/EPRT or PASV/EPSV (ftpCommandElaborate.c; dataChannel/dataChannel.c accept() without peer-IP binding) survive the TLS upgrade and a full post-TLS USER/PASS re-authentication, violating RFC 2228 and RFC 4217 Section 4.2. An attacker who sets a pre-AUTH PORT target or connects to a pre-AUTH PASV listener receives post-TLS RETR file contents in cleartext.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N",
+  "cwe": [
+   "CWE-319"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-fcx4-3frv-96wj"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163718": {
+  "id": "CVE-2026-163718",
+  "published": "2027-01-01T00:19:41.820",
+  "modified": "2027-01-01T00:19:41.820",
+  "desc": "evaluateControlChannel() in controlChannel/controlChannel.c (lines 102-131) in uFTP before 4.2.0 has a long loop because it retries non-blocking SSL_accept() on every main-loop iteration whenever a socket with tlsIsNegotiating == 1 is readable in select(), without distinguishing SSL_ERROR_WANT_READ/WRITE from peer TCP EOF (SSL_ERROR_ZERO_RETURN / 0-byte SSL_ERROR_SYSCALL). A remote unauthenticated attacker who sends AUTH TLS (receiving 234) and immediately closes the TCP socket makes select() report the EOF descriptor permanently readable, causing the single control thread to busy-spin at 95-100% CPU for TLS_NEGOTIATING_TIMEOUT (30 seconds, library/openSsl.h:31) per connection.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-vhm4-qfxx-62hg"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163719": {
+  "id": "CVE-2026-163719",
+  "published": "2027-01-01T00:19:41.990",
+  "modified": "2027-01-01T00:19:41.990",
+  "desc": "evaluateControlChannel() in controlChannel/controlChannel.c in uFTP before 4.2.0 allows slot exhaustion. It calls checkClientConnectionTimeout() only when selectWait(ftpData) returns 0 (i.e., when the entire server experiences zero socket activity for a full select() timeout window). As long as any single client sends periodic traffic (such as 'USER keepalive' every few seconds), selectWait() never returns 0 and IDLE_MAX_TIMEOUT never fires for any client. A remote unauthenticated attacker can open maxClients - 1 idle connections plus one keep-alive connection to occupy all server connection slots indefinitely, causing new clients to be rejected with '10068 Server reached the maximum number of connection'.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-c6cc-2848-vjq2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163720": {
+  "id": "CVE-2026-163720",
+  "published": "2027-01-01T00:19:42.157",
+  "modified": "2027-01-01T00:19:42.157",
+  "desc": "handleThreadReuse() in library/serverHelpers.c in uFTP before 4.2.0 has a race condition. It joins a prior data-channel worker thread only when workerData.threadHasBeenCreated == 1, but that flag is set asynchronously inside the spawned worker thread (connectionWorkerHandle() in dataChannel/dataChannel.c) after pthread_create() returns in parseCommandPasv/Epsv/Port/Eprt (ftpCommandElaborate.c). Pipelining back-to-back PASV/EPSV/PORT/EPRT commands in a single TCP segment spawns two concurrent workers for the same client slot sharing workerData.serverSsl and clientSsl; their concurrent workerCleanup(), resetWorkerData(), and SSL_free() paths (ftpData.c) double-free and use-after-free the same OpenSSL objects, crashing the daemon and corrupting the heap.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-362"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-mr59-wr44-vcg6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163721": {
+  "id": "CVE-2026-163721",
+  "published": "2027-01-01T00:19:42.330",
+  "modified": "2027-01-01T00:19:42.330",
+  "desc": "parseCommandSite() and setPermissions() in ftpCommandElaborate.c in uFTP through 4.2.0 allow traversal because they concatenate login.absolutePath.text and the raw user-supplied SITE CHMOD path via snprintf(\"%s/%s\", ...) and invoke chmod() and chown() directly without calling getSafePath(), normalizing '..' segments, or verifying home-directory confinement (while checkUserFilePermissions() in library/fileManagement.c:662 immediately grants access when uid == 0 or gid == 0). An authenticated FTP user can traverse outside their home directory (e.g., 'SITE CHMOD 777 ../target') to modify permissions and ownership of arbitrary files accessible to the uFTP daemon.",
+  "cvss": 8.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-p5mx-prp5-g29h"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163722": {
+  "id": "CVE-2026-163722",
+  "published": "2027-01-01T00:19:42.510",
+  "modified": "2027-01-01T00:19:42.683",
+  "desc": "Dolibarr ERP CRM 24.0.4 and prior contain an exposure of private personal information vulnerability in the users REST API that does not restrict HR personal fields of other users to holders of the HRM personal information rights. Authenticated API users with the basic user read permission can retrieve the birth date, birth place, personal email and personal mobile number of every user through GET /users/{id} when the HRM module is enabled, and can recover those values, the national registration number and the last login IP addresses through sqlfilters conditions on GET /users, using the number of returned rows as a boolean oracle.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-359"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/user/class/api_users.class.php#L1401-L1455",
+   "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/user/class/api_users.class.php#L93-L160",
+   "https://github.com/Dolibarr/dolibarr/commit/92dd1d935c73f3bc3c3522170270b9720cd3b49b"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163723": {
+  "id": "CVE-2026-163723",
+  "published": "2027-01-01T00:19:42.717",
+  "modified": "2027-01-01T00:19:42.717",
+  "desc": "my_realpath(), is_prefix(), and getSafePath() in ftpData.c in uFTP before 4.2.0 fail to confine FTP file operations to the user's home directory due to three combined defects: (1) is_prefix() performs a raw byte-prefix comparison without requiring a '/' boundary (so HOME '/srv/home' matches sibling '/srv/home2'), (2) my_realpath() is purely lexical and never resolves filesystem symbolic links, and (3) absolute-path concatenation omits a '/' separator when HOME lacks a trailing slash (turning 'CWD /2' into HOME + '2'). An authenticated user can read, overwrite, delete, or list files outside their home directory via RETR, STOR, CWD, DELE, RNFR/RNTO, SIZE, and LIST.",
+  "cvss": 8.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-59"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-hm53-65fq-4fq4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163724": {
+  "id": "CVE-2026-163724",
+  "published": "2027-01-01T00:19:42.887",
+  "modified": "2027-01-01T00:19:42.887",
+  "desc": "socketPrintf() and socketWorkerPrintf() in library/connection.c in uFTP before 4.2.0 format '%s' string arguments into a 2049-byte stack buffer (char theBuffer[SOCKET_PRINTF_BUFFER + 1], where SOCKET_PRINTF_BUFFER is 2048) via snprintf(theBuffer, SOCKET_PRINTF_BUFFER, \"%s\", theString), which returns the would-be untruncated string length. The subsequent byte-copy loop iterates up to that untruncated return value rather than clamping to 2047 bytes, reading adjacent server stack memory past theBuffer into commandBuffer and transmitting it over the socket. An authenticated user sending a 3000-byte argument to commands that echo paths on error (such as MKD, RMD, DELE, RNFR, or RNTO) receives 953 bytes of raw server stack memory (including code/stack pointers that defeat ASLR).",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-2j74-2gxh-98ww"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163725": {
+  "id": "CVE-2026-163725",
+  "published": "2027-01-01T00:19:43.053",
+  "modified": "2027-01-01T00:19:43.053",
+  "desc": "FILE_GetDirectoryInodeList() in library/fileManagement.c (invoked via writeListDataInfoToSocket() in ftpData.c) in uFTP before 4.2.0 declares a fixed stack buffer 'char thePathToCheck[PATH_MAX]' and performs unbounded strcpy(thePathToCheck, DirectoryInodeName), strcat(thePathToCheck, \"/\"), and strcat(thePathToCheck, d_name). Because getSafePath() permits directory paths up to PATH_MAX - 1 bytes, listing a directory near PATH_MAX (1016-1023 bytes) via STAT or LIST overflows thePathToCheck on the stack when appending '/' and entry names, causing an immediate __strcat_chk abort on FORTIFY builds or stack-frame corruption on non-FORTIFY builds.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-121"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-j38f-jqw7-rqmj"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163726": {
+  "id": "CVE-2026-163726",
+  "published": "2027-01-01T00:19:43.220",
+  "modified": "2027-01-01T00:19:43.220",
+  "desc": "parseCommandCcc() in ftpCommandElaborate.c in uFTP before 4.2.0 allows a downgrade. It shuts down control-channel TLS via SSL_shutdown() and sets tlsIsEnabled = 0 without resetting or freezing pbszIsSet and dataChannelIsTls, while parseCommandProt() checks only pbszIsSet == 1 rather than requiring an encrypted control connection. After a client transitions the control channel to plaintext via CCC (RFC 4217 Section 5), an on-path attacker on the cleartext control stream can inject 'PROT C' (receiving '200 PROT set to C'), downgrading subsequent RETR/STOR data connections from TLS (PROT P) to cleartext.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "cwe": [
+   "CWE-757"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-pq72-grf4-5wqw"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163727": {
+  "id": "CVE-2026-163727",
+  "published": "2027-01-01T00:19:43.387",
+  "modified": "2027-01-01T00:19:43.387",
+  "desc": "loginFailsDataType in ftpData.h, parseCommandPass() in ftpCommandElaborate.c, and searchInLoginFailsVector() in ftpData.c in uFTP before 4.2.0 allocate only INET_ADDRSTRLEN (16 bytes) for ipAddress. On default IPV6_ENABLED dual-stack builds, an IPv4 client address such as '::ffff:127.0.0.1' (or any IPv4-mapped IPv6 string of 16+ characters) fills all 16 bytes under strncpy(..., 16) with no NUL terminator, causing strcmp() in searchInLoginFailsVector() to read past ipAddress into the adjacent failTimeStamp field. Failed login attempts arriving in different wall-clock seconds never match prior records, completely bypassing MAX_CONNECTION_TRY_PER_IP brute-force lockout.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-307"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-q23v-gq5x-x4qj"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163728": {
+  "id": "CVE-2026-163728",
+  "published": "2027-01-01T00:19:43.557",
+  "modified": "2027-01-01T00:19:43.557",
+  "desc": "processListNlst() in dataChannel/dataChannel.c, writeListDataInfoToSocket() in ftpData.c, and workerCleanup() / resetWorkerData() (ftpData.c) in uFTP before 4.2.0 allocate the entire directory entry list in workerData.memoryTable and free entries only upon normal transfer completion. If a client initiates LIST or NLST without reading the data socket (blocking the worker in write()) and cancels via ABOR, QUIT, or TCP disconnect, thread cancellation runs workerCleanup() / resetWorkerData() without freeing the directory-list allocations, permanently leaking heap memory across disconnects and enabling authenticated OOM denial of service.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-401"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-xh88-8gfg-68rp"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163729": {
+  "id": "CVE-2026-163729",
+  "published": "2027-01-01T00:19:43.730",
+  "modified": "2027-01-01T00:19:43.730",
+  "desc": "parseCommandPort() and parseCommandEprt() in ftpCommandElaborate.c, together with active data-connection setup in dataChannel/dataChannel.c and library/connection.c in uFTP before 4.2.0 accept arbitrary IPv4/IPv6 target addresses and TCP ports without checking that the target matches the control-connection peer IP or rejecting privileged ports below 1024 (RFC 2577). An authenticated user can force the uFTP server to initiate outbound TCP connections to internal or third-party hosts, scan internal ports, inject stored file payloads into internal services via RETR, or exfiltrate responses via STOR.",
+  "cvss": 6.4,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-pc76-xx3m-44v4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163730": {
+  "id": "CVE-2026-163730",
+  "published": "2027-01-01T00:19:43.897",
+  "modified": "2027-01-01T00:19:43.897",
+  "desc": "In uFTP before 4.2.0, resetWorkerData() in ftpData.c initializes workerData.socketConnection and passiveListeningSocket to 0 rather than -1, while workerCleanup() in dataChannel/dataChannel.c unconditionally closes those descriptor fields on worker teardown. A failed active-mode PORT data connection leaves passiveListeningSocket == 0 and calls close(0), freeing descriptor 0 so the next accepted victim control connection receives fd 0. A second failed data-worker teardown closes fd 0 underneath the victim's active client slot while leaving the victim slot marked socketIsConnected = 1 with its authenticated login state intact; when an attacker subsequently connects and is assigned fd 0 on a higher slot index, the lower-index victim slot reads fd 0 first and executes the attacker's FTP commands under the victim's authenticated identity and home directory.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:L",
+  "cwe": [
+   "CWE-488"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-fcw5-jr4h-4wg2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163731": {
+  "id": "CVE-2026-163731",
+  "published": "2027-01-01T00:19:44.070",
+  "modified": "2027-01-01T00:19:44.070",
+  "desc": "parseCommandList() in ftpCommandElaborate.c in uFTP before 4.2.0 frees and reallocates the per-client dynamic string listPath.text on the control thread without stopping or synchronizing with an already running listing worker thread that received the raw listPath.text pointer in writeListDataInfoToSocket() (ftpData.c) and dereferences DirectoryInodeName for every entry in FILE_GetDirectoryInodeList() (library/fileManagement.c). Issuing a second LIST/STAT/NLST while a large directory listing is in flight triggers a heap use-after-free in the worker thread, crashing the daemon or reading reallocated heap contents.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/3cceb67fe6f7aaad6ca6b90bf092b51ab220c766",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.2.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-47h5-7ffq-cc8q"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163732": {
+  "id": "CVE-2026-163732",
+  "published": "2027-01-01T00:19:44.390",
+  "modified": "2027-01-01T00:19:44.390",
+  "desc": "In uFTP before 4.3.0, parseCommandRest() and parseCommandRetr() in ftpCommandElaborate.c, together with processCommand() in controlChannel/controlChannel.c and processRetr() in dataChannel/dataChannel.c fail to clear workerData.retrRestartAtByte when a RETR command fails with '425 Use PORT or PASV first' or '550 Failed to open file'. Because isTransferCommand() exempts RETR from the generic non-transfer reset and processRetr() resets the offset only after writeRetrFile() succeeds, a failed RETR leaves the stale non-zero byte offset active (violating RFC 959 Section 4.1.3) and causes a subsequent, unrelated RETR in the same session to silently omit the leading bytes of the downloaded file without any protocol error.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-459"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kingk85/uFTP/commit/30b2704c1111c953e2b4c1958dc58246687339e4",
+   "https://github.com/kingk85/uFTP/releases/tag/v4.3.0",
+   "https://github.com/kingk85/uFTP/security/advisories/GHSA-pfj7-7mpp-q9cv"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163733": {
+  "id": "CVE-2026-163733",
+  "published": "2027-01-01T00:19:44.673",
+  "modified": "2027-01-01T00:19:44.673",
+  "desc": "The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework) constructs tensors from serialized weight data using the unsafe ArrayD::from_shape_vec_unchecked(shape, vec), relying on the invariant bytes.len() == numel(shape) * dtype.size() documented on the TensorData type. Only the TensorData::new and TensorData::quantized constructors enforce that invariant: the derived serde Deserialize implementation - used by all file recorders (NamedMpkFileRecorder, PrettyJsonFileRecorder, BinFileRecorder) - and the public from_bytes/from_bytes_vec constructors do not validate it. A weight file whose shape field is enlarged without changing its bytes payload therefore deserializes into a tensor claiming more elements than its buffer holds, and any subsequent tensor operation reads and writes out of bounds with an out-of-bounds extent fully controlled by the file's shape field.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://crates.io/crates/burn-ndarray/0.22.0-pre.3",
+   "https://github.com/tracel-ai/burn/issues/5345#issuecomment-5425075277",
+   "https://github.com/tracel-ai/burn/issues/5353"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163734": {
+  "id": "CVE-2026-163734",
+  "published": "2027-01-01T00:19:45.023",
+  "modified": "2027-01-01T00:19:45.023",
+  "desc": "The webbrowser crate before 1.22 for Rust (i.e., on Unix platforms handled by src/unix.rs) substitutes the caller-supplied URL into the BROWSER environment-variable template before tokenizing the resulting string with split_ascii_whitespace(). An application that passes an attacker-controlled non-HTTP(S) URL whose parsed form retains spaces, combined with a BROWSER template containing %s, causes text that should remain within one URL argument to become additional command-line arguments of the launched browser. An attacker can therefore inject arbitrary browser command-line options - demonstrated with Chromium by injecting --remote-debugging-port, which exposed a local DevTools endpoint, and --proxy-server, which redirected browser traffic through an attacker-controlled proxy. The available arguments and resulting impact depend on the browser launched by the affected application.",
+  "cvss": 8.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-88"
+  ],
+  "products": [],
+  "refs": [
+   "https://crates.io/crates/webbrowser",
+   "https://github.com/amodm/webbrowser-rs/commit/31d1b924885551c0e553909d27c738ca6958a0f3",
+   "https://github.com/amodm/webbrowser-rs/releases/tag/v1.2.2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-21572": {
+  "id": "CVE-2026-21572",
+  "published": "2027-01-01T00:19:45.213",
+  "modified": "2027-01-01T00:19:45.213",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-21573": {
+  "id": "CVE-2026-21573",
+  "published": "2027-01-01T00:19:45.280",
+  "modified": "2027-01-01T00:19:45.280",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-21574": {
+  "id": "CVE-2026-21574",
+  "published": "2027-01-01T00:19:45.340",
+  "modified": "2027-01-01T00:19:45.340",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-21576": {
+  "id": "CVE-2026-21576",
+  "published": "2027-01-01T00:19:45.400",
+  "modified": "2027-01-01T00:19:45.400",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-21578": {
+  "id": "CVE-2026-21578",
+  "published": "2027-01-01T00:19:45.463",
+  "modified": "2027-01-01T00:19:45.463",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-21581": {
+  "id": "CVE-2026-21581",
+  "published": "2027-01-01T00:19:45.523",
+  "modified": "2027-01-01T00:19:45.523",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-21583": {
+  "id": "CVE-2026-21583",
+  "published": "2027-01-01T00:19:45.590",
+  "modified": "2027-01-01T00:19:45.590",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-21585": {
+  "id": "CVE-2026-21585",
+  "published": "2027-01-01T00:19:45.650",
+  "modified": "2027-01-01T00:19:45.650",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-21597": {
+  "id": "CVE-2026-21597",
+  "published": "2027-01-01T00:19:45.717",
+  "modified": "2027-01-01T00:19:45.717",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128370": {
+  "id": "CVE-2026-128370",
+  "published": "2027-01-01T01:17:23.203",
+  "modified": "2027-01-01T01:17:23.203",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128403": {
+  "id": "CVE-2026-128403",
+  "published": "2027-01-01T01:17:23.337",
+  "modified": "2027-01-01T01:17:23.337",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128404": {
+  "id": "CVE-2026-128404",
+  "published": "2027-01-01T01:17:23.400",
+  "modified": "2027-01-01T01:17:23.400",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128405": {
+  "id": "CVE-2026-128405",
+  "published": "2027-01-01T01:17:23.467",
+  "modified": "2027-01-01T01:17:23.467",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128406": {
+  "id": "CVE-2026-128406",
+  "published": "2027-01-01T01:17:23.530",
+  "modified": "2027-01-01T01:17:23.530",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128407": {
+  "id": "CVE-2026-128407",
+  "published": "2027-01-01T01:17:23.593",
+  "modified": "2027-01-01T01:17:23.593",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128408": {
+  "id": "CVE-2026-128408",
+  "published": "2027-01-01T01:17:23.657",
+  "modified": "2027-01-01T01:17:23.657",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128409": {
+  "id": "CVE-2026-128409",
+  "published": "2027-01-01T01:17:23.717",
+  "modified": "2027-01-01T01:17:23.717",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128410": {
+  "id": "CVE-2026-128410",
+  "published": "2027-01-01T01:17:23.777",
+  "modified": "2027-01-01T01:17:23.777",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128411": {
+  "id": "CVE-2026-128411",
+  "published": "2027-01-01T01:17:23.847",
+  "modified": "2027-01-01T01:17:23.847",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128412": {
+  "id": "CVE-2026-128412",
+  "published": "2027-01-01T01:17:23.907",
+  "modified": "2027-01-01T01:17:23.907",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128413": {
+  "id": "CVE-2026-128413",
+  "published": "2027-01-01T01:17:23.970",
+  "modified": "2027-01-01T01:17:23.970",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128414": {
+  "id": "CVE-2026-128414",
+  "published": "2027-01-01T01:17:24.033",
+  "modified": "2027-01-01T01:17:24.033",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-128415": {
+  "id": "CVE-2026-128415",
+  "published": "2027-01-01T01:17:24.100",
+  "modified": "2027-01-01T01:17:24.100",
+  "desc": "Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163735": {
+  "id": "CVE-2026-163735",
+  "published": "2027-01-01T03:17:36.190",
+  "modified": "2027-01-01T03:17:36.190",
+  "desc": "Krayin CRM before 2.2.9 contains an authorization bypass vulnerability in QuoteRepository::update() and LeadRepository::update() that fails to verify line item ownership. Authenticated users with quotes.edit or leads.edit permission can submit another user's quote item or lead product ID to overwrite its quantity and price and move it into their own record.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/krayin/laravel-crm/blob/v2.2.8/packages/Webkul/Lead/src/Repositories/LeadRepository.php#L245-L258",
+   "https://github.com/krayin/laravel-crm/blob/v2.2.8/packages/Webkul/Quote/src/Repositories/QuoteRepository.php#L123-L151",
+   "https://github.com/krayin/laravel-crm/commit/0720e707dbb8126e8964a77ebf359986cf1b7192"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163736": {
+  "id": "CVE-2026-163736",
+  "published": "2027-01-01T03:17:36.400",
+  "modified": "2027-01-01T03:17:36.400",
+  "desc": "Krayin CRM 2.1.0 before 2.2.9 contains an authorization bypass vulnerability in LeadRepository::create() and LeadRepository::update() that resolves person[id] without scoping it to the user's data scope. Authenticated users with leads.create or leads.edit permission can attach any contact id to their own lead to read that contact's name, emails, phone numbers and organization.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/krayin/laravel-crm/blob/v2.2.8/packages/Webkul/Lead/src/Repositories/LeadRepository.php#L114-L122",
+   "https://github.com/krayin/laravel-crm/blob/v2.2.8/packages/Webkul/Lead/src/Repositories/LeadRepository.php#L169-L179",
+   "https://github.com/krayin/laravel-crm/commit/23932029e1c0c0d1651730fb7ad5eb93ef89b4c8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163737": {
+  "id": "CVE-2026-163737",
+  "published": "2027-01-01T03:17:36.610",
+  "modified": "2027-01-01T03:17:36.610",
+  "desc": "Simple CAPTCHA with Cloudflare Turnstile WordPress plugin before 1.46.1 contains a race condition that allows unauthenticated attackers to reuse verified tokens via non-atomic transient checks. Attackers can send concurrent Forminator, Easy Digital Downloads checkout, or MemberPress submissions with one solved token to get multiple submissions accepted.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-367"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ElliotSowersby/simple-cloudflare-turnstile/blob/2de7949d770c828540f7ee624676db30c80085ea/inc/integrations/forms/forminator.php#L160-L167",
+   "https://github.com/ElliotSowersby/simple-cloudflare-turnstile/blob/2de7949d770c828540f7ee624676db30c80085ea/inc/verification.php#L60-L80",
+   "https://github.com/ElliotSowersby/simple-cloudflare-turnstile/commit/2bd6d17a3eff7cb078799f9c571bd1f8e9d4c5cb"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163738": {
+  "id": "CVE-2026-163738",
+  "published": "2027-01-01T03:17:36.807",
+  "modified": "2027-01-01T03:17:36.807",
+  "desc": "SModelS through 3.3.0 contains an eval injection vulnerability in getParticlesFromSLHA() that passes key and value tokens from SLHA BLOCK QNUMBERS lines to eval(). Attackers can trick users or analysis pipelines into loading crafted SLHA or LHE files to execute Python code as the SModelS process user.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-95"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/SModelS/smodels/blob/3.3.0/smodels/tools/particlesLoader.py#L117-L125",
+   "https://github.com/SModelS/smodels/issues/60",
+   "https://www.vulncheck.com/advisories/CVE-2026-163738"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163739": {
+  "id": "CVE-2026-163739",
+  "published": "2027-01-01T03:17:37.017",
+  "modified": "2027-01-01T03:17:37.017",
+  "desc": "Mindee docTR through 1.2.0 contains a path traversal vulnerability in _VisionDataset.__init__() that allows attackers to write files outside the dataset directory via unfiltered shutil.unpack_archive extraction. Attackers can supply a crafted tar archive with ../ or absolute member paths through an unpinned dataset URL or planted cache file to write arbitrary files as the docTR process user.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/mindee/doctr/blob/v1.2.0/doctr/datasets/datasets/base.py#L84-L120",
+   "https://github.com/mindee/doctr/issues/2323",
+   "https://www.vulncheck.com/advisories/CVE-2026-163739"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163740": {
+  "id": "CVE-2026-163740",
+  "published": "2027-01-01T03:17:37.237",
+  "modified": "2027-01-01T03:17:37.407",
+  "desc": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/login/functions_ldap.php#L140-L157",
+   "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/dav/fileserver.php#L150-L155",
+   "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/main.inc.php#L845"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163741": {
+  "id": "CVE-2026-163741",
+  "published": "2027-01-01T03:17:37.440",
+  "modified": "2027-01-01T03:17:37.440",
+  "desc": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respondent's vendor account or register a new one, then read and modify that vendor's surveys, answers and documents.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/LeeMangold/OpenGRC/blob/v0.1.0-alpha-3/app/Filament/Vendor/Pages/Auth/SurveyAccess.php#L260-L354",
+   "https://github.com/LeeMangold/OpenGRC/blob/v0.1.0-alpha-3/app/Filament/Vendor/Pages/Auth/SurveyAccess.php#L80-L100",
+   "https://github.com/LeeMangold/OpenGRC/blob/v0.1.0-alpha-3/routes/web.php#L69-L71"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163742": {
+  "id": "CVE-2026-163742",
+  "published": "2027-01-01T03:17:37.627",
+  "modified": "2027-01-01T03:17:37.800",
+  "desc": "MaxKB 2.0.0 through 2.10.11-lts and 3.0.0 before 3.1.0 contains an authorization bypass vulnerability that allows authenticated users to delete other users' files by supplying a controlled meta.source_file_id. Attackers can create a document whose meta dictionary names another user's file ID, then delete the document to permanently remove that file.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/1Panel-dev/MaxKB/blob/v2.10.11-lts/apps/knowledge/serializers/document.py#L832-L838",
+   "https://github.com/1Panel-dev/MaxKB/blob/v3.0.0/apps/knowledge/serializers/document.py#L1266-L1297",
+   "https://github.com/1Panel-dev/MaxKB/blob/v3.0.0/apps/knowledge/services/document_cleanup.py#L114-L136"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163743": {
+  "id": "CVE-2026-163743",
+  "published": "2027-01-01T03:17:37.830",
+  "modified": "2027-01-01T03:17:37.830",
+  "desc": "RDoc 4.0.0 before 8.2.0 contains a path traversal vulnerability in RDoc::RI::Servlet#asset that allows unauthenticated remote attackers to read files by using backslash traversal segments. Attackers reaching a ri --server or gem server instance on Windows can request asset paths containing ..\\ segments to read any file on the same drive readable by the server user.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ruby/rdoc/blob/v8.1.0/lib/rdoc/ri/driver.rb#L1529",
+   "https://github.com/ruby/rdoc/blob/v8.1.0/lib/rdoc/ri/servlet.rb#L102-L109",
+   "https://github.com/ruby/rdoc/commit/2d2163bb24d8e3f52050b28610b6b6fab748de3f"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163744": {
+  "id": "CVE-2026-163744",
+  "published": "2027-01-01T03:17:38.017",
+  "modified": "2027-01-01T03:17:38.017",
+  "desc": "Needle before 2.9.2 and 3.5.2 contains an uncaught exception in send_request() and StreamDecoder that allows malicious servers to crash clients via inherited property names. Attackers can return Content-Encoding, Content-Type, or charset values of constructor to trigger a TypeError that terminates the requesting Node.js process.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-248"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/tomas/needle/blob/v3.5.0/lib/decoder.js#L25-L36",
+   "https://github.com/tomas/needle/blob/v3.5.0/lib/needle.js#L604-L626",
+   "https://github.com/tomas/needle/commit/1b047ac9cd966e865f0bd995e65c767280d0716a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163745": {
+  "id": "CVE-2026-163745",
+  "published": "2027-01-01T03:17:38.197",
+  "modified": "2027-01-01T03:17:38.197",
+  "desc": "Needle before 2.9.2 and 3.0.0 before 3.5.2 contains a multipart form field injection vulnerability that allows attackers to inject form fields by embedding the fixed public boundary in forwarded input. Attackers can place the boundary string and unescaped quotes or CR/LF part headers in values or field names processed by generate_part() to add or override fields and files received by the target server.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/tomas/needle/blob/v3.5.0/lib/multipart.js#L38-L48",
+   "https://github.com/tomas/needle/blob/v3.5.0/lib/needle.js#L318-L322",
+   "https://github.com/tomas/needle/blob/v3.5.0/lib/needle.js#L80-L83"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163746": {
+  "id": "CVE-2026-163746",
+  "published": "2027-01-01T03:17:38.377",
+  "modified": "2027-01-01T03:17:38.377",
+  "desc": "Needle before 2.9.2 and 3.5.2 contains an information exposure vulnerability in Needle.prototype.setup() in lib/needle.js that writes URL credentials into the caller's options object. Attackers controlling a host requested with a reused options object receive a Basic Authorization header containing credentials intended for an earlier host.",
+  "cvss": 8.2,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-522"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/tomas/needle/blob/v3.5.0/lib/needle.js#L250-L264",
+   "https://github.com/tomas/needle/commit/1b047ac9cd966e865f0bd995e65c767280d0716a",
+   "https://github.com/tomas/needle/commit/ab82c746eba011e243773b1b5e65c8e342e588e3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163747": {
+  "id": "CVE-2026-163747",
+  "published": "2027-01-01T03:17:38.553",
+  "modified": "2027-01-01T03:17:38.553",
+  "desc": "needle 3.2.0 before 3.5.3 and 4.0.0 before 4.0.1 contains a proxy bypass vulnerability in should_proxy_to() in lib/utils.js that matches unanchored NO_PROXY patterns against the full request URL. Attackers who supply URLs fetched through an environment-configured proxy can embed a NO_PROXY entry in the path, query, or userinfo to send requests directly, evading proxy egress controls.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-777"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/tomas/needle/blob/v3.5.2/lib/utils.js#L44-L68",
+   "https://github.com/tomas/needle/commit/8e7b7faa4648286e5936bdd138ee085dd74bcd17",
+   "https://github.com/tomas/needle/commit/cd48530c168490ac3e36b0898fac1126b39ce99a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163748": {
+  "id": "CVE-2026-163748",
+  "published": "2027-01-01T03:17:38.730",
+  "modified": "2027-01-01T03:17:38.730",
+  "desc": "Mailjet mailjet-apiv3-php before 1.6.9 contains an injection vulnerability in Client::buildURL() that allows attackers to alter API request URLs by supplying unencoded id or actionid values. Attackers can inject '/', '../', '?' or '#' characters to redirect authenticated Mailjet API requests made with the application's credentials to unintended resources or parameters.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/mailjet/mailjet-apiv3-php/blob/v1.6.8/src/Mailjet/Client.php#L330-L345",
+   "https://github.com/mailjet/mailjet-apiv3-php/commit/9e65e851808c025b90dc27134c08b823fa7a5f50",
+   "https://github.com/mailjet/mailjet-apiv3-php/pull/338"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163749": {
+  "id": "CVE-2026-163749",
+  "published": "2027-01-01T03:17:38.913",
+  "modified": "2027-01-01T03:17:38.913",
+  "desc": "CortenDesk before 1.24.3 and 2.0.0-beta.1 before 2.0.0-beta.7 contains an authentication bypass in SyncController::uuidMatches() that treats an empty uuid as matching a device's pinned uuid. Unauthenticated attackers knowing a device's RustDesk id can send an empty uuid to the tokenless /api/sysinfo and /api/heartbeat endpoints to overwrite device records, re-pin the device, and impersonate it.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/marcpope/cortendesk/blob/v1.24.2/app/Http/Controllers/Api/SyncController.php#L113-L143",
+   "https://github.com/marcpope/cortendesk/blob/v1.24.2/app/Http/Controllers/Api/SyncController.php#L193-L197",
+   "https://github.com/marcpope/cortendesk/commit/ce6248a30c845abeed2da4c9039eaa68d49258d0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163750": {
+  "id": "CVE-2026-163750",
+  "published": "2027-01-01T03:17:39.107",
+  "modified": "2027-01-01T03:17:39.107",
+  "desc": "Maigret before 0.6.8 contains a stored cross-site scripting vulnerability that allows remote attackers to inject script by saving malicious site names through the unauthenticated POST /settings endpoint. Attackers can use a malicious website to submit a CSRF form with an img onerror payload, which innerHTML renders on every Maigret web UI page.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/soxoj/maigret/blob/v0.6.7/maigret/web/app.py#L579-L581",
+   "https://github.com/soxoj/maigret/blob/v0.6.7/maigret/web/templates/base.html#L568-L592",
+   "https://github.com/soxoj/maigret/commit/923349207d008b9d2e341e341873d56201aa84c9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163751": {
+  "id": "CVE-2026-163751",
+  "published": "2027-01-01T03:17:39.283",
+  "modified": "2027-01-01T03:17:39.447",
+  "desc": "Halo 2.20.0 before 2.28.2 contains an open redirect vulnerability in HaloServerRequestCache that allows unauthenticated attackers to redirect users by supplying a redirect_uri path beginning with '//'. Attackers can send crafted login links so that after the victim signs in or completes OAuth registration, Halo redirects the browser to an attacker-controlled site.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-601"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/halo-dev/halo/blob/v2.28.1/application/src/main/java/run/halo/app/security/HaloServerRequestCache.java#L44-L52",
+   "https://github.com/halo-dev/halo/blob/v2.28.1/application/src/main/java/run/halo/app/security/HaloServerRequestCache.java#L89-L100",
+   "https://github.com/halo-dev/halo/commit/62417acf604dcd3a9002be8a95be4696b58d2adc"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163752": {
+  "id": "CVE-2026-163752",
+  "published": "2027-01-01T03:17:39.487",
+  "modified": "2027-01-01T03:17:39.487",
+  "desc": "AnQiCMS before 3.9.1 contains a path traversal (Zip Slip) vulnerability in TransferWebsite.transferStatics() that allows writing files outside the public directory via crafted zip entry names. Attackers controlling the migration source response can return zip entries like ../config.json during a transfer started via /system/api/plugin/transfer/start to overwrite configuration or templates and take over the site.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/fesiong/anqicms/blob/v3.8.6/provider/transfer.go#L921-L985",
+   "https://github.com/fesiong/anqicms/commit/6caaddb898ac30bb43ede99a399c4751a46339b4",
+   "https://github.com/fesiong/anqicms/releases/tag/v3.9.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163753": {
+  "id": "CVE-2026-163753",
+  "published": "2027-01-01T03:17:39.680",
+  "modified": "2027-01-01T03:17:39.680",
+  "desc": "php-zip (nelexa/zip) before 4.2.0 contains an incorrect permission assignment vulnerability in ZipFile::extractTo() that applies archive-stored Unix modes via chmod() without clearing bits. Attackers can supply crafted archives to create setuid, setgid, or world-writable extracted files, letting local users run code as the extracting user or modify content.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-732"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Ne-Lexa/php-zip/blob/4.1.1/src/ZipFile.php#L355-L357",
+   "https://github.com/Ne-Lexa/php-zip/blob/4.1.1/src/ZipFile.php#L438-L441",
+   "https://github.com/Ne-Lexa/php-zip/commit/50566e1d722162d7bc4e1ded085501027bc069d8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163754": {
+  "id": "CVE-2026-163754",
+  "published": "2027-01-01T03:17:39.860",
+  "modified": "2027-01-01T03:17:39.860",
+  "desc": "code-review-graph 2.0.0 before 2.4.0.1 contains an origin validation error in the visualize --serve command that fails to validate Host or Origin headers on localhost port 8765. Remote attackers can lure a developer to a malicious web page and use DNS rebinding to read graph.db, graph.html and graph.data.js, disclosing private repository file paths, symbols and call graphs.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-346"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/tirth8205/code-review-graph/blob/v2.4.0/code_review_graph/cli.py#L3210-L3226",
+   "https://github.com/tirth8205/code-review-graph/commit/43be102438eb4334e50b2a41cdd776e8a2949881",
+   "https://github.com/tirth8205/code-review-graph/pull/1267"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163755": {
+  "id": "CVE-2026-163755",
+  "published": "2027-01-01T03:17:40.050",
+  "modified": "2027-01-01T03:17:40.050",
+  "desc": "php-http/message before 1.17.0 contains an incorrect domain matching vulnerability in Cookie::matchDomain() that allows attackers to receive cookies for unrelated domains via a flawed word-boundary regex. Attackers controlling a host ending in a hyphen plus the victim domain can induce CookiePlugin requests to obtain session cookies for the victim domain.",
+  "cvss": 8.2,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-185"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/php-http/message/blob/1.16.2/src/Cookie.php#L293-L306",
+   "https://github.com/php-http/message/commit/c504ec151dc50d32f9f86af18caa37bd4b3b5bf4",
+   "https://github.com/php-http/message/releases/tag/1.17.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163756": {
+  "id": "CVE-2026-163756",
+  "published": "2027-01-01T03:17:40.240",
+  "modified": "2027-01-01T03:17:40.240",
+  "desc": "dsh-rewind-plugin before 0.30.1 contains an improper link resolution vulnerability in parent_still_matches() that allows restores to write recorded file content outside the workspace. Attackers controlling session writes via prompt injection can replace a workspace folder with a symlink to the home directory, recreating files like ~/.ssh/authorized_keys on rewind.",
+  "cvss": 5.6,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-59"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/SiriLee/dsh-rewind/blob/v0.30.0/native/store/src/fs.rs#L162-L187",
+   "https://github.com/SiriLee/dsh-rewind/commit/3483ec224665896fce4983abaa29062470a07d6b",
+   "https://github.com/SiriLee/dsh-rewind/releases/tag/v0.30.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163757": {
+  "id": "CVE-2026-163757",
+  "published": "2027-01-01T03:17:40.427",
+  "modified": "2027-01-01T03:17:40.427",
+  "desc": "Kensaku before 1.0.21 contains an incorrect authorization vulnerability in handle_rest_search() that allows agents to search outside their configured agent_scoped_roots folder limits. Clients holding the loopback API token can send GET /search queries with in: scope qualifiers that skip path_allowed() checks, exposing indexed files outside restricted roots.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/yjid/kensaku/blob/v1.0.20/src-tauri/src/agent/http.rs#L453-L475",
+   "https://github.com/yjid/kensaku/commit/319490a865d087fdcc27f667ddfe4d3bbdcba7ac",
+   "https://github.com/yjid/kensaku/commit/ded8d14981f83aa3d57778f3c1f95305fcba1f17"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163758": {
+  "id": "CVE-2026-163758",
+  "published": "2027-01-01T03:17:40.617",
+  "modified": "2027-01-01T03:17:40.617",
+  "desc": "Kensaku before 1.0.21 contains an improper link resolution vulnerability in agent_read_allowed() that allows MCP clients to read credential files via symbolic links. Attackers can request an indexed symlink with a harmless name like notes.txt that points to a private SSH key, bypassing the filename-only denylist and exposing the key's contents.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-59"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/yjid/kensaku/blob/v1.0.20/src-tauri/src/agent/mcp.rs#L806-L870",
+   "https://github.com/yjid/kensaku/blob/v1.0.20/src-tauri/src/agent/mod.rs#L788-L820",
+   "https://github.com/yjid/kensaku/commit/e7ac828294a611f73c7276ff575597694033ea7d"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163759": {
+  "id": "CVE-2026-163759",
+  "published": "2027-01-01T03:17:40.797",
+  "modified": "2027-01-01T03:17:40.797",
+  "desc": "MarkdownSnippets before 31.0.0 contains a path traversal vulnerability in RelativeFile.InnerFind() that allows attackers to read files outside the repository through unconfined include: and snippet: keys. Attackers can contribute markdown containing relative traversal sequences or absolute paths to embed any file readable by the build process into generated markdown.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/SimonCropp/MarkdownSnippets/blob/30.0.1/src/MarkdownSnippets/Processing/IncludeProcessor.cs#L126",
+   "https://github.com/SimonCropp/MarkdownSnippets/blob/30.0.1/src/MarkdownSnippets/Processing/RelativeFile.cs#L3-L44",
+   "https://github.com/SimonCropp/MarkdownSnippets/commit/08f771998ee5a32ea92ed9f4a3c866ba17a42cca"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163760": {
+  "id": "CVE-2026-163760",
+  "published": "2027-01-01T03:17:41.033",
+  "modified": "2027-01-01T03:17:41.033",
+  "desc": "Terminus before 0.91.0 contains a missing authentication vulnerability in the screen preview middleware that allows unauthenticated attackers to view rendered screens streamed as server-sent events. Attackers can request paths like /x/preview/<id> to bypass the Authenticator prefix check and enumerate sequential screen ids to view screen content.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/usetrmnl/terminus/blob/0.87.0/app/aspects/designs/middleware.rb#L24-L40",
+   "https://github.com/usetrmnl/terminus/blob/0.87.0/config/routes.rb#L14-L15",
+   "https://github.com/usetrmnl/terminus/blob/0.90.0/app/middleware/authenticator.rb#L15-L21"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163761": {
+  "id": "CVE-2026-163761",
+  "published": "2027-01-01T03:17:41.283",
+  "modified": "2027-01-01T03:17:41.283",
+  "desc": "TutorLoom before 1.0.8 contains a missing authorization vulnerability in TeacherDashboardView.get() that allows any authenticated user to read batch analytics of other organizations. Attackers can iterate sequential organization and batch ids against the batch analytics endpoint to read average assignment scores, at-risk student counts, and top drop-off lesson ids.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pacewisdomhq/TutorLoom/blob/v1.0.7/analytics/views.py#L39-L56",
+   "https://github.com/pacewisdomhq/TutorLoom/commit/ed8d4a65297d056401481812f7d31d4df8557734",
+   "https://github.com/pacewisdomhq/TutorLoom/releases/tag/v1.0.8"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163762": {
+  "id": "CVE-2026-163762",
+  "published": "2027-01-01T03:17:41.507",
+  "modified": "2027-01-01T03:17:41.507",
+  "desc": "RDoc 8.0.0 before 8.2.0 contains an origin validation error in RDoc::Server#handle_client that allows remote attackers to read served documentation by ignoring Host headers. Attackers can lure a developer running rdoc --server to a malicious page and use DNS rebinding or script-tag loading of /js/search_data.js to read method source, names, paths and comments.",
+  "cvss": 6.0,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-346"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ruby/rdoc/blob/v8.1.0/lib/rdoc/server.rb#L178-L180",
+   "https://github.com/ruby/rdoc/commit/ebfb6aa4715632f52897763e4c57bfb9324f9263",
+   "https://github.com/ruby/rdoc/releases/tag/v8.2.0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163763": {
+  "id": "CVE-2026-163763",
+  "published": "2027-01-01T03:17:41.693",
+  "modified": "2027-01-01T03:17:41.693",
+  "desc": "LibreSign 12.2.0 through 12.5.0, 13.0.0 before 13.4.10, 14.0.0 before 14.2.10, and 15.0.0 before 15.0.13 contains a server-side request forgery vulnerability in CrlRevocationChecker::downloadCrlContent() that fetches certificate CRL URLs with file_get_contents(), bypassing Nextcloud local address protections. Unauthenticated attackers can upload a PDF signed with a crafted certificate to the POST /api/v1/file/validate/ endpoint, when external CRL validation is enabled, to map internal services, trigger GET-based actions, and tie up server processes.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/LibreSign/libresign/blob/v15.0.12/lib/Controller/FileController.php#L171-L176",
+   "https://github.com/LibreSign/libresign/blob/v15.0.12/lib/Service/Crl/CrlRevocationChecker.php#L284-L318",
+   "https://github.com/LibreSign/libresign/commit/176c62a663521b8f583ae4c53d9cae41132d0cf6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163764": {
+  "id": "CVE-2026-163764",
+  "published": "2027-01-01T03:17:41.920",
+  "modified": "2027-01-01T03:17:41.920",
+  "desc": "YoutubeExplode before 6.6.5 contains a regular expression denial of service vulnerability in PlaylistId.TryNormalize() that allows attackers to exhaust CPU through crafted playlist input. Attackers can submit a few kilobytes of repeated youtube./embed/ sequences, matched by lazy-wildcard patterns without a timeout, to stall a CPU core for seconds per call.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1333"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Tyrrrz/YoutubeExplode/blob/6.6.4/YoutubeExplode/Playlists/PlaylistId.cs#L30-L60",
+   "https://github.com/Tyrrrz/YoutubeExplode/commit/7c8e250f260293c3bf6dce78f6ab423cbc3d64bc",
+   "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.6.5"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163765": {
+  "id": "CVE-2026-163765",
+  "published": "2027-01-01T03:17:42.123",
+  "modified": "2027-01-01T03:17:42.123",
+  "desc": "TickerQ.Dashboard before 8.6.1, 9.6.1, 10.6.1 and 11.6.1 contains a race condition in TickerQNotificationHub.OnConnectedAsync() that lets unauthenticated attackers receive dashboard broadcasts before authentication completes. Attackers can open connections to the notification hub to capture Clients.All broadcasts, including UpdateHostExceptionNotification with full scheduler exception text, ticker ids, and host status.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-362"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Arcenox-co/TickerQ/blob/v10.6.0/src/TickerQ.Dashboard/Hubs/TickerQNotificationHub.cs#L25-L50",
+   "https://github.com/Arcenox-co/TickerQ/blob/v10.6.0/src/TickerQ.Dashboard/Hubs/TickerQNotificationHubSender.cs#L101-L105",
+   "https://github.com/Arcenox-co/TickerQ/blob/v10.6.0/src/TickerQ/Src/BackgroundServices/TickerQSchedulerBackgroundService.cs#L387-L397"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163766": {
+  "id": "CVE-2026-163766",
+  "published": "2027-01-01T03:17:42.347",
+  "modified": "2027-01-01T03:17:42.347",
+  "desc": "Duende IdentityServer 8.0.0 before 8.0.11 contains an improper signature verification vulnerability in Saml2RedirectBinding.CheckSignature() that mishandles '=' characters in query parameters. Attackers can append '=' and arbitrary text to the RelayState of a signed single logout request, causing IdentityServer to return the altered RelayState in a LogoutResponse signed with its own key.",
+  "cvss": 2.3,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-347"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DuendeSoftware/products/blob/is-8.0.10/identity-server/src/IdentityServer/Internal/Saml/Sp/Bindings/Saml2RedirectBinding.cs#L147-L170",
+   "https://github.com/DuendeSoftware/products/blob/is-8.0.10/identity-server/src/IdentityServer/Internal/Saml/Sp/Helpers/QueryStringHelper.cs#L15-L43",
+   "https://github.com/DuendeSoftware/products/commit/8c43bb5839252ea07b7e5f9344d9c6315ecd7514"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163767": {
+  "id": "CVE-2026-163767",
+  "published": "2027-01-01T03:17:42.557",
+  "modified": "2027-01-01T03:17:42.557",
+  "desc": "files-sdk before 3.3.1 contains an improper case sensitivity handling vulnerability in resolvedKeySegments() that allows authenticated gateway clients to bypass reserved folder restrictions by using Unicode key spellings. Attackers can use a long s (U+017F) or soft hyphen (U+00AD) to reach .trash, .versions, or .dedup folders on APFS or casefold ext4, permanently deleting other users' trashed files.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-178"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/haydenbleasel/files-sdk/blob/files-sdk%403.3.0/packages/files-sdk/src/internal/key-prefix.ts#L1-L30",
+   "https://github.com/haydenbleasel/files-sdk/commit/0cecde67d35cec18b35363c7df997a4d9be12b7c",
+   "https://github.com/haydenbleasel/files-sdk/releases/tag/files-sdk%403.3.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163768": {
+  "id": "CVE-2026-163768",
+  "published": "2027-01-01T03:17:42.807",
+  "modified": "2027-01-01T03:17:42.807",
+  "desc": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset tokens. Attackers knowing a client's email can request a token, guess all values via /client/api/resetPassword, reset the password and TOTP secret, and read WireGuard private keys.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-307"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/WGDashboard/WGDashboard/blob/v4.3.4/src/client.py#L98-L160",
+   "https://github.com/WGDashboard/WGDashboard/blob/v4.3.4/src/modules/DashboardClients.py#L418-L460",
+   "https://github.com/WGDashboard/WGDashboard/commit/0a9f37cd2eee67af9440370a0525e48c23501656"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163769": {
+  "id": "CVE-2026-163769",
+  "published": "2027-01-01T03:17:43.020",
+  "modified": "2027-01-01T03:17:43.020",
+  "desc": "Scrapy before 2.20.0 contains a server-side request forgery vulnerability that allows attackers controlling a crawled website to trigger non-HTTP requests via SitemapSpider._parse_sitemap() and LinkExtractor. Attackers can list file://, ftp://, or s3:// URLs in robots.txt or sitemaps to read local files, leak FTP_USER and FTP_PASSWORD credentials, or send AWS-signed requests to attacker buckets.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/scrapy/scrapy/blob/2.19.0/scrapy/linkextractors/__init__.py#L123-L124",
+   "https://github.com/scrapy/scrapy/blob/2.19.0/scrapy/spiders/sitemap.py#L69-L117",
+   "https://github.com/scrapy/scrapy/commit/2b30fee435639c6194998219f97e7c00e22a49fa"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163770": {
+  "id": "CVE-2026-163770",
+  "published": "2027-01-01T03:17:43.223",
+  "modified": "2027-01-01T03:17:43.223",
+  "desc": "fastavro before 1.16.0 contains an allocation of resources without limits vulnerability in read_array() that trusts the 64-bit block count from Avro data. Attackers can supply a few-byte payload with null or fieldless record array items via schemaless_reader() or reader() to exhaust memory and cause denial of service.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/fastavro/fastavro/blob/1.15.0/fastavro/_read.pyx#L450-L500",
+   "https://github.com/fastavro/fastavro/commit/009d52848b2bdd9bce17e3b17829aec1ef51d606",
+   "https://github.com/fastavro/fastavro/issues/975"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163771": {
+  "id": "CVE-2026-163771",
+  "published": "2027-01-01T03:17:43.447",
+  "modified": "2027-01-01T03:17:44.053",
+  "desc": "OfficeCLI before 1.0.169 contains a server-side request forgery vulnerability in SsrfGuard.IsPublicAddress() that allows attackers to bypass the guard using IPv4-embedding IPv6 addresses. Attackers can supply NAT64, 6to4 or IPv4-compatible addresses in the picture, data, media or model3d properties to reach internal IPv4 hosts and embed responses in output documents.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/iOfficeAI/OfficeCLI/blob/v1.0.168/src/officecli/Core/SsrfGuard.cs#L110-L139",
+   "https://github.com/iOfficeAI/OfficeCLI/commit/970426a521c15221b04bb15ae2a36e938d479962",
+   "https://github.com/iOfficeAI/OfficeCLI/releases/tag/v1.0.169"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163772": {
+  "id": "CVE-2026-163772",
+  "published": "2027-01-01T03:17:44.097",
+  "modified": "2027-01-01T03:17:44.097",
+  "desc": "Cram for Windows 1.0.0 before 2.0.2 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating Zone.Identifier streams to extracted files. Attackers can persuade users to extract crafted archives with cram x, cram-extract or self-extractors, causing contained executables or documents to open without SmartScreen or Protected View warnings.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/f4fc930cb8c276f23dc6a4f21a4a1133a1e5b6ca/CVEs/Cram/Cram_MoTW_Bypass.md",
+   "https://github.com/lukr54/cram/blob/v2.0.1/crates/cram-core/src/engine/quarantine.rs#L113-L121",
+   "https://github.com/lukr54/cram/commit/fde940ef330973bdec99e4b3aa5aff717e885be7"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163773": {
+  "id": "CVE-2026-163773",
+  "published": "2027-01-01T03:17:44.290",
+  "modified": "2027-01-01T03:17:44.290",
+  "desc": "Cram for macOS 1.0.0 before 2.0.0 contains a protection mechanism failure that fails to propagate the com.apple.quarantine extended attribute from downloaded archives to extracted files. Attackers can persuade users to extract archives with cram x, cram-extract, or a Cram self-extractor to launch contained applications or scripts without Gatekeeper checks.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/f4fc930cb8c276f23dc6a4f21a4a1133a1e5b6ca/CVEs/Cram-macOS/Cram_macOS_Quarantine_Bypass.md",
+   "https://github.com/lukr54/cram/blob/v1.3.2/crates/cram-core/src/engine/mod.rs#L204",
+   "https://github.com/lukr54/cram/commit/d2bbb6e34466b154bd50279b2e2c19e26a947fd6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163774": {
+  "id": "CVE-2026-163774",
+  "published": "2027-01-01T03:17:44.510",
+  "modified": "2027-01-01T03:17:44.510",
+  "desc": "Files through 4.4 contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files in StorageArchiveService.cs and ZipStorageFile. Attackers can persuade users to extract a crafted archive so contained executables, scripts or Office documents open without SmartScreen, security warnings or Protected View.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/f4fc930cb8c276f23dc6a4f21a4a1133a1e5b6ca/CVEs/Files/Files_MoTW_Bypass.md",
+   "https://github.com/files-community/Files/blob/v4.4/src/Files.App/Services/Storage/StorageArchiveService.cs#L127-L204",
+   "https://github.com/files-community/Files/commit/3558142eb022731628dbcce8ba31901dc1517a6e"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163775": {
+  "id": "CVE-2026-163775",
+  "published": "2027-01-01T03:17:44.690",
+  "modified": "2027-01-01T03:17:44.690",
+  "desc": "ExtractNow for Windows through 4.8.3.0 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream from downloaded archives to extracted files. Attackers can persuade users to extract crafted archives so contained executables, scripts, or Office documents open without SmartScreen, Open File warnings, or Protected View checks.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/f4fc930cb8c276f23dc6a4f21a4a1133a1e5b6ca/CVEs/ExtractNow/ExtractNow_MoTW_Bypass.md",
+   "https://www.extractnow.com/",
+   "https://www.vulncheck.com/advisories/CVE-2026-163775"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163776": {
+  "id": "CVE-2026-163776",
+  "published": "2027-01-01T03:17:44.883",
+  "modified": "2027-01-01T03:17:44.883",
+  "desc": "TUGZip for Windows through 3.5.0.0 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating the Zone.Identifier stream to extracted files. Attackers can persuade users to extract a downloaded archive so contained executables, scripts or Office documents open without SmartScreen, Open File warnings or Protected View checks.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "http://www.tugzip.com/",
+   "https://github.com/EnisAksu/Argonis/blob/f4fc930cb8c276f23dc6a4f21a4a1133a1e5b6ca/CVEs/TUGZip/TUGZip_MoTW_Bypass.md",
+   "https://www.vulncheck.com/advisories/CVE-2026-163776"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163777": {
+  "id": "CVE-2026-163777",
+  "published": "2027-01-01T03:17:45.070",
+  "modified": "2027-01-01T03:17:45.070",
+  "desc": "360 Zip for Windows through 1.0.0.1041 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream to extracted files. Attackers can persuade users to extract a downloaded archive so contained executables, scripts or Office documents open without SmartScreen, Open File warnings or Protected View.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/f4fc930cb8c276f23dc6a4f21a4a1133a1e5b6ca/CVEs/360Zip/360Zip_MoTW_Bypass.md",
+   "https://www.vulncheck.com/advisories/CVE-2026-163777",
+   "https://yasuo.360.cn/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163778": {
+  "id": "CVE-2026-163778",
+  "published": "2027-01-01T03:17:45.247",
+  "modified": "2027-01-01T03:17:45.247",
+  "desc": "Mholt archiver (arc) through 3.5.1 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifier streams on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File warnings or Office Protected View after extraction.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/arc/arc_MoTW_Bypass.md",
+   "https://github.com/mholt/archiver/blob/v3.5.1/archiver.go#L292-L314",
+   "https://www.vulncheck.com/advisories/CVE-2026-163778"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163779": {
+  "id": "CVE-2026-163779",
+  "published": "2027-01-01T03:17:45.423",
+  "modified": "2027-01-01T03:17:45.423",
+  "desc": "Ouch through 0.8.3 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifier streams on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded zip, tar, 7z or rar archives that open without SmartScreen, security warnings or Protected View.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/ouch/ouch_MoTW_Bypass.md",
+   "https://github.com/ouch-org/ouch/blob/0.8.3/src/archive/zip.rs#L100-L115",
+   "https://github.com/ouch-org/ouch/releases/tag/0.8.3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163780": {
+  "id": "CVE-2026-163780",
+  "published": "2027-01-01T03:17:45.610",
+  "modified": "2027-01-01T03:17:45.610",
+  "desc": "Multi Commander through 16.6.0.3245 contains a protection mechanism failure that omits the Zone.Identifier alternate data stream when extracting files from downloaded archives. Attackers can deliver executables, scripts or Office documents inside archives that open without SmartScreen, Open File warnings or Office Protected View.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/MultiCommander/MultiCommander_MoTW_Bypass.md",
+   "https://multicommander.com/",
+   "https://www.vulncheck.com/advisories/CVE-2026-163780"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163781": {
+  "id": "CVE-2026-163781",
+  "published": "2027-01-01T03:17:45.790",
+  "modified": "2027-01-01T03:17:45.790",
+  "desc": "muCommander through 1.6.2-1 on Windows contains a protection mechanism failure that drops Mark-of-the-Web when UnpackJob.processFile() extracts archive entries without propagating Zone.Identifier streams. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, security warnings or Office Protected View after extraction.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/muCommander/muCommander_MoTW_Bypass.md",
+   "https://github.com/mucommander/mucommander/blob/1.6.2-1/mucommander-core/src/main/java/com/mucommander/job/impl/UnpackJob.java#L300-L320",
+   "https://github.com/mucommander/mucommander/releases/tag/1.6.2-1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163782": {
+  "id": "CVE-2026-163782",
+  "published": "2027-01-01T03:17:45.977",
+  "modified": "2027-01-01T03:17:45.977",
+  "desc": "PowerISO through 9.5 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, security warnings or Office Protected View.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/PowerISO/PowerISO_MoTW_Bypass.md",
+   "https://www.poweriso.com/",
+   "https://www.vulncheck.com/advisories/CVE-2026-163782"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163783": {
+  "id": "CVE-2026-163783",
+  "published": "2027-01-01T03:17:46.157",
+  "modified": "2027-01-01T03:17:46.157",
+  "desc": "UltraISO through 9.76 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream from extracted files. Attackers can deliver executables, scripts or Office documents inside a downloaded ISO image that open without SmartScreen, security warnings or Protected View.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/UltraISO/UltraISO_MoTW_Bypass.md",
+   "https://www.ultraiso.com/",
+   "https://www.vulncheck.com/advisories/CVE-2026-163783"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163784": {
+  "id": "CVE-2026-163784",
+  "published": "2027-01-01T03:17:46.370",
+  "modified": "2027-01-01T03:17:46.370",
+  "desc": "Double Commander before 1.2.13 on Windows contains a protection mechanism failure that drops the Zone.Identifier stream when TWcxArchiveCopyOutOperation.MainExecute() extracts archive entries. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File warnings or Office Protected View.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/DoubleCommander/DoubleCommander_MoTW_Bypass.md",
+   "https://github.com/doublecmd/doublecmd/blob/v1.2.12/src/filesources/wcxarchive/uwcxarchivecopyoutoperation.pas#L265-L360",
+   "https://github.com/doublecmd/doublecmd/commit/5fdd7d62ff66523617db19b27e1fbf458159d0da"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163785": {
+  "id": "CVE-2026-163785",
+  "published": "2027-01-01T03:17:46.573",
+  "modified": "2027-01-01T03:17:46.573",
+  "desc": "Altap Salamander (Open Salamander) through 4.0 on Windows contains a protection mechanism failure that omits the Zone.Identifier stream when CZipUnpack::SafeCreateCFile() extracts archive files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File security warnings or Office Protected View.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/AltapSalamander/AltapSalamander_MoTW_Bypass.md",
+   "https://github.com/OpenSalamander/salamander/blob/a201fa3cc708c74dc1f4eea7032e0758840447a1/src/plugins/zip/extract.cpp#L1855-L1910",
+   "https://www.vulncheck.com/advisories/CVE-2026-163785"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163786": {
+  "id": "CVE-2026-163786",
+  "published": "2027-01-01T03:17:46.853",
+  "modified": "2027-01-01T03:17:46.853",
+  "desc": "Power Software WinArchiver through 6.3.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/WinArchiver/WinArchiver_MoTW_Bypass.md",
+   "https://www.vulncheck.com/advisories/CVE-2026-163786"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163787": {
+  "id": "CVE-2026-163787",
+  "published": "2027-01-01T03:17:47.067",
+  "modified": "2027-01-01T03:17:47.067",
+  "desc": "fman through 1.7.5 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a downloaded archive with fman or its unpack command so contained executables run without SmartScreen warnings.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/fman/fman_MoTW_Bypass.md",
+   "https://www.vulncheck.com/advisories/CVE-2026-163787"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163788": {
+  "id": "CVE-2026-163788",
+  "published": "2027-01-01T03:17:47.280",
+  "modified": "2027-01-01T03:17:47.280",
+  "desc": "WinNc through 11.7.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/WinNc/WinNc_MoTW_Bypass.md",
+   "https://www.vulncheck.com/advisories/CVE-2026-163788"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163789": {
+  "id": "CVE-2026-163789",
+  "published": "2027-01-01T03:17:47.453",
+  "modified": "2027-01-01T03:17:47.453",
+  "desc": "Sigma File Manager 2.0.0-beta.3 before 2.4.0 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web via ZIP extraction. The extraction routine in src-tauri/src/archive/extract.rs omits Zone.Identifier streams, so extracted executables or scripts run without SmartScreen or Mark-of-the-Web warnings.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/SigmaFileManager/SigmaFileManager_MoTW_Bypass.md",
+   "https://github.com/aleksey-hoffman/sigma-file-manager/blob/v2.3.0/src-tauri/src/archive/extract.rs#L314-L333",
+   "https://github.com/aleksey-hoffman/sigma-file-manager/commit/81f262b85431a3ae2e12227ebef11fb503e9d11f"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163790": {
+  "id": "CVE-2026-163790",
+  "published": "2027-01-01T03:17:47.650",
+  "modified": "2027-01-01T03:17:47.650",
+  "desc": "Unreal Commander before 4.21 build 1761 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-693"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EnisAksu/Argonis/blob/main/CVEs/UnrealCommander/UnrealCommander_MoTW_Bypass.md",
+   "https://www.vulncheck.com/advisories/CVE-2026-163790",
+   "https://x-diesel.com/?whatsnew"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-26554": {
+  "id": "CVE-2027-26554",
+  "published": "2027-01-01T03:17:47.853",
+  "modified": "2027-01-01T03:17:47.853",
+  "desc": "PyScada through 0.8.3 contains a missing authorization vulnerability in form_read_all_task that allows authenticated low-privileged users to bypass group display permissions. Attackers can send POST requests to /form/read_all_task/ to queue DeviceReadTask entries against every configured SCADA/PLC device without read permission.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/pyscada/PyScada/blob/v0.8.3/pyscada/hmi/views.py#L651-L658",
+   "https://github.com/pyscada/PyScada/issues/223",
+   "https://www.vulncheck.com/advisories/CVE-2027-26554"
   ],
   "kev": false,
   "epss": null

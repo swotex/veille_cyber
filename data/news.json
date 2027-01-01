@@ -19022,5 +19022,21 @@
   "lang": "en",
   "date": "2026-12-31T20:56:54+00:00",
   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]"
+ },
+ "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": {
+  "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+  "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2027-01-01T05:47:13+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to…"
+ },
+ "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": {
+  "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+  "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2027-01-01T02:03:26+00:00",
+  "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets…"
  }
 }
