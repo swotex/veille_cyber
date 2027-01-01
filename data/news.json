@@ -19086,5 +19086,13 @@
   "lang": "en",
   "date": "2027-01-01T06:54:38+00:00",
   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool,…"
+ },
+ "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html": {
+  "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+  "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+  "source": "Schneier on Security",
+  "lang": "en",
+  "date": "2027-01-01T22:01:41+00:00",
+  "summary": "Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy."
  }
 }

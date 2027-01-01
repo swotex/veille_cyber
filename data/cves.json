@@ -869811,11 +869811,11 @@
  "CVE-2026-160316": {
   "id": "CVE-2026-160316",
   "published": "2026-12-27T22:19:00.430",
-  "modified": "2026-12-28T20:19:28.563",
-  "desc": "A security vulnerability has been detected in seerr-team seerr up to 3.5.2. This impacts an unknown function of the file server/routes/user/usersettings.ts of the component User Settings Notifications API. Such manipulation of the argument ID leads to incorrect authorization. The attack may be launched remotely. The exploit has been disclosed publicly and may be used. The name of the patch is c8d804c183542df4b8f274ac4970fd866d94819a. Applying a patch is advised to resolve this issue.",
-  "cvss": 2.1,
+  "modified": "2027-01-01T21:18:00.983",
+  "desc": "A security vulnerability has been detected in seerr-team seerr up to 3.5.2. This impacts an unknown function of the file server/routes/user/usersettings.ts of the component User Settings Notifications API. Such manipulation of the argument ID leads to incorrect authorization. The attack may be launched remotely. The exploit has been disclosed publicly and may be used. It is still unclear if this vulnerability genuinely exists. The name of the patch is c8d804c183542df4b8f274ac4970fd866d94819a. Applying a patch is advised to resolve this issue. The vendor explains: \"We don't consider this a security vulnerability. Reading another user's settings through this endpoint requires the MANAGE_USERS permission. That is an administrative permission for managing other people's accounts, and new users don't get it by default. Anyone without it gets a 403.\"",
+  "cvss": 2.0,
   "sev": "LOW",
-  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
   "cwe": [
    "CWE-285",
    "CWE-863"
@@ -893800,7 +893800,7 @@
  "CVE-2026-159501": {
   "id": "CVE-2026-159501",
   "published": "2026-12-29T19:25:42.513",
-  "modified": "2026-12-30T01:18:05.340",
+  "modified": "2027-01-01T22:19:46.307",
   "desc": "When a client upgraded a connection to TLS with asyncio.StreamWriter.start_tls(), data that was received before the upgrade but not yet read stayed in the asyncio.StreamReader buffer. Later reads returned that data as if it had been received over TLS. An attacker able to modify the plaintext part of the connection could append data to the server's reply before the handshake, and the application would read it after the handshake as coming from the authenticated server.\n\n\n\n\nWith the fix, any leftover plaintext now makes the handshake fail. Only the client side of the asyncio streams API is affected.",
   "cvss": 6.3,
   "sev": "MEDIUM",
@@ -910322,8 +910322,8 @@
  "CVE-2026-162641": {
   "id": "CVE-2026-162641",
   "published": "2026-12-31T07:18:43.020",
-  "modified": "2026-12-31T07:18:43.320",
-  "desc": "A security vulnerability has been detected in lrnselfreliance WROLPi up to 0.40.0-beta. This issue affects the function run_single_file/take_screenshot/extract_readability of the file docker/archive/main.py of the component Archive Microservice. The manipulation of the argument url leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "modified": "2027-01-01T21:18:02.283",
+  "desc": "A security vulnerability has been detected in lrnselfreliance WROLPi up to 0.40.0-beta. This issue affects the function run_single_file/take_screenshot/extract_readability of the file docker/archive/main.py of the component Archive Microservice. The manipulation of the argument url leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. Upgrading to version 0.40.1-beta is capable of addressing this issue. The identifier of the patch is 9a489e12bbcb7e8b43fe4be5b395bbaef0e1ad38. You should upgrade the affected component. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.",
   "cvss": 5.5,
   "sev": "MEDIUM",
   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -910334,8 +910334,8 @@
   "products": [],
   "refs": [
    "https://github.com/lrnselfreliance/wrolpi",
-   "https://vuldb.com/cve/CVE-2026-162641",
-   "https://vuldb.com/submit/1144950"
+   "https://github.com/lrnselfreliance/wrolpi/",
+   "https://github.com/lrnselfreliance/wrolpi/commit/9a489e12bbcb7e8b43fe4be5b395bbaef0e1ad38"
   ],
   "kev": false,
   "epss": 0.01657
@@ -922589,6 +922589,1191 @@
    "https://github.com/G-grbz/Jellyfin-MonWUI-Plugin",
    "https://github.com/G-grbz/Jellyfin-MonWUI-Plugin/blob/v3.7.0/Controllers/JMSFusionApiController.cs#L17-L56",
    "https://github.com/G-grbz/Jellyfin-MonWUI-Plugin/blob/v3.7.0/Controllers/SliderAssetsController.cs#L10-L37"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163792": {
+  "id": "CVE-2026-163792",
+  "published": "2027-01-01T18:19:15.573",
+  "modified": "2027-01-01T18:19:16.390",
+  "desc": "A flaw has been found in yorickchan mcp_youtube_dlp up to cd18f0fa996e7259af351473c1dacb2628830d9b. Affected is the function download_youtube_video/download_youtube_audio of the file main.py. Executing a manipulation of the argument url can lead to argument injection. The attack can be launched remotely. The exploit has been published and may be used. This product does not use versioning. This is why information about affected and unaffected releases are unavailable. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-88"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/yorickchan/mcp_youtube_dlp/",
+   "https://github.com/yorickchan/mcp_youtube_dlp/issues/1",
+   "https://vuldb.com/cve/CVE-2026-163792"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163946": {
+  "id": "CVE-2026-163946",
+  "published": "2027-01-01T18:19:16.430",
+  "modified": "2027-01-01T18:19:16.430",
+  "desc": "ArchiSteamFarm before 6.3.10.4 contains an uncaught exception vulnerability in Commands.HandleMessage() that allows unprivileged Steam users to crash the process by sending whitespace-only commands. Attackers can message an online bot with the command prefix followed by whitespace, triggering an InvalidOperationException in Commands.Response() that terminates ArchiSteamFarm.",
+  "cvss": 8.2,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-248"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/JustArchiNET/ArchiSteamFarm/blob/6.3.10.3/ArchiSteamFarm/Steam/Interaction/Commands.cs#L110-L121",
+   "https://github.com/JustArchiNET/ArchiSteamFarm/blob/6.3.10.3/ArchiSteamFarm/Steam/Interaction/Commands.cs#L373-L406",
+   "https://github.com/JustArchiNET/ArchiSteamFarm/commit/f75ee311c24407189223bf4db6961f133cee60b9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163947": {
+  "id": "CVE-2026-163947",
+  "published": "2027-01-01T18:19:16.643",
+  "modified": "2027-01-01T18:19:16.643",
+  "desc": "hostapd 2.7 through 2.12.2 contains an authentication bypass vulnerability in ieee802_1x_receive_auth() that treats any RADIUS Access-Accept as successful FILS authentication, even when the message is unused. Nearby unauthenticated stations holding an unprocessed EAP-Initiate/Re-auth message can complete FILS authentication with a PMK derived from an empty or stale rMSK and associate without knowing the key.",
+  "cvss": 7.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-287"
+  ],
+  "products": [],
+  "refs": [
+   "https://git.w1.fi/cgit/hostap/commit/?id=b9d5997f22746fe7a2069325d101da0ba87cf82d",
+   "https://git.w1.fi/cgit/hostap/commit/?id=bb86c0879e6b6dcf764c740d88e70024a5f47d35",
+   "https://git.w1.fi/cgit/hostap/tree/src/ap/ieee802_1x.c?h=hostap_2_12_2#n2098"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163948": {
+  "id": "CVE-2026-163948",
+  "published": "2027-01-01T18:19:16.850",
+  "modified": "2027-01-01T18:19:16.850",
+  "desc": "hostapd 2.10 through 2.12.2 built with PASN and FILS support contains a use-after-free vulnerability in ieee802_1x_receive_auth() that allows unauthenticated stations to crash the daemon. Attackers within radio range can start PASN with a FILS AKM and a rejected ERP message, causing ap_free_sta() to free the EAPOL state machine before a registered timeout reuses it.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://git.w1.fi/cgit/hostap/commit/?id=9416e3f5bfb08cc818d44d1527aaa6e8c9bbf78e",
+   "https://git.w1.fi/cgit/hostap/tree/src/ap/ieee802_11.c?h=hostap_2_12_2#n3559",
+   "https://git.w1.fi/cgit/hostap/tree/src/ap/ieee802_1x.c?h=hostap_2_12_2#n2178"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163949": {
+  "id": "CVE-2026-163949",
+  "published": "2027-01-01T18:19:17.033",
+  "modified": "2027-01-01T18:19:17.033",
+  "desc": "hostapd 2.10 through 2.12.2 with PASN and FILS support contains a NULL pointer dereference in pasn_fils_auth_resp() that allows nearby stations to crash the daemon. Attackers holding accepted ERP credentials can send a third PASN Authentication frame with a failure status before the RADIUS Access-Accept arrives, causing denial of service.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-476"
+  ],
+  "products": [],
+  "refs": [
+   "https://git.w1.fi/cgit/hostap/commit/?id=87e1dcf4758200101d959175d08c0cd5ee8cea3a",
+   "https://git.w1.fi/cgit/hostap/tree/src/ap/ieee802_11.c?h=hostap_2_12_2#n3559",
+   "https://git.w1.fi/cgit/hostap/tree/src/ap/ieee802_11.c?h=hostap_2_12_2#n4224"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163950": {
+  "id": "CVE-2026-163950",
+  "published": "2027-01-01T18:19:17.213",
+  "modified": "2027-01-01T18:19:17.213",
+  "desc": "nodeterm 0.4.0 before 0.5.4 contains a missing authorization vulnerability in the git:clone-abort handler that allows project-scoped Team Access guests to cancel host clones. An approved guest can send git:clone-abort through the relay to kill the process-wide active clone in an unrelated project, causing failure and directory removal.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/eneskirca/nodeterm/blob/v0.5.3/src/core/git-service.ts#L735-L742",
+   "https://github.com/eneskirca/nodeterm/blob/v0.5.3/src/core/relay/scoped-guest-policy.ts#L422-L425",
+   "https://github.com/eneskirca/nodeterm/commit/dec537268b9e1f520acf933a8a4ce6d0d0343318"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163951": {
+  "id": "CVE-2026-163951",
+  "published": "2027-01-01T18:19:17.400",
+  "modified": "2027-01-01T18:19:17.400",
+  "desc": "HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attackers to control file paths by supplying unvalidated Video name input used as base_output. Attackers can enter ../ segments, absolute paths, or yt-dlp output templates to write downloads anywhere writable, overwrite library videos, and delete library files during temporary file cleanup.",
+  "cvss": 8.8,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EgalitarianMonkey/hometube/blob/v2.15.0/app/main.py#L2242-L2244",
+   "https://github.com/EgalitarianMonkey/hometube/blob/v2.15.0/app/main.py#L4975-L4982",
+   "https://github.com/EgalitarianMonkey/hometube/commit/00fed8ea14e3889f7e0929b88546bc2b1f6b4c2b"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163952": {
+  "id": "CVE-2026-163952",
+  "published": "2027-01-01T18:19:17.590",
+  "modified": "2027-01-01T18:19:17.590",
+  "desc": "Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows attackers to run shell commands via repository-defined .gtrconfig postCreate and preRemove hooks. Attackers can plant a malicious .gtrconfig in a repository so createWorktree() or removeWorktree() executes the hook lines as the Bridge's OS user without approval.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-829"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/worktree.ts#L486-L495",
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/worktree.ts#L515-L527",
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/worktree.ts#L52-L99"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163953": {
+  "id": "CVE-2026-163953",
+  "published": "2027-01-01T18:19:17.800",
+  "modified": "2027-01-01T18:19:17.800",
+  "desc": "Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in ManagedCodexAppServer that allows local users to access an unauthenticated loopback codex app-server WebSocket. When BRIDGE_CODEX_APP_SERVER_MODE is managed, other local accounts can connect to the port and invoke command/exec to execute commands as the Bridge's OS user.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/codex-transport.ts#L186-L192",
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/codex-transport.ts#L250-L262",
+   "https://github.com/K9i-0/sozoro/commit/aec52afc143a2e40ea621bf41a006fa075252205"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163954": {
+  "id": "CVE-2026-163954",
+  "published": "2027-01-01T18:19:17.990",
+  "modified": "2027-01-01T18:19:17.990",
+  "desc": "Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows unauthenticated attackers to crash the process by sending unparseable request targets or Host headers. Attackers can send a malformed WebSocket upgrade, GET /api/gallery request, or protocol-violating frame to terminate the Bridge, ending all agent sessions, terminals and client connections.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-248"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/gallery-store.ts#L303-L311",
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/websocket.ts#L964-L975",
+   "https://github.com/K9i-0/sozoro/commit/6839ceb40d6fbc26f1fd60b781d761a02c147fb2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163955": {
+  "id": "CVE-2026-163955",
+  "published": "2027-01-01T18:19:18.173",
+  "modified": "2027-01-01T18:19:18.173",
+  "desc": "Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery that allows network peers to retrieve stored gallery entries, including symlinked files. Attackers controlling a repository can add an image-named symlink to the Bridge API key file, then download it via GET /api/gallery/<id> to gain host command execution.",
+  "cvss": 8.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/bridge-auth.ts#L154-L165",
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/gallery-store.ts#L303-L311",
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/image-store.ts#L262-L282"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163956": {
+  "id": "CVE-2026-163956",
+  "published": "2027-01-01T18:19:18.357",
+  "modified": "2027-01-01T18:19:18.357",
+  "desc": "Sozoro Bridge 1.31.0 before 1.162.2 contains an argument injection vulnerability in gitPush() that allows attackers to inject git push options through a crafted branch name passed without a -- separator. Attackers who get a branch beginning with - or + checked out, such as a cloned remote's default branch, can inject --receive-pack to run commands or force-overwrite remote branches.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-88"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/K9i-0/sozoro/blob/b5314c03e51a0b6d65f19782ce9c2e146b828071/packages/bridge/src/git-operations.ts#L808-L816",
+   "https://github.com/K9i-0/sozoro/commit/bfdd338e43504451e535cfc20d275f76e29629c2",
+   "https://github.com/K9i-0/sozoro/releases/tag/bridge/v1.162.2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163957": {
+  "id": "CVE-2026-163957",
+  "published": "2027-01-01T18:19:18.543",
+  "modified": "2027-01-01T18:19:18.543",
+  "desc": "rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows untrusted repositories to run commands through the code block tools feature. Attackers can define tool commands in a repository's .rumdl.toml that ToolExecutor::execute() runs for matching fenced code blocks when users, CI jobs, or editors run rumdl check or rumdl server.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-829"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/rvben/rumdl/blob/v0.4.5/src/code_block_tools/config.rs#L14-L17",
+   "https://github.com/rvben/rumdl/blob/v0.4.5/src/code_block_tools/config.rs#L336-L340",
+   "https://github.com/rvben/rumdl/blob/v0.4.5/src/code_block_tools/executor.rs#L405-L425"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163958": {
+  "id": "CVE-2026-163958",
+  "published": "2027-01-01T18:19:18.723",
+  "modified": "2027-01-01T18:19:18.723",
+  "desc": "MonitoRSS 7.0.0 before 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.3 contains a missing authentication vulnerability in the user-feeds service delivery-count and delivery-logs routes, which skip the withAuth() api-key check. Unauthenticated attackers who can reach the user-feeds service port and know a feed id can read any feed's delivery logs, article URLs, outcomes and error text.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/synzen/MonitoRSS/blob/v7.5.2/services/user-feeds-next/src/http/server.ts#L126-L157",
+   "https://github.com/synzen/MonitoRSS/commit/272d96e1d65ea1cd594dafe5030acadecedf45e2",
+   "https://github.com/synzen/MonitoRSS/commit/7ef8c9616f2abaa0d13f304f6d364ce25869e7d3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163959": {
+  "id": "CVE-2026-163959",
+  "published": "2027-01-01T18:19:18.910",
+  "modified": "2027-01-01T18:19:18.910",
+  "desc": "MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side request forgery vulnerability in the preview-by-url and url-validation endpoints lacking destination host checks. Authenticated users can supply a url in the request body to reach loopback, private network and cloud metadata addresses and read back status codes, errors and feed-shaped content.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/synzen/MonitoRSS/blob/v7.5.1/services/backend-api/src/features/user-feeds/user-feeds.routes.ts#L93-L106",
+   "https://github.com/synzen/MonitoRSS/blob/v7.5.1/services/user-feeds-next/src/pipeline/services/articles.service.ts#L115-L182",
+   "https://github.com/synzen/MonitoRSS/commit/977e381e09cee91c1ffa416b509207df828769a7"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163960": {
+  "id": "CVE-2026-163960",
+  "published": "2027-01-01T18:19:19.100",
+  "modified": "2027-01-01T18:19:19.100",
+  "desc": "MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side request forgery vulnerability in findOrFetchFeedArticles() external property handling, which fetches article links without scheme, address or redirect checks. Authenticated feed owners can send a crafted connection preview request referencing an internal item link to expose loopback, private network and cloud metadata content.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/synzen/MonitoRSS/blob/v7.5.1/services/backend-api/src/features/feed-connections/feed-connections.routes.ts#L119-L131",
+   "https://github.com/synzen/MonitoRSS/blob/v7.5.1/services/user-feeds-next/src/articles/parser/inject-external-content.ts#L140-L150",
+   "https://github.com/synzen/MonitoRSS/blob/v7.5.1/services/user-feeds-next/src/pipeline/services/articles.service.ts#L228-L246"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163961": {
+  "id": "CVE-2026-163961",
+  "published": "2027-01-01T18:19:19.287",
+  "modified": "2027-01-01T18:19:19.287",
+  "desc": "TrailSnap before 0.23.1 contains a missing authentication vulnerability in the /tasks API router that allows unauthenticated attackers to manage background tasks because endpoints lack the get_current_user dependency and owner filtering. Attackers can list all users' tasks to expose photo ids, server file paths and user ids, cancel, retry or delete any task, and pause task categories server-wide.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/LC044/TrailSnap/blob/v0.23.0/package/server/app/api/tasks.py#L302-L430",
+   "https://github.com/LC044/TrailSnap/blob/v0.23.0/package/server/app/api/tasks.py#L78-L135",
+   "https://github.com/LC044/TrailSnap/commit/c3dd6d6b9168226b36b1153d60d6210e9632f391"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163962": {
+  "id": "CVE-2026-163962",
+  "published": "2027-01-01T18:19:19.477",
+  "modified": "2027-01-01T18:19:19.477",
+  "desc": "TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the password reset flow of package/server/app/api/auth.py that allows unauthenticated attackers to guess security answers without limit. Attackers can retrieve a user's security question via POST /auth/check-reset-user and brute force answers via POST /auth/reset-password to reset passwords and take over accounts, including the administrator.",
+  "cvss": 9.1,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-307"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/LC044/TrailSnap/blob/v0.23.0/package/server/app/api/auth.py#L154-L187",
+   "https://github.com/LC044/TrailSnap/commit/4a6364be168077fa5450f7fc5d32e7da78c967b8",
+   "https://github.com/LC044/TrailSnap/releases/tag/v0.23.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163963": {
+  "id": "CVE-2026-163963",
+  "published": "2027-01-01T18:19:19.660",
+  "modified": "2027-01-01T18:19:19.660",
+  "desc": "ClassicPress 2.6.0 before 2.8.0 contains an authorization bypass vulnerability in the wp-admin/revisions-list.php bulk-delete action that allows authenticated Contributors to delete other users' revisions. Attackers can supply their own draft as post_parent with foreign revision_ids[] values, since ownership is never verified, to permanently delete revision history of posts they cannot edit.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ClassicPress/ClassicPress-release/releases/tag/2.8.0",
+   "https://github.com/ClassicPress/ClassicPress/blob/14f3a9d2d253cc6f768b3c6fb83608709631f971/src/wp-admin/includes/class-cp-post-revisions-list-table.php#L136-L144",
+   "https://github.com/ClassicPress/ClassicPress/blob/14f3a9d2d253cc6f768b3c6fb83608709631f971/src/wp-admin/revisions-list.php#L19-L21"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163964": {
+  "id": "CVE-2026-163964",
+  "published": "2027-01-01T18:19:19.847",
+  "modified": "2027-01-01T18:19:20.030",
+  "desc": "EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains an authorization bypass vulnerability in Token::edit() that allows authenticated users to view other users' application password records. Attackers can supply another user's sequential token_id GET parameter to the edit dialog to read that token's remark, owning account id, validity period and scope limits.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/admin/src/Token.php#L63-L80",
+   "https://github.com/EGroupware/egroupware/commit/87e4f7bbf5574ccaafe47a309fc665e4a3e713dc",
+   "https://github.com/EGroupware/egroupware/commit/9d8cef8ad1dd5b073839c6cd9b227d4c9f08df2c"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163965": {
+  "id": "CVE-2026-163965",
+  "published": "2027-01-01T18:19:20.067",
+  "modified": "2027-01-01T18:19:20.230",
+  "desc": "EGroupware 23.1.20260710.3 through 23.1.20261021 and 26.7.20260710.3 before 26.10.20261012 contains a server-side request forgery vulnerability in the CalDAV subscription REST client that skips checkPublicIP() for redirects beginning with a slash. Authenticated users can subscribe a calendar to an attacker-controlled URL returning a scheme-relative redirect, forcing requests to internal hosts and cloud metadata endpoints with responses reflected into synced events.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/api/src/CalDAV/RestClientTrait.php#L203-L209",
+   "https://github.com/EGroupware/egroupware/commit/55702ac2a9a7131895c1621521dc763502d9f662",
+   "https://github.com/EGroupware/egroupware/releases/tag/26.10.20261012"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163966": {
+  "id": "CVE-2026-163966",
+  "published": "2027-01-01T18:19:20.273",
+  "modified": "2027-01-01T18:19:20.447",
+  "desc": "EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains an information disclosure vulnerability in the leftover debug script filemanager/test.php lacking administrator checks. Authenticated attackers can supply an absolute VFS path in the path parameter to reveal file existence, type, mode, owner, size and timestamps in other users' directories.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-489"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/filemanager/test.php#L16-L30",
+   "https://github.com/EGroupware/egroupware/commit/557fb9ccccc71aa3d3029c43b54043434ba6fcd6",
+   "https://github.com/EGroupware/egroupware/commit/cda8f72513d9530350c620ac42489a306f8f2f4b"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163967": {
+  "id": "CVE-2026-163967",
+  "published": "2027-01-01T18:19:20.490",
+  "modified": "2027-01-01T18:19:20.660",
+  "desc": "EGroupware 26.0.20251208 before 26.10.20261012 contains an unrestricted file upload vulnerability in StreamWrapper::deny_script() that allows authenticated users to bypass its case-sensitive script-extension denylist. Attackers with write access to a filesystem-backed VFS directory can upload shell.PHP, .phtml, .phar, .htaccess or .user.ini files to execute code or inject web server configuration.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-434"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/api/src/Vfs/Filesystem/StreamWrapper.php#L755-L761",
+   "https://github.com/EGroupware/egroupware/commit/744815a56e6d92a94841ca28c78fe4df8228f524",
+   "https://github.com/EGroupware/egroupware/commit/a1473e71118f8df691604c2b8214e0496517d9fe"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163968": {
+  "id": "CVE-2026-163968",
+  "published": "2027-01-01T18:19:20.703",
+  "modified": "2027-01-01T18:19:20.880",
+  "desc": "Formbricks before 5.3.0 contains an information disclosure vulnerability that allows unauthenticated users to read internal survey configuration through getSurveyWithMetadata() returning full survey objects. Attackers who know a link survey ID can view the public page or call validateSurveyPinAction to obtain follow-up email recipients, subjects, bodies and segment targeting rules.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-200"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/modules/survey/link/actions.ts#L37-L55",
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/modules/survey/link/lib/data.ts#L97-L121",
+   "https://github.com/formbricks/formbricks/commit/42734f85a27e7ae82a8bbbbd171ca3d1cb96b5e6"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163969": {
+  "id": "CVE-2026-163969",
+  "published": "2027-01-01T18:19:20.913",
+  "modified": "2027-01-01T18:19:21.077",
+  "desc": "Formbricks before 5.3.0 contains a user enumeration vulnerability that allows unauthenticated attackers to identify registered accounts through response discrepancies in the createEmailTokenAction server action. Attackers can repeatedly invoke the action with candidate email addresses, distinguishing signed tokens from 'Invalid request' errors without rate limits, to enumerate users at scale.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-204"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/modules/auth/actions.ts#L13-L22",
+   "https://github.com/formbricks/formbricks/commit/42734f85a27e7ae82a8bbbbd171ca3d1cb96b5e6",
+   "https://github.com/formbricks/formbricks/pull/8680"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163970": {
+  "id": "CVE-2026-163970",
+  "published": "2027-01-01T18:19:21.123",
+  "modified": "2027-01-01T18:19:21.300",
+  "desc": "Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to submit responses to PIN-protected link surveys without the PIN. Attackers who know survey and environment IDs can call the v1 and v2 client responses endpoints, which never check survey.pin, to create and finish responses.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-602"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/app/api/v1/client/%5BenvironmentId%5D/responses/%5BresponseId%5D/route.ts#L34-L160",
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/app/api/v1/client/%5BenvironmentId%5D/responses/route.ts#L99-L150",
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/app/api/v2/client/%5BenvironmentId%5D/responses/lib/utils.ts#L13-L76"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163971": {
+  "id": "CVE-2026-163971",
+  "published": "2027-01-01T18:19:21.340",
+  "modified": "2027-01-01T18:19:21.503",
+  "desc": "Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge verified emails by supplying data.verifiedEmail to client response endpoints. Attackers can submit or patch responses via the v1 and v2 client responses APIs under any email address, impersonating respondents and blocking victims through the one-response-per-email check.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-602"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/app/api/v1/client/%5BenvironmentId%5D/responses/%5BresponseId%5D/route.ts#L34-L160",
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/app/api/v1/client/%5BenvironmentId%5D/responses/route.ts#L99-L150",
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/app/api/v2/client/%5BenvironmentId%5D/responses/lib/utils.ts#L13-L76"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163972": {
+  "id": "CVE-2026-163972",
+  "published": "2027-01-01T18:19:21.543",
+  "modified": "2027-01-01T18:19:21.710",
+  "desc": "Formbricks before 5.0.0 contains an authorization bypass vulnerability that allows unauthenticated attackers to bypass single-use link protection in the v1 client responses handler. Attackers can send POST requests to /api/v1/client/{environmentId}/responses omitting singleUseId or setting it to null to submit unlimited responses to single-use surveys.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-837"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/formbricks/formbricks/blob/4.4.0/apps/web/app/api/v1/client/%5BenvironmentId%5D/responses/route.ts#L99-L150",
+   "https://github.com/formbricks/formbricks/commit/3e4e55fbf172510d22cda5ec8bfc39c09a5e9cdd",
+   "https://github.com/formbricks/formbricks/issues/7710"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163973": {
+  "id": "CVE-2026-163973",
+  "published": "2027-01-01T18:19:21.750",
+  "modified": "2027-01-01T18:19:21.750",
+  "desc": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpreter like python3 -m webbrowser with a malicious BROWSER environment variable to execute shell commands as the application user.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Zafer-Liu/Data-Analysis-Agent/blob/v1.7.1/agent/mcp_manager.py#L170-L192",
+   "https://github.com/Zafer-Liu/Data-Analysis-Agent/blob/v1.7.1/api/__init__.py#L227-L232",
+   "https://github.com/Zafer-Liu/Data-Analysis-Agent/blob/v1.7.1/api/mcp.py#L16-L41"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163974": {
+  "id": "CVE-2026-163974",
+  "published": "2027-01-01T18:19:21.933",
+  "modified": "2027-01-01T18:19:21.933",
+  "desc": "Data-Analysis-Agent before 1.7.2 contains a server-side request forgery vulnerability in proxy_image() in api/system.py that allows unauthenticated attackers to fetch internal URLs via the url parameter. Attackers can request loopback, private, or link-local addresses through GET /api/proxy-image to read internal HTTP services, including cloud instance metadata endpoints.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Zafer-Liu/Data-Analysis-Agent/blob/v1.7.1/api/system.py#L533-L580",
+   "https://github.com/Zafer-Liu/Data-Analysis-Agent/commit/01c40892f009bee56120319eed860a95c2863777",
+   "https://github.com/Zafer-Liu/Data-Analysis-Agent/releases/tag/v1.7.2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163975": {
+  "id": "CVE-2026-163975",
+  "published": "2027-01-01T18:19:22.123",
+  "modified": "2027-01-01T18:19:22.300",
+  "desc": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers can submit any wallet address with an arbitrary signature to obtain a valid JWT, taking over or creating the account bound to that wallet.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-347"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/th30d4y/OpenLearnX/blob/v2.0.4/backend/main.py#L651-L700",
+   "https://github.com/th30d4y/OpenLearnX/blob/v2.0.4/backend/main.py#L717-L722",
+   "https://github.com/th30d4y/OpenLearnX/commit/3361a43ef0e9fb0507d959262261b13a49b863c9"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163976": {
+  "id": "CVE-2026-163976",
+  "published": "2027-01-01T18:19:22.340",
+  "modified": "2027-01-01T18:19:22.507",
+  "desc": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in verify_wallet_authentication() that accepts client-supplied wallet identifiers when no valid JWT is presented. Unauthenticated attackers can send a victim's public wallet address in the X-Wallet-Address header to read dashboard data and change the victim's username and profile.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-290"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/th30d4y/OpenLearnX/blob/v2.0.4/backend/routes/dashboard.py#L18-L66",
+   "https://github.com/th30d4y/OpenLearnX/commit/950eb3718d0aa2d9e6da740d90d3e865013df682",
+   "https://github.com/th30d4y/OpenLearnX/releases/tag/v3.0.1"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163977": {
+  "id": "CVE-2026-163977",
+  "published": "2027-01-01T18:19:22.550",
+  "modified": "2027-01-01T18:19:22.720",
+  "desc": "OpenLearnX 2.0.1 before 3.0.1 contains an authentication bypass vulnerability in resolve_user_identity() that trusts client-supplied X-User-ID and X-Wallet-Address headers when no valid JWT is present. Unauthenticated attackers can supply another user's identifier to mark lessons complete and record course, coding, quiz and exam activity under that user's account.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-290"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/th30d4y/OpenLearnX/blob/v2.0.4/backend/activity_logger.py#L34-L66",
+   "https://github.com/th30d4y/OpenLearnX/blob/v2.0.4/backend/routes/courses.py#L69-L80",
+   "https://github.com/th30d4y/OpenLearnX/commit/92d4325fed47d5dec17634759cb043329fa954f0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-1984": {
+  "id": "CVE-2027-1984",
+  "published": "2027-01-01T18:19:23.143",
+  "modified": "2027-01-01T18:19:23.310",
+  "desc": "ElementsController::actionSave() (/actions/elements/save) lets a request set an asset's newLocation, and Asset::canSave() only checks permissions on the volume the asset is currently in. The destination folder's volume is never checked, so saving an asset with a newLocation in another volume moves its file there without saveAssets permission on that volume. element-indexes/save-elements is affected the same way.\n\n\n\nFrom Craft CMS 5.12.1, users can always save their own temporary uploads. So any logged-in user, including a front-end account with no permissions, can upload a file to their temporary upload folder and move it into any folder of any volume. In earlier 5.x versions, the user needs permission to save assets in at least one volume.\n\n\n\nPreconditions:\n\n  *  A user account. On sites with public registration, anyone can create one.\n  *  Before 5.12.1: saveAssets permission on any volume.\n\n\nImpact\n\nAn authenticated user can write files into any folder of any volume, including volumes they have no access to. Only files with an allowed extension can be written, and the save fails if the filename is already taken in the destination folder. For volumes whose files are served from the site's domain, this lets the user publish arbitrary content there.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/craftcms/cms",
+   "https://github.com/craftcms/cms/releases/tag/5.12.5",
+   "https://github.com/craftcms/cms/security/advisories/GHSA-37m7-32hj-46r3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-26759": {
+  "id": "CVE-2027-26759",
+  "published": "2027-01-01T18:19:23.387",
+  "modified": "2027-01-01T18:19:23.830",
+  "desc": "AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to create root administrators after restarts. Attackers can send requests before the in-memory user_exists flag is set to add an administrator account or set login type to none, disabling authentication.",
+  "cvss": 9.2,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/markbeep/AudioBookRequest/blob/v2.0.3/app/main.py#L119-L145",
+   "https://github.com/markbeep/AudioBookRequest/blob/v2.0.3/app/routers/pages/init.py#L70-L91",
+   "https://github.com/markbeep/AudioBookRequest/commit/d33b4db21870e7c86a546ff107e5d6d4244ffa3a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-26760": {
+  "id": "CVE-2027-26760",
+  "published": "2027-01-01T18:19:24.063",
+  "modified": "2027-01-01T18:19:24.063",
+  "desc": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update routes with a chosen contentType to read admin::user entries and a Super Admin's password reset token, taking over the administrator account.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-306"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/yunusemrejs/drag-drop-content-types-strapi5/blob/v1.1.0/server/src/controllers/dragdrop.ts#L22-L50",
+   "https://github.com/yunusemrejs/drag-drop-content-types-strapi5/blob/v1.1.0/server/src/routes/dragdrop.ts#L17-L34",
+   "https://github.com/yunusemrejs/drag-drop-content-types-strapi5/commit/70c8f7ccdae378540f8d23252fa89098c2189d94"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-26761": {
+  "id": "CVE-2027-26761",
+  "published": "2027-01-01T18:19:24.260",
+  "modified": "2027-01-01T18:19:24.260",
+  "desc": "The drag-drop-content-types-strapi5 plugin before 1.1.2 contains an authorization bypass vulnerability that allows authenticated admin panel users to query private fields by passing unchecked filters to findMany() in sortIndex(). Attackers with read permission on one sortable content type can send crafted filters to the sort-index endpoint to disclose private fields of related admin users referenced by createdBy and updatedBy.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-639"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/yunusemrejs/drag-drop-content-types-strapi5/blob/v1.1.1/server/src/services/dragdrop.ts#L13-L47",
+   "https://github.com/yunusemrejs/drag-drop-content-types-strapi5/commit/d89ae4c16fa461cfbdd8e9ad2f48c8a3880bc477",
+   "https://github.com/yunusemrejs/drag-drop-content-types-strapi5/security/advisories/GHSA-469j-2wcw-wrpc"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-162599": {
+  "id": "CVE-2026-162599",
+  "published": "2027-01-01T19:17:23.957",
+  "modified": "2027-01-01T19:17:24.760",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Webful Creations RepairBuddy computer-repair-shop allows Stored XSS.This issue affects RepairBuddy: from n/a before 4.1248.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/computer-repair-shop/vulnerability/wordpress-repairbuddy-plugin-4-1248-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163793": {
+  "id": "CVE-2026-163793",
+  "published": "2027-01-01T19:17:24.800",
+  "modified": "2027-01-01T19:17:25.040",
+  "desc": "A vulnerability has been found in kerbart mcp-network-tool up to 34100dc9e139e02bc70b1b11f000dfc48026164b. Affected by this vulnerability is the function validate_host of the file src/utils/security.py of the component SecurityValidator. The manipulation leads to server-side request forgery. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/kerbart/mcp-network-tool/",
+   "https://github.com/kerbart/mcp-network-tool/issues/1",
+   "https://vuldb.com/cve/CVE-2026-163793"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163794": {
+  "id": "CVE-2026-163794",
+  "published": "2027-01-01T19:17:25.070",
+  "modified": "2027-01-01T19:17:25.310",
+  "desc": "A vulnerability was found in GPAC up to 26.07.0. Affected by this issue is the function image_setProperty of the file src/scenegraph/vrml_js.c of the component MP4Box. The manipulation results in out-of-bounds write. The attack must be initiated from a local position. The exploit has been made public and could be used. The pull request to fix this issue awaits acceptance.",
+  "cvss": 0.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/gpac/gpac/",
+   "https://github.com/gpac/gpac/issues/4193",
+   "https://github.com/gpac/gpac/pull/4197"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-147263": {
+  "id": "CVE-2026-147263",
+  "published": "2027-01-01T20:18:33.643",
+  "modified": "2027-01-01T20:18:34.807",
+  "desc": "The Email Log plugin for WordPress is vulnerable to Stored Cross-Site Scripting via logged email content in all versions up to, and including, 2.64 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is delivered through a public comment whose entity-encoded markup WordPress core decodes into the logged notification email, and it executes when an administrator views that email in the plugin's View Content modal and clicks on the page.",
+  "cvss": 6.4,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://plugins.trac.wordpress.org/browser/email-log/tags/2.64/include/Core/EmailLogger.php#L69",
+   "https://plugins.trac.wordpress.org/browser/email-log/tags/2.64/include/Core/Request/LogListAction.php#L102",
+   "https://plugins.trac.wordpress.org/browser/email-log/tags/2.64/include/Core/UI/Page/LogListPage.php#L95"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-156503": {
+  "id": "CVE-2026-156503",
+  "published": "2027-01-01T20:18:34.843",
+  "modified": "2027-01-01T20:18:35.010",
+  "desc": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp-login.php check in the wp_mail_filter function is evaded, and to an SQL comment injection that exposes every dictionary row. This makes it possible for unauthenticated attackers to extract the password reset link of any user, including administrators, with the plaintext reset key and login name, and use it to set a new password and take over the account. This affects sites on Apache servers with the default wp-config.php layout and at least one translation language configured.",
+  "cvss": 9.8,
+  "sev": "CRITICAL",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-640"
+  ],
+  "products": [],
+  "refs": [
+   "https://plugins.trac.wordpress.org/browser/translatepress-multilingual/tags/3.4.3/includes/class-translation-render.php#L2609",
+   "https://plugins.trac.wordpress.org/browser/translatepress-multilingual/tags/3.4.3/includes/class-translation-render.php#L2656",
+   "https://plugins.trac.wordpress.org/browser/translatepress-multilingual/tags/3.4.3/includes/class-translation-render.php#L93"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-162595": {
+  "id": "CVE-2026-162595",
+  "published": "2027-01-01T20:18:35.043",
+  "modified": "2027-01-01T20:18:35.187",
+  "desc": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery allows Stored XSS.This issue affects All-in-One Video Gallery: from n/a before 5.5.0.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/all-in-one-video-gallery/vulnerability/wordpress-all-in-one-video-gallery-plugin-5-5-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-162597": {
+  "id": "CVE-2026-162597",
+  "published": "2027-01-01T20:18:35.217",
+  "modified": "2027-01-01T20:18:35.360",
+  "desc": "Allocation of Resources Without Limits or Throttling vulnerability in Plugins360 Labs All-in-One Video Gallery all-in-one-video-gallery allows HTTP DoS.This issue affects All-in-One Video Gallery: from n/a before 5.5.0.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://patchstack.com/database/wordpress/plugin/all-in-one-video-gallery/vulnerability/wordpress-all-in-one-video-gallery-plugin-5-5-0-denial-of-service-attack-vulnerability?_s_id=cve"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163795": {
+  "id": "CVE-2026-163795",
+  "published": "2027-01-01T20:18:35.407",
+  "modified": "2027-01-01T20:18:35.663",
+  "desc": "A vulnerability was determined in GPAC up to 372ac036e368ccea7ec6618f0e56475e40726f6e. This affects the function sh_apply/sv_apply of the file src/compositor/mpeg4_form.c of the component MPEG4 Form Node Constraint Handler. This manipulation causes out-of-bounds read. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. The pull request to fix this issue awaits acceptance.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/gpac/gpac/",
+   "https://github.com/gpac/gpac/issues/4194",
+   "https://github.com/gpac/gpac/pull/4252"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163796": {
+  "id": "CVE-2026-163796",
+  "published": "2027-01-01T20:18:35.703",
+  "modified": "2027-01-01T20:18:35.920",
+  "desc": "A vulnerability was identified in GPAC 26.07.0. This vulnerability affects the function sh_apply/sv_apply of the file src/compositor/mpeg4_form.c of the component MPEG Form Layout Constraint Handlers. Such manipulation leads to out-of-bounds read. The attack can be executed remotely. The exploit is publicly available and might be used. The pull request to fix this issue awaits acceptance.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/gpac/gpac/",
+   "https://github.com/gpac/gpac/issues/4194",
+   "https://github.com/gpac/gpac/pull/4252"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163990": {
+  "id": "CVE-2026-163990",
+  "published": "2027-01-01T20:18:35.953",
+  "modified": "2027-01-01T20:18:35.953",
+  "desc": "lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a virtual host to write attacker-controlled data to root-owned files, leading to privilege escalation to root. lscgid runs as root and, before switching to the unprivileged CGI uid, calls fixStderrLogPermission(), which lstat()s the path taken from the internal LS_STDERR_LOG environment variable and then open()s that path as root and dup2()s the descriptor onto the CGI's stderr (fd 2). The check only requires that the target exists, is not a symbolic link, and is owned by a uid different from the CGI uid. LiteSpeed Web Server normally sets LS_STDERR_LOG itself, but an attacker can override this through .htaccess 'SetEnv LS_STDERR_LOG <path>' or a RewriteRule with the '[E=LS_STDERR_LOG:<path>]' flag on OpenLiteSpeed (which does not process SetEnv in .htaccess). Pointing the variable at, for example /etc/crontab or /etc/cron.d, and writing a valid cron line to the CGI's stderr, results in arbitrary command execution as root.",
+  "cvss": 7.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-669"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/litespeedtech/openlitespeed/releases/tag/v1.9.3",
+   "https://www.litespeedtech.com/products/litespeed-web-server/release-log"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163797": {
+  "id": "CVE-2026-163797",
+  "published": "2027-01-01T21:18:02.523",
+  "modified": "2027-01-01T21:18:02.750",
+  "desc": "A security flaw has been discovered in mangoDataAi mango-Data up to 3d3caf12e5bd2bf92856d169ad313ef874535c14. This issue affects the function executeQuery of the file DataSourceServiceImpl.java of the component Data Source Query Endpoint. Performing a manipulation of the argument url results in deserialization. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-20",
+   "CWE-502"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/mangoDataAi/mango-Data/",
+   "https://github.com/mangoDataAi/mango-Data/issues/9",
+   "https://vuldb.com/cve/CVE-2026-163797"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163798": {
+  "id": "CVE-2026-163798",
+  "published": "2027-01-01T21:18:02.783",
+  "modified": "2027-01-01T21:18:03.060",
+  "desc": "A weakness has been identified in birdLark LarkMidTable 2.1.2. Impacted is the function getDataSource of the file larkmidtable-web/larkmt-admin/src/main/java/com/larkmt/cn/admin/tool/query/BaseQueryTool.java of the component larkmt-admin. Executing a manipulation of the argument jdbcUrl/jdbcDriverClass can lead to code injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-94"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/birdLark/LarkMidTable/",
+   "https://github.com/birdLark/LarkMidTable/issues/135",
+   "https://vuldb.com/cve/CVE-2026-163798"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163799": {
+  "id": "CVE-2026-163799",
+  "published": "2027-01-01T21:18:03.117",
+  "modified": "2027-01-01T21:18:03.447",
+  "desc": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/d-link/dap-1360/6.15e.ub01__latest_firmware__eol__also_verified_on_6.08b01/DAP1360-F1",
+   "https://vuldb.com/cve/CVE-2026-163799",
+   "https://vuldb.com/submit/1174675"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163800": {
+  "id": "CVE-2026-163800",
+  "published": "2027-01-01T21:18:03.487",
+  "modified": "2027-01-01T21:18:03.717",
+  "desc": "A vulnerability was detected in D-Link DAP-1360 6.15E.UB01/6.08b01. The impacted element is an unknown function of the file /cgi-bin/webupg of the component webupg. The manipulation results in path traversal. It is possible to launch the attack remotely. The exploit is now public and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/d-link/dap-1360/6.15e.ub01__latest_firmware__eol__also_verified_on_6.08b01/DAP1360-F2",
+   "https://vuldb.com/cve/CVE-2026-163800",
+   "https://vuldb.com/submit/1174676"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163801": {
+  "id": "CVE-2026-163801",
+  "published": "2027-01-01T22:19:47.383",
+  "modified": "2027-01-01T22:19:47.613",
+  "desc": "A flaw has been found in D-Link DAP-1360 6.15E.UB01. This affects an unknown function of the file /cgi-bin/webproc of the component CGI. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been published and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+  "cvss": 7.7,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-119",
+   "CWE-121"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/d-link/dap-1360/6.15e.ub01__latest_firmware__eol__also_verified_on_6.08b01/DAP1360-F3",
+   "https://vuldb.com/cve/CVE-2026-163801",
+   "https://vuldb.com/submit/1174677"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163802": {
+  "id": "CVE-2026-163802",
+  "published": "2027-01-01T22:19:47.653",
+  "modified": "2027-01-01T22:19:47.880",
+  "desc": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+  "cvss": 9.3,
+  "sev": "CRITICAL",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/d-link/dcs-932l/1.14.04/DCS932L-F1",
+   "https://raw.githubusercontent.com/ruanyi101/router-firmware-security-advisories/main/d-link/dcs-932l/1.14.04/DCS932L-F1/poc-request.txt",
+   "https://vuldb.com/cve/CVE-2026-163802"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163803": {
+  "id": "CVE-2026-163803",
+  "published": "2027-01-01T22:19:47.917",
+  "modified": "2027-01-01T22:19:48.140",
+  "desc": "A vulnerability was identified in averygan ReClip up to 1d161d15a4fe93d9b3371377f0a421dc3e965b10. Affected by this issue is the function get_info/get_playlist_info/run_download of the file app.py of the component Api Info/Api Playlist/Api Download. The manipulation of the argument url leads to argument injection. Remote exploitation of the attack is possible. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The pull request to fix this issue awaits acceptance.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-88"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/averygan/reclip/",
+   "https://github.com/averygan/reclip/issues/78",
+   "https://github.com/averygan/reclip/pull/79"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163804": {
+  "id": "CVE-2026-163804",
+  "published": "2027-01-01T22:19:48.177",
+  "modified": "2027-01-01T22:19:48.400",
+  "desc": "A security flaw has been discovered in code-projects Concert Hall 1.0. This affects an unknown part of the file ajax_php/myConcert_Get_Hall_SeatsValue_toDraw.php. The manipulation of the argument serverHall_Id results in sql injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://code-projects.org/",
+   "https://github.com/krishnakushwah0310/My-CVE/blob/main/Concert-Hall-SQLi-HallId.md",
+   "https://vuldb.com/cve/CVE-2026-163804"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163805": {
+  "id": "CVE-2026-163805",
+  "published": "2027-01-01T23:18:10.130",
+  "modified": "2027-01-01T23:18:10.903",
+  "desc": "A weakness has been identified in code-projects Concert Hall 1.0. This vulnerability affects unknown code of the file ajax_php/myConcert_Get_BookedSeats.php. This manipulation of the argument serverEvent/serverDate/serverVenue causes sql injection. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-74",
+   "CWE-89"
+  ],
+  "products": [],
+  "refs": [
+   "https://code-projects.org/",
+   "https://github.com/krishnakushwah0310/My-CVE/blob/main/Concert-Hall-SQLi-BookedSeats.md",
+   "https://vuldb.com/cve/CVE-2026-163805"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163806": {
+  "id": "CVE-2026-163806",
+  "published": "2027-01-01T23:18:10.943",
+  "modified": "2027-01-01T23:18:11.217",
+  "desc": "A security vulnerability has been detected in code-projects Concert Hall 1.0. This issue affects some unknown processing of the file ajax_php/myConcert_Get_BookedSeats.php. Such manipulation leads to information disclosure. The attack may be performed from remote. The exploit has been disclosed publicly and may be used.",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-200",
+   "CWE-284"
+  ],
+  "products": [],
+  "refs": [
+   "https://code-projects.org/",
+   "https://github.com/krishnakushwah0310/My-CVE/blob/main/Concert-Hall-PII-Disclosure.md",
+   "https://vuldb.com/cve/CVE-2026-163806"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163807": {
+  "id": "CVE-2026-163807",
+  "published": "2027-01-01T23:18:11.247",
+  "modified": "2027-01-01T23:18:11.507",
+  "desc": "A vulnerability was detected in code-projects Concert Hall 1.0. Impacted is an unknown function of the component Buy Ticket Handler. Performing a manipulation results in race condition. It is possible to initiate the attack remotely. The attack's complexity is rated as high. The exploitability is considered difficult. The exploit is now public and may be used.",
+  "cvss": 2.9,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-362"
+  ],
+  "products": [],
+  "refs": [
+   "https://code-projects.org/",
+   "https://github.com/krishnakushwah0310/My-CVE/blob/main/Concert-Hall-Race-Condition-Overbooking.md",
+   "https://vuldb.com/cve/CVE-2026-163807"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-97727": {
+  "id": "CVE-2026-97727",
+  "published": "2027-01-01T23:18:11.703",
+  "modified": "2027-01-01T23:18:11.703",
+  "desc": "ONLYOFFICE Document Server before 10.0.0 allows path traversal via insufficient validation of a user-controlled file path for the complete-save format path. An unauthenticated remote attacker may exploit this to write arbitrary content to filesystem locations accessible by the Document Server service account, potentially leading to unauthorized file modification or further system compromise.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+  "cwe": [
+   "CWE-434"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ONLYOFFICE/DocumentServer/blob/master/CHANGELOG.md",
+   "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/"
   ],
   "kev": false,
   "epss": null
