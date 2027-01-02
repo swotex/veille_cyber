@@ -19094,5 +19094,13 @@
   "lang": "en",
   "date": "2027-01-01T22:01:41+00:00",
   "summary": "Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy."
+ },
+ "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": {
+  "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+  "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+  "source": "The Hacker News",
+  "lang": "en",
+  "date": "2027-01-02T01:52:58+00:00",
+  "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a…"
  }
 }

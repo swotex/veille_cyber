@@ -776453,7 +776453,7 @@
  "CVE-2026-151236": {
   "id": "CVE-2026-151236",
   "published": "2026-12-18T06:17:48.163",
-  "modified": "2026-12-22T17:18:48.273",
+  "modified": "2027-01-02T01:18:02.610",
   "desc": "A **numeric truncation error** has been found in the _talloc_realloc_array function in talloc.c of the array allocator in the **libtalloc** library package. The element count is stored in a 32-bit value before the library checks it against its size limit. On a 64-bit system a count above 4GB is reduced to its low 32 bits. The check sees the small value, the call succeeds, and the caller receives a much smaller buffer than it requested. A network attacker or user can cause a program to pass an element count taken from the network into this function and then write that original count. The write goes past the end of the short buffer. The calling process crashes and stays down until it is started again.",
   "cvss": 7.5,
   "sev": "HIGH",
@@ -923774,6 +923774,1348 @@
   "refs": [
    "https://github.com/ONLYOFFICE/DocumentServer/blob/master/CHANGELOG.md",
    "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2025-70291": {
+  "id": "CVE-2025-70291",
+  "published": "2027-01-02T00:19:14.130",
+  "modified": "2027-01-02T00:19:14.130",
+  "desc": "An issue was discovered in Denx U-Boot before 2026.04. An integer overflow and resultant heap-based buffer overflow vulnerability exists in the bootloader in the implementation of the mv command. The vulnerability is caused by missing length checks in the do_mv() function, leading to an integer overflow during memory allocation. As a result, insufficient memory is allocated and subsequently overflown by a strcpy() operation. An attacker with access to the U-Boot shell can trigger this issue prior to OS boot, potentially leading to memory corruption, denial of service, or arbitrary code execution in the bootloader context.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://source.denx.de/u-boot/u-boot/-/commit/99416665f006b925db12f6c02b11f9da02c10c5a",
+   "https://www.openwall.com/lists/oss-security/2026/08/28/4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2025-70292": {
+  "id": "CVE-2025-70292",
+  "published": "2027-01-02T00:19:14.310",
+  "modified": "2027-01-02T00:19:14.310",
+  "desc": "An issue was discovered in Denx U-Boot before 2026.04. An integer overflow in sqfs_get_tokens_length() allows an attacker-controlled token list to cause an under-allocation of heap memory. The subsequent use of strcpy() in sqfs_concat_tokens() results in a heap-based buffer overflow due to copying more data than allocated. This can be triggered via crafted input in the U-Boot shell before boot, potentially leading to memory corruption and arbitrary code execution.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://source.denx.de/u-boot/u-boot/-/commit/870aff99a279ed428c5a2560b2441b3079ddb34b",
+   "https://www.openwall.com/lists/oss-security/2026/08/28/4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-43923": {
+  "id": "CVE-2026-43923",
+  "published": "2027-01-02T00:19:15.033",
+  "modified": "2027-01-02T00:19:15.033",
+  "desc": "The Hare standard library runtime before 0.26.0.1 on Linux does not ensure that file descriptors 0, 1, and 2 were open when starting a program in a privileged context (SUID, SGID, or AT_SECURE). A local attacker able to execute an affected SUID/SGID Hare binary could close one or more of these descriptors before exec, causing the next file opened by the program to occupy that descriptor number. Subsequent I/O the program directs at stdin/stdout/stderr, including ordinary output, logs, abort messages, would then read from or write to the opened files using the program's elevated privileges. On FreeBSD and other BSDs, this is mitigated in the kernel (see SA-02:23); on Linux this is the userspace's responsibility.",
+  "cvss": 7.0,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "cwe": [
+   "CWE-669"
+  ],
+  "products": [],
+  "refs": [
+   "https://git.sr.ht/~sircmpwn/hare/log",
+   "https://git.sr.ht/~sircmpwn/hare/refs/0.26.0.1",
+   "https://seclists.org/bugtraq/2002/Apr/310"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52047": {
+  "id": "CVE-2026-52047",
+  "published": "2027-01-02T01:18:03.790",
+  "modified": "2027-01-02T01:18:03.957",
+  "desc": "A heap-based buffer overflow in Cesanta Mongoose before 7.22 occurs in w5100_rx() in src/drivers/w5100.c. When the W5100 RX ring buffer wraps, the second w5100_rn call copies n - remaining_len bytes instead of r - remaining_len bytes (where r = n - 2 is the payload length and n includes the 2-byte frame header). Total bytes written equals n rather than r, producing a 2-byte heap overflow past the receive buffer.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L",
+  "cwe": [
+   "CWE-122"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52048": {
+  "id": "CVE-2026-52048",
+  "published": "2027-01-02T01:18:04.027",
+  "modified": "2027-01-02T01:18:04.173",
+  "desc": "Cesanta Mongoose before 7.22 allows an out-of-bounds read in mg_mqtt_next_prop() in src/mqtt.c when parsing MQTT v5 property fields. The bounds check compares a relative offset against an absolute position, effectively permitting iteration past the declared properties region by props_start bytes. A remote attacker can trigger information disclosure or a crash via a crafted MQTT packet.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52049": {
+  "id": "CVE-2026-52049",
+  "published": "2027-01-02T01:18:04.217",
+  "modified": "2027-01-02T01:18:04.360",
+  "desc": "Cesanta Mongoose before 7.22 uses unbounded alloca() in mg_iotest() for epoll/poll event buffers, sized proportionally to the number of active connections. A remote attacker can exhaust the stack by opening many concurrent TCP connections, crashing the server. Requires MG_ENABLE_EPOLL=1 or MG_ENABLE_POLL=1.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-770"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52050": {
+  "id": "CVE-2026-52050",
+  "published": "2027-01-02T01:18:04.393",
+  "modified": "2027-01-02T01:18:04.540",
+  "desc": "Cesanta Mongoose before 7.22 has a built-in TLS RSA bigint subsystem that sometimes omits a check for allocation failure. The bi_initialize(), alloc(), more_comps(), and precompute_slide_window() paths are affected. A remote TLS peer can trigger this issue during RSA certificate verification, causing a denial of service when allocation fails. Oversized attacker-supplied RSA key material can increase allocation pressure.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-754"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52051": {
+  "id": "CVE-2026-52051",
+  "published": "2027-01-02T01:18:04.573",
+  "modified": "2027-01-02T01:18:04.713",
+  "desc": "Cesanta Mongoose before 7.22 reads cipher suite data at an attacker-controlled offset in mg_tls_server_recv_hello() before validating bounds. The session_id_len field from a ClientHello is used to compute a read offset without checking that it falls within the record buffer, causing an out-of-bounds read. A remote attacker can crash a TLS server with a crafted ClientHello message.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-130"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52052": {
+  "id": "CVE-2026-52052",
+  "published": "2027-01-02T01:18:04.750",
+  "modified": "2027-01-02T01:18:04.893",
+  "desc": "Cesanta Mongoose before 7.22 has an unsigned integer underflow in mg_tls_parse_cert_der() when processing certificate public keys. A zero-length BIT STRING in a certificate causes the length computation to wrap to SIZE_MAX, which is then used for pointer arithmetic and memory access, causing out-of-bounds heap reads. A remote attacker can trigger this during a TLS handshake via a crafted certificate.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-191"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52053": {
+  "id": "CVE-2026-52053",
+  "published": "2027-01-02T01:18:04.923",
+  "modified": "2027-01-02T01:18:05.070",
+  "desc": "Cesanta Mongoose before 7.22 has an out-of-bounds read in rx_ip6() when parsing IPv6 extension headers. The parsing loop advances the header pointer without in-loop bounds checking, and the accumulated length counter is a uint16_t that wraps around with chained extension headers, defeating the post-loop bounds check. A remote attacker can crash the device by sending a crafted IPv6 packet with chained extension headers.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52054": {
+  "id": "CVE-2026-52054",
+  "published": "2027-01-02T01:18:05.097",
+  "modified": "2027-01-02T01:18:05.250",
+  "desc": "Cesanta Mongoose before 7.22 has an infinite loop in find_opt() in the PPP implementation. The option parser does not reject options with a zero-length field, causing the parsing loop to never advance. A remote attacker can cause a permanent denial of service by sending an IPCP or IPV6CP Configure-Request with a zero-length option over an established PPP link.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-835"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52055": {
+  "id": "CVE-2026-52055",
+  "published": "2027-01-02T01:18:05.280",
+  "modified": "2027-01-02T01:18:05.430",
+  "desc": "Cesanta Mongoose before 7.22 has an integer overflow in mg_der_parse() when validating DER-encoded data lengths. On 32-bit platforms, the addition of header_len and len wraps around, causing a bounds check to pass with an undersized buffer. The inflated length is then used for out-of-bounds reads during TLS certificate parsing. This affects the many 32-bt embedded platforms where Mongoose is commonly deployed.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H",
+  "cwe": [
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52056": {
+  "id": "CVE-2026-52056",
+  "published": "2027-01-02T01:18:05.463",
+  "modified": "2027-01-02T01:18:05.610",
+  "desc": "Cesanta Mongoose before 7.22 has an off-by-one out-of-bounds read in skip_chunk() when parsing chunked HTTP transfer encoding. The CRLF boundary check permits reading one byte past the buffer when the chunk-size line is delivered with a carriage return but without the following newline. A remote attacker can crash the server by sending a crafted chunked HTTP request.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52057": {
+  "id": "CVE-2026-52057",
+  "published": "2027-01-02T01:18:05.640",
+  "modified": "2027-01-02T01:18:05.783",
+  "desc": "Cesanta Mongoose before 7.22 has unbounded recursion in mg_der_find_oid() in the builtin TLS stack. The function recursively processes constructed DER elements in certificate data without a depth limit. A remote attacker can cause a stack overflow and process crash by presenting a certificate with deeply nested constructed DER elements during the TLS handshake, before certificate chain verification is complete.",
+  "cvss": 7.5,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-674"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52058": {
+  "id": "CVE-2026-52058",
+  "published": "2027-01-02T01:18:05.817",
+  "modified": "2027-01-02T02:19:16.460",
+  "desc": "Cesanta Mongoose before 7.22 has an out-of-bounds read in mg_der_to_tlv() when parsing long-form DER length fields. The function reads up to 127 bytes from the input without validating that the buffer is large enough. A remote attacker can trigger this via a crafted ECDSA CertificateVerify message during a TLS handshake, causing a crash.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52059": {
+  "id": "CVE-2026-52059",
+  "published": "2027-01-02T02:19:16.497",
+  "modified": "2027-01-02T02:19:16.647",
+  "desc": "Cesanta Mongoose before 7.22 has incomplete RSA-PSS signature verification in the builtin TLS stack. The mg_tls_client_recv_cert_verify() function checks only that the last byte of the RSA-decrypted signature block equals 0xbc, without validating the PSS encoding structure or comparing the recovered hash against the TLS CertificateVerify transcript hash. This allows a remote attacker to forge a server's CertificateVerify message with approximately 1/256 probability per attempt, enabling TLS server impersonation without the server's private key.",
+  "cvss": 3.7,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-347"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52060": {
+  "id": "CVE-2026-52060",
+  "published": "2027-01-02T02:19:16.680",
+  "modified": "2027-01-02T02:19:16.827",
+  "desc": "Cesanta Mongoose before 7.22 does not check the return value of mg_der_next() when parsing TLS certificate validity fields in mg_tls_parse_cert_der(). A certificate with a truncated or empty validity SEQUENCE leaves stack variables uninitialized, leading to a dereference of an uninitialized pointer and process crash. A remote attacker can trigger this during a TLS handshake.",
+  "cvss": 3.7,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-252"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52061": {
+  "id": "CVE-2026-52061",
+  "published": "2027-01-02T02:19:16.863",
+  "modified": "2027-01-02T02:19:17.010",
+  "desc": "Cesanta Mongoose before 7.22 does not validate the certificate chain length field against the actual TLS record length in mg_tls_client_recv_cert(). A remote attacker can send a crafted TLS Certificate message with a cert_chain_len value exceeding the record buffer, causing out-of-bounds reads during certificate parsing and crashing the TLS client before authentication completes.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-130"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52062": {
+  "id": "CVE-2026-52062",
+  "published": "2027-01-02T02:19:17.040",
+  "modified": "2027-01-02T02:19:17.187",
+  "desc": "Cesanta Mongoose before 7.22 has an unsigned integer underflow in trim_len() in the builtin TCP/IP stack. The rx_ndp_ra() function accepts an IPv6 Router Advertisement MTU value without bounds validation. When MTU=1, trim_len() computes a negative intermediate value that wraps to SIZE_MAX due to unsigned arithmetic, which is then used as a length argument to memmove(), causing a heap buffer overflow. A network-adjacent attacker can trigger this with a single spoofed Router Advertisement, leading to remote code execution on embedded targets.",
+  "cvss": 6.4,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H",
+  "cwe": [
+   "CWE-191"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52063": {
+  "id": "CVE-2026-52063",
+  "published": "2027-01-02T02:19:17.217",
+  "modified": "2027-01-02T02:19:17.363",
+  "desc": "Cesanta Mongoose before 7.22 has a stack-based buffer overflow in cyw_wifi_connect() and cyw_wifi_ap_start() in the CYW Wi-Fi driver. A Wi-Fi password exceeding 64 bytes overflows a 68-byte stack buffer via an unchecked memcpy. The attacker controls the overflow content and length. On embedded targets without stack protection, this allows remote code execution via return address overwrite.",
+  "cvss": 5.6,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L",
+  "cwe": [
+   "CWE-121"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52064": {
+  "id": "CVE-2026-52064",
+  "published": "2027-01-02T02:19:17.393",
+  "modified": "2027-01-02T02:19:17.550",
+  "desc": "Cesanta Mongoose before 7.22 uses sequential DNS transaction IDs for concurrent DNS requests. When a DNS request is already active, the transaction ID for a new request is set to the previous request's ID plus one rather than using fresh randomness. DNS responses are matched to pending requests solely by transaction ID, allowing an attacker who can spoof or race DNS responses to inject forged answers and redirect application connections.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-573"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52065": {
+  "id": "CVE-2026-52065",
+  "published": "2027-01-02T02:19:17.587",
+  "modified": "2027-01-02T02:19:17.740",
+  "desc": "Cesanta Mongoose before 7.22 has an out-of-bounds read in the TLS key_share extension parser in mg_tls_client_recv_hello(). The parser validates the extension body length but not whether it contains the full KeyShareEntry data. A malicious TLS server can cause a 28-byte heap buffer overflow read by sending a key_share extension with an undersized body length, crashing the TLS client.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52066": {
+  "id": "CVE-2026-52066",
+  "published": "2027-01-02T02:19:17.770",
+  "modified": "2027-01-02T02:19:17.937",
+  "desc": "Cesanta Mongoose before 7.22 validates TLS certificate expiration against a hardcoded 250101000000Z string rather than the current system time. Any certificate with a notAfter date after 2024 is accepted regardless of actual expiration. Certificates encoded as GeneralizedTime bypass the check entirely. This allows a remote attacker to use expired certificates for TLS server authentication.",
+  "cvss": 2.6,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-573"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52067": {
+  "id": "CVE-2026-52067",
+  "published": "2027-01-02T02:19:17.970",
+  "modified": "2027-01-02T02:19:18.130",
+  "desc": "Cesanta Mongoose before 7.22 has an unsigned integer underflow in DHCP options parsing when the DHCP server is enabled. A UDP packet to port 67 shorter than the DHCP header causes the payload length computation to wrap to a large value, allowing the options parser to read past the packet buffer. A network-adjacent attacker can crash the DHCP server with a truncated UDP packet.",
+  "cvss": 6.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-191"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52068": {
+  "id": "CVE-2026-52068",
+  "published": "2027-01-02T02:19:18.160",
+  "modified": "2027-01-02T02:19:18.333",
+  "desc": "Cesanta Mongoose before 7.22 has an out-of-bounds read in rx_ndp_na() when processing ICMPv6 Neighbor Advertisements. The handler reads option data and performs a 6-byte memcpy without validating that the remaining payload is large enough. A network-adjacent attacker can crash the device by sending a Neighbor Advertisement with a truncated option.",
+  "cvss": 6.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52069": {
+  "id": "CVE-2026-52069",
+  "published": "2027-01-02T02:19:18.360",
+  "modified": "2027-01-02T02:19:18.507",
+  "desc": "Cesanta Mongoose before 7.22 has an integer overflow in rx_dhcp_client() when converting DHCP lease durations to milliseconds on a 32-bit platform. A rogue DHCP server on the local network can supply a large lease value that wraps during the 32-bit multiplication, causing near-immediate lease expiration and persistent denial of service as the device continuously re-enters DHCP discovery.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52070": {
+  "id": "CVE-2026-52070",
+  "published": "2027-01-02T02:19:18.537",
+  "modified": "2027-01-02T02:19:18.680",
+  "desc": "Cesanta Mongoose before 7.22 has an insufficient minimum length check in rx_ndp_ns() when processing ICMPv6 Neighbor Solicitations. The function requires 20 bytes (4-byte offset + 16-byte target address) but only checks for 16 bytes, causing a one-to-four byte out-of-bounds read on truncated packets. A network-adjacent attacker can trigger this with a crafted Neighbor Solicitation.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-1284"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52071": {
+  "id": "CVE-2026-52071",
+  "published": "2027-01-02T03:18:31.197",
+  "modified": "2027-01-02T03:18:31.760",
+  "desc": "Cesanta Mongoose before 7.22 has an out-of-bounds read in mg_tls_verify_cert_signature() when processing ECDSA signatures. The P-256 verification path unconditionally copies 32 bytes from DER-encoded signature integers without handling the case where the integer is legitimately shorter than 32 bytes. A TLS peer presenting a certificate with short-form ECDSA signature integers triggers a heap out-of-bounds read.",
+  "cvss": 5.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-130"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52072": {
+  "id": "CVE-2026-52072",
+  "published": "2027-01-02T03:18:31.790",
+  "modified": "2027-01-02T03:18:31.993",
+  "desc": "Cesanta Mongoose before 7.22 has insufficient length validation in mg_tls_client_recv_hello() in the builtin TLS client. The parser reads the ServerHello extensions length at a fixed offset without first validating the minimum record length, and the subsequent bounds check uses an unsigned subtraction that underflows for short records. A malicious TLS server can trigger out-of-bounds reads and crash the client.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-130"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52073": {
+  "id": "CVE-2026-52073",
+  "published": "2027-01-02T03:18:32.040",
+  "modified": "2027-01-02T03:18:32.233",
+  "desc": "Cesanta Mongoose before 7.22 uses an attacker-controlled length field from IPCP packets without validation in ppp_handle_ipcp(). The unvalidated length is passed to ppp_tx_frame(), which copies past the receive buffer via memcpy, leaking adjacent memory contents in the PPP response. A network-adjacent attacker can trigger information disclosure over a PPP link.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "cwe": [
+   "CWE-130"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52074": {
+  "id": "CVE-2026-52074",
+  "published": "2027-01-02T03:18:32.270",
+  "modified": "2027-01-02T03:18:32.423",
+  "desc": "Cesanta Mongoose before 7.22 has an out-of-bounds write in cyw_sdio_poll() in the CYW Wi-Fi SDIO driver. The SDIO transfer function rounds read lengths up to the 64-byte block size, which can exceed the static receive buffer for large SDPCM frames, causing up to 63 bytes to be written past the buffer into adjacent memory. This requires the CYW SDIO driver configuration.",
+  "cvss": 7.7,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:H",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52075": {
+  "id": "CVE-2026-52075",
+  "published": "2027-01-02T03:18:32.453",
+  "modified": "2027-01-02T03:18:32.613",
+  "desc": "Cesanta Mongoose before 7.22 silently degrades TLS entropy when the cryptographic RNG is unavailable. The mg_mbed_rng() callback used with the MbedTLS backend ignores the failure return from mg_random() and always reports success, causing MbedTLS to use key material derived from the C rand() function. On platforms without a hardware RNG or /dev/urandom, this enables session decryption and server impersonation.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "cwe": [
+   "CWE-252"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52076": {
+  "id": "CVE-2026-52076",
+  "published": "2027-01-02T03:18:32.647",
+  "modified": "2027-01-02T03:18:32.803",
+  "desc": "Cesanta Mongoose before 7.22 has an out-of-bounds write in cyw_spi_tx() in the CYW Wi-Fi SPI driver. The alignment padding loop indexes a uint32_t pointer with a byte offset, causing writes at four times the intended address. For transmit buffers of 512 bytes or larger with misalignment, this writes past the buffer boundary. This requires the CYW SPI driver configuration.",
+  "cvss": 7.0,
+  "sev": "HIGH",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:L",
+  "cwe": [
+   "CWE-787"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52077": {
+  "id": "CVE-2026-52077",
+  "published": "2027-01-02T03:18:32.830",
+  "modified": "2027-01-02T03:18:32.983",
+  "desc": "Cesanta Mongoose before 7.22 has an out-of-bounds read in cyw_handle_scan_result() when parsing Wi-Fi Information Elements in the CYW driver. The IE parser advances the read pointer and accesses data at the new position without re-validating buffer bounds. A network-adjacent attacker can trigger this via a crafted Wi-Fi beacon or probe response during scanning.",
+  "cvss": 2.6,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:L",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52078": {
+  "id": "CVE-2026-52078",
+  "published": "2027-01-02T03:18:33.013",
+  "modified": "2027-01-02T03:18:33.173",
+  "desc": "Cesanta Mongoose before 7.22 has a stack-based buffer overflow in the Windows implementation of opendir() in fs_posix.c. The function appends a 2-character suffix to a MAX_PATH-sized wide character buffer without checking available space, causing an overflow when the directory path is near MAX_PATH length. A remote attacker can trigger this via an HTTP directory listing request to a deeply nested or long-named directory. This requires Windows with MG_ENABLE_DIRLIST=1.",
+  "cvss": 3.1,
+  "sev": "LOW",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+  "cwe": [
+   "CWE-121"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52079": {
+  "id": "CVE-2026-52079",
+  "published": "2027-01-02T03:18:33.200",
+  "modified": "2027-01-02T03:18:33.357",
+  "desc": "Cesanta Mongoose before 7.22 has an RX descriptor handling flaw in the RW612 ENET driver. ENET_IRQHandler() does not re-own or advance RX descriptors for partial or errored frames, and thus a single malformed Ethernet frame can permanently stall the receive path until device reset, aka a denial of service.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "cwe": [
+   "CWE-670"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cesanta/mongoose/releases/tag/7.22"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-52346": {
+  "id": "CVE-2026-52346",
+  "published": "2027-01-02T03:18:33.387",
+  "modified": "2027-01-02T04:18:17.490",
+  "desc": "An out-of-bounds read vulnerability exists in MikroTik RouterOS before 7.21.4 and 7.22.x before 7.22.2. It occurs in the implementation of firewall rules for TLS. A crafted packet can cause a crash the router or disclosure of potentially sensitive information.",
+  "cvss": 4.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L",
+  "cwe": [
+   "CWE-125"
+  ],
+  "products": [],
+  "refs": [
+   "https://mikrotik.com/supportsec/cve-2026-52346"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163808": {
+  "id": "CVE-2026-163808",
+  "published": "2027-01-02T04:18:12.297",
+  "modified": "2027-01-02T04:18:12.610",
+  "desc": "A flaw has been found in deic-dk user_group_admin up to 528ee7094ae4d70f2c021f72e660c5c9678adf93. The affected element is the function CheckGroup of the file external_collaborator_signup.php. Executing a manipulation of the argument Password can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The GitHub issue was closed with this comment: \"The only known service running these apps has been retired, and the apps themselves will be retired shortly.\"",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/deic-dk/user_group_admin/",
+   "https://github.com/deic-dk/user_group_admin/issues/7",
+   "https://vuldb.com/cve/CVE-2026-163808"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163809": {
+  "id": "CVE-2026-163809",
+  "published": "2027-01-02T04:18:12.647",
+  "modified": "2027-01-02T04:18:12.877",
+  "desc": "A vulnerability has been found in deic-dk user_saml up to 83380334bc6e2887edd139453db0270a0236edd6. The impacted element is an unknown function of the file ajax/change_password.php. The manipulation of the argument personal-password leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The GitHub issue was closed with this comment: \"The only known service running these apps has been retired, and the apps themselves will be retired shortly.\"",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-77",
+   "CWE-78"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/deic-dk/user_saml/",
+   "https://github.com/deic-dk/user_saml/issues/4",
+   "https://vuldb.com/cve/CVE-2026-163809"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163810": {
+  "id": "CVE-2026-163810",
+  "published": "2027-01-02T04:18:12.907",
+  "modified": "2027-01-02T04:18:13.143",
+  "desc": "A vulnerability was found in deic-dk importer 1.0. This affects an unknown function of the file appinfo/remote.php of the component Importer. The manipulation of the argument protocol results in improper control of filename for include/require statement in php program. The attack can be launched remotely. The exploit has been made public and could be used. The GitHub issue was closed with this comment: \"The only known service running these apps has been retired, and the apps themselves will be retired shortly.\"",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-73",
+   "CWE-98"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/deic-dk/importer/",
+   "https://github.com/deic-dk/importer/issues/5",
+   "https://vuldb.com/cve/CVE-2026-163810"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163811": {
+  "id": "CVE-2026-163811",
+  "published": "2027-01-02T04:18:13.177",
+  "modified": "2027-01-02T04:18:13.407",
+  "desc": "A vulnerability was determined in deic-dk files_sharding up to 11f07802183a28f870d94b0a9d57f55ee8cb8692. This impacts the function checkIP of the file ws/get_session.php of the component ws API Handler. This manipulation causes session fixiation. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The GitHub issue was closed with this comment: \"The only known service running these apps has been retired, and the apps themselves will be retired shortly.\"",
+  "cvss": 5.5,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-384"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/deic-dk/files_sharding/",
+   "https://github.com/deic-dk/files_sharding/issues/2",
+   "https://vuldb.com/cve/CVE-2026-163811"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163991": {
+  "id": "CVE-2026-163991",
+  "published": "2027-01-02T04:18:13.447",
+  "modified": "2027-01-02T04:18:13.447",
+  "desc": "libcoap 4.3.5-rc1 through 4.3.5b contains a use-after-free vulnerability in handle_request() that reads the Observe option through a stale pointer after coap_update_token() reallocates the PDU. Remote unauthenticated attackers can send two Block1 requests with differing token lengths to an observable resource to read freed heap memory and crash the server.",
+  "cvss": 6.9,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/obgm/libcoap/blob/v4.3.5b/src/coap_block.c#L3116-L3119",
+   "https://github.com/obgm/libcoap/blob/v4.3.5b/src/coap_net.c#L3374-L3411",
+   "https://github.com/obgm/libcoap/commit/be5ab262696aeef9872a3f44a4cb98bc7899cbf2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163992": {
+  "id": "CVE-2026-163992",
+  "published": "2027-01-02T04:18:13.640",
+  "modified": "2027-01-02T04:18:13.640",
+  "desc": "FooocusPlus before 1.1.9.02 contains a stored cross-site scripting vulnerability in log() in modules/private_logger.py, which writes metadata and prompts into log.html without HTML escaping. Attackers can supply a PNG whose prompt or metadata chunk holds an HTML element with an event handler to execute JavaScript when a victim saves the image and opens the image log.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DavidDragonsage/FooocusPlus/blob/834d49fba48890b64e8274c07e6a082a0dccb909/modules/private_logger.py#L124-L135",
+   "https://github.com/DavidDragonsage/FooocusPlus/commit/e8857da57e16dd90541149ead09ea73982d9f3ab",
+   "https://github.com/DavidDragonsage/FooocusPlus/issues/407"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163993": {
+  "id": "CVE-2026-163993",
+  "published": "2027-01-02T04:18:13.813",
+  "modified": "2027-01-02T04:18:13.813",
+  "desc": "FooocusPlus before 1.1.9.02 contains a stored cross-site scripting vulnerability in make_infobox_HTML() in enhanced/toolbox.py that inserts log.html image metadata into the gallery info box without escaping. Attackers can supply a PNG with an entity-encoded HTML event handler in its prompt chunk, which the log parser decodes, executing JavaScript when a user opens View Log Info.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/DavidDragonsage/FooocusPlus/blob/834d49fba48890b64e8274c07e6a082a0dccb909/enhanced/toolbox.py#L88-L102",
+   "https://github.com/DavidDragonsage/FooocusPlus/commit/e8857da57e16dd90541149ead09ea73982d9f3ab",
+   "https://github.com/DavidDragonsage/FooocusPlus/issues/407"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163994": {
+  "id": "CVE-2026-163994",
+  "published": "2027-01-02T04:18:13.990",
+  "modified": "2027-01-02T04:18:13.990",
+  "desc": "action_policy 0.7.7 before 0.7.10 contains an incorrect authorization vulnerability because policy_cache_key uses Ruby object_id values in rule cache keys stored in a shared ActionPolicy.cache_store. Authenticated attackers can repeat requests against cached rules until an allow decision for their own record is reused, creating or reading unauthorized records.",
+  "cvss": 7.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/palkan/action_policy/blob/v0.7.10/CHANGELOG.md",
+   "https://github.com/palkan/action_policy/blob/v0.7.9/lib/action_policy/policy/cache.rb#L29-L63",
+   "https://github.com/palkan/action_policy/blob/v0.7.9/lib/action_policy/rails/ext/active_record.rb#L20-L29"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163995": {
+  "id": "CVE-2026-163995",
+  "published": "2027-01-02T04:18:14.190",
+  "modified": "2027-01-02T04:18:14.190",
+  "desc": "mrouted 3.9.0 before 4.8 contains a type confusion vulnerability in the map-mbone tool that allows remote attackers to corrupt memory by exploiting alias chain handling in accept_neighbors() and accept_neighbors2() in src/mapper.c. Attackers can send four spoofed DVMRP neighbor replies via IGMP while map-mbone runs to crash the tool or write a heap pointer to an attacker-chosen address.",
+  "cvss": 2.3,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-843"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/troglobit/mrouted/blob/4.7/src/mapper.c#L130-L139",
+   "https://github.com/troglobit/mrouted/blob/4.7/src/mapper.c#L455-L470",
+   "https://github.com/troglobit/mrouted/commit/8c8f03cefd85a0b1b455d57a0a29ced383abb8b0"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163996": {
+  "id": "CVE-2026-163996",
+  "published": "2027-01-02T04:18:14.393",
+  "modified": "2027-01-02T04:18:14.560",
+  "desc": "OneDev 13.0.5 before 18.0.0 contains a missing authorization vulnerability in the POST /~api/settings/system endpoint that runs SystemSetting validation before checking administrator privileges. Low-privileged authenticated attackers can supply a git or curl executable path naming the bundled maintenance script, forcing the server into persistent maintenance mode across restarts.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://code.onedev.io/onedev/server/~issues/3344",
+   "https://github.com/theonedev/onedev/blob/v17.2.13/server-core/src/main/java/io/onedev/server/git/location/GitLocation.java#L34-L48",
+   "https://github.com/theonedev/onedev/blob/v17.2.13/server-core/src/main/java/io/onedev/server/rest/resource/SettingResource.java#L220-L224"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163997": {
+  "id": "CVE-2026-163997",
+  "published": "2027-01-02T04:18:14.597",
+  "modified": "2027-01-02T04:18:14.597",
+  "desc": "Scrapy 2.20.0 contains a missing release of resource vulnerability in RobotsTxtMiddleware that leaves a robots.txt Deferred unresolved when the robots.txt response is redirected. Attackers controlling a crawled site can redirect /robots.txt so later requests wait indefinitely in robot_parser(), exhausting CONCURRENT_REQUESTS and halting the entire crawl.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-772"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/scrapy/scrapy/blob/2.20.0/scrapy/downloadermiddlewares/robotstxt.py#L106-L137",
+   "https://github.com/scrapy/scrapy/blob/2.20.0/scrapy/downloadermiddlewares/robotstxt.py#L180-L218",
+   "https://github.com/scrapy/scrapy/commit/e63a574c767d7a9438c21db158f605f1c44c6e6a"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163998": {
+  "id": "CVE-2026-163998",
+  "published": "2027-01-02T04:18:14.777",
+  "modified": "2027-01-02T04:18:14.940",
+  "desc": "CVAT 2.0.0 before 2.87.0 contains a path traversal vulnerability in _export_project() and dump_media_files() that allows authenticated users to write files outside the export directory via an unvalidated Task.subset value. Attackers can set a task subset to an absolute path or '..' sequences and export the project with images to overwrite worker-writable files such as other users' media.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-22"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/cvat-ai/cvat/blob/v2.86.0/cvat/apps/dataset_manager/formats/cvat.py#L1566-L1595",
+   "https://github.com/cvat-ai/cvat/blob/v2.86.0/cvat/apps/dataset_manager/formats/cvat.py#L1608-L1623",
+   "https://github.com/cvat-ai/cvat/commit/b6c5bcef9d6b9c7d47de8cc34f7cc486b5e0861f"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163999": {
+  "id": "CVE-2026-163999",
+  "published": "2027-01-02T04:18:14.973",
+  "modified": "2027-01-02T04:18:14.973",
+  "desc": "Phase Console before 2.79.0 contains a server-side request forgery vulnerability in the GitHub Enterprise OAuth flow that allows authenticated users to redirect backend requests via an unvalidated hostUrl parameter. Attackers with IntegrationCredentials create permission can supply a controlled hostUrl to steal the instance-wide GitHub Enterprise OAuth client secret or probe internal services.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-918"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/phasehq/phase/blob/v2.78.1/backend/api/views/auth.py#L162-L187",
+   "https://github.com/phasehq/phase/blob/v2.78.1/backend/api/views/auth.py#L274-L284",
+   "https://github.com/phasehq/phase/commit/a9d643f7416321307f9c1d3248ff0d8a533b9a13"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164000": {
+  "id": "CVE-2026-164000",
+  "published": "2027-01-02T04:18:15.173",
+  "modified": "2027-01-02T04:18:15.173",
+  "desc": "ClassicPress 2.6.0 before 2.7.4 contains a missing authorization vulnerability in edit_user() that allows authenticated Subscribers to modify user group memberships by submitting user_group[] values. Attackers can save their own profile to join any user group, remove memberships, or create new user_group terms without assign_terms or edit_terms capabilities.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ClassicPress/ClassicPress-release/releases/tag/2.7.4",
+   "https://github.com/ClassicPress/ClassicPress/blob/d09bd0543ac4b2cf77031c76876d33cfa29c06ac/src/wp-admin/includes/user.php#L112-L132",
+   "https://github.com/ClassicPress/ClassicPress/commit/00d25705e982038bbd44331033b57d21a2729174"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164001": {
+  "id": "CVE-2026-164001",
+  "published": "2027-01-02T04:18:15.357",
+  "modified": "2027-01-02T04:18:15.543",
+  "desc": "EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains an improper restriction of authentication attempts vulnerability in Sharing::check_token() that lets unauthenticated attackers brute-force share passwords. Attackers holding a share URL can make unlimited password guesses through share.php without lockout or delay to access the files or entries behind password-protected shares.",
+  "cvss": 6.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-307"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/api/src/Sharing.php#L216-L262",
+   "https://github.com/EGroupware/egroupware/commit/72e832c6519f82acb3045856ce02bee88a18d601",
+   "https://github.com/EGroupware/egroupware/commit/be3acb43cdbebc763f3a9b99e984a7a23c5de252"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164002": {
+  "id": "CVE-2026-164002",
+  "published": "2027-01-02T04:18:15.573",
+  "modified": "2027-01-02T04:18:15.573",
+  "desc": "ClassicPress 2.2.0 before 2.7.4 contains a missing authorization vulnerability in WP_Media_List_Table::column_used_in() that prints referencing post titles without a read_post check. Authenticated users with upload_files capability, such as Authors, can view the media library list or quick-edit-attachment AJAX action to read titles of private posts and drafts embedding attachments.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/ClassicPress/ClassicPress-release/releases/tag/2.7.4",
+   "https://github.com/ClassicPress/ClassicPress/blob/d09bd0543ac4b2cf77031c76876d33cfa29c06ac/src/wp-admin/includes/class-wp-media-list-table.php#L699-L712",
+   "https://github.com/ClassicPress/ClassicPress/commit/2165beb7c176b183a661ef44cb1a3c760396dc35"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164003": {
+  "id": "CVE-2026-164003",
+  "published": "2027-01-02T04:18:15.763",
+  "modified": "2027-01-02T04:18:15.920",
+  "desc": "EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains a missing authorization vulnerability in Link::ajax_link_list() that allows authenticated users to read links of entries they cannot access. Attackers can supply arbitrary to_app and to_id values to disclose linked entry titles, remarks, owner ids, modification times and file download URLs from other users' private entries.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/api/src/Etemplate/Widget/Link.php#L260-L319",
+   "https://github.com/EGroupware/egroupware/commit/13e54355b1c592588125b7572dc565ffe7c3235f",
+   "https://github.com/EGroupware/egroupware/commit/e473e189845cfc86f1dec20fcd3a1758301683e4"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164004": {
+  "id": "CVE-2026-164004",
+  "published": "2027-01-02T04:18:15.960",
+  "modified": "2027-01-02T04:18:16.210",
+  "desc": "EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains an open redirect vulnerability in login.php and logout.php that stores unchecked HTTP Referer values as logout targets. Attackers who get a victim to log in with an attacker-controlled Referer can redirect the victim on logout to phishing pages imitating the login form.",
+  "cvss": 2.3,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-601"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/login.php#L281-L287",
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/logout.php#L31-L38",
+   "https://github.com/EGroupware/egroupware/commit/23ee30d187c17d07f9ca94c8b6409707a6ba4103"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164005": {
+  "id": "CVE-2026-164005",
+  "published": "2027-01-02T04:18:16.247",
+  "modified": "2027-01-02T04:18:16.423",
+  "desc": "EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains a CSV formula injection vulnerability in importexport_export_csv::fputcsv() that fails to neutralize formula-leading characters. Authenticated users can store formula payloads in contact, calendar or InfoLog fields so victims exporting and opening the CSV execute them, exfiltrating data via HYPERLINK.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-1236"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/importexport/inc/class.importexport_export_csv.inc.php#L523-L538",
+   "https://github.com/EGroupware/egroupware/commit/91d429f6dc6ba23c6e1dbf5dd66de79def6aabaf",
+   "https://github.com/EGroupware/egroupware/commit/989cee639b56fe2c93b3758370ca7488ee4568b2"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164006": {
+  "id": "CVE-2026-164006",
+  "published": "2027-01-02T04:18:16.460",
+  "modified": "2027-01-02T04:18:16.643",
+  "desc": "Thelia 2.6.0 before 3.1.2 and 3.2.0 before 3.2.1 contains a stored cross-site scripting vulnerability that allows low-privileged back-office users to upload HTML documents via admin product_documents endpoints. Attackers can upload script-laden HTML files served as text/html from public/cache/documents/ to hijack administrator sessions and create super-administrator accounts.",
+  "cvss": 4.6,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/thelia/thelia/blob/3.2.0/core/lib/Thelia/Core/File/FileConfiguration.php#L71-L79",
+   "https://github.com/thelia/thelia/blob/3.2.0/core/lib/Thelia/Core/File/Service/FileProcessorService.php#L174-L183",
+   "https://github.com/thelia/thelia/commit/146d39c5818f04e9bad8751ef67a9205b0f2ffb7"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164007": {
+  "id": "CVE-2026-164007",
+  "published": "2027-01-02T04:18:16.683",
+  "modified": "2027-01-02T04:18:16.843",
+  "desc": "EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains an improper restriction of authentication attempts in Saml::checkJoin() that lets attackers bypass brute-force protections. Attackers authenticated to the identity provider without an EGroupware account can make unlimited guesses of the login and passwd parameters, then join their SAML identity to the victim account.",
+  "cvss": 7.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-307"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/EGroupware/egroupware/blob/26.10.20261003/api/src/Auth/Saml.php#L195-L216",
+   "https://github.com/EGroupware/egroupware/commit/99d35857d26cb1844f59f0c07ce88b8575e987a5",
+   "https://github.com/EGroupware/egroupware/commit/b25dc0549adc3c4b44c4381b65e19e2d19386256"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164008": {
+  "id": "CVE-2026-164008",
+  "published": "2027-01-02T04:18:16.883",
+  "modified": "2027-01-02T04:18:16.883",
+  "desc": "Winter CMS before 1.2.15 contains a stored cross-site scripting vulnerability in HtmlBuilder::clean() that allows authenticated users to bypass sanitization using quoted attribute values containing > characters. Attackers without the backend.allow_unsafe_markdown permission can store on* event-handler attributes in markdown editor content, content files, or blog and forum posts that execute script in viewers' browsers.",
+  "cvss": 5.1,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-79"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/wintercms/storm/blob/v1.2.14/src/Html/HtmlBuilder.php#L490-L520",
+   "https://github.com/wintercms/storm/commit/88f44b935186bf12d5e33a9fd6ff9295377a85fe",
+   "https://github.com/wintercms/winter/releases/tag/v1.2.15"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164009": {
+  "id": "CVE-2026-164009",
+  "published": "2027-01-02T04:18:17.070",
+  "modified": "2027-01-02T04:18:17.070",
+  "desc": "Grav 2.0.0-rc.2 before 2.2.49, Shortcode Core 5.4.0 before 6.2.13, and Form plugin before 9.2.18 contain a missing authorization vulnerability in FileReader::read() that ignores page access rules for page:// paths. Authenticated page editors can embed a read-file shortcode or Form display field pointing at a protected page's source to disclose its raw frontmatter and body to anonymous visitors.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/getgrav/grav-plugin-form/blob/9.2.17/templates/forms/fields/display/display.html.twig#L4",
+   "https://github.com/getgrav/grav-plugin-form/commit/6f98c7845ea4cac03512142c001616f36d1bdafd",
+   "https://github.com/getgrav/grav-plugin-form/releases/tag/9.2.18"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-164010": {
+  "id": "CVE-2026-164010",
+  "published": "2027-01-02T04:18:17.297",
+  "modified": "2027-01-02T04:18:17.297",
+  "desc": "The Grav Form plugin before 9.2.18 contains an incorrect authorization vulnerability in the display process action of FormPlugin (form.php) that replaces the current page without re-checking access rules. Authenticated page editors can publish a public form whose display action names a restricted page, exposing its rendered content to anonymous visitors who submit the form.",
+  "cvss": 7.1,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/getgrav/grav-plugin-form/blob/9.2.17/form.php#L791-L813",
+   "https://github.com/getgrav/grav-plugin-form/commit/c7b3a8f98e38819246a98d714ea2c19eb2b84b0b",
+   "https://github.com/getgrav/grav-plugin-form/releases/tag/9.2.18"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-82373": {
+  "id": "CVE-2026-82373",
+  "published": "2027-01-02T04:18:17.697",
+  "modified": "2027-01-02T04:18:17.697",
+  "desc": "There is a Use After Free vulnerability in ZNC before 1.10.3 when unloading modules, triggered by unprivileged users.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-416"
+  ],
+  "products": [],
+  "refs": [
+   "https://wiki.znc.in/ChangeLog/1.10.3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-82374": {
+  "id": "CVE-2026-82374",
+  "published": "2027-01-02T04:18:17.880",
+  "modified": "2027-01-02T04:18:17.880",
+  "desc": "ZNC 1.7.0 before 1.10.3 has a NULL Pointer Dereference vulnerability in the crypt module, triggered by an IRC server.",
+  "cvss": 8.5,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-476"
+  ],
+  "products": [],
+  "refs": [
+   "https://wiki.znc.in/ChangeLog/1.10.3"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-26776": {
+  "id": "CVE-2027-26776",
+  "published": "2027-01-02T04:18:18.027",
+  "modified": "2027-01-02T04:18:18.027",
+  "desc": "Fireshare 1.8.0 before 2.1.0 contains a missing authorization vulnerability in get_folder_suggestions() that allows low-privileged authenticated users to read private video IDs. Attackers with no permissions can query GET /api/folder-suggestions to obtain other users' private video IDs and view those videos through GET /api/video.",
+  "cvss": 5.3,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-862"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/fireshare-app/fireshare/blob/v2.0.4/app/server/fireshare/api/scan.py#L376-L387",
+   "https://github.com/fireshare-app/fireshare/blob/v2.0.4/app/server/fireshare/api/scan.py#L716-L727",
+   "https://github.com/fireshare-app/fireshare/commit/9109cee0a73ceb2087a9b9a518294d77b0c3ca53"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-26777": {
+  "id": "CVE-2027-26777",
+  "published": "2027-01-02T04:18:18.220",
+  "modified": "2027-01-02T04:18:18.220",
+  "desc": "Phase Console before 2.88.0 contains an incorrect authorization vulnerability that allows authenticated Developer role members to read decrypted integration credentials through the savedCredentials GraphQL query. Attackers without app or environment access can query savedCredentials to obtain plaintext third-party secrets such as AWS access keys, GitHub tokens, and Azure client secrets.",
+  "cvss": 8.3,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-863"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/phasehq/phase/blob/v2.78.1/backend/api/utils/access/roles.py#L135-L153",
+   "https://github.com/phasehq/phase/blob/v2.78.1/backend/backend/graphene/queries/syncing.py#L77-L86",
+   "https://github.com/phasehq/phase/blob/v2.78.1/backend/backend/graphene/types.py#L1155-L1168"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163812": {
+  "id": "CVE-2026-163812",
+  "published": "2027-01-02T05:18:54.570",
+  "modified": "2027-01-02T05:18:58.767",
+  "desc": "A vulnerability was identified in koala-framework up to 5.4. Affected is the function getTemplateVars of the file Kwc/User/Activate/Form/Success/Component.php. Such manipulation of the argument redirect leads to open redirect. The attack may be launched remotely. The exploit is publicly available and might be used. The name of the patch is 2087e7d2424900482e77e1cf25cac82b1ac0e79e. A patch should be applied to remediate this issue.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-601"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/koala-framework/koala-framework/",
+   "https://github.com/koala-framework/koala-framework/commit/2087e7d2424900482e77e1cf25cac82b1ac0e79e",
+   "https://github.com/koala-framework/koala-framework/issues/1219"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-132052": {
+  "id": "CVE-2026-132052",
+  "published": "2027-01-02T06:18:03.377",
+  "modified": "2027-01-02T06:18:03.377",
+  "desc": "The WCFM  WordPress plugin before 1.6.4 does not check that an order belongs to the requesting vendor before returning or adding order notes through its REST API, allowing any Store Vendor to read the notes of every order in the marketplace, including private notes, and to add notes, including customer notes that are emailed to the order's customer, to orders belonging to other vendors.",
+  "cvss": null,
+  "sev": null,
+  "vector": null,
+  "cwe": [],
+  "products": [],
+  "refs": [
+   "https://wpscan.com/vulnerability/d142c9ea-a044-45fe-b496-193b02c32cbe/"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163813": {
+  "id": "CVE-2026-163813",
+  "published": "2027-01-02T06:18:04.317",
+  "modified": "2027-01-02T06:18:04.633",
+  "desc": "A security flaw has been discovered in LibRaw up to 0.22.3. Affected by this vulnerability is the function parse_tiff_ifd of the file src/metadata/tiff.cpp of the component TIFF Tag 0xc619 BlackLevelRepeatDim Handler. Performing a manipulation results in integer overflow. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. The patch is named 6318528b27f520ad329fdd2f99e90c562145270f. To fix this issue, it is recommended to deploy a patch.",
+  "cvss": 2.1,
+  "sev": "LOW",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-189",
+   "CWE-190"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/LibRaw/LibRaw/",
+   "https://github.com/LibRaw/LibRaw/commit/6318528b27f520ad329fdd2f99e90c562145270f",
+   "https://github.com/LibRaw/LibRaw/issues/933"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2026-163814": {
+  "id": "CVE-2026-163814",
+  "published": "2027-01-02T06:18:04.670",
+  "modified": "2027-01-02T06:18:04.883",
+  "desc": "A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. Affected by this issue is some unknown functionality of the file /htdocs/cgibin of the component SEAMA Firmware Upload Handler. Executing a manipulation can lead to file inclusion. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks.",
+  "cvss": 8.6,
+  "sev": "HIGH",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-73"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/Zhaoyang-haha/TEW-752DRU-cves/tree/main/TEW752DRU-F8",
+   "https://vuldb.com/cve/CVE-2026-163814",
+   "https://vuldb.com/submit/1175319"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-26796": {
+  "id": "CVE-2027-26796",
+  "published": "2027-01-02T06:18:05.130",
+  "modified": "2027-01-02T06:18:05.130",
+  "desc": "Warden in Overwatch through 2.26.0.1.156318 on Windows has a heap-based buffer overflow in fnAcReceiveWmpContainer. This occurs before RSA-2048 signature validation is performed.",
+  "cvss": 6.8,
+  "sev": "MEDIUM",
+  "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
+  "cwe": [
+   "CWE-122"
+  ],
+  "products": [],
+  "refs": [
+   "https://gist.github.com/stugmi/09e8ccdbfb8385c817a30374bd6d7471"
+  ],
+  "kev": false,
+  "epss": null
+ },
+ "CVE-2027-26797": {
+  "id": "CVE-2027-26797",
+  "published": "2027-01-02T06:18:05.303",
+  "modified": "2027-01-02T06:18:05.303",
+  "desc": "In Vercel Workflow @workflow/web through 5.6.11, users can sometimes recover live webhook hook tokens from RunUsage span names because fetchRunUsage is not blocked. A read-only authenticated web UI user obtains a live webhook bearer token intended to be a write capability. The token alone authorizes the public workflow webhook route, and thus the user can resume a paused workflow, which has security relevance in some situations.",
+  "cvss": 6.0,
+  "sev": "MEDIUM",
+  "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+  "cwe": [
+   "CWE-669"
+  ],
+  "products": [],
+  "refs": [
+   "https://github.com/heiyu-sec/cve-advisories/blob/master/advisories/2027-workflow-readonly-runusage-hook-token-leak.md"
   ],
   "kev": false,
   "epss": null
